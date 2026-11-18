@@ -84,6 +84,16 @@
           "kind": "paperback",
           "asin": "B0G1HH2M25",
           "isbn": "979-8-27359792-1"
+        },
+        {
+          "kind": "hardcover",
+          "asin": "B0GVF17ND1",
+          "isbn": "979-8-27375153-8"
+        },
+        {
+          "kind": "kindle",
+          "asin": "B0FXHLPSKJ",
+          "isbn": null
         }
       ],
       "theme": {
@@ -479,7 +489,7 @@
       "kindle_subtitle": "",
       "series": "",
       "number": null,
-      "pitch": "Gives you logs for starting or changing ADHD medication, pages to prepare for appointments, and the rules for renewing Schedule II prescriptions.",
+      "pitch": "Gives you logs for starting or changing ADHD medication, pages to prepare for appointments, and how stimulant prescriptions work at the pharmacy.",
       "formats": [
         {
           "kind": "paperback",
