@@ -51,11 +51,6 @@
           "kind": "kindle",
           "asin": "B0FX3M9838",
           "isbn": null
-        },
-        {
-          "kind": "audiobook",
-          "asin": "B0H51VZ647",
-          "isbn": null
         }
       ],
       "theme": {
@@ -131,11 +126,6 @@
         {
           "kind": "kindle",
           "asin": "B0G2HRQTWJ",
-          "isbn": null
-        },
-        {
-          "kind": "audiobook",
-          "asin": "B0H51PWR2B",
           "isbn": null
         }
       ],
@@ -226,11 +216,6 @@
           "kind": "kindle",
           "asin": "B0GDGK3RLK",
           "isbn": null
-        },
-        {
-          "kind": "audiobook",
-          "asin": "B0H51SHF28",
-          "isbn": null
         }
       ],
       "theme": {
@@ -263,11 +248,6 @@
         {
           "kind": "kindle",
           "asin": "B0GDH6R4DL",
-          "isbn": null
-        },
-        {
-          "kind": "audiobook",
-          "asin": "B0H51V6VLF",
           "isbn": null
         }
       ],
@@ -306,11 +286,6 @@
         {
           "kind": "kindle",
           "asin": "B0GDMWFDZ7",
-          "isbn": null
-        },
-        {
-          "kind": "audiobook",
-          "asin": "B0H51VD2LD",
           "isbn": null
         }
       ],
@@ -461,11 +436,6 @@
         {
           "kind": "kindle",
           "asin": "B0GDLRFXQ3",
-          "isbn": null
-        },
-        {
-          "kind": "audiobook",
-          "asin": "B0H51P558K",
           "isbn": null
         }
       ],
