@@ -23,5 +23,5 @@
   ],
   // Off: the site would otherwise be a second, indexable copy at jmstruijk.jstruijk.workers.dev.
   "workers_dev": false,
-  "observability": { "enabled": true }
+  "observability": { "enabled": false }
 }
