@@ -1806,6 +1806,310 @@ def render_impulse_checklist(by_book):
         book_cta=book_cta(by_book["adhd-tax"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
 
 
+def json_data(value):
+    """JSON for an inline <script type="application/json">, safe against a closing tag."""
+    return json.dumps(value, ensure_ascii=False).replace("</", "<\\/")
+
+
+def tool_app(url, name, description, about, category="LifestyleApplication", based_on=None):
+    node = {"@type": "WebApplication", "@id": url + "#app", "name": name, "url": url,
+            "description": description, "applicationCategory": category, "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript", "isAccessibleForFree": True,
+            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+            "author": {"@id": PERSON_ID}, "about": about_nodes(about)}
+    if based_on:
+        node["isBasedOn"] = {"@id": SITE + "/books/%s/#book" % based_on}
+    return node
+
+
+# Cleaning tasks live in content/cleaning.yaml: rooms, tasks broken into steps, and a
+# bad-week version of the tasks that keep a home usable.
+CLEAN_PATH = "/tools/adhd-cleaning-checklist/"
+CLEAN_FREQ = {"daily": "Every cleaning day", "weekly": "Once a week", "monthly": "Once a month"}
+
+CLEAN_EXPLAINER = """## Why cleaning is hard with ADHD
+
+Cleaning has no deadline and no finish line. Nobody tells you the kitchen needs doing today, and the moment it is done it starts filling up again. For a brain that runs on urgency and interest, that is close to the worst shape a task can have. The article on [ADHD task paralysis](/blog/adhd-task-paralysis/) goes into why starting is the hardest part.
+
+"Clean the bathroom" is also several jobs under one name. Before you can begin, you have to work out what those jobs are, what order they go in and where the cleaner is, and that bit of planning is exactly what ADHD makes expensive. So the task waits, the room gets worse, and the worse it looks the harder it is to start.
+
+Then there are [doom piles](/blog/adhd-doom-piles/), things moved to one spot to deal with later. They make a room look worse than it is, and they turn a quick tidy into a sorting job.
+
+## What this checklist does differently
+
+Every task is broken into steps small enough that the first one needs no thought. The bathroom starts with squirting cleaner under the toilet rim and leaving it there.
+
+The schedule spreads the bigger jobs over the days you pick and keeps each day inside the time you say you have. Anything that does not fit goes on an "if there is time" list, so a Tuesday never quietly turns into ninety minutes of cleaning. The daily jobs, the dishes and a ten-minute reset, sit underneath for whenever in the day they suit.
+
+It also has a minimum version for the weeks when the normal schedule is not going to happen. On a bad week the aim is clean dishes for the next meal, the rubbish out, a usable toilet and something clean to wear. Switching to it is part of the plan, so a hard week does not mean starting again from nothing.
+
+## How to use the schedule
+
+Pick the rooms you want help with, the days you can do something, and how long you can give the bigger jobs on an ordinary day. Start smaller than feels necessary. Ten minutes is easy to begin, and nothing stops you carrying on past it.
+
+Tick tasks off as you go. The ticks stay on this device, so you can come back to the page during the week. When a new week starts, press New week to clear them. Missed tasks do not pile up; they come round again next week.
+
+If you would rather have it on paper, print the schedule for the fridge, or print the room checklist and keep it with the cleaning things.
+
+## Common questions
+
+### What is an ADHD cleaning checklist?
+
+A list of cleaning jobs broken into small, concrete steps, so you never have to plan a task before you can start it. This one also lets you pick your rooms and turns the list into a weekly schedule that fits the time you have.
+
+### What is a good cleaning schedule for someone with ADHD?
+
+One short enough that you keep it: a few minutes of dishes on most days, one or two bigger jobs a week, and a minimum version for weeks when even that is too much. The schedule on this page builds that from the days and the minutes you give it.
+
+### How do I make a chore chart for adults?
+
+List the jobs in each room, decide how often each one really needs doing, and spread the weekly ones over the days you are home and have some energy. Keep each day short. Pick your rooms above and the tool lays it out for you, ready to print.
+
+### What should be on a bedroom cleaning checklist?
+
+Clothes off the floor and the chair, cups and plates back to the kitchen, the bed changed every week or two, the floor vacuumed, and surfaces dusted now and then. The bedroom list here splits each of those into steps, starting with three piles on the bed: dirty, clean and not sure.
+
+### Is there a free printable ADHD cleaning checklist?
+
+Yes. Pick your rooms, then press Print checklist for the full room-by-room list with every step, or Print schedule for your week laid out by day with tick boxes. Both are free, with no sign-up and no email address.
+
+### What if I fall behind?
+
+Switch to the minimum version until the week gets easier, then go back to the full schedule. There is no backlog to work through, because each week starts fresh.
+
+### Is anything I enter stored or sent anywhere?
+
+No. The page runs entirely in your browser. Your rooms, days and ticks are kept only on this device, if your browser allows it, and the Clear button removes them."""
+
+
+def render_cleaning_checklist(rooms, by_book):
+    picker, lists = [], []
+    for room in rooms:
+        require(room, ("id", "name", "tasks"), "cleaning room %r" % room.get("id"))
+        picker.append('<label><input type="checkbox" name="room" value="%s"%s> %s</label>'
+                      % (room["id"], " checked" if room.get("default") else "", esc(room["name"])))
+        items = []
+        for t in room["tasks"]:
+            require(t, ("id", "name", "freq", "minutes", "steps"), "cleaning task %r" % t.get("id"))
+            if t["freq"] not in CLEAN_FREQ:
+                fail("cleaning task '%s' has unknown freq '%s'." % (t["id"], t["freq"]))
+            freq = "Twice a week" if t.get("times") == 2 else CLEAN_FREQ[t["freq"]]
+            items.append('<li><details><summary><span class="cln-task-name">%s</span><span class="cln-freq">%s, about %d min</span></summary>'
+                         '<ol class="cln-steps">%s</ol></details></li>'
+                         % (esc(t["name"]), freq, t["minutes"], "".join("<li>%s</li>" % esc(s) for s in t["steps"])))
+        lists.append('<section class="cln-room" data-room="%s" aria-labelledby="room-%s"><h3 id="room-%s">%s</h3>'
+                     '<ul class="cln-tasks">%s</ul></section>'
+                     % (room["id"], room["id"], room["id"], esc(room["name"]), "".join(items)))
+    data = json_data([{"id": r["id"], "name": r["name"], "tasks": [
+        {"id": t["id"], "name": t["name"], "freq": t["freq"], "minutes": t["minutes"], "times": t.get("times", 1),
+         "min": t.get("min", ""), "steps": t["steps"]} for t in r["tasks"]]} for r in rooms])
+
+    url = SITE + CLEAN_PATH
+    body, _, _, faq = render_markdown(CLEAN_EXPLAINER)
+    graph = [
+        tool_app(url, "ADHD Cleaning Checklist and Schedule",
+                 "Room-by-room cleaning tasks broken into small steps, a weekly schedule that fits the days and "
+                 "minutes you have, and a minimum version for bad weeks. Printable.",
+                 ["adhd", "executive-dysfunction"]),
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("ADHD Cleaning Checklist", CLEAN_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "cleaning-checklist.html",
+        nav="/tools/",
+        seo=seo_head("Free ADHD Cleaning Checklist and Schedule (Printable)",
+                     "A free ADHD cleaning checklist: pick your rooms, get every task in small steps and a weekly "
+                     "cleaning schedule with a minimum version for bad weeks. Print it or use it online.",
+                     CLEAN_PATH, og_image("tool", "adhd-cleaning-checklist")),
+        schema=schema(graph), rooms="\n".join(picker), room_lists="\n".join(lists), data=data,
+        explainer=autolink_glossary(body), book_cta=book_cta(by_book["adhd-decision-reset"], "A related book"),
+        author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
+
+
+# Senses and items live in content/sensory.yaml. A self-reflection tool, never a test:
+# no score, no cut-off, and the page says plainly that it diagnoses nothing.
+SENSORY_PATH = "/tools/sensory-checklist/"
+SENSORY_CHOICES = [("bothers", "Bothers me"), ("seeks", "I seek it"), ("low", "Hardly notice"), ("fine", "Fine")]
+
+SENSORY_EXPLAINER = """## What this checklist is for
+
+It is a structured way to look at your own sensory life: what wears you down, what you go looking for, and what you barely register. There is no score, no cut-off and no result that means you have or do not have a condition.
+
+Sensory processing disorder is not a diagnosis in the DSM-5, the diagnostic manual published by the American Psychiatric Association. The DSM-5 does mention sensory differences, as one of the possible features of autism: reacting more or less strongly than usual to sensory input, or an unusual interest in it. No checklist, this one included, can tell you whether you are autistic, have ADHD or have anything else. That takes an assessment with a qualified clinician.
+
+What it can give you is a map. Take it to a GP, an occupational therapist or an assessor, and you will not have to describe your sensory life from memory in a short appointment. Or use it at home and at work to decide what to change first.
+
+## Over-responsive, under-responsive and seeking
+
+Sensory differences come up often in autism, and people with ADHD describe them as well. They rarely run in one direction. The same person can find supermarket lighting unbearable, love a heavy blanket, and not notice they are hungry until they feel ill.
+
+Three patterns are worth telling apart. Over-responsive means a sensation registers too strongly, so a sound other people tune out feels sharp or even painful. Under-responsive means it registers weakly or late, which often shows up with body signals such as hunger, thirst or needing the toilet. Seeking means going after a sensation because it helps you settle, like rocking, humming, chewing or deep pressure. [Stimming](/blog/stimming-and-sensory-overload/) is usually seeking in action.
+
+Most people have a mix, and the mix shifts with tiredness and stress. Something that is fine on a good morning can be too much at the end of a long day, because sensory load builds up over the day. When it gets too high, it can end in a [meltdown or a shutdown](/blog/autistic-meltdown-vs-shutdown/).
+
+## How to fill it in
+
+Go through each sense and mark each line as it is for you on an ordinary day: it bothers me, I seek it, I hardly notice it, or it is fine. Skip anything that does not apply to you. Nothing here adds up to a score.
+
+Then use the box under each sense to note what already helps, such as earplugs, sunglasses, one particular jumper, or eating at set times. These notes are often the most useful part of the printout, because they are adjustments you already know work for you.
+
+The summary shows, sense by sense, whether things there mostly bother you, whether you mostly seek them, or whether you tend not to notice them. Print it, or save it as a PDF from the print dialog, and take it with you.
+
+## Using the results at home and at work
+
+Start with what bothers you in the places where you spend the most hours. Small changes often go furthest: noise-cancelling headphones, a desk away from the door, softer lighting at home, clothes chosen by how they feel. The [stimming and sensory overload article](/blog/stimming-and-sensory-overload/) has more of these.
+
+At work, the printout gives you specific things to ask for, such as a quieter desk, permission to wear headphones, or a lamp in place of the overhead light. A request tied to a named sensation is easier for a manager to act on than a general request for support.
+
+For the signals you hardly notice, use outside reminders: alarms for meals and water, or a check-in at set times of day. When the body's signal arrives late or not at all, a clock can stand in for it.
+
+## Common questions
+
+### Is there a sensory checklist for adults?
+
+Yes, this page is one. It covers sound, light, touch, smell, taste, movement and balance, and body signals, with adult situations such as open-plan offices, supermarkets and commuting. It is free, runs in your browser and prints as a summary you can take with you.
+
+### Can this checklist diagnose sensory processing disorder?
+
+No. Sensory processing disorder is not a diagnosis in the DSM-5, and no online checklist can diagnose it or anything else. This is a self-reflection tool. Use the results to describe your experience to a clinician, or to plan changes at home and at work.
+
+### What is a sensory processing checklist for adults used for?
+
+Mostly for seeing your own patterns clearly: which senses cause trouble, which ones you use to calm down, and which signals you tend to miss. Clinicians who assess sensory processing, often occupational therapists, use formal questionnaires. This is not one of those; it is an informal version you can do on your own.
+
+### What is the difference between sensory overload and a meltdown?
+
+Sensory overload is the build-up, more input than you can process. A meltdown or a shutdown is what can happen when it goes past your limit. The [meltdown vs shutdown article](/blog/autistic-meltdown-vs-shutdown/) covers what each looks like and what helps during one.
+
+### Do people with ADHD have sensory issues?
+
+Many people with ADHD describe sensory differences, such as being bothered by noise or needing to move or fidget to focus. In the DSM-5, sensory reactivity is part of the autism criteria and not the ADHD criteria, but the experiences overlap, and the checklist works the same way whichever applies to you.
+
+### Is my information stored or sent anywhere?
+
+No. Everything runs in your browser. Your answers and notes are kept only on this device, if your browser allows it, and the Clear button removes them."""
+
+
+def render_sensory_checklist(senses, by_book):
+    blocks = []
+    for sense in senses:
+        require(sense, ("id", "name", "blurb", "helps", "items"), "sensory section %r" % sense.get("id"))
+        rows = []
+        for item_id, text in sense["items"]:
+            name = "%s-%s" % (sense["id"], item_id)
+            opts = "".join('<label class="sen-opt"><input type="radio" name="%s" value="%s"><span>%s</span></label>'
+                           % (name, value, label) for value, label in SENSORY_CHOICES)
+            rows.append('<fieldset class="sen-item"><legend>%s</legend><div class="sen-opts">%s</div></fieldset>'
+                        % (esc(text), opts))
+        blocks.append(
+            '        <fieldset class="calc-cat sen-sense" id="sense-%s"><legend>%s</legend><p class="calc-blurb">%s</p>'
+            '<div class="sen-items">%s</div><label class="sen-helps"><span>What helps me with %s</span>'
+            '<textarea data-sense="%s" rows="2" placeholder="For example: %s"></textarea></label></fieldset>'
+            % (sense["id"], esc(sense["name"]), esc(sense["blurb"]), "".join(rows), esc(sense["name"].lower()),
+               sense["id"], esc(sense["helps"].lower())))
+    data = json_data([{"id": s["id"], "name": s["name"],
+                       "items": [{"id": "%s-%s" % (s["id"], i), "text": t} for i, t in s["items"]]} for s in senses])
+
+    url = SITE + SENSORY_PATH
+    body, _, _, faq = render_markdown(SENSORY_EXPLAINER)
+    graph = [
+        tool_app(url, "Sensory Checklist for Adults",
+                 "A self-reflection checklist of sensory experiences across seven senses, each marked as bothers me, "
+                 "I seek it, hardly notice or fine, with a printable summary. Not a diagnostic test.",
+                 ["autism", "sensory-overload", "interoception"]),
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("Sensory Checklist for Adults", SENSORY_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "sensory-checklist.html",
+        nav="/tools/",
+        seo=seo_head("Sensory Processing Checklist for Adults (Free, Printable)",
+                     "A free sensory checklist for adults: mark what bothers you, what you seek and what you hardly "
+                     "notice, sense by sense, and print a map of what helps. A self-reflection, not a diagnosis.",
+                     SENSORY_PATH, og_image("tool", "sensory-checklist")),
+        schema=schema(graph), senses="\n".join(blocks), data=data, explainer=autolink_glossary(body),
+        book_cta=book_cta(by_book["late-diagnosed-autistic-workbook"]), author_box=AUTHOR_BOX,
+        disclaimer=DISCLAIMER_HTML)
+
+
+MEAL_PATH = "/tools/adhd-meal-planner/"
+
+MEAL_EXPLAINER = """## Why meal planning falls apart with ADHD
+
+Most meal plans ask for a fresh decision every evening and a new recipe most days. Each recipe brings ingredients bought for one meal, and half of them go off before you use them again. By Wednesday the plan has slipped, the fridge is full of food for meals that did not happen, and dinner is cereal again.
+
+Deciding is the expensive part. The [article on meal paralysis](/blog/adhd-meal-paralysis-forgetting-to-eat/) explains why being hungry with food in the house can still end in not eating: every choice at the fridge costs something, and by the evening there is not much left to spend.
+
+## What this planner does differently
+
+It starts from meals you already eat. You know how to make them, and you know you will eat them. Five or six is plenty.
+
+The week reuses them on a rotation, so the question at six o'clock was answered on Sunday. Cooking once and eating twice is built in if you want it, and one night can be your backup meal, the thing you make when you cannot face cooking.
+
+The grocery list comes straight from the week. Because the meals repeat, the list repeats too, and the same ingredients get used up before they go off.
+
+It is not a diet and it does not tell you what to eat. [The ADHD Eating Reset](/books/adhd-eating-reset/) has no meal plans either. This is a way to write down what already works, so you do not have to decide it again every night.
+
+## How to use it
+
+Add your default meals, with the ingredients you need to buy for each. Plan dinners only, or add breakfasts and lunches if those are the meals you tend to skip. Press Fill the week, then change any day that does not suit you: a late night at work, a meal out, a takeaway you know you will have anyway.
+
+Tick off anything on the grocery list you already have, and what is left is the shop. Print the week and the list together, or keep the page open on your phone in the shop.
+
+Next week, the same meals in the same order are usually fine. Swap one out when you get bored of it.
+
+## Common questions
+
+### What is an ADHD meal planner?
+
+A meal planner built to cut down how many food decisions you make in a week. In place of new recipes, it uses a short list of meals you already eat, repeats them across the week, and makes the shopping list for you.
+
+### How do I meal plan with ADHD?
+
+Start with five or six meals you already eat and can make when tired. Put them on a rotation, add a backup meal for bad days, and shop from a list made from that week. Keep the plan the same from week to week until something actually needs changing.
+
+### What should be on an ADHD grocery list?
+
+Everything for the week's meals, the ingredients for your backup meal, and the few things you run out of every week. Fewer, repeated ingredients make the list shorter and mean less food goes off. The planner here builds the list from your meals and shows how many meals each item is for.
+
+### Is it okay to eat the same meals every week?
+
+Plenty of households already do. If you want more variety, swap one meal at a time instead of starting the plan again. For questions about your diet or nutrition, a doctor or a dietitian is the right person to ask.
+
+### What if I forget to eat altogether?
+
+A plan only helps if something tells you it is time to eat, so pair it with an alarm at a fixed meal time. The [meal paralysis article](/blog/adhd-meal-paralysis-forgetting-to-eat/) covers forgetting to eat and what makes it easier.
+
+### Is anything I enter stored or sent anywhere?
+
+No. The planner runs entirely in your browser. Your meals and your week are kept only on this device, if your browser allows it, and the Clear button removes them."""
+
+
+def render_meal_planner(by_book):
+    url = SITE + MEAL_PATH
+    body, _, _, faq = render_markdown(MEAL_EXPLAINER)
+    graph = [
+        tool_app(url, "ADHD Meal Planner",
+                 "A low-decision meal planner: a short list of meals you already eat, a week that reuses them, "
+                 "a backup meal for bad days, and a grocery list made from the week. Printable.",
+                 ["adhd", "executive-dysfunction"]),
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("ADHD Meal Planner", MEAL_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "meal-planner.html",
+        nav="/tools/",
+        seo=seo_head("Free ADHD Meal Planner and Grocery List (Printable)",
+                     "A free ADHD meal planner: list the meals you already eat, fill the week with them, and get "
+                     "a grocery list made from the week. Fewer decisions, no recipes, no sign-up.",
+                     MEAL_PATH, og_image("tool", "adhd-meal-planner")),
+        schema=schema(graph), explainer=autolink_glossary(body),
+        book_cta=book_cta(by_book["adhd-eating-reset"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
+
+
 TOOLS = [
     (BUDGET_PATH, "ADHD Budget Template",
      "Bills with due days and autopay, three flexible categories and one weekly number. Use it online "
@@ -1819,6 +2123,15 @@ TOOLS = [
     (SUB_PATH, "Subscription Audit",
      "List every recurring charge, mark what goes, and see what cancelling is worth over a year.",
      "Interactive"),
+    (CLEAN_PATH, "ADHD Cleaning Checklist",
+     "Pick your rooms and get every cleaning task in small steps, a weekly schedule that fits the time you "
+     "have, and a minimum version for bad weeks.", "Interactive and printable"),
+    (MEAL_PATH, "ADHD Meal Planner",
+     "List the meals you already eat, fill the week with them, and get the grocery list made for you.",
+     "Interactive and printable"),
+    (SENSORY_PATH, "Sensory Checklist for Adults",
+     "Go sense by sense and mark what bothers you, what you seek and what you hardly notice. Prints as a map "
+     "to take to a clinician. Not a diagnosis.", "Interactive and printable"),
     ("/adhd-tax-worksheets/", "The ADHD Tax printable worksheets",
      "Five printable worksheets from the book: the ADHD Tax Calculator, a money personality quiz, a trigger "
      "map, a 48-hour action plan and a monthly check-in.", "PDF, A4 and US Letter"),
@@ -1843,9 +2156,10 @@ def render_tools_index():
     return render(
         "tools.html",
         nav="/tools/",
-        seo=seo_head("Free ADHD Tools: Budget Template, Tax Calculator and More",
-                     "Free tools for adults with ADHD: a budget template for Excel and Google Sheets, an impulse "
-                     "spending checklist, an ADHD tax calculator and a subscription audit. No sign-up.", "/tools/"),
+        seo=seo_head("Free ADHD Tools: Budget Template, Cleaning Checklist and More",
+                     "Free tools for adults with ADHD and autism: a budget template, a cleaning checklist and "
+                     "schedule, a meal planner, a sensory checklist, an ADHD tax calculator and more. No sign-up.",
+                     "/tools/"),
         schema=schema(graph), cards=cards)
 
 
@@ -2114,6 +2428,12 @@ def render_llms_full(llms, posts, books, terms, topics, resources):
               absolute_links(BUDGET_EXPLAINER).replace("\n## ", "\n### "), ""]
     parts += ["## Tool: Impulse Spending Checklist", "", "URL: %s%s" % (SITE, IMPULSE_PATH), "",
               absolute_links(IMPULSE_EXPLAINER).replace("\n## ", "\n### "), ""]
+    parts += ["## Tool: ADHD Cleaning Checklist", "", "URL: %s%s" % (SITE, CLEAN_PATH), "",
+              absolute_links(CLEAN_EXPLAINER).replace("\n## ", "\n### "), ""]
+    parts += ["## Tool: ADHD Meal Planner", "", "URL: %s%s" % (SITE, MEAL_PATH), "",
+              absolute_links(MEAL_EXPLAINER).replace("\n## ", "\n### "), ""]
+    parts += ["## Tool: Sensory Checklist for Adults", "", "URL: %s%s" % (SITE, SENSORY_PATH), "",
+              absolute_links(SENSORY_EXPLAINER).replace("\n## ", "\n### "), ""]
     parts += ["## Resource directory", "", "URL: %s/resources/" % SITE, ""]
     for s in resources:
         parts += ["### %s" % s["title"], "", s["intro"], ""]
@@ -2250,6 +2570,10 @@ def render_og_images(posts, books, topics, force):
     jobs.append(("tool", "subscription-audit", "The Subscription Audit", "Free tool", "adhd-tax"))
     jobs.append(("tool", "adhd-budget-template", "The ADHD Budget Template", "Free tool", "adhd-budget-planner"))
     jobs.append(("tool", "impulse-spending-checklist", "The Impulse Spending Checklist", "Free tool", "adhd-tax"))
+    jobs.append(("tool", "adhd-cleaning-checklist", "The ADHD Cleaning Checklist", "Free tool", "adhd-decision-reset"))
+    jobs.append(("tool", "adhd-meal-planner", "The ADHD Meal Planner", "Free tool", "adhd-eating-reset"))
+    jobs.append(("tool", "sensory-checklist", "A Sensory Checklist for Adults", "Free tool",
+                 "late-diagnosed-autistic-workbook"))
     jobs.append(("page", "about", "J.M. Struijk", "About the author", "late-diagnosed-adhd-workbook"))
     jobs.append(("page", "toolkit", "The free toolkit", "Free printable tools", "adhd-burnout-recovery"))
     jobs.append(("page", "home", "Practical books for the brain you actually have", "Books for adults with ADHD, autism, or both", "adhd-overthinking-reset"))
@@ -2289,6 +2613,14 @@ def render_og_images(posts, books, topics, force):
 
 
 # ---------------------------------------------------------------- main
+
+def tool_date(script, data=None):
+    """A tool page changes when its script or its content file does."""
+    dates = [mtime_date(os.path.join(ROOT, "assets", script))]
+    if data:
+        dates.append(mtime_date(os.path.join(CONTENT, data)))
+    return max(dates)
+
 
 def write(rel_path, content):
     path = os.path.join(ROOT, rel_path)
@@ -2335,12 +2667,16 @@ def main():
                 fail("start situation '%s' names unknown book '%s'." % (s["id"], slug))
     SITUATION_CHIPS.extend(s["chip"].lower() for s in situations)
     calculator, calculator_date = load_yaml_list("calculator.yaml")
+    cleaning, _ = load_yaml_list("cleaning.yaml")
+    senses, _ = load_yaml_list("sensory.yaml")
 
     TITLES.update({"/": "Home", "/blog/": "All articles", "/books/": "All books", "/topics/": "Topics",
                    "/glossary/": "Glossary", "/start/": "Start here", "/resources/": "Resources directory",
                    "/about/": "About J.M. Struijk", "/tools/": "Free tools",
                    CALC_PATH: "ADHD Tax Calculator", SUB_PATH: "Subscription Audit",
                    BUDGET_PATH: "ADHD Budget Template", IMPULSE_PATH: "Impulse Spending Checklist",
+                   CLEAN_PATH: "ADHD Cleaning Checklist", MEAL_PATH: "ADHD Meal Planner",
+                   SENSORY_PATH: "Sensory Checklist for Adults",
                    "/adhd-tax-worksheets/": "ADHD Tax printable worksheets", TOOLKIT_PATH: "The free toolkit"})
     TITLES.update(("/blog/%s/" % p["slug"], p["title"]) for p in posts)
     TITLES.update(("/books/%s/" % b["slug"], b["title"]) for b in books)
@@ -2368,6 +2704,9 @@ def main():
     pages[SUB_PATH] = render_subscription_audit(by_book)
     pages[BUDGET_PATH] = render_budget_template(by_book)
     pages[IMPULSE_PATH] = render_impulse_checklist(by_book)
+    pages[CLEAN_PATH] = render_cleaning_checklist(cleaning, by_book)
+    pages[MEAL_PATH] = render_meal_planner(by_book)
+    pages[SENSORY_PATH] = render_sensory_checklist(senses, by_book)
     pages["/tools/"] = render_tools_index()
     pages["/about/"] = render_about(books, posts)
     home = render_home(posts, books, by_book, situations)
@@ -2398,6 +2737,9 @@ def main():
         (SUB_PATH, mtime_date(os.path.join(ROOT, "assets", "subscription-audit.js")), "monthly", "0.9"),
         (BUDGET_PATH, mtime_date(os.path.join(ROOT, "assets", "budget-template.js")), "monthly", "0.9"),
         (IMPULSE_PATH, mtime_date(os.path.join(ROOT, "assets", "impulse-checklist.js")), "monthly", "0.9"),
+        (CLEAN_PATH, tool_date("cleaning-checklist.js", "cleaning.yaml"), "monthly", "0.9"),
+        (MEAL_PATH, tool_date("meal-planner.js"), "monthly", "0.9"),
+        (SENSORY_PATH, tool_date("sensory-checklist.js", "sensory.yaml"), "monthly", "0.9"),
     ]))
     llms = render_llms(posts, books, terms, topics, resources)
     write("llms.txt", llms)

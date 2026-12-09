@@ -53,7 +53,7 @@ This is why meal planning advice so often fails us. It asks you to make seven of
 
 ## What actually helps
 
-Shrink the menu, hard. Pick four or five meals you can make nearly automatically and rotate them. Not for a week. Indefinitely. The variety you lose is worth less than the decisions you stop having to make, and the meals become cheap to execute because you stop needing to think about any of the steps.
+Shrink the menu, hard. Pick four or five meals you can make nearly automatically and rotate them. Not for a week. Indefinitely. The variety you lose is worth less than the decisions you stop having to make, and the meals become cheap to execute because you stop needing to think about any of the steps. The [ADHD meal planner](/tools/adhd-meal-planner/) here puts your own meals on a rotation and writes the grocery list from it.
 
 People feel guilty about this. The guilt comes from a cultural idea that eating should be varied and interesting, which is a fine aspiration for people who are eating at all. Eating the same four dinners reliably is a substantially better outcome than cooking something interesting twice a week and having cereal the other five nights.
 

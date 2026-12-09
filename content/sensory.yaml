@@ -1,0 +1,86 @@
+# Sensory Checklist for Adults, rendered to /tools/sensory-checklist/.
+# A self-reflection tool, not a screening test: there is no score and no cut-off.
+# Each item is marked bothers me, I seek it, hardly notice, or fine. Item ids are
+# stored in the reader's browser, so do not rename them once published.
+
+- id: sound
+  name: Sound
+  blurb: Noise at home, at work and out in public.
+  helps: Earplugs, headphones, a quieter seat
+  items:
+    - [sudden, "Sudden loud noises: a dropped pan, a siren, a hand dryer"]
+    - [background, "Background noise in shops, cafes or open-plan offices"]
+    - [voices, Several people talking at once]
+    - [small-sounds, "Small repeated sounds: chewing, a ticking clock, someone tapping"]
+    - [own-sound, "Music on repeat, humming, or sound you make yourself"]
+    - [quiet, A completely quiet room]
+
+- id: sight
+  name: Light and sight
+  blurb: Lighting, screens and busy places to look at.
+  helps: Sunglasses, a lamp instead of the ceiling light, a desk facing a wall
+  items:
+    - [bright, Bright or fluorescent lighting]
+    - [flicker, Flickering lights or screens]
+    - [glare, Sunlight and glare]
+    - [busy, "Busy, cluttered spaces: supermarket aisles, crowded rooms"]
+    - [moving, "Watching things move, spin or repeat"]
+
+- id: touch
+  name: Touch
+  blurb: Clothes, textures and other people.
+  helps: Tagless clothes, the same few fabrics, a fidget in your pocket
+  items:
+    - [labels, "Clothing labels, seams or certain fabrics"]
+    - [light-touch, Light or unexpected touch from other people]
+    - [pressure, "Deep pressure: a heavy blanket, a tight hug, a heavy coat"]
+    - [messy, "Sticky or messy hands: dough, glue, food"]
+    - [fidget, "Textures to fiddle with: fabric, a smooth stone, putty"]
+    - [grooming, "Hair brushing, nail cutting or tooth brushing"]
+
+- id: smell
+  name: Smell
+  blurb: Scents you notice before other people do, or go looking for.
+  helps: Unscented products, a window open, a scent you like on a scarf
+  items:
+    - [perfume, "Perfume, aftershave or air fresheners"]
+    - [cooking, Cooking smells]
+    - [cleaning, Cleaning products]
+    - [crowds, Smells on public transport or in crowded rooms]
+    - [favourite, "Smells you seek out: a food, a fabric, a person"]
+
+- id: taste
+  name: Taste and food texture
+  blurb: Flavours and what food feels like in your mouth.
+  helps: Safe foods kept in stock, sauces on the side
+  items:
+    - [mixed, "Mixed textures in one mouthful: lumps in a sauce, bits in yoghurt"]
+    - [strong, "Strong flavours: spicy, sour or very salty"]
+    - [new-food, New or unfamiliar foods]
+    - [touching, Foods touching on the plate]
+    - [crunch, "Crunchy food, or chewing on something: gum, a pen, a sleeve"]
+
+- id: movement
+  name: Movement and balance
+  blurb: How your body moves and where it is in space.
+  helps: A walk between tasks, a wobble cushion, carrying the shopping
+  items:
+    - [rocking, "Rocking, swaying or bouncing a leg"]
+    - [passenger, "Lifts, escalators, or being a passenger in a car"]
+    - [rides, "Swings and fairground rides"]
+    - [still, Standing or sitting still for a long time]
+    - [heavy-work, "Heavy, effortful movement: lifting, pushing, a hard workout"]
+    - [uneven, Uneven ground or steps without a handrail]
+
+- id: body
+  name: Body signals
+  blurb: "Signals from inside your body, sometimes called interoception."
+  helps: Alarms for meals and water, a check-in at set times of day
+  items:
+    - [hunger, Hunger]
+    - [thirst, Thirst]
+    - [toilet, Needing the toilet]
+    - [temperature, Being too hot or too cold]
+    - [pain, "Pain, or small injuries such as bruises and cuts"]
+    - [tired, Tiredness]
+    - [heartbeat, Your heartbeat or breathing]

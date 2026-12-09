@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page has-sheet">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>The ADHD Cleaning <em>Checklist</em></h1>
+      <p class="page-lede">
+        Cleaning is hard to start because every job hides a small planning job: what to do, in what order, with what. This list does that part for you. Each task is broken into steps small enough to begin without thinking, spread over the days you choose, with a minimum version for bad weeks.
+      </p>
+    </header>
+
+    <ol class="calc-steps">
+      <li><strong>Pick your rooms.</strong> Only the ones you want help with.</li>
+      <li><strong>Say when you can clean.</strong> The days, and how long you can give the bigger jobs on an ordinary day.</li>
+      <li><strong>Follow your week.</strong> Open a task to see its steps, and tick it when it is done.</li>
+      <li><strong>On a bad week, switch to the minimum version.</strong> It keeps the place usable until you have more to give.</li>
+    </ol>
+
+    <p class="calc-privacy">Everything stays in your browser. Nothing you type or tick is sent anywhere.</p>
+
+    <noscript><p class="calc-noscript">The schedule needs JavaScript. The room checklist further down works without it: pick one task a day and follow its steps.</p></noscript>
+
+    <div class="calc-layout">
+      <form class="calc-form" id="cln-form" novalidate>
+        <fieldset class="calc-cat">
+          <legend>Your rooms</legend>
+          <p class="calc-blurb">Leave out anything that already looks after itself, or that someone else does.</p>
+          <div class="cln-picks" id="cln-rooms">
+{rooms}
+          </div>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>When you can clean</legend>
+          <p class="calc-blurb">Choose the days you are usually home with a bit of energy. Fewer days with short sessions tend to last longer than a plan that needs every day.</p>
+          <div class="cln-picks cln-days" id="cln-days">
+            <label><input type="checkbox" name="day" value="0" checked> Mon</label>
+            <label><input type="checkbox" name="day" value="1" checked> Tue</label>
+            <label><input type="checkbox" name="day" value="2" checked> Wed</label>
+            <label><input type="checkbox" name="day" value="3" checked> Thu</label>
+            <label><input type="checkbox" name="day" value="4" checked> Fri</label>
+            <label><input type="checkbox" name="day" value="5" checked> Sat</label>
+            <label><input type="checkbox" name="day" value="6"> Sun</label>
+          </div>
+          <div class="calc-rows cln-minutes">
+            <label class="calc-row"><span>Time for the bigger jobs, per day</span>
+              <select id="cln-minutes" class="imp-select">
+                <option value="10">10 minutes</option>
+                <option value="15">15 minutes</option>
+                <option value="20" selected>20 minutes</option>
+                <option value="30">30 minutes</option>
+                <option value="45">45 minutes</option>
+              </select>
+            </label>
+          </div>
+          <p class="calc-blurb cln-minutes-note">The dishes and the ten-minute reset come on top of this, at whatever time of day suits you.</p>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>Your week</legend>
+          <div class="cln-mode" role="radiogroup" aria-label="Kind of week">
+            <label><input type="radio" name="mode" value="normal" checked> Normal week</label>
+            <label><input type="radio" name="mode" value="bad"> Bad week: minimum version</label>
+          </div>
+          <p class="calc-blurb" id="cln-mode-note">The weekly jobs are spread so each day stays inside your time. The daily ones sit underneath, for whenever in the day suits.</p>
+          <div id="cln-week" aria-live="polite"><p class="calc-blurb">Pick at least one room and one day.</p></div>
+        </fieldset>
+      </form>
+
+      <aside class="calc-results" aria-live="polite">
+        <div class="calc-results-inner">
+          <div class="calc-label">This week</div>
+          <div class="calc-total"><span id="cln-done">0 of 0</span><small> done</small></div>
+          <dl class="calc-projection">
+            <div><dt>Cleaning days</dt><dd id="cln-daycount">0</dd></div>
+            <div><dt>Busiest day</dt><dd id="cln-load">0 min</dd></div>
+          </dl>
+          <div class="calc-top" id="cln-summary">
+            <p class="calc-empty">Pick your rooms and days to see your week.</p>
+          </div>
+          <div class="calc-actions">
+            <button type="button" id="cln-print-week">Print schedule</button>
+            <button type="button" id="cln-print-list">Print checklist</button>
+            <button type="button" id="cln-new-week">New week</button>
+            <button type="button" id="cln-reset">Clear</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <section class="cln-checklist" aria-labelledby="cln-list-h">
+      <h2 id="cln-list-h">The room-by-room checklist</h2>
+      <p class="calc-blurb">Every task for the rooms you picked, with its steps. Open a task to see them.</p>
+      <div class="cln-rooms" id="cln-room-lists">
+{room_lists}
+      </div>
+    </section>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+    <section class="print-sheet" id="cln-sheet" aria-hidden="true"></section>
+
+  </article>
+
+  <script type="application/json" id="cln-data">{data}</script>
+  <script src="/assets/cleaning-checklist.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>

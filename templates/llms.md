@@ -34,6 +34,9 @@ All free, with no sign-up, and computed entirely in the reader's browser.
 - [Subscription Audit](https://jmstruijk.com/tools/subscription-audit/): List recurring charges, mark each keep, cancel or unsure, and see what cancelling is worth over a year.
 - [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/): A free budget built for ADHD, with bills listed by due day and autopay, three flexible categories, an ADHD tax line and one weekly spending figure. Online, or as an .xlsx for Excel, Numbers and Google Sheets.
 - [Impulse Spending Checklist](https://jmstruijk.com/tools/impulse-spending-checklist/): A quick check of the usual triggers before buying, and a dated waiting list for anything over a set limit, showing what waiting saved and which situations spending clusters in.
+- [ADHD Cleaning Checklist](https://jmstruijk.com/tools/adhd-cleaning-checklist/): Cleaning tasks for each room broken into small steps, a weekly cleaning schedule fitted to the days and minutes the reader has, and a minimum version for bad weeks. Prints as a schedule with tick boxes or as a room-by-room checklist.
+- [ADHD Meal Planner](https://jmstruijk.com/tools/adhd-meal-planner/): A short list of meals the reader already eats, a week that reuses them on a rotation with an optional backup meal and cook-once-eat-twice nights, and a grocery list made from the week. Printable.
+- [Sensory Checklist for Adults](https://jmstruijk.com/tools/sensory-checklist/): A self-reflection checklist across sound, light, touch, smell, taste, movement and balance, and body signals, each item marked bothers me, I seek it, hardly notice or fine, with a printable summary of over- and under-responsive patterns. Not a diagnostic test; sensory processing disorder is not a DSM-5 diagnosis.
 - [All tools](https://jmstruijk.com/tools/)
 
 ## About the author

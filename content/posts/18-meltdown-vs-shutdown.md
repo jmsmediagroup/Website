@@ -62,7 +62,7 @@ Most people have signs before the line is crossed, even if they have learned to 
 
 Common ones include rising irritability, sounds or lights becoming more intrusive, losing track of conversations, stimming becoming more intense, a strong urge to leave, clumsiness, difficulty finding words, and a sense of pressure building in the head or chest.
 
-Interoception and alexithymia, difficulty sensing your internal state and naming emotions, can make these harder to catch. A practical way round it is to check in on a schedule rather than waiting to notice. "How loud does everything feel, out of ten?" at a few fixed times is cruder than intuition and more reliable.
+Interoception and alexithymia, difficulty sensing your internal state and naming emotions, can make these harder to catch. A practical way round it is to check in on a schedule rather than waiting to notice. "How loud does everything feel, out of ten?" at a few fixed times is cruder than intuition and more reliable. It also helps to know which senses fill up your load fastest, and the [sensory checklist](/tools/sensory-checklist/) is one way to map them.
 
 ## What helps during one
 

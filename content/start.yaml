@@ -73,7 +73,7 @@
   answer: >-
     Task paralysis is a problem with starting, and laziness has nothing to do with it. Shrink the first
     step until it is almost silly, or work with someone else in the room.
-  links: [/blog/adhd-task-paralysis/, /blog/adhd-body-doubling/, /blog/adhd-time-blindness/, /blog/adhd-doom-piles/]
+  links: [/blog/adhd-task-paralysis/, /blog/adhd-body-doubling/, /blog/adhd-time-blindness/, /blog/adhd-doom-piles/, /tools/adhd-cleaning-checklist/]
   books: [adhd-decision-reset]
 
 - id: food
@@ -84,7 +84,7 @@
     Eating takes a surprising number of steps, and choosing what to eat is often the hardest one. Fewer
     decisions help more than better ones. If you are worried about how little or how much you eat, talk
     to a doctor.
-  links: [/blog/adhd-meal-paralysis-forgetting-to-eat/]
+  links: [/blog/adhd-meal-paralysis-forgetting-to-eat/, /tools/adhd-meal-planner/]
   books: [adhd-eating-reset]
 
 - id: relationships
@@ -156,7 +156,7 @@
   answer: >-
     Sensory overload builds all day and tips over on something small. Stimming helps you regulate, and
     small changes to your surroundings often help fastest.
-  links: [/blog/stimming-and-sensory-overload/, /blog/autistic-meltdown-vs-shutdown/]
+  links: [/blog/stimming-and-sensory-overload/, /blog/autistic-meltdown-vs-shutdown/, /tools/sensory-checklist/]
   books: [late-diagnosed-autistic-workbook]
 
 - id: work

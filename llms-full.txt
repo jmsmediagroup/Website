@@ -38,6 +38,9 @@ All free, with no sign-up, and computed entirely in the reader's browser.
 - [Subscription Audit](https://jmstruijk.com/tools/subscription-audit/): List recurring charges, mark each keep, cancel or unsure, and see what cancelling is worth over a year.
 - [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/): A free budget built for ADHD, with bills listed by due day and autopay, three flexible categories, an ADHD tax line and one weekly spending figure. Online, or as an .xlsx for Excel, Numbers and Google Sheets.
 - [Impulse Spending Checklist](https://jmstruijk.com/tools/impulse-spending-checklist/): A quick check of the usual triggers before buying, and a dated waiting list for anything over a set limit, showing what waiting saved and which situations spending clusters in.
+- [ADHD Cleaning Checklist](https://jmstruijk.com/tools/adhd-cleaning-checklist/): Cleaning tasks for each room broken into small steps, a weekly cleaning schedule fitted to the days and minutes the reader has, and a minimum version for bad weeks. Prints as a schedule with tick boxes or as a room-by-room checklist.
+- [ADHD Meal Planner](https://jmstruijk.com/tools/adhd-meal-planner/): A short list of meals the reader already eats, a week that reuses them on a rotation with an optional backup meal and cook-once-eat-twice nights, and a grocery list made from the week. Printable.
+- [Sensory Checklist for Adults](https://jmstruijk.com/tools/sensory-checklist/): A self-reflection checklist across sound, light, touch, smell, taste, movement and balance, and body signals, each item marked bothers me, I seek it, hardly notice or fine, with a printable summary of over- and under-responsive patterns. Not a diagnostic test; sensory processing disorder is not a DSM-5 diagnosis.
 - [All tools](https://jmstruijk.com/tools/)
 
 ## About the author
@@ -414,6 +417,180 @@ Then buy it. The list is not a ban. Things you still want after a proper wait ar
 ### Is my list stored or sent anywhere?
 
 No. Everything runs in your browser and the list is kept only on this device, if your browser allows it, so it is there when the wait is up. Clearing your browser data, or the Clear button, removes it. Saving it as a CSV gives you a copy.
+
+## Tool: ADHD Cleaning Checklist
+
+URL: https://jmstruijk.com/tools/adhd-cleaning-checklist/
+
+## Why cleaning is hard with ADHD
+
+Cleaning has no deadline and no finish line. Nobody tells you the kitchen needs doing today, and the moment it is done it starts filling up again. For a brain that runs on urgency and interest, that is close to the worst shape a task can have. The article on [ADHD task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/) goes into why starting is the hardest part.
+
+"Clean the bathroom" is also several jobs under one name. Before you can begin, you have to work out what those jobs are, what order they go in and where the cleaner is, and that bit of planning is exactly what ADHD makes expensive. So the task waits, the room gets worse, and the worse it looks the harder it is to start.
+
+Then there are [doom piles](https://jmstruijk.com/blog/adhd-doom-piles/), things moved to one spot to deal with later. They make a room look worse than it is, and they turn a quick tidy into a sorting job.
+
+### What this checklist does differently
+
+Every task is broken into steps small enough that the first one needs no thought. The bathroom starts with squirting cleaner under the toilet rim and leaving it there.
+
+The schedule spreads the bigger jobs over the days you pick and keeps each day inside the time you say you have. Anything that does not fit goes on an "if there is time" list, so a Tuesday never quietly turns into ninety minutes of cleaning. The daily jobs, the dishes and a ten-minute reset, sit underneath for whenever in the day they suit.
+
+It also has a minimum version for the weeks when the normal schedule is not going to happen. On a bad week the aim is clean dishes for the next meal, the rubbish out, a usable toilet and something clean to wear. Switching to it is part of the plan, so a hard week does not mean starting again from nothing.
+
+### How to use the schedule
+
+Pick the rooms you want help with, the days you can do something, and how long you can give the bigger jobs on an ordinary day. Start smaller than feels necessary. Ten minutes is easy to begin, and nothing stops you carrying on past it.
+
+Tick tasks off as you go. The ticks stay on this device, so you can come back to the page during the week. When a new week starts, press New week to clear them. Missed tasks do not pile up; they come round again next week.
+
+If you would rather have it on paper, print the schedule for the fridge, or print the room checklist and keep it with the cleaning things.
+
+### Common questions
+
+### What is an ADHD cleaning checklist?
+
+A list of cleaning jobs broken into small, concrete steps, so you never have to plan a task before you can start it. This one also lets you pick your rooms and turns the list into a weekly schedule that fits the time you have.
+
+### What is a good cleaning schedule for someone with ADHD?
+
+One short enough that you keep it: a few minutes of dishes on most days, one or two bigger jobs a week, and a minimum version for weeks when even that is too much. The schedule on this page builds that from the days and the minutes you give it.
+
+### How do I make a chore chart for adults?
+
+List the jobs in each room, decide how often each one really needs doing, and spread the weekly ones over the days you are home and have some energy. Keep each day short. Pick your rooms above and the tool lays it out for you, ready to print.
+
+### What should be on a bedroom cleaning checklist?
+
+Clothes off the floor and the chair, cups and plates back to the kitchen, the bed changed every week or two, the floor vacuumed, and surfaces dusted now and then. The bedroom list here splits each of those into steps, starting with three piles on the bed: dirty, clean and not sure.
+
+### Is there a free printable ADHD cleaning checklist?
+
+Yes. Pick your rooms, then press Print checklist for the full room-by-room list with every step, or Print schedule for your week laid out by day with tick boxes. Both are free, with no sign-up and no email address.
+
+### What if I fall behind?
+
+Switch to the minimum version until the week gets easier, then go back to the full schedule. There is no backlog to work through, because each week starts fresh.
+
+### Is anything I enter stored or sent anywhere?
+
+No. The page runs entirely in your browser. Your rooms, days and ticks are kept only on this device, if your browser allows it, and the Clear button removes them.
+
+## Tool: ADHD Meal Planner
+
+URL: https://jmstruijk.com/tools/adhd-meal-planner/
+
+## Why meal planning falls apart with ADHD
+
+Most meal plans ask for a fresh decision every evening and a new recipe most days. Each recipe brings ingredients bought for one meal, and half of them go off before you use them again. By Wednesday the plan has slipped, the fridge is full of food for meals that did not happen, and dinner is cereal again.
+
+Deciding is the expensive part. The [article on meal paralysis](https://jmstruijk.com/blog/adhd-meal-paralysis-forgetting-to-eat/) explains why being hungry with food in the house can still end in not eating: every choice at the fridge costs something, and by the evening there is not much left to spend.
+
+### What this planner does differently
+
+It starts from meals you already eat. You know how to make them, and you know you will eat them. Five or six is plenty.
+
+The week reuses them on a rotation, so the question at six o'clock was answered on Sunday. Cooking once and eating twice is built in if you want it, and one night can be your backup meal, the thing you make when you cannot face cooking.
+
+The grocery list comes straight from the week. Because the meals repeat, the list repeats too, and the same ingredients get used up before they go off.
+
+It is not a diet and it does not tell you what to eat. [The ADHD Eating Reset](https://jmstruijk.com/books/adhd-eating-reset/) has no meal plans either. This is a way to write down what already works, so you do not have to decide it again every night.
+
+### How to use it
+
+Add your default meals, with the ingredients you need to buy for each. Plan dinners only, or add breakfasts and lunches if those are the meals you tend to skip. Press Fill the week, then change any day that does not suit you: a late night at work, a meal out, a takeaway you know you will have anyway.
+
+Tick off anything on the grocery list you already have, and what is left is the shop. Print the week and the list together, or keep the page open on your phone in the shop.
+
+Next week, the same meals in the same order are usually fine. Swap one out when you get bored of it.
+
+### Common questions
+
+### What is an ADHD meal planner?
+
+A meal planner built to cut down how many food decisions you make in a week. In place of new recipes, it uses a short list of meals you already eat, repeats them across the week, and makes the shopping list for you.
+
+### How do I meal plan with ADHD?
+
+Start with five or six meals you already eat and can make when tired. Put them on a rotation, add a backup meal for bad days, and shop from a list made from that week. Keep the plan the same from week to week until something actually needs changing.
+
+### What should be on an ADHD grocery list?
+
+Everything for the week's meals, the ingredients for your backup meal, and the few things you run out of every week. Fewer, repeated ingredients make the list shorter and mean less food goes off. The planner here builds the list from your meals and shows how many meals each item is for.
+
+### Is it okay to eat the same meals every week?
+
+Plenty of households already do. If you want more variety, swap one meal at a time instead of starting the plan again. For questions about your diet or nutrition, a doctor or a dietitian is the right person to ask.
+
+### What if I forget to eat altogether?
+
+A plan only helps if something tells you it is time to eat, so pair it with an alarm at a fixed meal time. The [meal paralysis article](https://jmstruijk.com/blog/adhd-meal-paralysis-forgetting-to-eat/) covers forgetting to eat and what makes it easier.
+
+### Is anything I enter stored or sent anywhere?
+
+No. The planner runs entirely in your browser. Your meals and your week are kept only on this device, if your browser allows it, and the Clear button removes them.
+
+## Tool: Sensory Checklist for Adults
+
+URL: https://jmstruijk.com/tools/sensory-checklist/
+
+## What this checklist is for
+
+It is a structured way to look at your own sensory life: what wears you down, what you go looking for, and what you barely register. There is no score, no cut-off and no result that means you have or do not have a condition.
+
+Sensory processing disorder is not a diagnosis in the DSM-5, the diagnostic manual published by the American Psychiatric Association. The DSM-5 does mention sensory differences, as one of the possible features of autism: reacting more or less strongly than usual to sensory input, or an unusual interest in it. No checklist, this one included, can tell you whether you are autistic, have ADHD or have anything else. That takes an assessment with a qualified clinician.
+
+What it can give you is a map. Take it to a GP, an occupational therapist or an assessor, and you will not have to describe your sensory life from memory in a short appointment. Or use it at home and at work to decide what to change first.
+
+### Over-responsive, under-responsive and seeking
+
+Sensory differences come up often in autism, and people with ADHD describe them as well. They rarely run in one direction. The same person can find supermarket lighting unbearable, love a heavy blanket, and not notice they are hungry until they feel ill.
+
+Three patterns are worth telling apart. Over-responsive means a sensation registers too strongly, so a sound other people tune out feels sharp or even painful. Under-responsive means it registers weakly or late, which often shows up with body signals such as hunger, thirst or needing the toilet. Seeking means going after a sensation because it helps you settle, like rocking, humming, chewing or deep pressure. [Stimming](https://jmstruijk.com/blog/stimming-and-sensory-overload/) is usually seeking in action.
+
+Most people have a mix, and the mix shifts with tiredness and stress. Something that is fine on a good morning can be too much at the end of a long day, because sensory load builds up over the day. When it gets too high, it can end in a [meltdown or a shutdown](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/).
+
+### How to fill it in
+
+Go through each sense and mark each line as it is for you on an ordinary day: it bothers me, I seek it, I hardly notice it, or it is fine. Skip anything that does not apply to you. Nothing here adds up to a score.
+
+Then use the box under each sense to note what already helps, such as earplugs, sunglasses, one particular jumper, or eating at set times. These notes are often the most useful part of the printout, because they are adjustments you already know work for you.
+
+The summary shows, sense by sense, whether things there mostly bother you, whether you mostly seek them, or whether you tend not to notice them. Print it, or save it as a PDF from the print dialog, and take it with you.
+
+### Using the results at home and at work
+
+Start with what bothers you in the places where you spend the most hours. Small changes often go furthest: noise-cancelling headphones, a desk away from the door, softer lighting at home, clothes chosen by how they feel. The [stimming and sensory overload article](https://jmstruijk.com/blog/stimming-and-sensory-overload/) has more of these.
+
+At work, the printout gives you specific things to ask for, such as a quieter desk, permission to wear headphones, or a lamp in place of the overhead light. A request tied to a named sensation is easier for a manager to act on than a general request for support.
+
+For the signals you hardly notice, use outside reminders: alarms for meals and water, or a check-in at set times of day. When the body's signal arrives late or not at all, a clock can stand in for it.
+
+### Common questions
+
+### Is there a sensory checklist for adults?
+
+Yes, this page is one. It covers sound, light, touch, smell, taste, movement and balance, and body signals, with adult situations such as open-plan offices, supermarkets and commuting. It is free, runs in your browser and prints as a summary you can take with you.
+
+### Can this checklist diagnose sensory processing disorder?
+
+No. Sensory processing disorder is not a diagnosis in the DSM-5, and no online checklist can diagnose it or anything else. This is a self-reflection tool. Use the results to describe your experience to a clinician, or to plan changes at home and at work.
+
+### What is a sensory processing checklist for adults used for?
+
+Mostly for seeing your own patterns clearly: which senses cause trouble, which ones you use to calm down, and which signals you tend to miss. Clinicians who assess sensory processing, often occupational therapists, use formal questionnaires. This is not one of those; it is an informal version you can do on your own.
+
+### What is the difference between sensory overload and a meltdown?
+
+Sensory overload is the build-up, more input than you can process. A meltdown or a shutdown is what can happen when it goes past your limit. The [meltdown vs shutdown article](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/) covers what each looks like and what helps during one.
+
+### Do people with ADHD have sensory issues?
+
+Many people with ADHD describe sensory differences, such as being bothered by noise or needing to move or fidget to focus. In the DSM-5, sensory reactivity is part of the autism criteria and not the ADHD criteria, but the experiences overlap, and the checklist works the same way whichever applies to you.
+
+### Is my information stored or sent anywhere?
+
+No. Everything runs in your browser. Your answers and notes are kept only on this device, if your browser allows it, and the Clear button removes them.
 
 ## Resource directory
 
@@ -2165,7 +2342,7 @@ Most of the long-term improvement comes from having fewer objects without a fixe
 
 Give the recurring offenders a home that requires no thought: a hook by the door for keys, a dish for the things that come out of pockets, one drawer for cables. The objects that generate piles are usually the same twenty things over and over.
 
-Keep a tray or bowl as a deliberate landing spot and empty it on a fixed day. A sanctioned pile with a scheduled end is a very different thing from an unsanctioned one that grows.
+Keep a tray or bowl as a deliberate landing spot and empty it on a fixed day. A sanctioned pile with a scheduled end is a very different thing from an unsanctioned one that grows. If you want that fixed day written down, the [ADHD cleaning checklist](https://jmstruijk.com/tools/adhd-cleaning-checklist/) puts a weekly basket sort into a cleaning schedule, with every job split into small steps.
 
 Lower the bar for what counts as putting something away. A clothes rail or a single basket for worn-but-not-dirty clothes solves the chair for a lot of people, because the chair exists precisely because those clothes have no category.
 
@@ -3481,7 +3658,7 @@ This is why meal planning advice so often fails us. It asks you to make seven of
 
 ### What actually helps
 
-Shrink the menu, hard. Pick four or five meals you can make nearly automatically and rotate them. Not for a week. Indefinitely. The variety you lose is worth less than the decisions you stop having to make, and the meals become cheap to execute because you stop needing to think about any of the steps.
+Shrink the menu, hard. Pick four or five meals you can make nearly automatically and rotate them. Not for a week. Indefinitely. The variety you lose is worth less than the decisions you stop having to make, and the meals become cheap to execute because you stop needing to think about any of the steps. The [ADHD meal planner](https://jmstruijk.com/tools/adhd-meal-planner/) here puts your own meals on a rotation and writes the grocery list from it.
 
 People feel guilty about this. The guilt comes from a cultural idea that eating should be varied and interesting, which is a fine aspiration for people who are eating at all. Eating the same four dinners reliably is a substantially better outcome than cooking something interesting twice a week and having cereal the other five nights.
 
@@ -4161,7 +4338,7 @@ Sensory profiles are not simply "too sensitive". Many people are over-sensitive 
 
 You might find noise unbearable and crave deep pressure. You might hate bright light and love strong flavours. You might need to move constantly while being unable to tolerate light touch. Working out your own profile is far more useful than general advice.
 
-A simple sensory audit helps. Go through each sense and note what you find hard, what you find soothing, and what you actively look for. Patterns appear quickly, and they point directly at what to change.
+A simple sensory audit helps. Go through each sense and note what you find hard, what you find soothing, and what you actively look for. Patterns appear quickly, and they point directly at what to change. The [sensory checklist for adults](https://jmstruijk.com/tools/sensory-checklist/) on this site takes you through it sense by sense and prints the result.
 
 ### What helps
 
@@ -4257,7 +4434,7 @@ Most people have signs before the line is crossed, even if they have learned to 
 
 Common ones include rising irritability, sounds or lights becoming more intrusive, losing track of conversations, stimming becoming more intense, a strong urge to leave, clumsiness, difficulty finding words, and a sense of pressure building in the head or chest.
 
-Interoception and alexithymia, difficulty sensing your internal state and naming emotions, can make these harder to catch. A practical way round it is to check in on a schedule rather than waiting to notice. "How loud does everything feel, out of ten?" at a few fixed times is cruder than intuition and more reliable.
+Interoception and alexithymia, difficulty sensing your internal state and naming emotions, can make these harder to catch. A practical way round it is to check in on a schedule rather than waiting to notice. "How loud does everything feel, out of ten?" at a few fixed times is cruder than intuition and more reliable. It also helps to know which senses fill up your load fastest, and the [sensory checklist](https://jmstruijk.com/tools/sensory-checklist/) is one way to map them.
 
 ### What helps during one
 

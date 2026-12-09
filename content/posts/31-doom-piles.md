@@ -57,7 +57,7 @@ Most of the long-term improvement comes from having fewer objects without a fixe
 
 Give the recurring offenders a home that requires no thought: a hook by the door for keys, a dish for the things that come out of pockets, one drawer for cables. The objects that generate piles are usually the same twenty things over and over.
 
-Keep a tray or bowl as a deliberate landing spot and empty it on a fixed day. A sanctioned pile with a scheduled end is a very different thing from an unsanctioned one that grows.
+Keep a tray or bowl as a deliberate landing spot and empty it on a fixed day. A sanctioned pile with a scheduled end is a very different thing from an unsanctioned one that grows. If you want that fixed day written down, the [ADHD cleaning checklist](/tools/adhd-cleaning-checklist/) puts a weekly basket sort into a cleaning schedule, with every job split into small steps.
 
 Lower the bar for what counts as putting something away. A clothes rail or a single basket for worn-but-not-dirty clothes solves the chair for a lot of people, because the chair exists precisely because those clothes have no category.
 

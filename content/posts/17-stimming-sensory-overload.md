@@ -70,7 +70,7 @@ Sensory profiles are not simply "too sensitive". Many people are over-sensitive 
 
 You might find noise unbearable and crave deep pressure. You might hate bright light and love strong flavours. You might need to move constantly while being unable to tolerate light touch. Working out your own profile is far more useful than general advice.
 
-A simple sensory audit helps. Go through each sense and note what you find hard, what you find soothing, and what you actively look for. Patterns appear quickly, and they point directly at what to change.
+A simple sensory audit helps. Go through each sense and note what you find hard, what you find soothing, and what you actively look for. Patterns appear quickly, and they point directly at what to change. The [sensory checklist for adults](/tools/sensory-checklist/) on this site takes you through it sense by sense and prints the result.
 
 ## What helps
 

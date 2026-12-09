@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page has-sheet">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>The ADHD Meal <em>Planner</em></h1>
+      <p class="page-lede">
+        Most meal plans fail on decisions: a new recipe, a new shop, and the same question every evening. This planner starts from the meals you already eat, fills the week with them, and writes the grocery list for you, so dinner is decided once a week instead of every night.
+      </p>
+    </header>
+
+    <ol class="calc-steps">
+      <li><strong>List your default meals.</strong> Five or six you already eat and can make when tired, with what you need to buy for each.</li>
+      <li><strong>Fill the week.</strong> The meals go round on a rotation. Change any day that does not suit you.</li>
+      <li><strong>Take the list shopping.</strong> Tick off what you already have; the rest is the shop.</li>
+    </ol>
+
+    <p class="calc-privacy">Everything stays in your browser. Nothing you type is sent anywhere.</p>
+
+    <noscript><p class="calc-noscript">This planner needs JavaScript. The idea works on paper too: write down five meals you already eat, give each one a day, and make the shopping list from those five.</p></noscript>
+
+    <div class="calc-layout">
+      <form class="calc-form" id="meal-form" novalidate>
+        <fieldset class="calc-cat">
+          <legend>Your default meals</legend>
+          <p class="calc-blurb">Meals you already eat, not meals you think you should. Separate the ingredients with commas. Leave out things you always have, like salt and oil.</p>
+          <div id="meal-list"></div>
+          <div class="sub-actions">
+            <button type="button" id="meal-add">Add a meal</button>
+            <button type="button" id="meal-examples">Start with examples</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>Your backup meal</legend>
+          <p class="calc-blurb">The thing you can make when cooking is not going to happen. Its ingredients always go on the list, so it is there when you need it.</p>
+          <div class="meal-row meal-backup">
+            <input type="text" id="meal-backup-name" placeholder="For example: toast and eggs" aria-label="Backup meal">
+            <input type="text" id="meal-backup-ing" placeholder="Ingredients, separated by commas" aria-label="Backup meal ingredients">
+          </div>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>The week</legend>
+          <div class="cln-picks" id="meal-slots">
+            <label><input type="checkbox" name="slot" value="breakfast"> Breakfast</label>
+            <label><input type="checkbox" name="slot" value="lunch"> Lunch</label>
+            <label><input type="checkbox" name="slot" value="dinner" checked> Dinner</label>
+          </div>
+          <div class="imp-checks meal-options">
+            <label><input type="checkbox" id="meal-twice" checked> Cook once, eat twice: leftovers the next day</label>
+            <label><input type="checkbox" id="meal-backup-night" checked> One backup night a week</label>
+          </div>
+          <div class="sub-actions">
+            <button type="button" id="meal-fill">Fill the week</button>
+          </div>
+          <div id="meal-week" class="meal-week" aria-live="polite"></div>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>The grocery list</legend>
+          <label class="sen-helps"><span>Things you buy every week anyway</span>
+            <textarea id="meal-staples" rows="2" placeholder="For example: milk, bread, coffee, bananas"></textarea>
+          </label>
+          <div id="meal-grocery"><p class="calc-blurb">Your list appears here once the week has meals in it.</p></div>
+        </fieldset>
+      </form>
+
+      <aside class="calc-results" aria-live="polite">
+        <div class="calc-results-inner">
+          <div class="calc-label">This week</div>
+          <div class="calc-total"><span id="meal-planned">0</span><small> meals planned</small></div>
+          <dl class="calc-projection">
+            <div><dt>Different meals</dt><dd id="meal-distinct">0</dd></div>
+            <div><dt>To buy</dt><dd id="meal-tobuy">0</dd></div>
+          </dl>
+          <div class="calc-top" id="meal-summary">
+            <p class="calc-empty">Add a few meals you already eat, then press Fill the week.</p>
+          </div>
+          <div class="calc-actions">
+            <button type="button" id="meal-print">Print</button>
+            <button type="button" id="meal-reset">Clear</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+    <section class="print-sheet" id="meal-sheet" aria-hidden="true"></section>
+
+  </article>
+
+  <script src="/assets/meal-planner.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>

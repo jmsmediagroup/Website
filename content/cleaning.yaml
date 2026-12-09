@@ -1,0 +1,259 @@
+# ADHD Cleaning Checklist, rendered to /tools/adhd-cleaning-checklist/.
+# Each task: freq is daily, weekly or monthly; minutes is a rough session length used
+# to fit the week into the time the reader says they have; times spreads a weekly task
+# over that many days; min is the bad-week version (tasks without one drop out of a bad
+# week). Steps are small enough that the first one needs no planning.
+
+- id: kitchen
+  name: Kitchen
+  default: true
+  tasks:
+    - id: dishes
+      name: Dishes
+      freq: daily
+      minutes: 10
+      min: Wash only what you need for the next meal.
+      steps:
+        - Stack everything from the sink on the counter to one side.
+        - Load the dishwasher, or wash glasses and cutlery first, then plates.
+        - Fill anything crusted with hot water and leave it. Soaking counts.
+        - Run a cloth round the empty sink.
+    - id: counters
+      name: Clear and wipe the counters
+      freq: weekly
+      minutes: 10
+      min: Clear and wipe one space big enough to make food.
+      steps:
+        - Put away anything that has a home.
+        - Push everything else to one end of the counter.
+        - Spray and wipe the clear part, then swap ends.
+        - Wipe the hob or stove top while the cloth is out.
+    - id: rubbish
+      name: Rubbish and recycling out
+      freq: weekly
+      minutes: 5
+      times: 2
+      min: Tie the bag and take it out. Recycling can wait.
+      steps:
+        - Tie the bag and put it by the door.
+        - Put a new bag in the bin straight away.
+        - Flatten boxes into the recycling.
+        - Take it all out the next time you leave the house.
+    - id: fridge
+      name: Fridge check
+      freq: weekly
+      minutes: 5
+      steps:
+        - Bin anything past its date or that you know you will not eat.
+        - Wipe any spill you can see. Leave the rest for the monthly clean.
+        - Note what has run out, for the shopping list.
+    - id: kitchen-floor
+      name: Sweep or vacuum the kitchen floor
+      freq: weekly
+      minutes: 10
+      steps:
+        - Lift the bin, mats and anything else off the floor first.
+        - Sweep or vacuum from the far corner towards the door.
+        - Mop only the sticky patches.
+    - id: kitchen-deep
+      name: Microwave, cupboard fronts and fridge shelves
+      freq: monthly
+      minutes: 20
+      steps:
+        - Heat a bowl of water in the microwave for two minutes, then wipe it out.
+        - Wipe the cupboard doors and handles.
+        - Take out one fridge shelf at a time and wash it.
+
+- id: bathroom
+  name: Bathroom
+  default: true
+  tasks:
+    - id: toilet
+      name: Toilet
+      freq: weekly
+      minutes: 5
+      min: Cleaner under the rim, a wipe of the seat, flush.
+      steps:
+        - Squirt cleaner under the rim and leave it.
+        - Wipe the seat, lid and flush handle with a cloth or wipe.
+        - Brush round the bowl and flush.
+    - id: sink
+      name: Sink and mirror
+      freq: weekly
+      minutes: 5
+      steps:
+        - Move everything off the edge of the sink.
+        - Spray and wipe the sink and taps.
+        - Wipe the mirror with a dry cloth.
+        - Put back only what you use every day.
+    - id: shower
+      name: Shower or bath
+      freq: weekly
+      minutes: 10
+      steps:
+        - Spray it and leave it while you do the sink.
+        - Wipe round with a sponge, starting at the top.
+        - Rinse with the shower head.
+        - Hair out of the plughole.
+    - id: towels
+      name: Towels and bath mat in the wash
+      freq: weekly
+      minutes: 5
+      steps:
+        - Put the used towels and bath mat straight in the machine.
+        - Hang clean ones up now, so the bathroom is ready.
+    - id: bathroom-floor
+      name: Bathroom floor
+      freq: monthly
+      minutes: 5
+      steps:
+        - Lift the mat and the bin out of the way.
+        - Vacuum or sweep, then wipe round the base of the toilet.
+    - id: bathroom-restock
+      name: Restock and clear out
+      freq: monthly
+      minutes: 10
+      steps:
+        - Check toilet roll, soap and toothpaste, and add what is low to the shopping list.
+        - Bin empty bottles and anything out of date.
+
+- id: bedroom
+  name: Bedroom
+  default: true
+  tasks:
+    - id: clothes
+      name: Clothes off the floor and the chair
+      freq: weekly
+      minutes: 10
+      min: Dirty clothes into the basket. Leave the rest.
+      steps:
+        - Make three piles on the bed, dirty, clean and not sure.
+        - Dirty goes straight in the laundry basket.
+        - Clean gets hung up or folded roughly. Rough is fine.
+        - Not sure goes in the wash.
+    - id: sheets
+      name: Change the bed
+      freq: weekly
+      minutes: 15
+      steps:
+        - Strip the bed and put the sheets straight in the machine.
+        - Put the clean set on, fitted sheet first.
+        - No clean set? Wash this one and put it back on the same day.
+    - id: bedside
+      name: Bedside clear-up
+      freq: weekly
+      minutes: 5
+      steps:
+        - Cups and plates back to the kitchen.
+        - Rubbish into one bag.
+        - Leave only what you use at night.
+    - id: bedroom-floor
+      name: Vacuum the bedroom floor
+      freq: weekly
+      minutes: 10
+      steps:
+        - Pick up anything on the floor and put it on the bed.
+        - Vacuum the open floor. Under the bed can wait.
+    - id: bedroom-dust
+      name: Dust surfaces and under the bed
+      freq: monthly
+      minutes: 15
+      steps:
+        - Clear one surface at a time and wipe it with a damp cloth.
+        - Vacuum under the bed with the hose.
+
+- id: living
+  name: Living room
+  default: true
+  tasks:
+    - id: reset
+      name: Ten-minute reset
+      freq: daily
+      minutes: 10
+      min: Cups and plates to the kitchen. Nothing else.
+      steps:
+        - Set a timer for ten minutes.
+        - Cups and plates to the kitchen first.
+        - Rubbish into one bag.
+        - Everything else into one basket, to sort at the weekend.
+        - Stop when the timer goes.
+    - id: basket
+      name: Sort the basket
+      freq: weekly
+      minutes: 10
+      steps:
+        - Tip the basket out on a table.
+        - Put away anything that has a home.
+        - Bin or donate anything you would not buy again.
+        - Whatever is left goes back in the basket. That is allowed.
+    - id: living-floor
+      name: Vacuum the living room
+      freq: weekly
+      minutes: 10
+      steps:
+        - Lift anything off the floor onto the sofa.
+        - Vacuum the open floor and the sofa cushions.
+    - id: living-dust
+      name: Wipe surfaces
+      freq: weekly
+      minutes: 5
+      steps:
+        - Wipe the coffee table and anywhere you eat.
+        - Dust the TV stand and shelves you can reach without moving things.
+
+- id: laundry
+  name: Laundry
+  default: true
+  tasks:
+    - id: load
+      name: One load, start to finish
+      freq: weekly
+      minutes: 10
+      times: 2
+      min: One load of what you need this week, dried and in the right room.
+      steps:
+        - Put a load on before you sit down to do something else.
+        - Set a phone timer for when it ends.
+        - Move it to the dryer or the rack when the timer goes.
+        - Folding is optional. Getting it to the right room counts.
+
+- id: entry
+  name: Hallway and entrance
+  default: false
+  tasks:
+    - id: post
+      name: Shoes, bags and post
+      freq: weekly
+      minutes: 5
+      steps:
+        - Shoes in a row or on the rack.
+        - Bin the junk mail without opening it.
+        - Open the rest and put anything with a date where you will see it.
+    - id: entry-floor
+      name: Sweep the entrance
+      freq: monthly
+      minutes: 5
+      steps:
+        - Shake the doormat outside.
+        - Sweep or vacuum the floor by the door.
+
+- id: desk
+  name: Desk or home office
+  default: false
+  tasks:
+    - id: desk-clear
+      name: Clear the desk
+      freq: weekly
+      minutes: 10
+      steps:
+        - Cups and plates to the kitchen.
+        - Paper into one pile. Bin what is clearly rubbish.
+        - Put the rest of the pile in a tray to deal with on a set day.
+    - id: desk-wipe
+      name: Wipe the desk, keyboard and screen
+      freq: monthly
+      minutes: 10
+      steps:
+        - Turn the keyboard over and tap out the crumbs.
+        - Wipe the desk and keyboard with a barely damp cloth.
+        - Wipe the screen with a dry soft cloth.

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page has-sheet">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>A Sensory Checklist <em>for Adults</em></h1>
+      <p class="page-lede">
+        Go through each sense and mark what bothers you, what you seek out, and what you hardly notice. What you end up with is a map of what overwhelms you and what helps, to take to a clinician or to use for changes at home and at work.
+      </p>
+    </header>
+
+    <p class="sen-notice"><strong>This is a self-reflection tool, not a test.</strong> Sensory processing disorder is not a diagnosis in the DSM-5, and this checklist cannot diagnose it, or autism, ADHD or anything else. There is no score. If you want an assessment, the results are something to bring to a qualified clinician.</p>
+
+    <ol class="calc-steps">
+      <li><strong>Mark each line as it is on an ordinary day.</strong> Bothers me, I seek it, hardly notice, or fine. Skip what does not apply.</li>
+      <li><strong>Note what already helps.</strong> There is a box under each sense.</li>
+      <li><strong>Read the summary.</strong> It shows, sense by sense, where things tend to be too much, where you look for more, and what you tend to miss.</li>
+      <li><strong>Print it, or save it as a PDF,</strong> and take it to an appointment or a conversation at work.</li>
+    </ol>
+
+    <p class="calc-privacy">Everything stays in your browser. Nothing you mark or type is sent anywhere.</p>
+
+    <noscript><p class="calc-noscript">The summary and printout need JavaScript. You can still go through the list and note your answers on paper.</p></noscript>
+
+    <div class="calc-layout">
+      <form class="calc-form" id="sen-form" novalidate>
+{senses}
+      </form>
+
+      <aside class="calc-results" aria-live="polite">
+        <div class="calc-results-inner">
+          <div class="calc-label">Your sensory map</div>
+          <div class="calc-total"><span id="sen-answered">0 of 0</span><small> answered</small></div>
+          <dl class="calc-projection sen-counts">
+            <div><dt>Bother me</dt><dd id="sen-bothers">0</dd></div>
+            <div><dt>I seek</dt><dd id="sen-seeks">0</dd></div>
+            <div><dt>Hardly notice</dt><dd id="sen-low">0</dd></div>
+          </dl>
+          <div class="calc-top" id="sen-summary">
+            <p class="calc-empty">Your patterns show here, sense by sense, as you answer.</p>
+          </div>
+          <div class="calc-actions">
+            <button type="button" id="sen-print">Print</button>
+            <button type="button" id="sen-reset">Clear</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+    <section class="print-sheet" id="sen-sheet" aria-hidden="true"></section>
+
+  </article>
+
+  <script type="application/json" id="sen-data">{data}</script>
+  <script src="/assets/sensory-checklist.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>
