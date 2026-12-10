@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page has-sheet">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>Dopamine Menu <em>Builder</em></h1>
+      <p class="page-lede">
+        A dopamine menu is a list of things you enjoy, written in advance and set out like a restaurant menu, so that when you are bored, stuck or about to scroll for an hour, you pick from the list instead of deciding from scratch. Build yours here, let it choose for you when you cannot, and print it for the fridge.
+      </p>
+    </header>
+
+    <ol class="calc-steps">
+      <li><strong>Fill each course</strong> with things that actually work for you. Start with the examples if a blank list is hard.</li>
+      <li><strong>Use it when you are stuck.</strong> Press a course in the panel and it picks one for you.</li>
+      <li><strong>Print it</strong> and put it where you will see it: the fridge, beside the desk, a photo on your phone.</li>
+    </ol>
+
+    <p class="calc-privacy">Everything stays in your browser. Nothing you type is sent anywhere.</p>
+
+    <noscript><p class="calc-noscript">This builder needs JavaScript. The paper version works the same way: write five headings (starters, mains, sides, desserts, specials) and three to six things under each.</p></noscript>
+
+    <div class="calc-layout">
+      <form class="calc-form" id="dm-form" novalidate>
+        <div id="dm-courses"></div>
+        <div class="sub-actions">
+          <button type="button" id="dm-examples">Fill empty courses with examples</button>
+        </div>
+      </form>
+
+      <aside class="calc-results" aria-live="polite">
+        <div class="calc-results-inner">
+          <div class="calc-label">Your menu</div>
+          <div class="calc-total"><span id="dm-count">0</span><small> things on it</small></div>
+          <div class="calc-top">
+            <p class="calc-top-tip">Can't choose? Pick a course and the menu chooses for you.</p>
+            <div class="dm-picks" id="dm-picks"></div>
+            <p class="dm-result" id="dm-result"></p>
+          </div>
+          <div class="calc-actions">
+            <button type="button" id="dm-print">Print</button>
+            <button type="button" id="dm-reset">Clear</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+    <section class="print-sheet" id="dm-sheet" aria-hidden="true"></section>
+
+  </article>
+
+  <script src="/assets/dopamine-menu.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>

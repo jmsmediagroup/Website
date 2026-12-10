@@ -55,7 +55,7 @@ Rejection sensitivity sharpens this considerably. If being wrong feels catastrop
 
 Decide how you will decide, before you start. One criterion, chosen in advance. Cheapest that meets a basic standard. Best reviewed under a price. The one available soonest. Having a rule converts an open comparison into a lookup, and a lookup terminates.
 
-Put a time limit on it and treat the limit as binding. Ten minutes for anything under a certain value, and when the timer goes you take whatever is currently ahead. The quality of a decision made in ten minutes versus ninety is usually indistinguishable at this scale, and the eighty minutes are gone either way.
+Put a time limit on it and treat the limit as binding. Ten minutes for anything under a certain value, and when the timer goes you take whatever is currently ahead. The quality of a decision made in ten minutes versus ninety is usually indistinguishable at this scale, and the eighty minutes are gone either way. A [visual timer](/tools/visual-timer/) makes the limit easy to see.
 
 Cut the list to three. Most paralysis is caused by too many options, and the difficulty rises fast with the number. Take the first three that meet your criterion, discard everything else without examining it, and choose among those.
 

@@ -61,7 +61,7 @@ Alarms help here more than anything else, specifically because they let your bra
 
 Everything that works follows the same principle: take time out of your head and put it somewhere you can see or hear it.
 
-Visible clocks, everywhere. In every room you use, including the bathroom. Many people find analogue clocks easier than digital, because the shape of time remaining is visible rather than calculated. A visual timer that shows a shrinking coloured segment is the same idea in a more focused form.
+Visible clocks, everywhere. In every room you use, including the bathroom. Many people find analogue clocks easier than digital, because the shape of time remaining is visible rather than calculated. A visual timer that shows a shrinking coloured segment is the same idea in a more focused form. There is a free [visual timer](/tools/visual-timer/) on this site that runs in your browser and goes full screen.
 
 Alarms for leaving, not for the event. An alarm at ten for a ten o'clock meeting is useless. Work backwards: meeting at ten, twenty minutes to get there, ten minutes to get out of the door, so the alarm is at 9:30, with a warning at 9:20. Set them as fixed habits rather than one-off reminders.
 

@@ -117,7 +117,7 @@ Long-form writing on ADHD and autism, from lived experience. Not clinical guidan
 - [Rejection sensitive dysphoria: when criticism feels physical](https://jmstruijk.com/blog/rejection-sensitive-dysphoria/): Rejection sensitive dysphoria makes criticism feel physical. How RSD shows up in adults with ADHD, how it hides, and what takes the edge off. Published 2026-10-21.
 - [Body doubling: why ADHD tasks get easier when someone else is in the room](https://jmstruijk.com/blog/adhd-body-doubling/): Body doubling means working with someone present who is not helping. Why it helps ADHD adults start tasks, and how to set it up. Published 2026-10-21.
 - [Time blindness: why ADHD makes you late, and what actually helps](https://jmstruijk.com/blog/adhd-time-blindness/): Time blindness makes ADHD adults late despite caring. Why time splits into now and not now, and how to move time out of your head. Published 2026-10-21.
-- [ADHD task paralysis: when you cannot start, even though you want to](https://jmstruijk.com/blog/adhd-task-paralysis/): ADHD paralysis is knowing exactly what to do and being unable to begin. Why it happens, why it is not laziness, and how to get over the wall. Published 2026-10-21.
+- [ADHD paralysis (task paralysis): what it is, the types, and how to get unstuck](https://jmstruijk.com/blog/adhd-task-paralysis/): ADHD paralysis is being stuck, unable to start something you want to do. The types people describe (task, choice, overload), what helps right now, what helps long term, and when to get help. Published 2026-10-21.
 - [Stimming and sensory overload in autistic adults](https://jmstruijk.com/blog/stimming-and-sensory-overload/): Stimming in adults is normal and it does a job. How it helps you regulate, how sensory overload builds through the day, and the small changes that help. Published 2026-10-21.
 - [Autistic meltdown vs shutdown in adults: signs, differences and what helps](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/): Meltdowns and shutdowns are involuntary responses to overload, one outward and one inward. What each feels like, and what helps during one. Published 2026-10-21.
 - [ADHD at work: what goes wrong, what helps, and asking for adjustments](https://jmstruijk.com/blog/adhd-at-work/): Why work is where ADHD often costs the most, the adjustments that make a real difference, and how to decide whether to tell your employer. Published 2026-10-21.
@@ -211,7 +211,7 @@ ADHD and money problems tend to go together, and money is where ADHD leaves the 
 
 The writing collected here starts from that point. It treats money problems as patterns with causes rather than as failures of character, and it looks for systems that keep working on the weeks when you do not: autopay instead of memory, friction placed where your spending is worst, plans built to restart rather than to be followed perfectly.
 
-If you are new to this, start with [ADHD and money problems](https://jmstruijk.com/blog/adhd-and-money-problems/), which covers why they happen and the systems that help, then the article on [the ADHD tax](https://jmstruijk.com/blog/adhd-tax-what-it-costs/), and the [ADHD Tax Calculator](https://jmstruijk.com/tools/adhd-tax-calculator/) will show you roughly what it is costing you. When you want a budget that allows for it, the free [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/) works online or as a spreadsheet for Excel and Google Sheets. For spending you regret, the [Impulse Spending Checklist](https://jmstruijk.com/tools/impulse-spending-checklist/) puts a dated wait between wanting and buying. If you are carrying debt, the free not-for-profit services listed below will look at your situation for nothing.
+If you are new to this, start with [ADHD and money problems](https://jmstruijk.com/blog/adhd-and-money-problems/), which covers why they happen and the systems that help, then the article on [the ADHD tax](https://jmstruijk.com/blog/adhd-tax-what-it-costs/), and the [ADHD Tax Calculator](https://jmstruijk.com/tools/adhd-tax-calculator/) will show you roughly what it is costing you. When you want a budget that allows for it, the free [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/) works online or as a spreadsheet for Excel and Google Sheets, and the [Monthly Bill Tracker](https://jmstruijk.com/tools/bill-tracker/) shows which bills are paid and which are still due. For spending you regret, the [Impulse Spending Checklist](https://jmstruijk.com/tools/impulse-spending-checklist/) puts a dated wait between wanting and buying. If you are carrying debt, the free not-for-profit services listed below will look at your situation for nothing.
 
 ## Topic: Everyday ADHD: focus, time and feelings
 
@@ -221,7 +221,7 @@ Most of ADHD in adult life is not dramatic. It is the email you have meant to se
 
 These are the articles about that everyday layer: starting things, feeling time pass, making decisions, eating, sleeping, working, and the emotional intensity that sits underneath much of it. Each one tries to explain what is actually going on before suggesting anything, because most of the standard advice fails by misreading the problem. Trying harder does not fix a task you cannot start, and a better planner does not fix a sense of time that splits into now and not now.
 
-A good place to begin is [task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/), since being unable to start sits behind so much else, followed by [time blindness](https://jmstruijk.com/blog/adhd-time-blindness/) and [rejection sensitive dysphoria](https://jmstruijk.com/blog/rejection-sensitive-dysphoria/).
+A good place to begin is [task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/), since being unable to start sits behind so much else, followed by [time blindness](https://jmstruijk.com/blog/adhd-time-blindness/) and [rejection sensitive dysphoria](https://jmstruijk.com/blog/rejection-sensitive-dysphoria/). Two free tools go with them: a [visual timer](https://jmstruijk.com/tools/visual-timer/) that shows time as a shrinking disc, and a [dopamine menu builder](https://jmstruijk.com/tools/dopamine-menu/) for the moments when choosing what to do is the hard part.
 
 ## Topic: Late diagnosis: ADHD and autism in adulthood
 
@@ -1857,7 +1857,7 @@ The way out is to make the next step much smaller than "sort out my finances". L
 
 The goal is not to get better at remembering. It is to have less to remember. In rough order of how much risk each removes:
 
-Get every bill onto one list. Each bill, the amount, the day it is due, and how it is paid. While bills live in your head you only ever see the ones you happen to recall, and the ones you forget are exactly the ones that cost you. The free [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/) has a bills list built for this, with a column for what is already on autopay.
+Get every bill onto one list. Each bill, the amount, the day it is due, and how it is paid. While bills live in your head you only ever see the ones you happen to recall, and the ones you forget are exactly the ones that cost you. The free [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/) has a bills list built for this, with a column for what is already on autopay, and the [Monthly Bill Tracker](https://jmstruijk.com/tools/bill-tracker/) lets you tick each bill off as it is paid and prints a twelve-month sheet.
 
 Put fixed amounts on autopay. Rent, phone, insurance, subscriptions you mean to keep: anything that costs the same each month can leave your account without you. Every bill you move is a due date you never have to think about again.
 
@@ -4123,7 +4123,7 @@ Rejection sensitivity sharpens this considerably. If being wrong feels catastrop
 
 Decide how you will decide, before you start. One criterion, chosen in advance. Cheapest that meets a basic standard. Best reviewed under a price. The one available soonest. Having a rule converts an open comparison into a lookup, and a lookup terminates.
 
-Put a time limit on it and treat the limit as binding. Ten minutes for anything under a certain value, and when the timer goes you take whatever is currently ahead. The quality of a decision made in ten minutes versus ninety is usually indistinguishable at this scale, and the eighty minutes are gone either way.
+Put a time limit on it and treat the limit as binding. Ten minutes for anything under a certain value, and when the timer goes you take whatever is currently ahead. The quality of a decision made in ten minutes versus ninety is usually indistinguishable at this scale, and the eighty minutes are gone either way. A [visual timer](https://jmstruijk.com/tools/visual-timer/) makes the limit easy to see.
 
 Cut the list to three. Most paralysis is caused by too many options, and the difficulty rises fast with the number. Take the first three that meet your criterion, discard everything else without examining it, and choose among those.
 
@@ -4409,7 +4409,7 @@ Alarms help here more than anything else, specifically because they let your bra
 
 Everything that works follows the same principle: take time out of your head and put it somewhere you can see or hear it.
 
-Visible clocks, everywhere. In every room you use, including the bathroom. Many people find analogue clocks easier than digital, because the shape of time remaining is visible rather than calculated. A visual timer that shows a shrinking coloured segment is the same idea in a more focused form.
+Visible clocks, everywhere. In every room you use, including the bathroom. Many people find analogue clocks easier than digital, because the shape of time remaining is visible rather than calculated. A visual timer that shows a shrinking coloured segment is the same idea in a more focused form. There is a free [visual timer](https://jmstruijk.com/tools/visual-timer/) on this site that runs in your browser and goes full screen.
 
 Alarms for leaving, not for the event. An alarm at ten for a ten o'clock meeting is useless. Work backwards: meeting at ten, twenty minutes to get there, ten minutes to get out of the door, so the alarm is at 9:30, with a warning at 9:20. Set them as fixed habits rather than one-off reminders.
 
@@ -4449,83 +4449,133 @@ Many people with ADHD find them easier, because the remaining time is visible as
 
 Leaving alarms, set backwards from the time you need to walk out the door. That single change prevents more lateness than anything else. [The Late-Diagnosed ADHD Workbook](https://jmstruijk.com/books/late-diagnosed-adhd-workbook/) covers time blindness as part of its section on executive function.
 
-## Article: ADHD task paralysis: when you cannot start, even though you want to
+## Article: ADHD paralysis (task paralysis): what it is, the types, and how to get unstuck
 
 URL: https://jmstruijk.com/blog/adhd-task-paralysis/
 Published: 2026-10-21
-Summary: ADHD paralysis is knowing exactly what to do and being unable to begin. Why it happens, why it is not laziness, and how to get over the wall.
+Summary: ADHD paralysis is being stuck, unable to start something you want to do. The types people describe (task, choice, overload), what helps right now, what helps long term, and when to get help.
 
-There is a particular kind of afternoon that people without ADHD do not seem to have. You know what you need to do. You want to do it. It is not difficult. You have the time. And you sit there for three hours, not doing it, and not doing anything else either.
+ADHD paralysis is the state of being stuck: you know what you need to do, you want to do it, and you cannot make yourself start. You may sit for hours not doing the task and not doing anything else either. People also call it task paralysis or ADHD freeze. It is an informal term, not a diagnosis. It describes trouble starting, choosing and organising, which are areas ADHD commonly affects, and it is not laziness.
 
-That is not rest. It is not procrastination in the ordinary sense, because you are not off enjoying something else. It is a sort of frozen idling, with a growing sense of dread, and at the end of it you have neither done the task nor had a break.
-
-People call this task paralysis, or ADHD paralysis. It is one of the most common and least understood parts of adult ADHD.
+Most people describe three versions. In task paralysis one specific task will not start. Choice paralysis happens when you have too many options and cannot pick one. Overload paralysis is when so much lands at once that everything stops. Each one responds best to a slightly different fix, so it helps to know which one you are in.
 
 ### Key takeaways
 
-- Task paralysis is being unable to start a task you want and intend to do.
-- It comes from executive dysfunction, mostly the part of the brain's machinery that handles starting.
-- Ambiguous, boring, large or emotionally loaded tasks trigger it most.
-- Shrinking the first step until it is almost silly is the most reliable way in.
-- Shame makes it worse, so treating it as a character flaw keeps you stuck.
+- ADHD paralysis means being unable to start something you want and intend to do. It is a common informal term, not a medical diagnosis.
+- It tends to come from trouble with starting, choosing and organising, which are areas ADHD commonly affects.
+- People describe three main types: task paralysis, choice paralysis and overload paralysis.
+- Right now, the most reliable way out is a first step so small it feels silly.
+- Long term, fewer daily decisions, outside structure and treatment for ADHD itself can make it less frequent.
+- If it has spread to everything, or comes with low mood, talk to a doctor. That pattern can be depression or burnout.
 
-### Why starting is the hard part
+### What ADHD paralysis feels like
 
-Most of the effort people with ADHD struggle with is not in doing a task. It is in starting it.
+There is a particular kind of afternoon that people without ADHD do not seem to have. You know what you need to do. It is not difficult, and you have the time. And you sit there for three hours, neither doing it nor doing anything else.
 
-Initiation is one of the executive functions, and it is one that ADHD affects heavily. For a typical brain, deciding to do something and beginning to do it are close together. For an ADHD brain there can be a gap between them that will not close, no matter how clearly you have decided.
+That is not rest, and it is not procrastination in the ordinary sense, because you are not off enjoying something else. It is a frozen sort of idling with a growing sense of dread, and at the end of it you have neither done the task nor had a break.
 
-Some tasks make the gap much wider.
+From the outside it looks like nothing is happening. From the inside it can feel like pushing against a wall, or like your brain has stalled with the engine running. Many people notice their phone in their hand without remembering picking it up.
 
-Ambiguous ones, first. "Sort out the car insurance" has no obvious first move. Which website? Which document? What exactly counts as sorted? Every unclear step is a small decision, and a pile of small decisions is enough to freeze the whole thing.
+### Why it happens
 
-Then boring ones. An ADHD brain runs heavily on interest, novelty and urgency. A dull task with no deadline provides none of them, so there is nothing to push you over the threshold.
+Most of the effort people with ADHD struggle with goes into starting a task, more than into doing it.
 
-Large ones too. When a task is big enough that you cannot see its end, the brain treats starting it as committing to all of it.
+Getting started is one of the executive functions, the mental skills that plan, organise and begin things, and ADHD affects it heavily. The NHS lists finding it hard to organise your time and to finish tasks among the inattentive signs of ADHD in adults. For a typical brain, deciding to do something and beginning it sit close together. For an ADHD brain there can be a gap between them that will not close, no matter how clearly you have decided.
 
-And emotionally loaded ones, which may be the biggest group. The tax return you have failed at before. The email to someone you have let down. Anything with a history of shame attached accumulates weight every time you avoid it.
+Some tasks widen the gap:
+
+- Ambiguous tasks. "Sort out the car insurance" has no obvious first move. Which website? Which document? What exactly counts as sorted? Every unclear step is a small decision, and a pile of small decisions is enough to freeze the whole thing.
+- Boring tasks. An ADHD brain runs heavily on interest, novelty and urgency. A dull task with no deadline offers none of them, so nothing pushes you over the threshold.
+- Large tasks. When you cannot see the end of a task, starting it feels like committing to all of it.
+- Emotionally loaded tasks. The tax return you have failed at before, or the email to someone you have let down. Anything with shame attached gets heavier every time you avoid it.
 
 > A common image in ADHD circles is a wall: each failed attempt adds another brick, until a five-minute task stands behind something enormous.
+
+### The types of ADHD paralysis
+
+None of these are clinical categories. They are the three ways people most often describe being stuck, and naming yours makes it easier to pick a fix.
+
+### Task paralysis
+
+One task, often a specific and important one, will not start, while the rest of your day goes roughly as normal. You can answer messages and cook dinner. You cannot open the form. This is the classic version and usually comes down to the four triggers above: the task is vague, dull, big or loaded.
+
+What helps most: making the first step tiny and the finish line clear.
+
+### Choice paralysis and analysis paralysis
+
+Here the problem is the decision before the task, more than the task itself. Too many options, or too much information about each one, and you go round in circles comparing them. Which phone plan, which task first, which of the four emails. Sometimes you research for so long that the time to act runs out. The [article on ADHD decision paralysis](https://jmstruijk.com/blog/adhd-decision-paralysis/) goes into this version in detail, and [the overthinking spiral](https://jmstruijk.com/blog/adhd-overthinking-2am-spiral/) covers the looping that often comes with it.
+
+What helps most: cutting the options, setting a time limit on deciding, or making the choice arbitrary on purpose.
+
+### Overload paralysis (mental paralysis)
+
+Sometimes nothing is wrong with any single task. There are just too many of them, or too much input at once: a full inbox, a noisy room, three people asking things, a to-do list that has grown past what you can hold in your head. Everything stops at once. Some people call this mental paralysis or information overload. When it goes as far as not being able to reply, decide or talk, it is closer to an [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/).
+
+What helps most: cutting the input before you try to do anything, then picking one thing.
+
+### How to get out of ADHD paralysis right now
+
+Every method that works does one of two things: it makes the first step smaller, or it adds something that pushes you across the gap. Pick one to try.
+
+1. Shrink the first step until it is almost silly. Skip "do the tax return", and skip "find the tax documents" too. "Open the drawer where the tax documents might be." Refusing a step that small feels absurd. Once you have started, momentum often carries you further than you planned, and if it does not, you have still done one thing.
+2. Set a timer for five minutes, and let yourself stop when it rings. Five minutes is tolerable for almost anything, and after five minutes the task is no longer unstarted. The free [visual timer](https://jmstruijk.com/tools/visual-timer/) on this site shows the time draining away, which many people find easier to work against than a number.
+3. Write down what done means. "Reply to the three most urgent emails" has an end. "Do my emails" does not, and a task with no finish line is hard to start because it feels endless.
+4. Make the choice for yourself. If you are stuck choosing, take whichever option is on top: the first email, the first form you find, the cheaper plan. Every decision you remove takes a brick out of the wall.
+5. Borrow someone else's presence. [Body doubling](https://jmstruijk.com/blog/adhd-body-doubling/), working with another person in the room or on a call, is one of the most reliable ways through. Even a stranger on a co-working stream helps many people.
+6. Change something physical. Stand up, go to another room, put on a particular song, make a drink. A change of state can break the frozen loop when willpower cannot.
+7. Cut the input if you are overloaded. Close the tabs, put the phone in another room, write every open task on paper so your head does not have to hold them, then circle one.
+8. Add stimulation if the task is boring. Music, a podcast for mechanical jobs, a new place, racing a timer. You are supplying the interest the task does not have.
+
+And when you are truly stuck, do a different useful task. If you cannot face the tax return, clearing the kitchen is still progress. Plenty of people with ADHD get a lot done this way, avoiding the top item on the list by doing the others.
+
+### What helps in the long term
+
+The quick fixes get you through an afternoon. These make the afternoons less frequent.
+
+- Fewer decisions per day. Repeat meals, keep a default outfit, pay bills on autopay, keep a short list of go-to activities for when you have spare time. The [dopamine menu builder](https://jmstruijk.com/tools/dopamine-menu/) is one way to make that list in advance, so a free hour does not start with a decision.
+- Break tasks down while you are not stuck. Splitting a job into steps is much easier on a good day than in the middle of a freeze. Keep the broken-down version where you will see it.
+- Outside structure. Deadlines, appointments, a regular body-doubling session, a friend who checks in. External pressure supplies the push an ADHD brain often does not generate on its own.
+- Less shame. Believing you are lazy leads to more pressure and self-criticism, which puts more emotional weight on the task and makes the paralysis worse. Treating it as a known feature of how your brain starts things is more accurate, and it takes some of the weight off.
+- Treatment for ADHD itself. If you have ADHD, or think you might, treatment can help with the underlying difficulty. NIMH lists medication and psychosocial interventions such as cognitive behavioural therapy among the standard ADHD treatments. Whether medication helps with starting tasks varies from person to person, and is a question for the clinician who prescribes it.
 
 ### It is not laziness
 
 This is worth saying plainly, because most of us were told otherwise for years.
 
-Laziness is not wanting to do something and choosing not to. Task paralysis is wanting to do something, choosing to do it, and finding that the choice does not convert into action. The two look identical from outside and feel nothing alike from inside.
+Laziness is not wanting to do something and choosing not to. Task paralysis is wanting to do something, choosing to do it, and finding that the choice does not turn into action. The two look the same from outside and feel nothing alike from inside.
 
-The confusion does real damage. If you believe you are lazy, the obvious fix is to try harder, which means more pressure, more self-criticism, and more emotional weight on the task. Which makes the paralysis worse. The harder you push on the wall, the taller it gets.
+The confusion does real damage. If you believe you are lazy, the obvious fix is to try harder: more pressure, more self-criticism, more weight on the task. The harder you push on the wall, the taller it gets.
 
-### What helps
+### When to get help
 
-Every method that works does one of two things: it makes the first step smaller, or it adds something that pushes you across the gap.
+ADHD paralysis on its own is common and usually manageable with the methods above. Talk to a doctor if:
 
-Shrink the first step until it is almost silly. Not "do the tax return". Not even "find the tax documents". "Open the drawer where the tax documents might be." The first step should be so small that refusing it feels absurd. Once you have started, momentum often carries you further than you planned, and if it does not, you have still done one thing.
+- the paralysis has spread to almost everything, including things you used to enjoy
+- it comes with low mood, loss of interest, hopelessness or exhaustion that lasts for weeks
+- it is affecting your work, studies, money or relationships and the usual tricks no longer help
+- you think you may have ADHD and have never been assessed
 
-Define what done means before you begin. "Reply to the three most urgent emails" has an end. "Do my emails" does not. Tasks without a finish line are exhausting to start because they feel infinite.
+Persistent inability to start anything at all, especially with low mood or exhaustion, can be a sign of depression or [burnout](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) rather than ordinary task paralysis, and those need different help. The NHS advises seeing a GP if ADHD symptoms are affecting your work, studies or relationships, and the GP can refer you for an assessment. [How to get an adult ADHD assessment](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) walks through the process.
 
-Remove the decisions. If the task stalls on choices, make them in advance or make them arbitrary. Start with whichever email is at the top. Use the first form you find. Every decision you remove takes a brick out of the wall.
-
-Borrow someone else's presence. Body doubling, having another person in the room or on a call while you work, is one of the most reliable ways through. Even a stranger on a co-working stream helps many people.
-
-Set a timer for five minutes and give yourself permission to stop when it rings. Five minutes is tolerable for almost anything, and after five minutes the task is no longer unstarted.
-
-Change something physical. Stand up, move to a different room, put on specific music, make a drink. A change of state can break the frozen loop when willpower cannot.
-
-Add stimulation if the task is boring. Music, a podcast for mechanical tasks, doing it somewhere new, racing a timer. You are supplying the interest the task does not.
-
-And when you are truly stuck, do a different useful task. If you cannot face the tax return, clearing the kitchen is still progress. Many people with ADHD get a great deal done this way, by productively avoiding the thing at the top of the list.
-
-### When it is something else
-
-Persistent inability to start anything at all, especially alongside low mood, loss of interest or exhaustion, can be a sign of burnout or depression rather than ordinary task paralysis. If the paralysis has spread to everything, or has lasted weeks, it is worth talking to a doctor.
-
-If it comes on suddenly when too much lands at once, and talking and deciding go along with starting, that is closer to an [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/), which responds best to cutting the demands first.
+If you are having thoughts of harming yourself, contact a crisis line or emergency services now.
 
 ### Common questions
 
 ### What is ADHD paralysis?
 
-It is the experience of being unable to start a task despite wanting and intending to, often with a feeling of being frozen. It is linked to executive dysfunction, particularly difficulty with task initiation. The term is informal and widely used by people with ADHD.
+It is the experience of being unable to start a task despite wanting and intending to, often with a feeling of being frozen. It is linked to executive dysfunction, particularly difficulty starting tasks, making choices and organising. The term is informal and widely used by people with ADHD. It is not a diagnosis.
+
+### Is ADHD paralysis a real thing?
+
+The phrase is informal, but the experience it describes is common. Difficulty organising time and finishing tasks is a recognised part of adult ADHD, and getting stuck before starting is one of the most frequent ways people with ADHD describe it.
+
+### What are the types of ADHD paralysis?
+
+People usually describe three. Task paralysis is when one specific task will not start. Choice or analysis paralysis is getting stuck on a decision because there are too many options. Overload or mental paralysis is when too much arrives at once and everything stops. These are descriptions people use, not medical categories.
+
+### How do I get out of ADHD paralysis right now?
+
+Pick the smallest possible physical action connected to the task and do only that. Open the laptop. Pick up one item. Set a five-minute timer. If you are stuck choosing, take the first option. If you are overloaded, cut the noise and the tabs first. Starting is the hard part, and making the start tiny is how you get across it.
 
 ### Is it task paralysis or depression?
 
@@ -4533,19 +4583,24 @@ Task paralysis is usually specific. Some tasks feel impossible while interesting
 
 ### Is task paralysis the same as procrastination?
 
-They overlap, but people usually mean something different. Procrastination often involves choosing something more appealing instead. Task paralysis frequently involves doing nothing at all, without enjoyment, while wanting to start. The experience is closer to being stuck than to avoiding.
+They overlap, but people usually mean different things. Procrastination often involves choosing something more appealing instead. Task paralysis often involves doing nothing at all, without enjoying it, while wanting to start. It feels closer to being stuck than to avoiding.
 
 ### Why can I do hard things easily but not simple ones?
 
-Hard things are often interesting, novel or urgent, which supplies the push an ADHD brain needs to start. Simple, boring tasks supply none of it. Difficulty and startability are barely related, which is one of the more confusing parts of ADHD.
+Hard things are often interesting, novel or urgent, which supplies the push an ADHD brain needs to start. Simple, boring tasks supply none of it. How hard a task is and how easy it is to start are barely related, which is one of the more confusing parts of ADHD.
 
-### How do I get out of it right now?
+### Does ADHD medication help with paralysis?
 
-Pick the smallest possible physical action connected to the task and do only that. Open the laptop. Pick up one item. Set a five-minute timer. Starting is the hard part, and making the start tiny is how you get across it.
+Some people find that treatment for their ADHD makes starting tasks easier, and others notice less difference. It depends on the person and the medication. This is a question for the doctor who treats your ADHD, and medication is not the only option: psychological support and the practical methods above help many people too.
 
 ### Does it get better?
 
-The underlying difficulty with initiation tends to persist, but your toolkit improves, and so does your ability to spot paralysis early. [The ADHD Decision Reset](https://jmstruijk.com/books/adhd-decision-reset/) has a section on task prioritisation for the specific version where every item on the list looks equally urgent.
+The underlying difficulty with starting tends to stay, but your toolkit improves, and so does your ability to spot paralysis early. [The ADHD Decision Reset](https://jmstruijk.com/books/adhd-decision-reset/) has a section on task prioritisation for the version where every item on the list looks equally urgent.
+
+### Sources
+
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS: symptoms in adults and when to see a GP.
+- [Attention-Deficit/Hyperactivity Disorder (ADHD)](https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd), National Institute of Mental Health: standard treatments.
 
 ## Article: Stimming and sensory overload in autistic adults
 

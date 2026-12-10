@@ -2111,6 +2111,224 @@ def render_meal_planner(by_book):
         book_cta=book_cta(by_book["adhd-eating-reset"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
 
 
+TIMER_PATH = "/tools/visual-timer/"
+
+TIMER_EXPLAINER = """## Why a visual timer helps with ADHD
+
+Many people with ADHD find time hard to feel. Ten minutes and forty minutes can seem the same until suddenly they are gone, which is what people mean by [time blindness](/blog/adhd-time-blindness/). A number on a screen has to be read and turned into "how long is that", and that step often doesn't happen when you are absorbed or stuck.
+
+A visual timer shows the time as a shape. The coloured part is the time you have left, and you can see it shrinking from across the room without stopping to read anything. Analogue clocks work on the same idea, which is why many ADHD adults find them easier than digital ones.
+
+## Ways to use it
+
+To get started, set five minutes and agree with yourself that you can stop when it runs out. Starting is usually the hard part of [ADHD paralysis](/blog/adhd-task-paralysis/), and a short timer makes the start feel small enough to do.
+
+To keep a task contained, give a dull job twenty minutes and stop when the colour is gone. A visible end point makes boring work easier to face, because you can see it will not go on forever.
+
+To come back up for air during [hyperfocus](/blog/adhd-hyperfocus-without-burnout/), set a timer every thirty minutes or so. It is a regular check on the time, so an afternoon does not disappear without water, food or the thing you were meant to do at four.
+
+Transitions get easier too: leaving the house, ending a game, getting off the phone. Seeing ten minutes run down makes the switch less of a shock than an alarm out of nowhere.
+
+With someone else, run it in full screen during a [body doubling](/blog/adhd-body-doubling/) session, so you both work to the same clock.
+
+## The Pomodoro technique for ADHD
+
+The Pomodoro technique is working in fixed blocks with short breaks between them. The usual version is 25 minutes of work and a 5-minute break. Turn on "Focus and break cycles" and the timer runs that for you: when the focus time ends it chimes and starts a five-minute break, then starts the next focus block.
+
+Plenty of people with ADHD find 25 minutes too long to begin with. Choose 10 or 15 and lengthen it once starting gets easier. If you are deep in something and the break chime is an interruption, turn the cycles off; the method is there to help you start and stop, and you don't owe it anything.
+
+## Common questions
+
+### What is a visual timer?
+
+A timer that shows the time left as a shape, usually a coloured disc that shrinks, instead of only as numbers. You can tell how much time is left at a glance.
+
+### Are visual timers good for ADHD?
+
+Many people with ADHD say they find them helpful, because they make time something you can see. They are a practical aid, not a treatment, and they suit some people better than others. Try it for a week on the tasks you usually avoid.
+
+### How do I use the timer in full screen?
+
+Press Full screen under the dial. The disc fills the screen, which makes it easy to see from a desk or across a room. Press Escape to leave full screen. The space bar starts and pauses the timer.
+
+### Will it keep running if I switch tabs?
+
+Yes. The end time is fixed when you press Start, so it finishes on time even in a background tab, and the browser tab title shows the time left. Some phones pause web pages when the screen locks, so keep the screen on for long timers.
+
+### Can I set a custom length?
+
+Yes. Type any number of minutes from 1 to 180, or add ?m=7 (for seven minutes) to the address to open the page with that length ready.
+
+### Is anything sent or stored?
+
+No. The timer runs entirely in your browser. Your settings are kept only on this device, if your browser allows it."""
+
+
+def render_visual_timer(by_book):
+    url = SITE + TIMER_PATH
+    body, _, _, faq = render_markdown(TIMER_EXPLAINER)
+    graph = [
+        tool_app(url, "Visual Timer for ADHD",
+                 "A free online visual timer: a coloured disc that shrinks as time runs out, with presets, "
+                 "full screen, an end chime and optional focus and break cycles.",
+                 ["adhd", "executive-dysfunction"], category="UtilitiesApplication"),
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("Visual Timer", TIMER_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "visual-timer.html",
+        nav="/tools/",
+        seo=seo_head("Free Visual Timer for ADHD: Online, Full Screen, No Sign-up",
+                     "A free online visual timer for ADHD: a shrinking coloured disc you can read at a glance. "
+                     "Presets from 1 to 60 minutes, full screen, an end chime and Pomodoro cycles.",
+                     TIMER_PATH, og_image("tool", "visual-timer")),
+        schema=schema(graph), explainer=autolink_glossary(body),
+        book_cta=book_cta(by_book["adhd-decision-reset"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
+
+
+DOPAMINE_PATH = "/tools/dopamine-menu/"
+
+DOPAMINE_EXPLAINER = """## What is a dopamine menu?
+
+A dopamine menu is a list of activities that you know lift your mood or your energy, sorted like the courses on a restaurant menu. The name comes from ADHD communities online. It is a planning trick, and the "dopamine" part is shorthand for "things that feel good". It is not a treatment, and it is not meant to change your brain chemistry.
+
+The idea is simple. When you are bored, flat or stuck, you are in the worst state to think of something good to do, so you reach for whatever is nearest, which is usually the phone. A list you wrote on a better day does the thinking for you. You only have to pick.
+
+## The five courses
+
+Starters are quick lifts of five minutes or less: a song, a stretch, stepping outside. They are for the moment you notice yourself drifting.
+
+Mains take longer and leave you better off afterwards: a walk, cooking, a hobby, seeing a friend. Put the things here that you are glad you did once they are over.
+
+Sides go with something else. Music, a podcast or a body double on a call can make a boring task bearable, so this course pairs with the chores you put off.
+
+Desserts are the things that are enjoyable but easy to overdo: scrolling, TV, games. They belong on the menu, because pretending you will never do them doesn't work. Write the limit into the item, as in "one episode" or "twenty minutes, timer on".
+
+Specials are bigger treats you plan for: a day out, a concert, a meal somewhere new. Having them written down makes them easier to plan.
+
+## How to use it
+
+Fill it on a good day, when ideas come more easily than they do in a slump. Put down only things that actually work for you, not things you think should. Five or six in each course is plenty.
+
+Then keep it where you will see it at the moment it matters. Print it for the fridge or the desk, or take a photo of it for your phone's lock screen. When you notice you are stuck, press a course in the panel and let it pick, so choosing doesn't become one more decision. Pairing a starter with the [visual timer](/tools/visual-timer/) gives it a natural end.
+
+A dopamine menu can help with [ADHD paralysis](/blog/adhd-task-paralysis/) and [choice paralysis](/blog/adhd-decision-paralysis/), because it takes a decision away. If nothing on the list feels good any more, and that has gone on for weeks, that is worth talking to a doctor about. Losing interest in things you used to enjoy can be a sign of depression or [burnout](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/), and a menu won't fix those.
+
+## Common questions
+
+### What should I put on a dopamine menu?
+
+Activities that reliably make you feel a bit better and that you can actually do where you live, with the time and money you have. Movement, music, being outside, making something, talking to someone and small sensory comforts are common choices. Leave off anything that usually leaves you feeling worse afterwards.
+
+### Is a dopamine menu just for ADHD?
+
+The idea spread through ADHD communities, but anyone can use one. It suits anyone who finds it hard to choose what to do with spare time, or who loses hours to the phone without enjoying them.
+
+### Why are scrolling and TV on it?
+
+Because you will do them anyway, and listing them as desserts with a limit is more honest than leaving them off. The menu works when it fits how you actually live.
+
+### Does a dopamine menu increase dopamine?
+
+The name is a figure of speech. The menu is not designed or tested to change dopamine levels. What it does is remove a decision at a moment when decisions are hard.
+
+### Is anything I enter stored or sent anywhere?
+
+No. The builder runs entirely in your browser. Your menu is kept only on this device, if your browser allows it, and the Clear button removes it."""
+
+
+def render_dopamine_menu(by_book):
+    url = SITE + DOPAMINE_PATH
+    body, _, _, faq = render_markdown(DOPAMINE_EXPLAINER)
+    graph = [
+        tool_app(url, "Dopamine Menu Builder",
+                 "Build a dopamine menu in five courses (starters, mains, sides, desserts, specials), let it "
+                 "pick for you when choosing is hard, and print it as a one-page menu.",
+                 ["adhd", "executive-dysfunction"]),
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("Dopamine Menu Builder", DOPAMINE_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "dopamine-menu.html",
+        nav="/tools/",
+        seo=seo_head("Dopamine Menu Template: Free ADHD Dopamine Menu Builder (Printable)",
+                     "Make an ADHD dopamine menu: starters, mains, sides, desserts and specials, with ideas to "
+                     "start from. It picks for you when you can't choose, and prints for the fridge. Free.",
+                     DOPAMINE_PATH, og_image("tool", "dopamine-menu")),
+        schema=schema(graph), explainer=autolink_glossary(body),
+        book_cta=book_cta(by_book["adhd-decision-reset"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
+
+
+BILLS_PATH = "/tools/bill-tracker/"
+
+BILLS_EXPLAINER = """## Why a bill tracker helps
+
+Bills often get missed even when the money is there, because the due date lives in your head and your head is busy. The [article on paying bills on time with ADHD](/blog/adhd-paying-bills-on-time/) goes through why bills in particular slip, and why one missed bill makes the next one harder to face.
+
+A tracker puts every bill in one place with the day it is due, so you can see at a glance what is paid, what is next, and what has slipped. Ticking a bill off also gives you a clear finish, which is easy to miss when bills are paid in scattered moments through the month.
+
+## How to use it
+
+Add every bill once: the name, the amount, and the day of the month it is due. Tick Autopay for anything that leaves your account by itself. The tracker treats an autopay bill as paid once its due day has passed. If a payment fails, untick it, because autopay only removes the job of remembering when the payment actually goes through.
+
+Each month starts fresh. Open the page, tick what you have paid, and the panel shows what is still due, in date order, with anything past its day marked as overdue. Use the arrows to look back at earlier months or ahead to the next one.
+
+Print the year if you prefer paper. The printout has one row per bill and a box for each month, with the bills you have already ticked marked. A sheet on the fridge works for some people precisely because it is always in view.
+
+## Make the list shorter
+
+The best bill to track is one you never have to think about. Every fixed amount you move to autopay is one less due date to remember, and the panel counts how many bills still depend on you. Some companies will also let you move a due date, so several bills can land just after payday and you can pay what is left in one sitting.
+
+If you are already behind, the [ADHD and money problems](/blog/adhd-and-money-problems/) article covers what to do first, and the [resources directory](/resources/#money) lists free, not-for-profit debt advice services. For a full monthly budget around your bills, use the free [ADHD Budget Template](/tools/adhd-budget-template/).
+
+## Common questions
+
+### What is a bill tracker?
+
+A list of every regular bill with its amount and due date, and a way to mark each one paid each month. It can be a printable sheet, a spreadsheet or an online tool like this one.
+
+### How do I keep track of bills with ADHD?
+
+Need to remember as little as possible. Put every bill on one list, move fixed bills to autopay, and check the list on one fixed day a month. The tracker shows what is left so you do not have to hold it in your head.
+
+### Is there a free printable bill tracker?
+
+Yes. Add your bills and press Print the year for a twelve-month bill tracker with one row per bill and one box per month. If you print it before adding anything, you get a blank sheet to fill in by hand.
+
+### What if a bill is due on the 29th, 30th or 31st?
+
+In shorter months the tracker uses the last day of the month. Your bill or contract says what your company actually does.
+
+### Does it connect to my bank?
+
+No. It never sees your bank account, and you tick bills off yourself. Everything you enter stays in your browser on this device, if your browser allows it, and the Clear button removes it."""
+
+
+def render_bill_tracker(by_book):
+    url = SITE + BILLS_PATH
+    body, _, _, faq = render_markdown(BILLS_EXPLAINER)
+    graph = [
+        tool_app(url, "Monthly Bill Tracker",
+                 "List bills once with due days and autopay, tick them off each month, see what is still due "
+                 "or overdue, and print a twelve-month bill tracker.",
+                 ["adhd"], category="FinanceApplication", based_on="adhd-budget-planner"),
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("Monthly Bill Tracker", BILLS_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "bill-tracker.html",
+        nav="/tools/",
+        seo=seo_head("Free Monthly Bill Tracker (Online and Printable)",
+                     "A free monthly bill tracker: list bills with due days, tick them off as you pay, see what "
+                     "is still due or overdue, and print a 12-month bill tracker. No sign-up.",
+                     BILLS_PATH, og_image("tool", "bill-tracker")),
+        schema=schema(graph), explainer=autolink_glossary(body),
+        book_cta=book_cta(by_book["adhd-budget-planner"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
+
+
 TOOLS = [
     (BUDGET_PATH, "ADHD Budget Template",
      "Bills with due days and autopay, three flexible categories and one weekly number. Use it online "
@@ -2121,6 +2339,9 @@ TOOLS = [
     (IMPULSE_PATH, "Impulse Spending Checklist",
      "A ten-second check before you buy, and a dated waiting list for anything over your limit. Shows what "
      "waiting saved you and which situations your spending clusters in.", "Interactive"),
+    (BILLS_PATH, "Monthly Bill Tracker",
+     "List your bills once with due days and autopay, tick them off each month, and print a twelve-month "
+     "tracker.", "Interactive and printable"),
     (SUB_PATH, "Subscription Audit",
      "List every recurring charge, mark what goes, and see what cancelling is worth over a year.",
      "Interactive"),
@@ -2130,6 +2351,12 @@ TOOLS = [
     (MEAL_PATH, "ADHD Meal Planner",
      "List the meals you already eat, fill the week with them, and get the grocery list made for you.",
      "Interactive and printable"),
+    (TIMER_PATH, "Visual Timer",
+     "A coloured disc that shrinks as time runs out. Presets, full screen, an end chime and focus and break "
+     "cycles.", "Interactive"),
+    (DOPAMINE_PATH, "Dopamine Menu Builder",
+     "Write down what lifts you, in five courses, and let it pick for you when choosing is the hard part. "
+     "Prints as a one-page menu.", "Interactive and printable"),
     (SENSORY_PATH, "Sensory Checklist for Adults",
      "Go sense by sense and mark what bothers you, what you seek and what you hardly notice. Prints as a map "
      "to take to a clinician. Not a diagnosis.", "Interactive and printable"),
@@ -2158,8 +2385,8 @@ def render_tools_index():
         "tools.html",
         nav="/tools/",
         seo=seo_head("Free ADHD Tools: Budget Template, Cleaning Checklist and More",
-                     "Free tools for adults with ADHD and autism: a budget template, a cleaning checklist and "
-                     "schedule, a meal planner, a sensory checklist, an ADHD tax calculator and more. No sign-up.",
+                     "Free tools for adults with ADHD and autism: a visual timer, a dopamine menu, a bill tracker, "
+                     "a budget template, a cleaning checklist, a meal planner and more. No sign-up.",
                      "/tools/"),
         schema=schema(graph), cards=cards)
 
@@ -2575,6 +2802,9 @@ def render_og_images(posts, books, topics, force):
     jobs.append(("tool", "adhd-meal-planner", "The ADHD Meal Planner", "Free tool", "adhd-eating-reset"))
     jobs.append(("tool", "sensory-checklist", "A Sensory Checklist for Adults", "Free tool",
                  "late-diagnosed-autistic-workbook"))
+    jobs.append(("tool", "visual-timer", "A Visual Timer for ADHD", "Free tool", "adhd-decision-reset"))
+    jobs.append(("tool", "dopamine-menu", "The Dopamine Menu Builder", "Free tool", "adhd-decision-reset"))
+    jobs.append(("tool", "bill-tracker", "The Monthly Bill Tracker", "Free tool", "adhd-budget-planner"))
     jobs.append(("page", "about", "J.M. Struijk", "About the author", "late-diagnosed-adhd-workbook"))
     jobs.append(("page", "toolkit", "The free toolkit", "Free printable tools", "adhd-burnout-recovery"))
     jobs.append(("page", "home", "Practical books for the brain you actually have", "Books for adults with ADHD, autism, or both", "adhd-overthinking-reset"))
@@ -2677,7 +2907,8 @@ def main():
                    CALC_PATH: "ADHD Tax Calculator", SUB_PATH: "Subscription Audit",
                    BUDGET_PATH: "ADHD Budget Template", IMPULSE_PATH: "Impulse Spending Checklist",
                    CLEAN_PATH: "ADHD Cleaning Checklist", MEAL_PATH: "ADHD Meal Planner",
-                   SENSORY_PATH: "Sensory Checklist for Adults",
+                   SENSORY_PATH: "Sensory Checklist for Adults", TIMER_PATH: "Visual Timer",
+                   DOPAMINE_PATH: "Dopamine Menu Builder", BILLS_PATH: "Monthly Bill Tracker",
                    "/adhd-tax-worksheets/": "ADHD Tax printable worksheets", TOOLKIT_PATH: "The free toolkit"})
     TITLES.update(("/blog/%s/" % p["slug"], p["title"]) for p in posts)
     TITLES.update(("/books/%s/" % b["slug"], b["title"]) for b in books)
@@ -2708,6 +2939,9 @@ def main():
     pages[CLEAN_PATH] = render_cleaning_checklist(cleaning, by_book)
     pages[MEAL_PATH] = render_meal_planner(by_book)
     pages[SENSORY_PATH] = render_sensory_checklist(senses, by_book)
+    pages[TIMER_PATH] = render_visual_timer(by_book)
+    pages[DOPAMINE_PATH] = render_dopamine_menu(by_book)
+    pages[BILLS_PATH] = render_bill_tracker(by_book)
     pages["/tools/"] = render_tools_index()
     pages["/about/"] = render_about(books, posts)
     home = render_home(posts, books, by_book, situations)
@@ -2741,6 +2975,9 @@ def main():
         (CLEAN_PATH, tool_date("cleaning-checklist.js", "cleaning.yaml"), "monthly", "0.9"),
         (MEAL_PATH, tool_date("meal-planner.js"), "monthly", "0.9"),
         (SENSORY_PATH, tool_date("sensory-checklist.js", "sensory.yaml"), "monthly", "0.9"),
+        (TIMER_PATH, tool_date("visual-timer.js"), "monthly", "0.9"),
+        (DOPAMINE_PATH, tool_date("dopamine-menu.js"), "monthly", "0.9"),
+        (BILLS_PATH, tool_date("bill-tracker.js"), "monthly", "0.9"),
     ]))
     llms = render_llms(posts, books, terms, topics, resources)
     write("llms.txt", llms)

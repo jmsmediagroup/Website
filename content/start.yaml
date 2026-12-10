@@ -22,7 +22,7 @@
   answer: >-
     Most budgets need daily attention, and they fall apart the first week that attention slips. Use one
     with few categories and a weekly check-in, and set it up in short steps.
-  links: [/tools/adhd-budget-template/, /blog/adhd-paying-bills-on-time/]
+  links: [/tools/adhd-budget-template/, /tools/bill-tracker/, /blog/adhd-paying-bills-on-time/]
   books: [adhd-budget-workbook, adhd-budget-planner]
 
 - id: debt
@@ -71,9 +71,10 @@
   chip: "Can't start things"
   question: I can't start things, even easy ones
   answer: >-
-    Task paralysis is a problem with starting, and laziness has nothing to do with it. Shrink the first
-    step until it is almost silly, or work with someone else in the room.
-  links: [/blog/adhd-task-paralysis/, /blog/adhd-shutdown/, /blog/adhd-body-doubling/, /blog/adhd-time-blindness/, /blog/adhd-doom-piles/, /tools/adhd-cleaning-checklist/]
+    ADHD paralysis, or task paralysis, is a problem with starting, and laziness has nothing to do with it.
+    Shrink the first step until it is almost silly, set a five-minute timer, or work with someone else in
+    the room.
+  links: [/blog/adhd-task-paralysis/, /tools/visual-timer/, /blog/adhd-shutdown/, /blog/adhd-body-doubling/, /blog/adhd-time-blindness/, /tools/dopamine-menu/, /blog/adhd-doom-piles/, /tools/adhd-cleaning-checklist/]
   books: [adhd-decision-reset]
 
 - id: food

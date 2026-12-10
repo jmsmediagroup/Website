@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>Visual Timer for <em>ADHD</em></h1>
+      <p class="page-lede">
+        A coloured disc that shrinks as the time runs out, so you can see how much is left at a glance without reading a number. Pick a length, press Start, and go full screen if you want it across the room.
+      </p>
+    </header>
+
+    <noscript><p class="calc-noscript">This timer needs JavaScript. A kitchen timer or the timer on your phone does the same job; the visual version just makes the time easier to see.</p></noscript>
+
+    <section class="vt" id="vt" aria-label="Visual timer">
+      <div class="vt-stage" id="vt-stage">
+        <svg class="vt-dial" id="vt-dial" viewBox="0 0 200 200" role="img" aria-labelledby="vt-dial-label">
+          <title id="vt-dial-label">Time remaining</title>
+          <circle cx="100" cy="100" r="96" class="vt-face"/>
+          <g id="vt-ticks"></g>
+          <path id="vt-wedge" class="vt-wedge" d=""/>
+          <circle cx="100" cy="100" r="7" class="vt-hub"/>
+        </svg>
+        <div class="vt-readout" id="vt-readout" aria-live="off">5:00</div>
+        <div class="vt-phase" id="vt-phase" aria-live="polite"></div>
+        <div class="vt-controls">
+          <button type="button" class="vt-main" id="vt-start">Start</button>
+          <button type="button" id="vt-reset">Reset</button>
+          <button type="button" id="vt-full">Full screen</button>
+        </div>
+      </div>
+
+      <form class="vt-settings" id="vt-form" novalidate>
+        <fieldset class="calc-cat">
+          <legend>How long</legend>
+          <div class="vt-presets" id="vt-presets">
+            <button type="button" data-min="1">1 min</button>
+            <button type="button" data-min="2">2 min</button>
+            <button type="button" data-min="5" aria-pressed="true">5 min</button>
+            <button type="button" data-min="10">10 min</button>
+            <button type="button" data-min="15">15 min</button>
+            <button type="button" data-min="20">20 min</button>
+            <button type="button" data-min="25">25 min</button>
+            <button type="button" data-min="30">30 min</button>
+            <button type="button" data-min="45">45 min</button>
+            <button type="button" data-min="60">60 min</button>
+          </div>
+          <label class="vt-custom">Or type minutes
+            <input type="number" id="vt-minutes" min="1" max="180" step="1" inputmode="numeric" value="5">
+          </label>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>Options</legend>
+          <div class="imp-checks">
+            <label><input type="checkbox" id="vt-sound" checked> Sound when time is up</label>
+            <label><input type="checkbox" id="vt-numbers" checked> Show the minutes as numbers too</label>
+            <label><input type="checkbox" id="vt-hour"> Show it on a 60-minute dial, like a clock</label>
+            <label><input type="checkbox" id="vt-pomo"> Focus and break cycles: work, then a 5-minute break, then repeat</label>
+          </div>
+          <label class="vt-custom">Colour
+            <select id="vt-colour" class="imp-select">
+              <option value="#c8442f">Red</option>
+              <option value="#e09a2a">Amber</option>
+              <option value="#2f6b4f">Green</option>
+              <option value="#1b5279">Blue</option>
+              <option value="#5b3a7a">Purple</option>
+            </select>
+          </label>
+        </fieldset>
+        <p class="calc-privacy">Runs in your browser. Your settings stay on this device.</p>
+      </form>
+    </section>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+  </article>
+
+  <script src="/assets/visual-timer.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>

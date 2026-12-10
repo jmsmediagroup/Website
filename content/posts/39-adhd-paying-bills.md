@@ -52,7 +52,7 @@ The way out is to make the next step much smaller than "sort out my finances". L
 
 The goal is not to get better at remembering. It is to have less to remember. In rough order of how much risk each removes:
 
-Get every bill onto one list. Each bill, the amount, the day it is due, and how it is paid. While bills live in your head you only ever see the ones you happen to recall, and the ones you forget are exactly the ones that cost you. The free [ADHD Budget Template](/tools/adhd-budget-template/) has a bills list built for this, with a column for what is already on autopay.
+Get every bill onto one list. Each bill, the amount, the day it is due, and how it is paid. While bills live in your head you only ever see the ones you happen to recall, and the ones you forget are exactly the ones that cost you. The free [ADHD Budget Template](/tools/adhd-budget-template/) has a bills list built for this, with a column for what is already on autopay, and the [Monthly Bill Tracker](/tools/bill-tracker/) lets you tick each bill off as it is paid and prints a twelve-month sheet.
 
 Put fixed amounts on autopay. Rent, phone, insurance, subscriptions you mean to keep: anything that costs the same each month can leave your account without you. Every bill you move is a due date you never have to think about again.
 

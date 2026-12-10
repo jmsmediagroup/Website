@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page has-sheet">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>Monthly Bill <em>Tracker</em></h1>
+      <p class="page-lede">
+        List your bills once with their due days, then tick each one off as it is paid. The tracker shows what is still due this month and what is overdue, and prints a twelve-month bill tracker you can stick on the fridge.
+      </p>
+    </header>
+
+    <ol class="calc-steps">
+      <li><strong>Add your bills</strong> with the amount and the day of the month each one is due. Mark the ones on autopay.</li>
+      <li><strong>Tick them off</strong> as you pay them. Autopay bills count as paid once their day has passed.</li>
+      <li><strong>Print the year</strong> if paper works better for you: one row per bill, one box per month.</li>
+    </ol>
+
+    <p class="calc-privacy">Everything stays in your browser. Nothing you type is sent anywhere.</p>
+
+    <noscript><p class="calc-noscript">This tracker needs JavaScript. On paper: write your bills down the left side of a page, the months across the top, and tick each box when that bill is paid.</p></noscript>
+
+    <div class="calc-layout">
+      <form class="calc-form" id="bt-form" novalidate>
+        <div class="calc-currency">
+          <label for="bt-currency">Currency</label>
+          <select id="bt-currency" name="currency">
+            <option value="USD">$ US dollar</option>
+            <option value="GBP">£ Pound sterling</option>
+            <option value="EUR">€ Euro</option>
+            <option value="CAD">$ Canadian dollar</option>
+            <option value="AUD">$ Australian dollar</option>
+          </select>
+        </div>
+
+        <fieldset class="calc-cat">
+          <legend>Your bills</legend>
+          <p class="calc-blurb">Everything that leaves your account on a schedule: rent, utilities, phone, insurance, card and loan payments, subscriptions. For a bill due on the 31st, the tracker uses the last day of shorter months.</p>
+          <div class="bt-head" aria-hidden="true"><span>Bill</span><span>Amount</span><span>Due day</span><span>Autopay</span><span></span></div>
+          <div id="bt-bills"></div>
+          <div class="sub-actions">
+            <button type="button" id="bt-add">Add a bill</button>
+            <button type="button" id="bt-common">Add common bills</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>Paid this month</legend>
+          <div class="bt-monthbar">
+            <button type="button" id="bt-prev" aria-label="Previous month">‹</button>
+            <strong id="bt-month-name"></strong>
+            <button type="button" id="bt-next" aria-label="Next month">›</button>
+          </div>
+          <ul class="bt-month" id="bt-month"></ul>
+        </fieldset>
+      </form>
+
+      <aside class="calc-results" aria-live="polite">
+        <div class="calc-results-inner">
+          <div class="calc-label" id="bt-label">This month</div>
+          <div class="calc-total"><span id="bt-due">0</span><small> still to pay</small></div>
+          <dl class="calc-projection">
+            <div><dt>Bills a month</dt><dd id="bt-total">0</dd></div>
+            <div><dt>Paid</dt><dd id="bt-paid">0</dd></div>
+          </dl>
+          <div class="calc-top" id="bt-summary">
+            <p class="calc-empty">Add your bills to see what is due.</p>
+          </div>
+          <div class="calc-actions">
+            <button type="button" id="bt-print">Print the year</button>
+            <button type="button" id="bt-reset">Clear</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+    <section class="print-sheet" id="bt-sheet" aria-hidden="true"></section>
+
+  </article>
+
+  <script src="/assets/bill-tracker.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>
