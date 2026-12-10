@@ -13,7 +13,7 @@ topics: [everyday-adhd]
 related:
   - adhd-body-doubling
   - adhd-decision-paralysis
-  - adhd-time-blindness
+  - adhd-shutdown
 ---
 
 There is a particular kind of afternoon that people without ADHD do not seem to have. You know what you need to do. You want to do it. It is not difficult. You have the time. And you sit there for three hours, not doing it, and not doing anything else either.
@@ -79,6 +79,8 @@ And when you are truly stuck, do a different useful task. If you cannot face the
 ## When it is something else
 
 Persistent inability to start anything at all, especially alongside low mood, loss of interest or exhaustion, can be a sign of burnout or depression rather than ordinary task paralysis. If the paralysis has spread to everything, or has lasted weeks, it is worth talking to a doctor.
+
+If it comes on suddenly when too much lands at once, and talking and deciding go along with starting, that is closer to an [ADHD shutdown](/blog/adhd-shutdown/), which responds best to cutting the demands first.
 
 ## Common questions
 

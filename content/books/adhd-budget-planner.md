@@ -3,6 +3,7 @@ slug: adhd-budget-planner
 published: 2026-08-08
 badge: new
 tagline: The undated 12-month money management system
+seo_title: "ADHD Budget Planner: Undated 12-Month Money Planner, Book by J.M. Struijk"
 description: "The ADHD Budget Planner by J.M. Struijk: an undated 12-month money planner with a one-hour setup, 10-minute weekly check-ins and restart pages."
 keywords: adhd budget planner, undated budget planner, adhd money planner, adhd finance planner, budget planner for adhd adults
 about: [adhd]

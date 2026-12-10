@@ -11,7 +11,7 @@
   answer: >-
     That is the ADHD tax, and it is usually more fixable than it feels. Find out roughly what it costs
     you, then put bills on autopay so paying them stops depending on memory.
-  links: [/tools/adhd-tax-calculator/, /blog/adhd-tax-what-it-costs/, /tools/subscription-audit/,
+  links: [/blog/adhd-and-money-problems/, /tools/adhd-tax-calculator/, /blog/adhd-tax-what-it-costs/, /tools/subscription-audit/,
           /blog/why-adhd-brains-overspend/]
   books: [adhd-tax]
 
@@ -73,7 +73,7 @@
   answer: >-
     Task paralysis is a problem with starting, and laziness has nothing to do with it. Shrink the first
     step until it is almost silly, or work with someone else in the room.
-  links: [/blog/adhd-task-paralysis/, /blog/adhd-body-doubling/, /blog/adhd-time-blindness/, /blog/adhd-doom-piles/, /tools/adhd-cleaning-checklist/]
+  links: [/blog/adhd-task-paralysis/, /blog/adhd-shutdown/, /blog/adhd-body-doubling/, /blog/adhd-time-blindness/, /blog/adhd-doom-piles/, /tools/adhd-cleaning-checklist/]
   books: [adhd-decision-reset]
 
 - id: food
@@ -146,7 +146,7 @@
     Many autistic adults copy expressions, script conversations and hide what they need for years,
     often without noticing until they are exhausted. It helps to see where you mask and what it costs
     before you decide where to drop some of it.
-  links: [/blog/autistic-masking-and-what-it-costs/, /blog/why-you-shut-down-after-work/]
+  links: [/blog/autistic-masking-and-what-it-costs/, /blog/why-you-shut-down-after-work/, /blog/autistic-meltdown-vs-shutdown/]
   books: [autism-masking-reset, late-diagnosed-autistic-workbook]
 
 - id: sensory

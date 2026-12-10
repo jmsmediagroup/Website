@@ -2,7 +2,7 @@
 
 > J.M. Struijk writes practical books for adults with ADHD, autism, or both. J.M. was diagnosed as an adult with Asperger's (now part of the autism spectrum) and ADHD, and has raised a son alone since the boy was about three. The books come from that experience and from published research. J.M. is not a clinician.
 
-The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 39 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
+The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 41 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
 
 ## Author
 
@@ -87,7 +87,9 @@ The burnout guide links the other groups, because burnout often grows out of mon
 
 Long-form writing on ADHD and autism, from lived experience. Not clinical guidance.
 
-- [Why you shut down after work, and what helps](https://jmstruijk.com/blog/why-you-shut-down-after-work/): Home from work and unable to move, talk or start anything. Why ADHD and autistic adults hit a wall after the working day, and what makes the evening easier. Published 2026-10-30.
+- [ADHD shutdown: what it is, what it looks like, and how it differs from autistic shutdown](https://jmstruijk.com/blog/adhd-shutdown/): An ADHD shutdown is when overwhelm makes you freeze: you stop responding, deciding or starting anything. What it looks like, how it differs from autistic shutdown, and what helps. Published 2026-12-10.
+- [ADHD and money problems: why they happen, and help managing money with ADHD](https://jmstruijk.com/blog/adhd-and-money-problems/): Why ADHD and money problems so often go together: late bills, impulse spending, forgotten subscriptions and debt. Plus the money systems that keep working when you don't. Published 2026-12-10.
+- [Restraint collapse in adults: why you shut down after work, and what helps](https://jmstruijk.com/blog/why-you-shut-down-after-work/): Restraint collapse in adults: home from work and unable to move, talk or start anything. Why autistic and ADHD adults hit a wall after the day, and what helps. Published 2026-10-30.
 - [ADHD and paying bills: why it happens even when the money is there](https://jmstruijk.com/blog/adhd-paying-bills-on-time/): The money is in the account and the bill still goes unpaid. Why ADHD makes bills uniquely hard, and the setup that stops late fees for good. Published 2026-10-30.
 - [Hyperfocus, hyperfixation and special interests: what the difference actually is](https://jmstruijk.com/blog/hyperfocus-vs-hyperfixation-vs-special-interest/): Hyperfocus, hyperfixation and special interest get used as though they mean the same thing. They describe different things, and the difference is useful. Published 2026-10-24.
 - [When your child's assessment starts describing you](https://jmstruijk.com/blog/recognising-yourself-when-your-child-is-diagnosed/): A great many adults first recognise their own ADHD or autism while sitting in their child's assessment. Why it happens, and what to do with it. Published 2026-10-24.
@@ -117,7 +119,7 @@ Long-form writing on ADHD and autism, from lived experience. Not clinical guidan
 - [Time blindness: why ADHD makes you late, and what actually helps](https://jmstruijk.com/blog/adhd-time-blindness/): Time blindness makes ADHD adults late despite caring. Why time splits into now and not now, and how to move time out of your head. Published 2026-10-21.
 - [ADHD task paralysis: when you cannot start, even though you want to](https://jmstruijk.com/blog/adhd-task-paralysis/): ADHD paralysis is knowing exactly what to do and being unable to begin. Why it happens, why it is not laziness, and how to get over the wall. Published 2026-10-21.
 - [Stimming and sensory overload in autistic adults](https://jmstruijk.com/blog/stimming-and-sensory-overload/): Stimming in adults is normal and it does a job. How it helps you regulate, how sensory overload builds through the day, and the small changes that help. Published 2026-10-21.
-- [Autistic meltdown vs shutdown: what is happening, and what helps](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/): Meltdowns and shutdowns are involuntary responses to overload, one outward and one inward. What each feels like, and what helps during one. Published 2026-10-21.
+- [Autistic meltdown vs shutdown in adults: signs, differences and what helps](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/): Meltdowns and shutdowns are involuntary responses to overload, one outward and one inward. What each feels like, and what helps during one. Published 2026-10-21.
 - [ADHD at work: what goes wrong, what helps, and asking for adjustments](https://jmstruijk.com/blog/adhd-at-work/): Why work is where ADHD often costs the most, the adjustments that make a real difference, and how to decide whether to tell your employer. Published 2026-10-21.
 - [Autistic at work: the hidden costs, and the adjustments that help](https://jmstruijk.com/blog/autism-at-work/): Why autistic adults often find work exhausting even when they are good at it, what the real costs are, and the adjustments and conversations that help. Published 2026-10-21.
 - [ADHD in women: why it is missed, and how it actually shows up](https://jmstruijk.com/blog/adhd-in-women/): Why so many women find out they have ADHD in their thirties or forties, how it looks different from the classic picture, and what changes once you know. Published 2026-10-21.
@@ -209,7 +211,7 @@ ADHD and money problems tend to go together, and money is where ADHD leaves the 
 
 The writing collected here starts from that point. It treats money problems as patterns with causes rather than as failures of character, and it looks for systems that keep working on the weeks when you do not: autopay instead of memory, friction placed where your spending is worst, plans built to restart rather than to be followed perfectly.
 
-If you are new to this, the article on [the ADHD tax](https://jmstruijk.com/blog/adhd-tax-what-it-costs/) is the place to begin, and the [ADHD Tax Calculator](https://jmstruijk.com/tools/adhd-tax-calculator/) will show you roughly what it is costing you. When you want a budget that allows for it, the free [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/) works online or as a spreadsheet for Excel and Google Sheets. For spending you regret, the [Impulse Spending Checklist](https://jmstruijk.com/tools/impulse-spending-checklist/) puts a dated wait between wanting and buying. If you are carrying debt, the free not-for-profit services listed below will look at your situation for nothing.
+If you are new to this, start with [ADHD and money problems](https://jmstruijk.com/blog/adhd-and-money-problems/), which covers why they happen and the systems that help, then the article on [the ADHD tax](https://jmstruijk.com/blog/adhd-tax-what-it-costs/), and the [ADHD Tax Calculator](https://jmstruijk.com/tools/adhd-tax-calculator/) will show you roughly what it is costing you. When you want a budget that allows for it, the free [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/) works online or as a spreadsheet for Excel and Google Sheets. For spending you regret, the [Impulse Spending Checklist](https://jmstruijk.com/tools/impulse-spending-checklist/) puts a dated wait between wanting and buying. If you are carrying debt, the free not-for-profit services listed below will look at your situation for nothing.
 
 ## Topic: Everyday ADHD: focus, time and feelings
 
@@ -235,7 +237,7 @@ If you are only starting to wonder, read [what online tests can tell you](https:
 
 URL: https://jmstruijk.com/topics/autism/
 
-Most writing about autism describes it from the outside, in terms of what other people can observe. This collection tries to describe it from the inside: what masking costs, why a noisy office can be harder than the work itself, what a shutdown feels like, and why a day that looked easy can take three days to recover from.
+Most writing about autism describes it from the outside, in terms of what other people can observe. This collection tries to describe it from the inside: what masking costs, why a noisy office can be harder than the work itself, what a [shutdown](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/) feels like, and why a day that looked easy can take three days to recover from.
 
 Many of the adults these articles are written for were identified late, often after decades of camouflaging so effectively that even they did not see it. For them, the useful questions are rarely about deficits. They are about cost and fit: where the effort is going, which environments drain it fastest, and what changes make daily life less expensive to run.
 
@@ -247,7 +249,7 @@ URL: https://jmstruijk.com/topics/burnout-and-energy/
 
 Neurodivergent brains tend to cost more to run. Masking, filtering sensory input, starting tasks through sheer effort, compensating for difficulties nobody else can see: all of it draws on the same limited supply, and most of it does not register as work. That is why burnout so often seems to come from nowhere.
 
-The articles here are about that supply. How to tell autistic burnout from ADHD burnout and from depression, which need very different responses. Why a brilliant hyperfocus day can cost you the rest of the week. Why sleep keeps sliding later, and why a meltdown or a shutdown says something about load rather than character.
+The articles here are about that supply. How to tell autistic burnout from ADHD burnout and from depression, which need very different responses. Why a brilliant hyperfocus day can cost you the rest of the week. Why sleep keeps sliding later, and why a meltdown or a shutdown says something about load rather than character. There is a guide to [autistic meltdowns and shutdowns](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/), another to [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/), and one on [restraint collapse](https://jmstruijk.com/blog/why-you-shut-down-after-work/), the crash after holding it together all day.
 
 The thread running through all of them is that rest only works when it matches the kind of depletion, and that energy is a more useful thing to manage than time. If you are struggling right now, please look at the crisis support listed below, and start with [telling the three kinds of burnout apart](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/).
 
@@ -308,7 +310,7 @@ The number you check is weekly. A month is long enough to lose track of entirely
 
 Bills get a due day and an autopay column in place of a daily spending log. For a lot of people with ADHD the costliest mistakes are bills paid late, so the template points your attention at the dates.
 
-It has a line for the [ADHD tax](https://jmstruijk.com/blog/adhd-tax-what-it-costs/). Late fees, forgotten subscriptions and buying something twice are going to happen, and a plan that pretends otherwise breaks the first time one does. Giving them a figure means one late fee is already accounted for.
+It has a line for the [ADHD tax](https://jmstruijk.com/blog/adhd-tax-what-it-costs/). The article on [ADHD and money problems](https://jmstruijk.com/blog/adhd-and-money-problems/) explains where it comes from. Late fees, forgotten subscriptions and buying something twice are going to happen, and a plan that pretends otherwise breaks the first time one does. Giving them a figure means one late fee is already accounted for.
 
 And missing a week costs nothing. The spreadsheet numbers its check-ins instead of dating them, so after a gap you carry on at the next row.
 
@@ -362,7 +364,7 @@ URL: https://jmstruijk.com/tools/impulse-spending-checklist/
 
 ## Why a waiting list beats willpower
 
-An impulse buy is decided in seconds, in a state where the reflective part of you has not been consulted. Advice that asks you to pause and think assumes that part is present, which in that moment it usually is not. The [article on why ADHD brains overspend](https://jmstruijk.com/blog/why-adhd-brains-overspend/) goes into what is driving it.
+An impulse buy is decided in seconds, in a state where the reflective part of you has not been consulted. Advice that asks you to pause and think assumes that part is present, which in that moment it usually is not. The [article on why ADHD brains overspend](https://jmstruijk.com/blog/why-adhd-brains-overspend/) goes into what is driving it, and [ADHD and money problems](https://jmstruijk.com/blog/adhd-and-money-problems/) covers the rest of the picture.
 
 A waiting list does not need you to win the argument in the moment. It only needs you to write the thing down, which is far easier than not buying it. The decision then gets made days later by a version of you who is not bored, tired or recovering from a bad afternoon.
 
@@ -582,7 +584,7 @@ Mostly for seeing your own patterns clearly: which senses cause trouble, which o
 
 ### What is the difference between sensory overload and a meltdown?
 
-Sensory overload is the build-up, more input than you can process. A meltdown or a shutdown is what can happen when it goes past your limit. The [meltdown vs shutdown article](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/) covers what each looks like and what helps during one.
+Sensory overload is the build-up, more input than you can process. A meltdown or a shutdown is what can happen when it goes past your limit. The [meltdown vs shutdown article](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/) covers what each looks like and what helps during one, and [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/) covers the version driven by too many demands at once.
 
 ### Do people with ADHD have sensory issues?
 
@@ -1435,11 +1437,268 @@ No. Each daily entry is one row that takes about two minutes, and blank days are
 
 It has a baseline section and four adjustment cycles of four to six weeks each, enough for several medication changes or reviews. Notes pages at the back give you extra space.
 
-## Article: Why you shut down after work, and what helps
+## Article: ADHD shutdown: what it is, what it looks like, and how it differs from autistic shutdown
+
+URL: https://jmstruijk.com/blog/adhd-shutdown/
+Published: 2026-12-10
+Summary: An ADHD shutdown is when overwhelm makes you freeze: you stop responding, deciding or starting anything. What it looks like, how it differs from autistic shutdown, and what helps.
+
+An ADHD shutdown is what happens when there is too much to handle at once and your brain stops handling any of it. You freeze. Replies don't get written, decisions don't get made, and nothing gets started, even small things you would normally do without thinking. It usually comes after a pile-up of demands, decisions or strong feelings. It wears off with less input and some time, and pushing yourself to snap out of it rarely works.
+
+"ADHD shutdown" is not a diagnosis or a clinical term. It is the phrase many ADHD adults use for this experience, and it overlaps with autistic shutdown, task paralysis and burnout without being the same as any of them. The differences matter, because each one responds to something different.
+
+### Key takeaways
+
+- An ADHD shutdown is a freeze in response to overwhelm: too many demands, decisions or feelings arriving at once.
+- It is not a diagnosis, and it is not laziness. The capacity to organise and start things is temporarily gone.
+- Autistic shutdown is usually driven by sensory and social overload and more often affects speech. ADHD shutdown is more often driven by demands and emotion.
+- In the moment, the most useful thing is to reduce input and stop asking yourself for decisions.
+- Shutdowns that are frequent, last for days or come with low mood are worth raising with a doctor.
+
+### What an ADHD shutdown is
+
+ADHD affects executive function, the set of mental skills you use to plan, prioritise, start tasks and switch between them. These skills have limited capacity in everyone. With ADHD the capacity tends to be smaller and less reliable, and it runs out sooner.
+
+A shutdown is what it looks like when it runs out. The demands keep arriving, the brain can't sort them into an order, and instead of picking one it stops picking at all.
+
+Emotion is often part of it. Difficulty regulating emotion is common in ADHD across the lifespan. A [2014 review in the American Journal of Psychiatry](https://doi.org/10.1176/appi.ajp.2013.13070966) found it widespread in ADHD and a major source of the difficulties people have. A wave of frustration, shame or [rejection sensitivity](https://jmstruijk.com/blog/rejection-sensitive-dysphoria/) can flood the same system that was already struggling with the to-do list, and it freezes.
+
+### What it looks like
+
+From the inside, people describe some mix of these:
+
+- Staring at a screen or a wall for a long time without taking anything in.
+- Being unable to choose anything, even what to eat or which message to answer first.
+- Knowing exactly what needs doing and being unable to begin any of it.
+- Going quiet, giving short answers, or not replying to messages for hours or days.
+- Scrolling, or retreating to bed or the sofa, because it asks nothing of you.
+- A heavy, foggy or blank feeling, sometimes with an urge to cry or to get away from everyone.
+
+From outside it is easy to misread. It can look like sulking, ignoring people, not caring or being lazy, which is part of why so many ADHD adults carry shame about it.
+
+### What sets it off
+
+Usually several things adding up. Common ingredients include:
+
+- Too many open tasks with nothing clearly first, especially if several are urgent.
+- A run of decisions, large or small, with no break between them.
+- A sudden change of plan, or an interruption in the middle of something absorbing.
+- Conflict, criticism or a perceived rejection.
+- Noise, mess or clutter on top of everything else. A room full of [doom piles](https://jmstruijk.com/blog/adhd-doom-piles/) is a lot of unfinished decisions in one place.
+- Hunger, poor sleep, or the end of a demanding day. Many people notice it most when they [get home from work](https://jmstruijk.com/blog/why-you-shut-down-after-work/).
+
+As with autistic meltdowns and shutdowns, the last straw is rarely the cause. It is just the moment the total crossed your limit.
+
+### ADHD shutdown vs autistic shutdown
+
+The two can look almost the same from outside: someone goes quiet, stops responding and withdraws. The differences are mostly in what drives them and what helps.
+
+| | ADHD shutdown | Autistic shutdown |
+| --- | --- | --- |
+| Main driver | Too many demands, decisions or feelings at once | Sensory and social overload building up |
+| What goes offline first | Starting, choosing and organising | Processing and speech, which can become very hard or stop altogether |
+| How it feels | Frozen, foggy, unable to start anything | Switched off, slowed down, needing to be left alone |
+| What tends to help | Fewer demands, one tiny next step, often another person nearby | Less sensory input, quiet, low light, no questions, time alone |
+| Often confused with | Laziness, procrastination, not caring | Sulking, rudeness, being withdrawn |
+
+These are tendencies, and plenty of people don't fit them neatly. Plenty of ADHD adults are sensory sensitive, and an autistic shutdown can be triggered by demands as well as noise. If you are [both autistic and ADHD](https://jmstruijk.com/blog/audhd-autistic-and-adhd/), you may well have both kinds, sometimes together. The practical test is what helps. If quiet and being alone bring you back, treat it as sensory overload. If a clear, small next step and some company bring you back, treat it as demand overload. The [autistic meltdown vs shutdown](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/) article covers the autistic side in more detail.
+
+### Shutdown, task paralysis and burnout
+
+These three overlap, and plenty of people get all of them.
+
+[Task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/) is narrower. You want to start a particular thing and can't, but you can still talk, decide what to have for lunch and answer a text. A shutdown is broader: talking, deciding and replying can all go quiet at once.
+
+Burnout is longer. A shutdown lasts minutes to hours, perhaps a day. Burnout lasts weeks or months, and the sign is that rest no longer restores you. Frequent shutdowns can be an early warning of burnout, because a brain running near empty all the time crosses its limit more easily. The article on [ADHD burnout, autistic burnout and depression](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) explains how to tell them apart.
+
+### What helps in the moment
+
+The general rule is fewer demands. A shutdown is a capacity problem, and anything that asks for more capacity, including telling yourself off, makes it last longer.
+
+If it is happening to you:
+
+- Stop trying to decide. Pick the next thing by a fixed rule, or skip deciding entirely for twenty minutes.
+- Cut the input. Close the tabs, put the phone face down, go somewhere quieter.
+- Do something physical and simple: drink water, eat something, walk round the block, have a shower.
+- When you can, choose one tiny, concrete task and do only that. "Open the email" counts. "Deal with emails" does not.
+- If it helps, ask someone to sit with you. [Body doubling](https://jmstruijk.com/blog/adhd-body-doubling/) works for some people because another person's presence makes starting easier.
+
+If you are with someone who is shutting down:
+
+- Ask fewer questions, and make the ones you ask easy to answer, ideally yes or no.
+- Don't push for an explanation. It can come later.
+- Offer practical help that takes a decision away: "I'll make dinner" works better than "what do you want for dinner?"
+- Give space if they want it, and stay nearby if that helps.
+
+### What helps afterwards
+
+Expect to feel tired, flat or a little embarrassed afterwards. That is common, and it passes.
+
+Once you have recovered, it can be worth looking back at what built up beforehand. The point is to find the parts of the load you could reduce, and blame doesn't help with that. A short note on your phone after each one is enough. Patterns often show up after a while: a particular day of the week, a kind of meeting, the hour after a commute, a certain kind of conversation.
+
+### Making shutdowns less frequent
+
+Most of what helps is about running with more room to spare.
+
+- Fewer open loops. Write tasks down outside your head and keep the list short enough to look at.
+- Fewer decisions in the hard parts of the day. Decide meals, clothes and the first task of the morning in advance.
+- Gaps between demands. Even ten minutes between meetings or errands lets the system catch up.
+- Basic maintenance. Food, sleep and movement are not cures, but running short on any of them lowers the threshold.
+- Telling the people around you. "When I go quiet it means I'm overloaded, not upset with you" saves a lot of misunderstanding.
+
+If ADHD is diagnosed and treated, it is worth mentioning shutdowns to whoever prescribes or supports your treatment, since emotional regulation and overwhelm are part of the picture they can work with.
+
+### When to get professional help
+
+Talk to a doctor if shutdowns are happening most days, lasting for days at a time, getting worse, or affecting your work, relationships or ability to look after yourself. The same goes if they come with persistent low mood, loss of interest in things you used to enjoy, or hopelessness.
+
+A shutdown-like state can also be part of other conditions, including depression, anxiety and trauma-related responses, so a professional view is worth having. If you don't have an ADHD diagnosis and think you might have ADHD, the [adult assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes.
+
+If you are ever in danger or thinking about ending your life, call or text 988 in the US, or see the [crisis lines for other countries](https://jmstruijk.com/resources/#crisis).
+
+### Sources
+
+- [Shaw P, Stringaris A, Nigg J, Leibenluft E. Emotion dysregulation in attention deficit hyperactivity disorder. American Journal of Psychiatry, 2014](https://doi.org/10.1176/appi.ajp.2013.13070966), a review of emotional regulation difficulties in ADHD.
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
+- [Attention-Deficit/Hyperactivity Disorder (ADHD)](https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd), National Institute of Mental Health.
+- [Meltdowns and shutdowns](https://www.ambitiousaboutautism.org.uk/understanding-autism/behaviour/meltdowns-and-shutdowns), Ambitious about Autism, for the autistic side of the comparison.
+
+### Common questions
+
+### What is an ADHD shutdown?
+
+An informal name for a freeze in response to overwhelm. Too many demands, decisions or feelings arrive at once, and instead of picking one thing to deal with, the brain stops dealing with any of them. You may stare, go quiet, stop replying or be unable to start even small tasks. It is not a diagnosis, and it usually passes with less input and some time.
+
+### What does an ADHD shutdown feel like?
+
+People describe feeling frozen, foggy or blank, knowing what needs doing and being unable to begin, struggling to make even tiny decisions, and wanting to retreat from everyone. Some feel close to tears. Afterwards it is common to feel tired and a bit embarrassed.
+
+### What is the difference between ADHD shutdown and autistic shutdown?
+
+They can look the same from outside. ADHD shutdown is usually driven by too many demands, decisions or feelings, and mostly affects starting and choosing. Autistic shutdown is usually driven by sensory and social overload, and more often affects processing and speech. Quiet and being alone tend to help autistic shutdown, while fewer demands, one small next step and sometimes company tend to help ADHD shutdown. People who are both autistic and ADHD can have both.
+
+### How long does an ADHD shutdown last?
+
+It varies from person to person and from day to day. Many last minutes to a few hours. If you are regularly losing whole days to it, or it keeps coming back, that is worth discussing with a doctor, because it can point to burnout, depression or another condition alongside ADHD.
+
+### How do I get out of an ADHD shutdown?
+
+Reduce what is being asked of you rather than pushing harder. Stop making decisions for a while, cut the noise and screens, eat or drink something, move a little, and then pick one very small, concrete task. Having someone nearby helps some people start again.
+
+### Is an ADHD shutdown the same as ADHD paralysis?
+
+They overlap. ADHD or task paralysis usually means being unable to start a particular task while the rest of you still works. A shutdown is broader: replying, deciding and talking can all become hard at once. The [task paralysis article](https://jmstruijk.com/blog/adhd-task-paralysis/) covers the narrower version.
+
+## Article: ADHD and money problems: why they happen, and help managing money with ADHD
+
+URL: https://jmstruijk.com/blog/adhd-and-money-problems/
+Published: 2026-12-10
+Summary: Why ADHD and money problems so often go together: late bills, impulse spending, forgotten subscriptions and debt. Plus the money systems that keep working when you don't.
+
+ADHD and money problems go together because managing money runs on the skills ADHD makes harder: remembering due dates, planning ahead, waiting before you buy, and doing dull admin regularly. The result is a familiar pattern of late fees on bills you could afford, impulse purchases, subscriptions you forgot, and debt that grows while you avoid looking at it. None of that is a sign you don't care about money. What helps most is a set of systems that run without you: autopay, a separate account for bills, friction in front of your worst spending, and a short weekly check-in that is easy to restart when you miss one.
+
+The US National Institute of Mental Health notes that adults with ADHD are at increased risk of financial problems. If that is you, you are in large company, and the problems tend to have causes you can work with.
+
+### Key takeaways
+
+- Money problems with ADHD come mostly from executive function, not from a lack of knowledge or willpower.
+- The main patterns are late or missed payments, impulse spending, forgotten subscriptions, avoidance and debt.
+- Systems that work without your memory beat budgets that need daily attention.
+- Shame and avoidance often cost more than the original mistake, so a plan has to be easy to restart.
+- Free, not-for-profit debt advice exists in most countries and is worth using early.
+
+### Why ADHD makes money harder
+
+Look at what money management actually asks of you, and ADHD is in almost every step.
+
+Bills need remembering on a particular date, often weeks after the reminder arrived. That draws on working memory and on a sense of time that ADHD tends to blur, which is where [time blindness](https://jmstruijk.com/blog/adhd-time-blindness/) comes in. A due date three weeks away does not feel real until it is tomorrow, or yesterday.
+
+Spending needs a pause between wanting and buying. ADHD makes that pause shorter, and online shopping has removed most of the natural pauses that used to exist. The [article on why ADHD brains overspend](https://jmstruijk.com/blog/why-adhd-brains-overspend/) goes into the reward side of this.
+
+Budgets need regular, repetitive attention to something boring. That is close to the hardest kind of task for an ADHD brain, which tends to respond to interest and urgency more than to importance.
+
+And money admin is often emotionally loaded. Opening a bank app after a bad month can bring a wave of shame, so it gets put off, and putting it off is exactly what lets small problems become big ones.
+
+### The money problems that come up most
+
+Most ADHD money trouble falls into a handful of patterns. It helps to know which ones are yours, because the fixes differ.
+
+Late fees and missed payments. Often the money was there and the payment just didn't happen. This is the core of [the ADHD tax](https://jmstruijk.com/blog/adhd-tax-what-it-costs/), and [ADHD and paying bills](https://jmstruijk.com/blog/adhd-paying-bills-on-time/) covers the setup that stops it.
+
+Impulse spending. Purchases decided in seconds that you later can't quite explain, often in particular moods, places or apps.
+
+Forgotten subscriptions and free trials. Each one is small. Together they can be a lot, and cancelling them needs exactly the kind of follow-through that keeps slipping.
+
+Avoidance. Unopened post, unchecked balances, a credit card statement you haven't looked at in months. Usually it is a way of not having to feel something, and it gets mistaken for laziness.
+
+Debt. Often the end point of the others, and made worse by payoff plans that collapse the first time a month goes wrong. [ADHD and debt](https://jmstruijk.com/blog/adhd-debt-and-payoff-plans/) is about plans that survive that.
+
+### Help managing money with ADHD: what tends to work
+
+The common thread is to take your memory and willpower out of the loop wherever you can.
+
+Automate the essentials. Put every bill you can on autopay, timed for the day after your pay arrives. If you only make one change, make this one.
+
+Separate the bill money. A second account that receives a fixed amount each payday and pays the bills means the money in your everyday account is money you can actually spend.
+
+Move due dates together. Many companies will let you change a due date if you ask. Bills clustered on one or two dates are much easier to keep track of than bills scattered across the month.
+
+Add friction where your spending is worst. Delete saved cards from the shops you overspend in, log out of shopping apps, and put a dated wait between wanting and buying. The free [Impulse Spending Checklist](https://jmstruijk.com/tools/impulse-spending-checklist/) does exactly that.
+
+Do one subscription sweep. Go through two or three months of statements once, list every recurring charge, and cancel the same day. The [Subscription Audit](https://jmstruijk.com/tools/subscription-audit/) walks you through it.
+
+Keep a budget simple enough to restart. A short weekly check-in, ten minutes at a fixed time, beats a detailed daily system that dies in week three. Include a line for the ADHD tax itself, so one late fee doesn't feel like failure. The free [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/) is built that way, and the [ADHD Budget Planner](https://jmstruijk.com/books/adhd-budget-planner/) is an undated paper version.
+
+Get company. Doing money admin on a call with a friend, or while someone sits in the same room, helps many ADHD adults start. That is [body doubling](https://jmstruijk.com/blog/adhd-body-doubling/), and it works for bills as well as housework.
+
+### When money problems become debt
+
+If you are behind on payments or can't see a way through, talk to a free, not-for-profit debt adviser sooner rather than later. In the US that means an agency in the NFCC network, and in the UK StepChange or National Debtline. The [resources page](https://jmstruijk.com/resources/#money) lists services for other countries. They can look at your whole situation, talk to creditors for you, and set up plans that a bank will agree to. Avoid companies that charge large upfront fees to "fix" debt.
+
+It also helps to tell the people you owe early. Many lenders and utility companies have hardship arrangements, and a phone call before a payment is missed usually goes better than one after.
+
+### Money stress and mental health
+
+Money problems and mental health affect each other, and with ADHD that loop deserves to be taken seriously. A [2020 study of Swedish population and credit records](https://doi.org/10.1126/sciadv.aba1551) found that adults with ADHD started adulthood with ordinary rates of loan default, which then rose sharply in middle age. It also found that financial distress went with a much higher risk of suicide among people with ADHD.
+
+If money worries are keeping you awake, making you feel hopeless or leading to thoughts of harming yourself, please talk to someone now, not once the finances are sorted. In the US you can call or text 988, and the [crisis lines page](https://jmstruijk.com/resources/#crisis) lists other countries. A GP or doctor can also help, and getting ADHD itself assessed or treated may make the money side easier to manage.
+
+### Sources
+
+- [Attention-Deficit/Hyperactivity Disorder (ADHD)](https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd), National Institute of Mental Health.
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
+- [Beauchaine TP, Ben-David I, Bos M. ADHD, financial distress, and suicide in adulthood: A population study. Science Advances, 2020](https://doi.org/10.1126/sciadv.aba1551).
+- [NFCC, National Foundation for Credit Counseling](https://www.nfcc.org/) (US) and [StepChange](https://www.stepchange.org/) (UK), free not-for-profit debt advice.
+
+### Common questions
+
+### Why do people with ADHD have money problems?
+
+Because managing money depends on executive function: remembering due dates, planning ahead, pausing before buying, and doing routine admin. ADHD makes all of those harder. The result is often late fees, impulse spending, forgotten subscriptions and avoidance, even in people who earn enough and care a lot about money.
+
+### How can I manage money better with ADHD?
+
+Take memory and willpower out of it wherever possible. Put bills on autopay, keep bill money in a separate account, cluster due dates, add friction in front of impulse buys, cancel forgotten subscriptions in one sitting, and keep a ten-minute weekly check-in instead of a daily budget. Plan to miss weeks and make it easy to restart.
+
+### Is bad spending a symptom of ADHD?
+
+Impulsivity is one of the core features of ADHD, and impulse spending is one of the ways it often shows up in adults. Spending problems are not part of the diagnostic criteria on their own, and lots of things can cause them, but they are very common among ADHD adults.
+
+### What is the best budget for ADHD?
+
+The one you will come back to after missing a week. Simple budgets with few categories, automatic bill payments and a line for the ADHD tax tend to last longer than detailed ones. The [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/) is free and works in a browser, Excel or Google Sheets.
+
+### Where can I get help with ADHD and debt?
+
+Free, not-for-profit debt advice services exist in most countries: NFCC agencies in the US, StepChange and National Debtline in the UK, and others listed on the [resources page](https://jmstruijk.com/resources/#money). They can help you build a plan and deal with creditors.
+
+## Article: Restraint collapse in adults: why you shut down after work, and what helps
 
 URL: https://jmstruijk.com/blog/why-you-shut-down-after-work/
 Published: 2026-10-30
-Summary: Home from work and unable to move, talk or start anything. Why ADHD and autistic adults hit a wall after the working day, and what makes the evening easier.
+Summary: Restraint collapse in adults: home from work and unable to move, talk or start anything. Why autistic and ADHD adults hit a wall after the day, and what helps.
+
+Restraint collapse in adults is the crash that comes after holding it together all day. You manage at work, then get home and can't move, talk, decide or start anything. It is common in autistic and ADHD adults, because masking, sensory load and constant decisions cost far more than they appear to, and the bill arrives once you are somewhere safe enough to stop. It is not a diagnosis. The term comes from writing about children, and it describes an experience many adults recognise. A short, protected gap after work that asks nothing of you usually helps more than pushing through.
 
 You get home, sit down for a minute in your coat, and an hour later you are still there. The phone is in your hand, unread. You meant to eat, reply to a message, put a wash on. Nothing has happened, and the part of you that would normally make it happen is not answering.
 
@@ -1478,7 +1737,7 @@ These overlap and plenty of people get all three, but they are worth telling apa
 | Ordinary tiredness | You want to rest, and resting works | A long or physically hard day | Food, sleep, an early night |
 | Burnout | The flatness does not lift after a weekend or a holiday | Months of demand with too little recovery | Reducing the load itself, which rest alone does not do |
 
-[ADHD task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/) and [autistic shutdown](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/) each have their own articles if one of these sounds most like you.
+[ADHD task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/), [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/) and [autistic shutdown](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/) each have their own articles if one of these sounds most like you.
 
 ### Why it happens at home and not at work
 
@@ -1533,6 +1792,14 @@ A state where processing slows, speech gets difficult and you need to withdraw, 
 ### What is restraint collapse in adults?
 
 A term first used for children who stay composed at school and fall apart at home. Adults experience the same thing: holding it together through the working day, then losing the ability to function once they are somewhere safe enough to stop.
+
+### What does restraint collapse look like in autistic adults?
+
+Often a shutdown soon after getting home: speech gets hard, you need quiet and low light, and questions feel impossible to answer. Some people have a meltdown instead. Masking through the day is usually a large part of the cost, which is why it can hit hardest after days that looked easy from outside.
+
+### Do ADHD adults get restraint collapse?
+
+Many describe it. For ADHD adults the cost of the day is more often the number of decisions, interruptions and tasks held in mind, and the collapse tends to look like paralysis: sitting for an hour unable to start anything. Deciding the evening's one task in advance and taking decisions out of the first hour tend to help.
 
 ### Is it normal to be too tired to do anything after work?
 
@@ -3386,6 +3653,8 @@ Make rest more specific than the word suggests. Autistic recovery usually means 
 
 Shrink transitions wherever you can. Switching tasks is costly for the autistic side and the ADHD side both, for different reasons, which makes it unusually expensive for AuDHD people. Fewer, longer blocks beat a day full of context switches.
 
+Learn which kind of overload you are in. Shutdowns can come from either side: sensory and social overload on the autistic side, too many demands and decisions on the ADHD side. They need different things, and the articles on [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/) and [autistic meltdown vs shutdown](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/) explain how to tell which is which.
+
 ### About burnout
 
 It is worth saying plainly that AuDHD burnout tends to be severe.
@@ -4250,6 +4519,8 @@ And when you are truly stuck, do a different useful task. If you cannot face the
 
 Persistent inability to start anything at all, especially alongside low mood, loss of interest or exhaustion, can be a sign of burnout or depression rather than ordinary task paralysis. If the paralysis has spread to everything, or has lasted weeks, it is worth talking to a doctor.
 
+If it comes on suddenly when too much lands at once, and talking and deciding go along with starting, that is closer to an [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/), which responds best to cutting the demands first.
+
 ### Common questions
 
 ### What is ADHD paralysis?
@@ -4380,11 +4651,13 @@ People describe a rising sense of pressure, irritability or panic, with sounds, 
 
 With a sensory audit and one or two cheap changes, often earplugs and lighting. [The Late-Diagnosed Autistic Workbook](https://jmstruijk.com/books/late-diagnosed-autistic-workbook/) has a full section on sensory life, including the audit and stimming without shame.
 
-## Article: Autistic meltdown vs shutdown: what is happening, and what helps
+## Article: Autistic meltdown vs shutdown in adults: signs, differences and what helps
 
 URL: https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/
 Published: 2026-10-21
 Summary: Meltdowns and shutdowns are involuntary responses to overload, one outward and one inward. What each feels like, and what helps during one.
+
+An autistic meltdown and an autistic shutdown are both involuntary reactions to overload. In a meltdown the overload comes out: crying, shouting, pacing, a desperate need to get away. In a shutdown it goes in: you go quiet, stop responding, and may find it hard or impossible to speak or move. Both usually follow a build-up of sensory, social or emotional load, neither is chosen, and the same things help with both: less input, fewer questions, space and time.
 
 Adults are not supposed to have meltdowns. That is the message most autistic adults absorbed early, which is why a meltdown at forty tends to arrive with a second wave of shame on top of the first.
 
@@ -4416,7 +4689,33 @@ Shutdowns are missed constantly, because they are quiet. From outside they can l
 
 Many people, particularly those who learned early that outward reactions were unacceptable, have far more shutdowns than meltdowns.
 
+### Signs of an autistic shutdown in adults
+
+Adult shutdowns are easy to miss, sometimes even by the person having one. Signs people commonly describe include:
+
+- Going quiet, or finding speech very hard or impossible for a while.
+- Feeling frozen, stuck or unable to respond, even to simple questions.
+- Staring, or sitting or lying very still.
+- Slowed thinking, and difficulty following what people are saying.
+- A strong need to be alone, often somewhere dark and quiet, or in bed.
+- Sudden, extreme exhaustion, as if the energy has run out.
+
+Ambitious about Autism lists going quiet or being unable to speak, feeling frozen or unable to respond, and extreme exhaustion among the signs of a shutdown.
+
 > A meltdown is the system overflowing. A shutdown is the system switching itself off. Both are protection.
+
+### Meltdown vs shutdown at a glance
+
+| | Meltdown | Shutdown |
+| --- | --- | --- |
+| Direction | Outward | Inward |
+| What it can look like | Crying, shouting, pacing, hitting objects, trying to escape | Going quiet, staring, not responding, losing speech, staying very still |
+| How it can feel | A storm you can watch but not stop | Switched off, frozen, stuck |
+| Often mistaken for | A tantrum or aggression | Sulking, rudeness or ignoring people |
+| What helps | Less input, space, safety, very few words | Less input, no demands to answer, quiet, time alone or a calm person nearby |
+| Afterwards | Exhaustion, headache, shame | Exhaustion, flatness, needing a lot of sleep |
+
+The same person can have both.
 
 ### What causes them
 
@@ -4436,6 +4735,10 @@ Common ones include rising irritability, sounds or lights becoming more intrusiv
 
 Interoception and alexithymia, difficulty sensing your internal state and naming emotions, can make these harder to catch. A practical way round it is to check in on a schedule rather than waiting to notice. "How loud does everything feel, out of ten?" at a few fixed times is cruder than intuition and more reliable. It also helps to know which senses fill up your load fastest, and the [sensory checklist](https://jmstruijk.com/tools/sensory-checklist/) is one way to map them.
 
+### Autistic shutdown vs ADHD shutdown
+
+ADHD adults also describe shutting down, and from outside the two can look the same. The usual difference is in what drives them. Autistic shutdown tends to follow sensory and social overload and often affects speech and processing. ADHD shutdown tends to follow too many demands, decisions or feelings at once, and mostly affects starting and choosing. If you are both autistic and ADHD, you may recognise both. The article on [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/) covers the ADHD side and how to tell them apart.
+
 ### What helps during one
 
 Less of everything. Fewer words, less light, less noise, fewer people.
@@ -4454,15 +4757,37 @@ It is better not to dissect what happened straight away. Analysis is another dem
 
 And try to drop the shame where you can. A meltdown or shutdown is a nervous system reaching its limit. It says something about the load, and nothing about your character.
 
-### Getting support
+### When to seek professional help
 
-If meltdowns or shutdowns are frequent, are getting worse, or involve any risk of harm to yourself or others, it is worth talking to a professional, ideally one who understands autistic adults. If you are ever in immediate danger, contact emergency services.
+Meltdowns and shutdowns are a normal part of autistic life for many people, and having them does not mean something is wrong with you. It is still worth talking to a doctor or a professional who understands autistic adults if:
+
+- they are happening much more often than they used to, or getting more intense;
+- recovery is taking longer, or you seem to be in a shutdown most of the time, which can be a sign of [autistic burnout](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) or depression;
+- there is any risk of harm to yourself or others during one;
+- they are making it hard to keep working, studying or looking after yourself.
+
+If you are not diagnosed and think you may be autistic, the [adult assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes. If you are ever in immediate danger, contact emergency services, and if you are thinking about ending your life, call or text 988 in the US or see the [crisis lines for other countries](https://jmstruijk.com/resources/#crisis).
+
+### Sources
+
+- [Meltdowns and shutdowns](https://www.ambitiousaboutautism.org.uk/understanding-autism/behaviour/meltdowns-and-shutdowns), Ambitious about Autism.
+- [Meltdowns: a guide for all audiences](https://www.autism.org.uk/advice-and-guidance/topics/behaviour/meltdowns/all-audiences), National Autistic Society.
+- [Why an autistic meltdown or shutdown is not a 'tantrum'](https://www.open.edu/openlearn/health-sports-psychology/why-autistic-meltdown-or-shutdown-not-tantrum), The Open University, OpenLearn.
+- [Autism spectrum disorder](https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd), National Institute of Mental Health.
 
 ### Common questions
 
 ### What is the difference between a meltdown and a shutdown?
 
 Both are involuntary responses to overwhelm. A meltdown is outward: crying, shouting, agitation or a need to escape. A shutdown is inward: withdrawing, going quiet, and sometimes losing the ability to speak or move easily. The same person can have both.
+
+### What does an autistic shutdown look like in adults?
+
+Usually quiet. The person may stop talking or find speech very hard, stare or stay very still, struggle to follow conversation, and need to withdraw somewhere dark and quiet. Many describe sudden exhaustion. Because it is so quiet, it is often mistaken for sulking or ignoring people.
+
+### What is the difference between autistic shutdown and ADHD shutdown?
+
+Autistic shutdown usually follows sensory and social overload and often affects speech and processing. ADHD shutdown usually follows too many demands, decisions or feelings at once and mostly affects starting and choosing. They can look the same from outside, and people who are both autistic and ADHD can have both. See [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/) for more.
 
 ### Do autistic adults have meltdowns?
 

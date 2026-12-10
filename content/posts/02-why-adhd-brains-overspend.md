@@ -11,6 +11,7 @@ topics: [adhd-and-money]
 related:
   - adhd-tax-what-it-costs
   - adhd-debt-and-payoff-plans
+  - adhd-and-money-problems
 ---
 
 There is a particular feeling that comes about forty minutes after an online order goes through. The wanting has gone completely, and what has replaced it is a flat sort of confusion about who exactly made that decision.

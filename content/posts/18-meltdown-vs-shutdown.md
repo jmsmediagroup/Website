@@ -1,18 +1,22 @@
 ---
-title: "Autistic meltdown vs shutdown: what is happening, and what helps"
+title: "Autistic meltdown vs shutdown in adults: signs, differences and what helps"
+seo_title: "Autistic meltdown vs shutdown in adults: signs and what helps"
 slug: autistic-meltdown-vs-shutdown
 description: "Meltdowns and shutdowns are involuntary responses to overload, one outward and one inward. What each feels like, and what helps during one."
 date: 2026-10-21
+updated: 2026-12-10
 featured: 6
-keywords: autistic meltdown, autistic shutdown, meltdown vs shutdown, autistic meltdown adults, autism overwhelm, sensory meltdown
+keywords: autistic meltdown vs shutdown, autistic meltdown, autistic shutdown, meltdown vs shutdown, autistic meltdown adults, autistic shutdown adults, signs of autistic shutdown, autism overwhelm, sensory meltdown
 book: late-diagnosed-autistic-workbook
 about: [autism, sensory-overload]
 topics: [autism, burnout-and-energy]
 related:
-  - stimming-and-sensory-overload
+  - adhd-shutdown
   - autistic-burnout-vs-adhd-burnout-vs-depression
   - why-you-shut-down-after-work
 ---
+
+An autistic meltdown and an autistic shutdown are both involuntary reactions to overload. In a meltdown the overload comes out: crying, shouting, pacing, a desperate need to get away. In a shutdown it goes in: you go quiet, stop responding, and may find it hard or impossible to speak or move. Both usually follow a build-up of sensory, social or emotional load, neither is chosen, and the same things help with both: less input, fewer questions, space and time.
 
 Adults are not supposed to have meltdowns. That is the message most autistic adults absorbed early, which is why a meltdown at forty tends to arrive with a second wave of shame on top of the first.
 
@@ -44,7 +48,33 @@ Shutdowns are missed constantly, because they are quiet. From outside they can l
 
 Many people, particularly those who learned early that outward reactions were unacceptable, have far more shutdowns than meltdowns.
 
+## Signs of an autistic shutdown in adults
+
+Adult shutdowns are easy to miss, sometimes even by the person having one. Signs people commonly describe include:
+
+- Going quiet, or finding speech very hard or impossible for a while.
+- Feeling frozen, stuck or unable to respond, even to simple questions.
+- Staring, or sitting or lying very still.
+- Slowed thinking, and difficulty following what people are saying.
+- A strong need to be alone, often somewhere dark and quiet, or in bed.
+- Sudden, extreme exhaustion, as if the energy has run out.
+
+Ambitious about Autism lists going quiet or being unable to speak, feeling frozen or unable to respond, and extreme exhaustion among the signs of a shutdown.
+
 > A meltdown is the system overflowing. A shutdown is the system switching itself off. Both are protection.
+
+## Meltdown vs shutdown at a glance
+
+| | Meltdown | Shutdown |
+| --- | --- | --- |
+| Direction | Outward | Inward |
+| What it can look like | Crying, shouting, pacing, hitting objects, trying to escape | Going quiet, staring, not responding, losing speech, staying very still |
+| How it can feel | A storm you can watch but not stop | Switched off, frozen, stuck |
+| Often mistaken for | A tantrum or aggression | Sulking, rudeness or ignoring people |
+| What helps | Less input, space, safety, very few words | Less input, no demands to answer, quiet, time alone or a calm person nearby |
+| Afterwards | Exhaustion, headache, shame | Exhaustion, flatness, needing a lot of sleep |
+
+The same person can have both.
 
 ## What causes them
 
@@ -64,6 +94,10 @@ Common ones include rising irritability, sounds or lights becoming more intrusiv
 
 Interoception and alexithymia, difficulty sensing your internal state and naming emotions, can make these harder to catch. A practical way round it is to check in on a schedule rather than waiting to notice. "How loud does everything feel, out of ten?" at a few fixed times is cruder than intuition and more reliable. It also helps to know which senses fill up your load fastest, and the [sensory checklist](/tools/sensory-checklist/) is one way to map them.
 
+## Autistic shutdown vs ADHD shutdown
+
+ADHD adults also describe shutting down, and from outside the two can look the same. The usual difference is in what drives them. Autistic shutdown tends to follow sensory and social overload and often affects speech and processing. ADHD shutdown tends to follow too many demands, decisions or feelings at once, and mostly affects starting and choosing. If you are both autistic and ADHD, you may recognise both. The article on [ADHD shutdown](/blog/adhd-shutdown/) covers the ADHD side and how to tell them apart.
+
 ## What helps during one
 
 Less of everything. Fewer words, less light, less noise, fewer people.
@@ -82,15 +116,37 @@ It is better not to dissect what happened straight away. Analysis is another dem
 
 And try to drop the shame where you can. A meltdown or shutdown is a nervous system reaching its limit. It says something about the load, and nothing about your character.
 
-## Getting support
+## When to seek professional help
 
-If meltdowns or shutdowns are frequent, are getting worse, or involve any risk of harm to yourself or others, it is worth talking to a professional, ideally one who understands autistic adults. If you are ever in immediate danger, contact emergency services.
+Meltdowns and shutdowns are a normal part of autistic life for many people, and having them does not mean something is wrong with you. It is still worth talking to a doctor or a professional who understands autistic adults if:
+
+- they are happening much more often than they used to, or getting more intense;
+- recovery is taking longer, or you seem to be in a shutdown most of the time, which can be a sign of [autistic burnout](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) or depression;
+- there is any risk of harm to yourself or others during one;
+- they are making it hard to keep working, studying or looking after yourself.
+
+If you are not diagnosed and think you may be autistic, the [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes. If you are ever in immediate danger, contact emergency services, and if you are thinking about ending your life, call or text 988 in the US or see the [crisis lines for other countries](/resources/#crisis).
+
+## Sources
+
+- [Meltdowns and shutdowns](https://www.ambitiousaboutautism.org.uk/understanding-autism/behaviour/meltdowns-and-shutdowns), Ambitious about Autism.
+- [Meltdowns: a guide for all audiences](https://www.autism.org.uk/advice-and-guidance/topics/behaviour/meltdowns/all-audiences), National Autistic Society.
+- [Why an autistic meltdown or shutdown is not a 'tantrum'](https://www.open.edu/openlearn/health-sports-psychology/why-autistic-meltdown-or-shutdown-not-tantrum), The Open University, OpenLearn.
+- [Autism spectrum disorder](https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd), National Institute of Mental Health.
 
 ## Common questions
 
 ### What is the difference between a meltdown and a shutdown?
 
 Both are involuntary responses to overwhelm. A meltdown is outward: crying, shouting, agitation or a need to escape. A shutdown is inward: withdrawing, going quiet, and sometimes losing the ability to speak or move easily. The same person can have both.
+
+### What does an autistic shutdown look like in adults?
+
+Usually quiet. The person may stop talking or find speech very hard, stare or stay very still, struggle to follow conversation, and need to withdraw somewhere dark and quiet. Many describe sudden exhaustion. Because it is so quiet, it is often mistaken for sulking or ignoring people.
+
+### What is the difference between autistic shutdown and ADHD shutdown?
+
+Autistic shutdown usually follows sensory and social overload and often affects speech and processing. ADHD shutdown usually follows too many demands, decisions or feelings at once and mostly affects starting and choosing. They can look the same from outside, and people who are both autistic and ADHD can have both. See [ADHD shutdown](/blog/adhd-shutdown/) for more.
 
 ### Do autistic adults have meltdowns?
 

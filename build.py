@@ -1064,7 +1064,8 @@ def render_book(book, posts, books, by_book):
     path = "/books/%s/" % book["slug"]
     url = SITE + path
     image = og_image("book", book["slug"])
-    title = "%s: Book by J.M. Struijk" % book["title"]
+    # seo_title (content/books/<slug>.md) optionally replaces the <title>; the page keeps the book title as H1.
+    title = book.get("seo_title") or "%s: Book by J.M. Struijk" % book["title"]
 
     facts = []
     if book.get("pages"):
@@ -1637,7 +1638,7 @@ The number you check is weekly. A month is long enough to lose track of entirely
 
 Bills get a due day and an autopay column in place of a daily spending log. For a lot of people with ADHD the costliest mistakes are bills paid late, so the template points your attention at the dates.
 
-It has a line for the [ADHD tax](/blog/adhd-tax-what-it-costs/). Late fees, forgotten subscriptions and buying something twice are going to happen, and a plan that pretends otherwise breaks the first time one does. Giving them a figure means one late fee is already accounted for.
+It has a line for the [ADHD tax](/blog/adhd-tax-what-it-costs/). The article on [ADHD and money problems](/blog/adhd-and-money-problems/) explains where it comes from. Late fees, forgotten subscriptions and buying something twice are going to happen, and a plan that pretends otherwise breaks the first time one does. Giving them a figure means one late fee is already accounted for.
 
 And missing a week costs nothing. The spreadsheet numbers its check-ins instead of dating them, so after a gap you carry on at the next row.
 
@@ -1723,7 +1724,7 @@ IMPULSE_PATH = "/tools/impulse-spending-checklist/"
 
 IMPULSE_EXPLAINER = """## Why a waiting list beats willpower
 
-An impulse buy is decided in seconds, in a state where the reflective part of you has not been consulted. Advice that asks you to pause and think assumes that part is present, which in that moment it usually is not. The [article on why ADHD brains overspend](/blog/why-adhd-brains-overspend/) goes into what is driving it.
+An impulse buy is decided in seconds, in a state where the reflective part of you has not been consulted. Advice that asks you to pause and think assumes that part is present, which in that moment it usually is not. The [article on why ADHD brains overspend](/blog/why-adhd-brains-overspend/) goes into what is driving it, and [ADHD and money problems](/blog/adhd-and-money-problems/) covers the rest of the picture.
 
 A waiting list does not need you to win the argument in the moment. It only needs you to write the thing down, which is far easier than not buying it. The decision then gets made days later by a version of you who is not bored, tired or recovering from a bad afternoon.
 
@@ -1980,7 +1981,7 @@ Mostly for seeing your own patterns clearly: which senses cause trouble, which o
 
 ### What is the difference between sensory overload and a meltdown?
 
-Sensory overload is the build-up, more input than you can process. A meltdown or a shutdown is what can happen when it goes past your limit. The [meltdown vs shutdown article](/blog/autistic-meltdown-vs-shutdown/) covers what each looks like and what helps during one.
+Sensory overload is the build-up, more input than you can process. A meltdown or a shutdown is what can happen when it goes past your limit. The [meltdown vs shutdown article](/blog/autistic-meltdown-vs-shutdown/) covers what each looks like and what helps during one, and [ADHD shutdown](/blog/adhd-shutdown/) covers the version driven by too many demands at once.
 
 ### Do people with ADHD have sensory issues?
 
@@ -2206,7 +2207,7 @@ def render_toolkit(books):
         sheet_links = "".join('<li><a href="%s" download>%s: printable worksheets (PDF)</a></li>' % (href, esc(b["title"]))
                               for b, href, _ in sheets)
     graph = [
-        {"@type": "WebPage", "@id": SITE + TOOLKIT_PATH, "url": SITE + TOOLKIT_PATH, "name": "The free toolkit",
+        {"@type": "WebPage", "@id": SITE + TOOLKIT_PATH, "url": SITE + TOOLKIT_PATH, "name": "The free ADHD survival kit",
          "description": toolkit_intro(), "isPartOf": {"@id": WEBSITE_ID}, "inLanguage": "en-US"},
         {"@type": "DigitalDocument", "@id": SITE + TOOLKIT_PATH + "#kit", "name": "The ADHD Survival Kit",
          "encodingFormat": "application/pdf", "isAccessibleForFree": True, "author": {"@id": PERSON_ID},
@@ -2217,7 +2218,7 @@ def render_toolkit(books):
     return render(
         "toolkit.html",
         nav="/toolkit/",
-        seo=seo_head("Free ADHD Toolkit: Printable One-Page Tools · J.M. Struijk",
+        seo=seo_head("Free ADHD Survival Kit: Printable One-Page Tools (PDF) · J.M. Struijk",
                      "A free set of printable one-page tools for hard weeks: a daily check-in, burnout warning signs, "
                      "a weekly energy budget, an overthinking card and more. PDF by email.", TOOLKIT_PATH,
                      og_image("page", "toolkit")),

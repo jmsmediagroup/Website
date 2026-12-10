@@ -1,10 +1,11 @@
 ---
-title: "Why you shut down after work, and what helps"
-seo_title: "Shutting down after work with ADHD or autism"
+title: "Restraint collapse in adults: why you shut down after work, and what helps"
+seo_title: "Restraint collapse in adults: why you shut down after work"
 slug: why-you-shut-down-after-work
-description: "Home from work and unable to move, talk or start anything. Why ADHD and autistic adults hit a wall after the working day, and what makes the evening easier."
+description: "Restraint collapse in adults: home from work and unable to move, talk or start anything. Why autistic and ADHD adults hit a wall after the day, and what helps."
 date: 2026-10-30
-keywords: why do i shut down after work, adhd paralysis after work, autistic shutdown after work, unable to move after work, restraint collapse adults, too tired to do anything after work adhd
+updated: 2026-12-10
+keywords: restraint collapse in adults, restraint collapse in autistic adults, restraint collapse adhd adults, why do i shut down after work, adhd paralysis after work, autistic shutdown after work, unable to move after work, restraint collapse adults, too tired to do anything after work adhd
 book: adhd-burnout-recovery
 about: [adhd, autism, masking, executive-dysfunction]
 topics: [burnout-and-energy, everyday-adhd]
@@ -13,6 +14,8 @@ related:
   - adhd-task-paralysis
   - autistic-burnout-vs-adhd-burnout-vs-depression
 ---
+
+Restraint collapse in adults is the crash that comes after holding it together all day. You manage at work, then get home and can't move, talk, decide or start anything. It is common in autistic and ADHD adults, because masking, sensory load and constant decisions cost far more than they appear to, and the bill arrives once you are somewhere safe enough to stop. It is not a diagnosis. The term comes from writing about children, and it describes an experience many adults recognise. A short, protected gap after work that asks nothing of you usually helps more than pushing through.
 
 You get home, sit down for a minute in your coat, and an hour later you are still there. The phone is in your hand, unread. You meant to eat, reply to a message, put a wash on. Nothing has happened, and the part of you that would normally make it happen is not answering.
 
@@ -51,7 +54,7 @@ These overlap and plenty of people get all three, but they are worth telling apa
 | Ordinary tiredness | You want to rest, and resting works | A long or physically hard day | Food, sleep, an early night |
 | Burnout | The flatness does not lift after a weekend or a holiday | Months of demand with too little recovery | Reducing the load itself, which rest alone does not do |
 
-[ADHD task paralysis](/blog/adhd-task-paralysis/) and [autistic shutdown](/blog/autistic-meltdown-vs-shutdown/) each have their own articles if one of these sounds most like you.
+[ADHD task paralysis](/blog/adhd-task-paralysis/), [ADHD shutdown](/blog/adhd-shutdown/) and [autistic shutdown](/blog/autistic-meltdown-vs-shutdown/) each have their own articles if one of these sounds most like you.
 
 ## Why it happens at home and not at work
 
@@ -106,6 +109,14 @@ A state where processing slows, speech gets difficult and you need to withdraw, 
 ### What is restraint collapse in adults?
 
 A term first used for children who stay composed at school and fall apart at home. Adults experience the same thing: holding it together through the working day, then losing the ability to function once they are somewhere safe enough to stop.
+
+### What does restraint collapse look like in autistic adults?
+
+Often a shutdown soon after getting home: speech gets hard, you need quiet and low light, and questions feel impossible to answer. Some people have a meltdown instead. Masking through the day is usually a large part of the cost, which is why it can hit hardest after days that looked easy from outside.
+
+### Do ADHD adults get restraint collapse?
+
+Many describe it. For ADHD adults the cost of the day is more often the number of decisions, interruptions and tasks held in mind, and the collapse tends to look like paralysis: sitting for an hour unable to start anything. Deciding the evening's one task in advance and taking decisions out of the first hour tend to help.
 
 ### Is it normal to be too tired to do anything after work?
 

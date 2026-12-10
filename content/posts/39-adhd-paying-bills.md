@@ -10,7 +10,7 @@ about: [adhd, executive-dysfunction]
 topics: [adhd-and-money]
 related:
   - adhd-tax-what-it-costs
-  - adhd-time-blindness
+  - adhd-and-money-problems
   - adhd-debt-and-payoff-plans
 ---
 

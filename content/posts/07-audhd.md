@@ -1,8 +1,10 @@
 ---
 title: "AuDHD: what it is like being autistic and ADHD at the same time"
+seo_title: "AuDHD: being autistic and ADHD, and what actually helps"
 slug: audhd-autistic-and-adhd
 description: "AuDHD means being both autistic and ADHD. The two sets of needs pull against each other, which is why advice for either one alone tends to fail."
 date: 2026-10-21
+updated: 2026-12-10
 featured: 3
 keywords: audhd, autistic and adhd, adhd and autism together, audhd traits, autism adhd comorbidity, audhd burnout
 book: late-diagnosed-adhd-workbook
@@ -67,6 +69,8 @@ Protect the non-negotiable sensory things absolutely, and let the novelty happen
 Make rest more specific than the word suggests. Autistic recovery usually means low sensory input and no demands. ADHD recovery usually means stimulation and novelty. Doing one when you need the other leaves you unrested, and most people have to learn to tell the difference deliberately, because both register vaguely as tiredness.
 
 Shrink transitions wherever you can. Switching tasks is costly for the autistic side and the ADHD side both, for different reasons, which makes it unusually expensive for AuDHD people. Fewer, longer blocks beat a day full of context switches.
+
+Learn which kind of overload you are in. Shutdowns can come from either side: sensory and social overload on the autistic side, too many demands and decisions on the ADHD side. They need different things, and the articles on [ADHD shutdown](/blog/adhd-shutdown/) and [autistic meltdown vs shutdown](/blog/autistic-meltdown-vs-shutdown/) explain how to tell which is which.
 
 ## About burnout
 

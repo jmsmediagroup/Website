@@ -9,7 +9,7 @@ resources: [autism-organisations, assessment, work]
 about: [autism]
 ---
 
-Most writing about autism describes it from the outside, in terms of what other people can observe. This collection tries to describe it from the inside: what masking costs, why a noisy office can be harder than the work itself, what a shutdown feels like, and why a day that looked easy can take three days to recover from.
+Most writing about autism describes it from the outside, in terms of what other people can observe. This collection tries to describe it from the inside: what masking costs, why a noisy office can be harder than the work itself, what a [shutdown](/blog/autistic-meltdown-vs-shutdown/) feels like, and why a day that looked easy can take three days to recover from.
 
 Many of the adults these articles are written for were identified late, often after decades of camouflaging so effectively that even they did not see it. For them, the useful questions are rarely about deficits. They are about cost and fit: where the effort is going, which environments drain it fastest, and what changes make daily life less expensive to run.
 
