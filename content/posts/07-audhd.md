@@ -1,12 +1,12 @@
 ---
 title: "AuDHD: what it is like being autistic and ADHD at the same time"
-seo_title: "AuDHD: being autistic and ADHD, and what actually helps"
+seo_title: "AuDHD in adults: signs, traits and what actually helps"
 slug: audhd-autistic-and-adhd
-description: "AuDHD means being both autistic and ADHD. The two sets of needs pull against each other, which is why advice for either one alone tends to fail."
+description: "AuDHD means being both autistic and ADHD. The signs adults commonly describe, why the two sets of needs pull against each other, and where to get help."
 date: 2026-10-21
-updated: 2026-12-10
+updated: 2026-12-16
 featured: 3
-keywords: audhd, autistic and adhd, adhd and autism together, audhd traits, autism adhd comorbidity, audhd burnout
+keywords: audhd, audhd symptoms, audhd signs, audhd help, audhd traits in adults, autistic and adhd, adhd and autism together, audhd traits, autism adhd comorbidity, audhd burnout
 book: late-diagnosed-adhd-workbook
 about: [adhd, autism]
 topics: [late-diagnosis, autism]
@@ -46,6 +46,22 @@ Planning is similar. A real need to know what is happening next, and a complete 
 
 > The usual advice fails because it was written for one half. Follow it faithfully and you make the other half worse.
 
+## Signs of AuDHD in adults
+
+There is no AuDHD checklist, because it isn't a diagnosis in its own right, and only an assessment can tell you whether you are autistic, ADHD or both. These are the patterns adults who are both describe most often:
+
+- Needing routine, then getting bored of it and breaking it.
+- Wanting company and needing to be alone, sometimes in the same evening.
+- Being bothered by noise, light or textures while also needing stimulation, such as background noise to concentrate.
+- Interests that become all-consuming, then drop away completely.
+- Being highly organised about some things and chaotic about others.
+- Hyperfocusing for hours on one task and being unable to start another that matters more.
+- Masking twice over: hiding social differences and hiding disorganisation.
+- Being told you can't be autistic because you are too chaotic, or can't be ADHD because you are too organised.
+- Burning out more than once, with each recovery slower than the last.
+
+Plenty of people with only one of the two will recognise some of these. The sign that points towards both is the contradiction: strategies that help one part of your life keep making another part worse.
+
 ## Why it goes unnoticed
 
 The two sides partially cancel out, which makes AuDHD people look more functional than they are.
@@ -78,7 +94,15 @@ It is worth saying plainly that AuDHD burnout tends to be severe.
 
 You are running both sets of demands at once. The masking, the sensory management, the social translation, plus the constant executive effort of initiating, remembering, and finishing. Each is tiring. Together they can consume everything without producing much that looks like output, which makes the exhaustion hard to justify to yourself or anyone else.
 
-Recovery is slower than people expect, and it is frequently interrupted. The ADHD side gets bored of resting and starts a project, which delays the recovery the autistic side needed, which deepens the burnout. If you have never managed to rest properly through a burnout, that mechanism may be why.
+Recovery is slower than people expect, and it is frequently interrupted. The ADHD side gets bored of resting and starts a project, which delays the recovery the autistic side needed, which deepens the burnout. If you have never managed to rest properly through a burnout, that mechanism may be why. The guide to [autistic burnout](/blog/autistic-burnout/) covers the signs and recovery in more detail, and the [spoon theory planner](/tools/spoon-planner/) can help you see what a day is costing.
+
+## Getting help with AuDHD
+
+If you suspect you are both and have been assessed for only one, the first step is usually going back to whoever assessed you, or to your doctor, and asking about the other. Say specifically what doesn't fit the diagnosis you have. Some services assess for autism and ADHD together and some only do one, so it is worth asking before you are referred. The [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes, and in England the [Right to Choose](/blog/nhs-right-to-choose-adhd-autism/) article covers choosing a provider.
+
+Day to day, the help that tends to work is practical: adjustments at work that cover both sides, such as a quiet place to work and written instructions with deadlines, covered in [ADHD at work](/blog/adhd-at-work/) and [autistic at work](/blog/autism-at-work/). Talking to other AuDHD adults helps many people too, because the contradictions are much easier to explain to someone who lives with them. The [resources page](/resources/) lists autistic-led and ADHD organisations.
+
+If you are struggling right now, with low mood, exhaustion that isn't lifting or thoughts of ending your life, please talk to a doctor, and see the [crisis lines](/resources/#crisis).
 
 ## Common questions
 
@@ -89,6 +113,14 @@ Yes, and it is common. Diagnostic rules in several countries previously prohibit
 ### Is AuDHD an official diagnosis?
 
 No. It is a community term for having both autism and ADHD. You would be diagnosed with each separately, and no clinician will write AuDHD on a form. The word exists because the combination produces experiences that neither diagnosis describes on its own.
+
+### What are the signs of AuDHD?
+
+Adults who are both autistic and ADHD often describe contradictions: needing routine and getting bored of it, wanting company and needing to be alone, sensory sensitivity alongside a need for stimulation, and being organised about some things and chaotic about others. Only an assessment can tell you whether you are autistic, ADHD or both.
+
+### Where can I get help for AuDHD?
+
+Start with your doctor or the service that assessed you, and ask to be assessed for whichever condition you haven't been. Some services assess both together. Practical help usually means adjustments at work and at home that cover both sets of needs, and many people find it useful to talk to other AuDHD adults.
 
 ### How do I know if I am AuDHD rather than just one?
 

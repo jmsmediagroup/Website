@@ -2329,6 +2329,80 @@ def render_bill_tracker(by_book):
         book_cta=book_cta(by_book["adhd-budget-planner"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
 
 
+SPOON_PATH = "/tools/spoon-planner/"
+
+SPOON_EXPLAINER = """## What is spoon theory?
+
+Spoon theory is a way of describing limited energy. You start the day with a set number of spoons, and everything costs some: getting up, showering, the commute, a meeting, a phone call, cooking. When the spoons run out you stop, or you borrow from tomorrow and start the next day short. Christine Miserandino came up with it in 2003 to explain living with lupus, and many disabled, autistic and ADHD people now use it. The [article on spoon theory](/blog/spoon-theory/) tells the original story and explains why it fits autism and ADHD.
+
+## How to use the planner
+
+Start with your spoons for the day. There is no correct number. What matters is that it is roughly right for you, and that you lower it on bad days. If you have no idea, start at twelve and adjust after a week.
+
+Then list the day, including the small things. Most people leave out the costs that don't look like work: getting ready, travelling, being around people, a call you have been dreading. Those are often the ones that run you out.
+
+Give each thing a cost from one upwards, and use half spoons if it helps. The cost is how draining it is for you today, which may be quite different from how hard it looks. A short meeting with people you don't know can cost more than an afternoon of work you enjoy.
+
+Mark anything that restores you as giving spoons back. Time alone, a special interest, a walk or lunch somewhere quiet count. This is the part of energy accounting that the National Autistic Society suggests for autistic fatigue: noting what drains you and what restores you, and planning to stay inside a limit.
+
+If the plan is over, change it before the day starts. Drop something, make it smaller or move it to a day with more room. Deciding in the morning is easier than finding out at seven in the evening, which is often how [restraint collapse](/blog/why-you-shut-down-after-work/) begins.
+
+## Using it over a week
+
+A single day is useful. A week of them is more useful, because patterns show up: the meeting that always costs four, the commute that costs more on Mondays, the friend who leaves you with more spoons than you started with. Print a blank sheet for each day, or keep the planner open and adjust it each morning.
+
+If you plan carefully and the spoons keep shrinking anyway, or nothing gives any back, that is worth taking seriously. It can be a sign of [autistic burnout](/blog/autistic-burnout/), ADHD burnout or depression, and the article on [telling those apart](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) is a place to start. A doctor can help if it doesn't lift.
+
+## Common questions
+
+### How many spoons should I have in a day?
+
+There is no standard number. In Miserandino's original story her friend counted twelve, which makes a reasonable place to start. Set a number that matches a normal day for you, and lower it when you are tired, ill or already stretched.
+
+### How many spoons does an activity cost?
+
+Whatever it costs you, on that day. The same activity can cost one spoon on a good day and three on a bad one. Rough numbers are fine. The point is to compare the day with what you have, not to measure it exactly.
+
+### Can activities give spoons back?
+
+Many people find some do: time alone, a special interest, rest somewhere quiet, a walk, or time with people who don't need you to perform. Counting them makes the plan more realistic, and it is a reminder to put them in the day on purpose.
+
+### Is this the same as energy accounting?
+
+They are close relatives. Energy accounting, which the National Autistic Society suggests for autistic fatigue, also sets a limit and counts what drains and restores you. Spoon theory is the more widely known metaphor for the same kind of planning.
+
+### Is spoon theory for autism and ADHD?
+
+It began in the chronic illness community, and many autistic and ADHD adults use it too, because masking, sensory load, social contact and starting tasks cost energy that is hard to see. The article on [social battery](/blog/social-battery/) covers the social side of the same idea.
+
+### Is anything I enter stored or sent anywhere?
+
+No. The planner runs entirely in your browser. Your plan is kept only on this device, if your browser allows it, and the Clear button removes it."""
+
+
+def render_spoon_planner(by_book):
+    url = SITE + SPOON_PATH
+    body, _, _, faq = render_markdown(SPOON_EXPLAINER)
+    graph = [
+        tool_app(url, "Spoon Theory Planner",
+                 "Plan your day with spoon theory: set your spoons, list what each activity costs and what "
+                 "gives energy back, see whether the day fits, and print a one-page spoon worksheet.",
+                 ["spoon-theory", "autism", "adhd"]),
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("Spoon Theory Planner", SPOON_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "spoon-planner.html",
+        nav="/tools/",
+        seo=seo_head("Spoon Theory Planner: Free Spoon Worksheet for Your Day (Printable)",
+                     "Plan your day with spoon theory. Set your spoons, give each activity a cost, count what "
+                     "gives energy back and see if the day fits. Prints as a spoon worksheet. Free.",
+                     SPOON_PATH, og_image("tool", "spoon-planner")),
+        schema=schema(graph), explainer=autolink_glossary(body),
+        book_cta=book_cta(by_book["adhd-burnout-recovery"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
+
+
 TOOLS = [
     (BUDGET_PATH, "ADHD Budget Template",
      "Bills with due days and autopay, three flexible categories and one weekly number. Use it online "
@@ -2357,6 +2431,9 @@ TOOLS = [
     (DOPAMINE_PATH, "Dopamine Menu Builder",
      "Write down what lifts you, in five courses, and let it pick for you when choosing is the hard part. "
      "Prints as a one-page menu.", "Interactive and printable"),
+    (SPOON_PATH, "Spoon Theory Planner",
+     "Set your spoons for the day, give each activity a cost, count what gives energy back and see whether "
+     "the day fits. Prints as a spoon worksheet.", "Interactive and printable"),
     (SENSORY_PATH, "Sensory Checklist for Adults",
      "Go sense by sense and mark what bothers you, what you seek and what you hardly notice. Prints as a map "
      "to take to a clinician. Not a diagnosis.", "Interactive and printable"),
@@ -2805,6 +2882,7 @@ def render_og_images(posts, books, topics, force):
     jobs.append(("tool", "visual-timer", "A Visual Timer for ADHD", "Free tool", "adhd-decision-reset"))
     jobs.append(("tool", "dopamine-menu", "The Dopamine Menu Builder", "Free tool", "adhd-decision-reset"))
     jobs.append(("tool", "bill-tracker", "The Monthly Bill Tracker", "Free tool", "adhd-budget-planner"))
+    jobs.append(("tool", "spoon-planner", "The Spoon Theory Planner", "Free tool", "adhd-burnout-recovery"))
     jobs.append(("page", "about", "J.M. Struijk", "About the author", "late-diagnosed-adhd-workbook"))
     jobs.append(("page", "toolkit", "The free toolkit", "Free printable tools", "adhd-burnout-recovery"))
     jobs.append(("page", "home", "Practical books for the brain you actually have", "Books for adults with ADHD, autism, or both", "adhd-overthinking-reset"))
@@ -2908,7 +2986,7 @@ def main():
                    BUDGET_PATH: "ADHD Budget Template", IMPULSE_PATH: "Impulse Spending Checklist",
                    CLEAN_PATH: "ADHD Cleaning Checklist", MEAL_PATH: "ADHD Meal Planner",
                    SENSORY_PATH: "Sensory Checklist for Adults", TIMER_PATH: "Visual Timer",
-                   DOPAMINE_PATH: "Dopamine Menu Builder", BILLS_PATH: "Monthly Bill Tracker",
+                   DOPAMINE_PATH: "Dopamine Menu Builder", BILLS_PATH: "Monthly Bill Tracker", SPOON_PATH: "Spoon Theory Planner",
                    "/adhd-tax-worksheets/": "ADHD Tax printable worksheets", TOOLKIT_PATH: "The free toolkit"})
     TITLES.update(("/blog/%s/" % p["slug"], p["title"]) for p in posts)
     TITLES.update(("/books/%s/" % b["slug"], b["title"]) for b in books)
@@ -2942,6 +3020,7 @@ def main():
     pages[TIMER_PATH] = render_visual_timer(by_book)
     pages[DOPAMINE_PATH] = render_dopamine_menu(by_book)
     pages[BILLS_PATH] = render_bill_tracker(by_book)
+    pages[SPOON_PATH] = render_spoon_planner(by_book)
     pages["/tools/"] = render_tools_index()
     pages["/about/"] = render_about(books, posts)
     home = render_home(posts, books, by_book, situations)
@@ -2978,6 +3057,7 @@ def main():
         (TIMER_PATH, tool_date("visual-timer.js"), "monthly", "0.9"),
         (DOPAMINE_PATH, tool_date("dopamine-menu.js"), "monthly", "0.9"),
         (BILLS_PATH, tool_date("bill-tracker.js"), "monthly", "0.9"),
+        (SPOON_PATH, tool_date("spoon-planner.js"), "monthly", "0.9"),
     ]))
     llms = render_llms(posts, books, terms, topics, resources)
     write("llms.txt", llms)

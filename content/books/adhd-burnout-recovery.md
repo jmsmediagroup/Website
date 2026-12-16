@@ -3,6 +3,7 @@ slug: adhd-burnout-recovery
 published: 2026-01-01
 pages: 178
 tagline: Recognize the signs, stop the crash, and rebuild your energy
+seo_title: "ADHD Burnout Book: The ADHD Burnout Recovery Guide by J.M. Struijk"
 description: "The ADHD Burnout Recovery Guide by J.M. Struijk: a five-minute triage, burnout warning zones, and recovery and prevention protocols built for ADHD brains."
 keywords: adhd burnout book, adhd burnout recovery, adhd exhaustion, adhd burnout signs, neurodivergent burnout recovery
 about: [adhd, executive-dysfunction]

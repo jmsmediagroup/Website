@@ -60,6 +60,8 @@ Usually several things adding up. Common ingredients include:
 
 As with autistic meltdowns and shutdowns, the last straw is rarely the cause. It is just the moment the total crossed your limit.
 
+Overwhelm doesn't always come out as a freeze. For some people the same pile-up comes out as a sudden flash of anger instead, which the article on [ADHD rage](/blog/adhd-rage/) covers.
+
 ## ADHD shutdown vs autistic shutdown
 
 The two can look almost the same from outside: someone goes quiet, stops responding and withdraws. The differences are mostly in what drives them and what helps.

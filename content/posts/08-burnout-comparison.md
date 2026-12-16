@@ -37,7 +37,7 @@ Executive function drops sharply. Cooking, washing, replying to anything. The ca
 
 What causes it is sustained demand without adequate recovery. Masking all day. Managing sensory input you cannot control. Meeting social expectations that require constant translation. None of it registers as work, which is why the exhaustion seems to come from nowhere, and why people experiencing it frequently insist they have no reason to be this tired.
 
-What helps is subtraction. Fewer demands, less sensory input, more time alone, and permission to stop masking. Recovery is often measured in months, not days, and people underestimate this consistently. Pushing through, which is the response most of us learned, makes it substantially worse.
+What helps is subtraction. Fewer demands, less sensory input, more time alone, and permission to stop masking. Recovery is often measured in months, not days, and people underestimate this consistently. Pushing through, which is the response most of us learned, makes it substantially worse. The full guide to [autistic burnout](/blog/autistic-burnout/) covers the signs, how long it lasts and recovery in more detail.
 
 ## ADHD burnout
 
@@ -93,7 +93,7 @@ No. It is a well-described experience in autistic communities and has been the s
 
 ### How long does autistic burnout last?
 
-Accounts vary widely, from weeks to well over a year, and the length depends heavily on whether the demands causing it actually come down. Recovery that keeps being interrupted by a return to the same load tends to extend indefinitely. This is one of the main reasons it is so often underestimated.
+Accounts vary widely, from weeks to well over a year, and the length depends heavily on whether the demands causing it actually come down. The [autistic burnout guide](/blog/autistic-burnout/) has more on recovery. Recovery that keeps being interrupted by a return to the same load tends to extend indefinitely. This is one of the main reasons it is so often underestimated.
 
 ### Can you have burnout and depression at once?
 

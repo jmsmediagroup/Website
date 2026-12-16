@@ -2,9 +2,9 @@
 title: "Restraint collapse in adults: why you shut down after work, and what helps"
 seo_title: "Restraint collapse in adults: why you shut down after work"
 slug: why-you-shut-down-after-work
-description: "Restraint collapse in adults: home from work and unable to move, talk or start anything. Why autistic and ADHD adults hit a wall after the day, and what helps."
+description: "Restraint collapse in adults: home from work and unable to move, talk or start anything. The signs, why autistic and ADHD adults crash after work, and what helps."
 date: 2026-10-30
-updated: 2026-12-10
+updated: 2026-12-16
 keywords: restraint collapse in adults, restraint collapse in autistic adults, restraint collapse adhd adults, why do i shut down after work, adhd paralysis after work, autistic shutdown after work, unable to move after work, restraint collapse adults, too tired to do anything after work adhd
 book: adhd-burnout-recovery
 about: [adhd, autism, masking, executive-dysfunction]
@@ -30,6 +30,20 @@ This is extremely common among ADHD and autistic adults, and the explanation is 
 - It tends to arrive at home because home is where it is finally safe to stop.
 - ADHD paralysis, autistic shutdown and ordinary tiredness feel similar but respond to different things.
 - A short, protected gap between work and the rest of the evening helps more than pushing through.
+
+## Signs of restraint collapse in adults
+
+It tends to show up within minutes of getting home, or of the last demand of the day ending. Adults describe:
+
+- Sitting down "for a minute" and being unable to get up again.
+- Being unable to start anything, even small things like eating or changing clothes.
+- Finding it hard to talk, or answering in single words.
+- Snapping at the people you live with over very little, or crying without a clear reason.
+- Not being able to answer simple questions, especially ones that involve a choice.
+- Needing quiet, low light and no one touching you.
+- Scrolling for hours, because it asks nothing of you.
+
+Most people also notice it is worse after days that involved more masking, more people or more noise, even when the work itself was easy.
 
 ## The cost of the day arrives all at once
 
@@ -78,6 +92,8 @@ Pick one thing. If something has to happen tonight, choose it before you leave w
 
 Lower the input on the way home. Headphones, the quieter route, a different carriage. Some of the overload happens on the commute itself.
 
+Count the day in advance. On days you know will be heavy, plan a lighter evening before you leave the house. The [spoon theory planner](/tools/spoon-planner/) shows whether a day's plans fit the energy you have, including what gives some back.
+
 ## Reducing what the day takes
 
 The first hour helps you recover. Making the day itself cheaper means there is less to recover from, and that is where the bigger change usually sits.
@@ -88,7 +104,7 @@ That might mean fewer meetings back to back, a quieter desk, written instruction
 
 A flat evening after a demanding day is normal. Every evening being like that is different.
 
-The warning signs are mostly about recovery. If weekends no longer restore you, if a holiday helps for a few days and then the flatness returns, if things you used to manage without thinking are becoming hard, that points towards [burnout](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) rather than tiredness. Burnout does not respond to rest alone, because what needs to change is the load.
+The warning signs are mostly about recovery. If weekends no longer restore you, if a holiday helps for a few days and then the flatness returns, if things you used to manage without thinking are becoming hard, that points towards [burnout](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) rather than tiredness. The guide to [autistic burnout](/blog/autistic-burnout/) describes what that looks like and how long it tends to last. Burnout does not respond to rest alone, because what needs to change is the load.
 
 If that sounds familiar, or if low mood is creeping in alongside it, it is worth speaking to a doctor. It is also worth looking hard at what the working week is costing, because that is usually the part that has to change.
 
@@ -117,6 +133,14 @@ Often a shutdown soon after getting home: speech gets hard, you need quiet and l
 ### Do ADHD adults get restraint collapse?
 
 Many describe it. For ADHD adults the cost of the day is more often the number of decisions, interruptions and tasks held in mind, and the collapse tends to look like paralysis: sitting for an hour unable to start anything. Deciding the evening's one task in advance and taking decisions out of the first hour tend to help.
+
+### How long does restraint collapse last?
+
+It varies. For many adults it is the first hour or two after getting home, and a protected gap with no demands shortens it. After a particularly heavy day it can take the whole evening. If it lasts into the next day, or every evening is lost to it, that points to a load that is too high overall, or to burnout.
+
+### Is restraint collapse the same as a low social battery?
+
+They overlap. A [drained social battery](/blog/social-battery/) is about people specifically, and it recharges with time alone. Restraint collapse is the wider crash after a whole day of holding it together, including sensory load, decisions and work. [Spoon theory](/blog/spoon-theory/) is another way of counting the same cost.
 
 ### Is it normal to be too tired to do anything after work?
 

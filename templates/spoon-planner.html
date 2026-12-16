@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page has-sheet">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>Spoon Theory <em>Planner</em></h1>
+      <p class="page-lede">
+        Spoon theory treats your energy for the day as a handful of spoons, and everything you do costs some. Set how many you have today, list what the day involves and what each thing costs, mark what gives energy back, and see whether the plan fits before you start it. Print it as a one-page spoon worksheet.
+      </p>
+    </header>
+
+    <ol class="calc-steps">
+      <li><strong>Set your spoons</strong> for today. There is no right number. Twelve is a common place to start, and a bad day might be eight.</li>
+      <li><strong>List the day</strong> and give each thing a cost. Mark anything that restores you as giving spoons back.</li>
+      <li><strong>Adjust until it fits.</strong> If you are over, drop something, shrink it or move it to another day.</li>
+    </ol>
+
+    <p class="calc-privacy">Everything stays in your browser. Nothing you type is sent anywhere.</p>
+
+    <noscript><p class="calc-noscript">This planner needs JavaScript. The paper version works the same way: write your spoons for the day at the top, list what the day involves with a cost beside each, add back anything that restores you, and see what is left.</p></noscript>
+
+    <div class="calc-layout">
+      <form class="calc-form" id="sp-form" novalidate>
+        <fieldset class="calc-cat">
+          <legend>Your spoons today</legend>
+          <label class="sp-budget">Spoons you start with <input type="number" id="sp-budget" min="1" max="60" step="1" inputmode="numeric" value="12"></label>
+        </fieldset>
+        <fieldset class="calc-cat">
+          <legend>What today involves</legend>
+          <p class="calc-blurb">Count the small things too: getting up, the commute, phone calls, being around people. If something restores you, such as time alone or a special interest, set it to give spoons back.</p>
+          <div class="sp-head" aria-hidden="true"><span>Activity</span><span>Spoons</span><span>Uses or gives</span><span></span></div>
+          <div id="sp-rows"></div>
+          <button type="button" class="dm-add" id="sp-add">Add an activity</button>
+        </fieldset>
+        <div class="sub-actions">
+          <button type="button" id="sp-examples">Start from an example day</button>
+        </div>
+      </form>
+
+      <aside class="calc-results" aria-live="polite">
+        <div class="calc-results-inner">
+          <div class="calc-label">Spoons left</div>
+          <div class="calc-total"><span id="sp-left">12</span><small id="sp-of"> of 12</small></div>
+          <div class="sp-dots" id="sp-dots" aria-hidden="true"></div>
+          <dl class="sp-split">
+            <div><dt>Uses</dt><dd id="sp-used">0</dd></div>
+            <div><dt>Gives back</dt><dd id="sp-gives">0</dd></div>
+          </dl>
+          <p class="sp-verdict" id="sp-verdict"></p>
+          <div class="calc-top" id="sp-top"></div>
+          <div class="calc-actions">
+            <button type="button" id="sp-print">Print</button>
+            <button type="button" id="sp-reset">Clear</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+    <section class="print-sheet" id="sp-sheet" aria-hidden="true"></section>
+
+  </article>
+
+  <script src="/assets/spoon-planner.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>

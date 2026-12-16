@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://jmstruijk.com/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/covers/adhd-tax.jpg</image:loc></image:image>
@@ -23,7 +23,7 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/books/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/covers/adhd-tax.jpg</image:loc></image:image>
@@ -127,7 +127,7 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/books/adhd-burnout-recovery/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/covers/adhd-burnout-recovery.jpg</image:loc></image:image>
@@ -141,9 +141,37 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://jmstruijk.com/blog/autistic-burnout/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://jmstruijk.com/assets/og/post-autistic-burnout.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmstruijk.com/blog/spoon-theory/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://jmstruijk.com/assets/og/post-spoon-theory.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmstruijk.com/blog/social-battery/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://jmstruijk.com/assets/og/post-social-battery.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmstruijk.com/blog/adhd-rage/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://jmstruijk.com/assets/og/post-adhd-rage.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/adhd-shutdown/</loc>
@@ -161,7 +189,7 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/why-you-shut-down-after-work/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-why-you-shut-down-after-work.jpg</image:loc></image:image>
@@ -294,7 +322,7 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/audhd-autistic-and-adhd/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-audhd-autistic-and-adhd.jpg</image:loc></image:image>
@@ -371,7 +399,7 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-autistic-meltdown-vs-shutdown.jpg</image:loc></image:image>
@@ -434,13 +462,13 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/glossary/</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jmstruijk.com/start/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -452,7 +480,7 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/topics/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -464,7 +492,7 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/topics/everyday-adhd/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -476,13 +504,13 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/topics/autism/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jmstruijk.com/topics/burnout-and-energy/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -561,6 +589,12 @@
   <url>
     <loc>https://jmstruijk.com/tools/bill-tracker/</loc>
     <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://jmstruijk.com/tools/spoon-planner/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>

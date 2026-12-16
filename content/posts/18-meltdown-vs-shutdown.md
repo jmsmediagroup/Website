@@ -2,11 +2,11 @@
 title: "Autistic meltdown vs shutdown in adults: signs, differences and what helps"
 seo_title: "Autistic meltdown vs shutdown in adults: signs and what helps"
 slug: autistic-meltdown-vs-shutdown
-description: "Meltdowns and shutdowns are involuntary responses to overload, one outward and one inward. What each feels like, and what helps during one."
+description: "Autistic meltdowns and shutdowns are involuntary responses to overload, one outward and one inward. The signs of each in adults, how long a shutdown lasts, and what helps."
 date: 2026-10-21
-updated: 2026-12-10
+updated: 2026-12-16
 featured: 6
-keywords: autistic meltdown vs shutdown, autistic meltdown, autistic shutdown, meltdown vs shutdown, autistic meltdown adults, autistic shutdown adults, signs of autistic shutdown, autism overwhelm, sensory meltdown
+keywords: autistic meltdown vs shutdown, how long does autistic shutdown last, autistic meltdowns shutdowns and burnout, autistic meltdown, autistic shutdown, meltdown vs shutdown, autistic meltdown adults, autistic shutdown adults, signs of autistic shutdown, autism overwhelm, sensory meltdown
 book: late-diagnosed-autistic-workbook
 about: [autism, sensory-overload]
 topics: [autism, burnout-and-energy]
@@ -61,6 +61,14 @@ Adult shutdowns are easy to miss, sometimes even by the person having one. Signs
 
 Ambitious about Autism lists going quiet or being unable to speak, feeling frozen or unable to respond, and extreme exhaustion among the signs of a shutdown.
 
+## How long does an autistic shutdown last?
+
+There is no fixed length. Autistic adults commonly describe anything from a few minutes to several hours, and sometimes most of a day. It tends to be shorter when you can get somewhere quiet quickly and nobody is asking you anything, and longer when the input and the questions keep coming.
+
+Recovery usually takes longer than the shutdown itself. Speech may come back before you feel able to use much of it, and many people need the rest of the day, or a long sleep, before they feel normal again.
+
+If a shutdown-like state lasts for days, or you seem to be in one most of the time, that is more likely to be [autistic burnout](/blog/autistic-burnout/), and it is worth talking to a doctor.
+
 > A meltdown is the system overflowing. A shutdown is the system switching itself off. Both are protection.
 
 ## Meltdown vs shutdown at a glance
@@ -84,7 +92,9 @@ The visible trigger is often minor: a plan changing, a noise, a question at the 
 
 That is why the same event can be completely fine one day and the final straw the next. The event did not change. Your remaining capacity did.
 
-Being in autistic burnout lowers the threshold considerably, so meltdowns and shutdowns often become more frequent during burnout, which can be frightening if you do not know why.
+## Meltdowns, shutdowns and burnout
+
+Being in [autistic burnout](/blog/autistic-burnout/) lowers the threshold considerably, so meltdowns and shutdowns often become more frequent during burnout, which can be frightening if you do not know why. A meltdown or shutdown passes within hours. Burnout lasts months, and meltdowns and shutdowns becoming more frequent can be an early sign of it.
 
 ## Warning signs
 
@@ -147,6 +157,14 @@ Usually quiet. The person may stop talking or find speech very hard, stare or st
 ### What is the difference between autistic shutdown and ADHD shutdown?
 
 Autistic shutdown usually follows sensory and social overload and often affects speech and processing. ADHD shutdown usually follows too many demands, decisions or feelings at once and mostly affects starting and choosing. They can look the same from outside, and people who are both autistic and ADHD can have both. See [ADHD shutdown](/blog/adhd-shutdown/) for more.
+
+### How long does an autistic shutdown last?
+
+It varies. Many autistic adults describe shutdowns lasting from a few minutes to several hours, and recovery afterwards often takes the rest of the day. Quiet and no demands tend to shorten it. A shutdown that seems to last for days is more likely to be autistic burnout.
+
+### How long does an autistic meltdown last?
+
+It varies from person to person. Many people describe meltdowns lasting minutes, and the exhaustion afterwards often lasts much longer. Reducing input and not asking questions tends to help it pass.
 
 ### Do autistic adults have meltdowns?
 

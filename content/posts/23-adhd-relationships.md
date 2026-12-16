@@ -54,7 +54,7 @@ The way out is rarely more reminding. It is moving the managing work out of the 
 
 ## Emotional intensity
 
-Rejection sensitivity can make ordinary relationship friction feel catastrophic. A partner's mild irritation lands as rejection. A request to change something sounds like a judgement of your whole person. The response can be withdrawal, defensiveness, or anger that is out of proportion to what was said.
+Rejection sensitivity can make ordinary relationship friction feel catastrophic. A partner's mild irritation lands as rejection. A request to change something sounds like a judgement of your whole person. The response can be withdrawal, defensiveness, or anger that is out of proportion to what was said. The article on [ADHD rage](/blog/adhd-rage/) covers that fast, outsized anger and how to handle it between partners.
 
 Emotional intensity runs the other way too. ADHD often brings warmth, enthusiasm, spontaneity and generosity, the qualities many partners fell for in the first place.
 

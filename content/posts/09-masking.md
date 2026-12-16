@@ -50,7 +50,7 @@ On top of that, suppressing stimming removes your main regulation tool at exactl
 
 The bill arrives afterwards, which is why it is hard to connect to its cause. You were fine at the event. You were fine on the way home. Then you are flat for two days and it looks like nothing happened, because from outside nothing did.
 
-Sustained over years, this is one of the main routes into autistic burnout. It is also associated with anxiety and depression, and with a particular kind of loneliness: being surrounded by people who like a version of you that you built and maintain at considerable expense.
+Sustained over years, this is one of the main routes into [autistic burnout](/blog/autistic-burnout/). Day to day, it is a large part of why a [social battery](/blog/social-battery/) runs down so fast. It is also associated with anxiety and depression, and with a particular kind of loneliness: being surrounded by people who like a version of you that you built and maintain at considerable expense.
 
 > People liking the mask is not the same as being known, and the gap between those two is where the loneliness lives.
 

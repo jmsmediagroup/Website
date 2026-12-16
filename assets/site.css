@@ -905,3 +905,35 @@ h3 { font-family: var(--sans); font-weight: 700; font-size: 20px; line-height: 1
   .bt-sheet-table th:first-child, .bt-sheet-table td:first-child { text-align: left; width: 26%; }
   .bt-sheet-table td { height: 24px; }
 }
+
+/* spoon planner */
+.sp-budget { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 16.5px; font-weight: 600; }
+.sp-budget input { width: 96px; font: inherit; font-size: 16px; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 6px; text-align: right; background: #fff; color: var(--ink); }
+.sp-head, .sp-row { display: grid; grid-template-columns: 1fr 76px 132px 36px; gap: 10px; align-items: center; }
+.sp-head { font-family: var(--cond); font-size: 13.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.sp-row { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.sp-row input, .sp-row select { font: inherit; font-size: 16px; padding: 9px 10px; border: 1px solid var(--line-2); border-radius: 6px; background: #fff; color: var(--ink); width: 100%; }
+.sp-row input[type="number"] { text-align: right; }
+.sp-row input:focus, .sp-row select:focus, .sp-budget input:focus { outline: 3px solid var(--focus); outline-offset: 0; border-color: var(--focus); }
+.sp-row.is-gives input[type="text"] { color: var(--sage); }
+.sp-dots { display: flex; flex-wrap: wrap; gap: 5px; margin: 4px 0 14px; }
+.sp-dot { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--amber); }
+.sp-dot.is-left { background: var(--amber); }
+.sp-dot.is-over { border-color: #ff8a80; background: #ff8a80; }
+.sp-split { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 14px 0; border-top: 1px solid rgba(255,255,255,.18); border-bottom: 1px solid rgba(255,255,255,.18); }
+.sp-split dt { font-family: var(--cond); font-size: 14px; text-transform: uppercase; letter-spacing: .12em; color: #c9d6df; }
+.sp-split dd { font-family: var(--display); font-size: 22px; margin-top: 2px; }
+.sp-verdict { font-size: 16px; line-height: 1.5; color: #fff; margin: 14px 0 4px; }
+@media (max-width: 620px) {
+  .sp-head { display: none; }
+  .sp-row { grid-template-columns: 1fr 1fr 36px; grid-template-areas: "name name remove" "cost kind kind"; }
+  .sp-row .sub-remove { position: static; justify-self: end; }
+  .sp-row > :nth-child(1) { grid-area: name; } .sp-row > :nth-child(2) { grid-area: cost; } .sp-row > :nth-child(3) { grid-area: kind; } .sp-row > :nth-child(4) { grid-area: remove; }
+}
+@media print {
+  .sp-sheet-table { width: 100%; border-collapse: collapse; font-size: 11pt; margin-bottom: 12px; }
+  .sp-sheet-table th, .sp-sheet-table td { border: 1px solid #000; padding: 6px 8px; text-align: left; }
+  .sp-sheet-table td:nth-child(2), .sp-sheet-table th:nth-child(2) { width: 18%; text-align: center; }
+  .sp-sheet-table td { height: 24px; }
+  .sp-sheet-sum { font-size: 12pt; font-weight: 700; margin: 6px 0 12px; }
+}

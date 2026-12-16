@@ -2,7 +2,7 @@
 
 > J.M. Struijk writes practical books for adults with ADHD, autism, or both. J.M. was diagnosed as an adult with Asperger's (now part of the autism spectrum) and ADHD, and has raised a son alone since the boy was about three. The books come from that experience and from published research. J.M. is not a clinician.
 
-The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 41 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
+The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 45 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
 
 ## Author
 
@@ -87,9 +87,13 @@ The burnout guide links the other groups, because burnout often grows out of mon
 
 Long-form writing on ADHD and autism, from lived experience. Not clinical guidance.
 
+- [Autistic burnout in adults: signs, how long it lasts, and recovery](https://jmstruijk.com/blog/autistic-burnout/): Autistic burnout is long-lasting exhaustion, loss of skills and lower tolerance for noise, light and people. The signs in adults, how long it lasts, and what helps recovery. Published 2026-12-16.
+- [Spoon theory explained: what it means, and how autistic and ADHD adults use it](https://jmstruijk.com/blog/spoon-theory/): Spoon theory explained: your energy for the day is a handful of spoons, and everything costs some. Where it came from, why it fits autism and ADHD, and how to use it. Published 2026-12-16.
+- [Social battery: what it means when yours runs low, and why autistic and ADHD adults drain faster](https://jmstruijk.com/blog/social-battery/): Your social battery is how much contact you can manage before you need time alone. Signs it's low, why autistic and ADHD adults drain faster, and how to recharge. Published 2026-12-16.
+- [ADHD rage in adults: why the anger comes so fast, and what helps](https://jmstruijk.com/blog/adhd-rage/): ADHD rage is sudden, intense anger that flares over small things and fades just as fast, often followed by shame. Why it happens in adults with ADHD and what helps. Published 2026-12-16.
 - [ADHD shutdown: what it is, what it looks like, and how it differs from autistic shutdown](https://jmstruijk.com/blog/adhd-shutdown/): An ADHD shutdown is when overwhelm makes you freeze: you stop responding, deciding or starting anything. What it looks like, how it differs from autistic shutdown, and what helps. Published 2026-12-10.
 - [ADHD and money problems: why they happen, and help managing money with ADHD](https://jmstruijk.com/blog/adhd-and-money-problems/): Why ADHD and money problems so often go together: late bills, impulse spending, forgotten subscriptions and debt. Plus the money systems that keep working when you don't. Published 2026-12-10.
-- [Restraint collapse in adults: why you shut down after work, and what helps](https://jmstruijk.com/blog/why-you-shut-down-after-work/): Restraint collapse in adults: home from work and unable to move, talk or start anything. Why autistic and ADHD adults hit a wall after the day, and what helps. Published 2026-10-30.
+- [Restraint collapse in adults: why you shut down after work, and what helps](https://jmstruijk.com/blog/why-you-shut-down-after-work/): Restraint collapse in adults: home from work and unable to move, talk or start anything. The signs, why autistic and ADHD adults crash after work, and what helps. Published 2026-10-30.
 - [ADHD and paying bills: why it happens even when the money is there](https://jmstruijk.com/blog/adhd-paying-bills-on-time/): The money is in the account and the bill still goes unpaid. Why ADHD makes bills uniquely hard, and the setup that stops late fees for good. Published 2026-10-30.
 - [Hyperfocus, hyperfixation and special interests: what the difference actually is](https://jmstruijk.com/blog/hyperfocus-vs-hyperfixation-vs-special-interest/): Hyperfocus, hyperfixation and special interest get used as though they mean the same thing. They describe different things, and the difference is useful. Published 2026-10-24.
 - [When your child's assessment starts describing you](https://jmstruijk.com/blog/recognising-yourself-when-your-child-is-diagnosed/): A great many adults first recognise their own ADHD or autism while sitting in their child's assessment. Why it happens, and what to do with it. Published 2026-10-24.
@@ -108,7 +112,7 @@ Long-form writing on ADHD and autism, from lived experience. Not clinical guidan
 - [Hyperfocus without the crash: using the good days without paying for them twice](https://jmstruijk.com/blog/adhd-hyperfocus-without-burnout/): Hyperfocus gets called an ADHD superpower, usually right before it costs you a week. How it works, and how to use it without the crash. Published 2026-10-21.
 - [Diagnosed with ADHD as an adult: what the first year is actually like](https://jmstruijk.com/blog/adhd-diagnosis-as-an-adult-first-year/): Relief, grief, and rereading your own life. What the first year after a late ADHD diagnosis tends to be like, and what helps. Published 2026-10-21.
 - [Finding out you are autistic in adulthood](https://jmstruijk.com/blog/autistic-in-adulthood-late-diagnosis/): What changes when you find out in your thirties or forties that you are autistic, why so many adults are missed, and what the first months involve. Published 2026-10-21.
-- [AuDHD: what it is like being autistic and ADHD at the same time](https://jmstruijk.com/blog/audhd-autistic-and-adhd/): AuDHD means being both autistic and ADHD. The two sets of needs pull against each other, which is why advice for either one alone tends to fail. Published 2026-10-21.
+- [AuDHD: what it is like being autistic and ADHD at the same time](https://jmstruijk.com/blog/audhd-autistic-and-adhd/): AuDHD means being both autistic and ADHD. The signs adults commonly describe, why the two sets of needs pull against each other, and where to get help. Published 2026-10-21.
 - [Autistic burnout, ADHD burnout and depression: telling them apart](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/): Autistic burnout, ADHD burnout and depression look alike and need different responses. How to tell them apart, and why the difference matters. Published 2026-10-21.
 - [Masking, and what it costs](https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/): Masking is the constant work of appearing normal. What it involves, why it is so exhausting, and how unmasking tends to go for autistic adults. Published 2026-10-21.
 - [Meal paralysis: why you forget to eat, then cannot decide what to eat](https://jmstruijk.com/blog/adhd-meal-paralysis-forgetting-to-eat/): Standing in front of a full fridge, hungry, unable to pick anything. Why eating is an executive function problem for ADHD adults, and what makes it easier. Published 2026-10-21.
@@ -119,7 +123,7 @@ Long-form writing on ADHD and autism, from lived experience. Not clinical guidan
 - [Time blindness: why ADHD makes you late, and what actually helps](https://jmstruijk.com/blog/adhd-time-blindness/): Time blindness makes ADHD adults late despite caring. Why time splits into now and not now, and how to move time out of your head. Published 2026-10-21.
 - [ADHD paralysis (task paralysis): what it is, the types, and how to get unstuck](https://jmstruijk.com/blog/adhd-task-paralysis/): ADHD paralysis is being stuck, unable to start something you want to do. The types people describe (task, choice, overload), what helps right now, what helps long term, and when to get help. Published 2026-10-21.
 - [Stimming and sensory overload in autistic adults](https://jmstruijk.com/blog/stimming-and-sensory-overload/): Stimming in adults is normal and it does a job. How it helps you regulate, how sensory overload builds through the day, and the small changes that help. Published 2026-10-21.
-- [Autistic meltdown vs shutdown in adults: signs, differences and what helps](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/): Meltdowns and shutdowns are involuntary responses to overload, one outward and one inward. What each feels like, and what helps during one. Published 2026-10-21.
+- [Autistic meltdown vs shutdown in adults: signs, differences and what helps](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/): Autistic meltdowns and shutdowns are involuntary responses to overload, one outward and one inward. The signs of each in adults, how long a shutdown lasts, and what helps. Published 2026-10-21.
 - [ADHD at work: what goes wrong, what helps, and asking for adjustments](https://jmstruijk.com/blog/adhd-at-work/): Why work is where ADHD often costs the most, the adjustments that make a real difference, and how to decide whether to tell your employer. Published 2026-10-21.
 - [Autistic at work: the hidden costs, and the adjustments that help](https://jmstruijk.com/blog/autism-at-work/): Why autistic adults often find work exhausting even when they are good at it, what the real costs are, and the adjustments and conversations that help. Published 2026-10-21.
 - [ADHD in women: why it is missed, and how it actually shows up](https://jmstruijk.com/blog/adhd-in-women/): Why so many women find out they have ADHD in their thirties or forties, how it looks different from the classic picture, and what changes once you know. Published 2026-10-21.
@@ -221,7 +225,7 @@ Most of ADHD in adult life is not dramatic. It is the email you have meant to se
 
 These are the articles about that everyday layer: starting things, feeling time pass, making decisions, eating, sleeping, working, and the emotional intensity that sits underneath much of it. Each one tries to explain what is actually going on before suggesting anything, because most of the standard advice fails by misreading the problem. Trying harder does not fix a task you cannot start, and a better planner does not fix a sense of time that splits into now and not now.
 
-A good place to begin is [task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/), since being unable to start sits behind so much else, followed by [time blindness](https://jmstruijk.com/blog/adhd-time-blindness/) and [rejection sensitive dysphoria](https://jmstruijk.com/blog/rejection-sensitive-dysphoria/). Two free tools go with them: a [visual timer](https://jmstruijk.com/tools/visual-timer/) that shows time as a shrinking disc, and a [dopamine menu builder](https://jmstruijk.com/tools/dopamine-menu/) for the moments when choosing what to do is the hard part.
+A good place to begin is [task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/), since being unable to start sits behind so much else, followed by [time blindness](https://jmstruijk.com/blog/adhd-time-blindness/) and [rejection sensitive dysphoria](https://jmstruijk.com/blog/rejection-sensitive-dysphoria/). If your temper flares fast and fades just as fast, see [ADHD rage](https://jmstruijk.com/blog/adhd-rage/). Two free tools go with them: a [visual timer](https://jmstruijk.com/tools/visual-timer/) that shows time as a shrinking disc, and a [dopamine menu builder](https://jmstruijk.com/tools/dopamine-menu/) for the moments when choosing what to do is the hard part.
 
 ## Topic: Late diagnosis: ADHD and autism in adulthood
 
@@ -241,7 +245,7 @@ Most writing about autism describes it from the outside, in terms of what other 
 
 Many of the adults these articles are written for were identified late, often after decades of camouflaging so effectively that even they did not see it. For them, the useful questions are rarely about deficits. They are about cost and fit: where the effort is going, which environments drain it fastest, and what changes make daily life less expensive to run.
 
-If you are new to this, start with [finding out you are autistic in adulthood](https://jmstruijk.com/blog/autistic-in-adulthood-late-diagnosis/) and [masking, and what it costs](https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/). The autistic-led organisations listed below are, in my experience, the best next step after anything written here.
+If you are new to this, start with [finding out you are autistic in adulthood](https://jmstruijk.com/blog/autistic-in-adulthood-late-diagnosis/) and [masking, and what it costs](https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/). For the long exhaustion that can follow years of it, see [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/), and for the shorter-term version, your [social battery](https://jmstruijk.com/blog/social-battery/). The autistic-led organisations listed below are, in my experience, the best next step after anything written here.
 
 ## Topic: Burnout, sleep and energy
 
@@ -249,9 +253,9 @@ URL: https://jmstruijk.com/topics/burnout-and-energy/
 
 Neurodivergent brains tend to cost more to run. Masking, filtering sensory input, starting tasks through sheer effort, compensating for difficulties nobody else can see: all of it draws on the same limited supply, and most of it does not register as work. That is why burnout so often seems to come from nowhere.
 
-The articles here are about that supply. How to tell autistic burnout from ADHD burnout and from depression, which need very different responses. Why a brilliant hyperfocus day can cost you the rest of the week. Why sleep keeps sliding later, and why a meltdown or a shutdown says something about load rather than character. There is a guide to [autistic meltdowns and shutdowns](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/), another to [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/), and one on [restraint collapse](https://jmstruijk.com/blog/why-you-shut-down-after-work/), the crash after holding it together all day.
+The articles here are about that supply. How to tell autistic burnout from ADHD burnout and from depression, which need very different responses. Why a brilliant hyperfocus day can cost you the rest of the week. Why sleep keeps sliding later, and why a meltdown or a shutdown says something about load rather than character. There is a guide to [autistic meltdowns and shutdowns](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/), another to [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/), and one on [restraint collapse](https://jmstruijk.com/blog/why-you-shut-down-after-work/), the crash after holding it together all day. [Autistic burnout](https://jmstruijk.com/blog/autistic-burnout/) has its own guide, covering the signs, how long it lasts and recovery.
 
-The thread running through all of them is that rest only works when it matches the kind of depletion, and that energy is a more useful thing to manage than time. If you are struggling right now, please look at the crisis support listed below, and start with [telling the three kinds of burnout apart](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/).
+The thread running through all of them is that rest only works when it matches the kind of depletion, and that energy is a more useful thing to manage than time. [Spoon theory](https://jmstruijk.com/blog/spoon-theory/) and the [social battery](https://jmstruijk.com/blog/social-battery/) are two ways of counting it, and the free [spoon theory planner](https://jmstruijk.com/tools/spoon-planner/) lets you check whether a day's plans fit the energy you have. If you are struggling right now, please look at the crisis support listed below, and start with [telling the three kinds of burnout apart](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/).
 
 ## Tool: ADHD Tax Calculator
 
@@ -1437,6 +1441,481 @@ No. Each daily entry is one row that takes about two minutes, and blank days are
 
 It has a baseline section and four adjustment cycles of four to six weeks each, enough for several medication changes or reviews. Notes pages at the back give you extra space.
 
+## Article: Autistic burnout in adults: signs, how long it lasts, and recovery
+
+URL: https://jmstruijk.com/blog/autistic-burnout/
+Published: 2026-12-16
+Summary: Autistic burnout is long-lasting exhaustion, loss of skills and lower tolerance for noise, light and people. The signs in adults, how long it lasts, and what helps recovery.
+
+Autistic burnout is a long stretch of exhaustion that rest doesn't fix. Skills you used to have get harder or go for a while, like talking, cooking or keeping up with messages, and noise, light and people become much harder to tolerate. The working definition from the first study of it describes exhaustion, loss of function and reduced tolerance to stimulus that typically last three months or more, brought on by long-term stress and too little support. It is not a formal diagnosis. Recovery mostly comes from lowering the load: fewer demands, less masking and more time to yourself.
+
+Many autistic adults go through it for years without a word for it. They call it being run down, or lazy, and wait for it to pass. It often takes a long time to pass, because they keep going back to the things that caused it.
+
+### Key takeaways
+
+- Autistic burnout is long-term exhaustion with loss of skills and lower tolerance for sensory input.
+- It builds up over months or years of masking, sensory load and life changes, with too little support.
+- It usually lasts months, and it tends to last longer when the load that caused it stays the same.
+- Recovery comes from taking load off: fewer demands, less masking, rest in quiet places and people who accept you.
+- It can sit alongside depression, so persistent low mood or hopelessness needs a doctor.
+
+### What autistic burnout is
+
+The term came from autistic people describing their own lives online, long before researchers picked it up. In 2020 a team working with autistic adults published the first study of it, based on interviews and public accounts. They described its main features as chronic exhaustion, loss of skills and reduced tolerance to stimulus, and wrote a working definition: a syndrome caused by chronic life stress and a mismatch between what is expected of you and what you can do, without enough support, lasting typically three months or more.
+
+A second study in 2021 asked autistic adults with lived experience to agree on a definition. They described exhaustion, withdrawal, problems with executive function and reduced functioning in general, along with autistic traits becoming more obvious. Both studies found it distinct from depression and from ordinary work burnout.
+
+Work burnout is about the job. The National Autistic Society's guide puts the difference this way: autistic burnout affects all aspects of a person's life.
+
+### Signs of autistic burnout
+
+The signs people describe most often:
+
+- Exhaustion that a night's sleep or a weekend doesn't touch.
+- Losing skills you had. Speech can get harder, and so can cooking, washing, paperwork or remembering things.
+- Lower tolerance for noise, light, touch, smells and crowds, including ones you used to manage.
+- More meltdowns and [shutdowns](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/), set off by less than before.
+- Masking stops working. Small talk, eye contact and keeping your face right become impossible to keep up.
+- Withdrawing from people, plans and messages.
+- Needing more stimming, more routine and more time alone just to get through the day.
+- Headaches and physical pain, which the National Autistic Society lists among the signs of autistic fatigue.
+
+From outside it often looks like someone has stopped trying. From inside, it feels as if the effort is still there and has stopped producing anything.
+
+### What causes it
+
+There is rarely one cause. The 2020 study described burnout as the result of life stressors adding to a cumulative load, while barriers to support stopped people getting any relief from it. Over time, what was expected of them outweighed what they could do.
+
+The pieces of that load that come up again and again:
+
+- [Masking](https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/): hiding autistic traits, suppressing stimming and performing ordinary social behaviour all day.
+- Sensory load you can't control, at work, on the commute or at home.
+- Big changes, such as a new job, a move, a new baby, starting university or losing a routine.
+- Expectations that don't fit, from employers, family or yourself.
+- Not enough support, or support that needs more energy to get than it gives back.
+
+None of these feels like work while you are doing it. That is why burnout so often seems to arrive from nowhere, after a run of months that looked fine from outside. [Restraint collapse](https://jmstruijk.com/blog/why-you-shut-down-after-work/), the crash at home after holding it together all day, is often the daily version of the same cost.
+
+### How long does autistic burnout last?
+
+Usually months. The 2020 working definition says typically three months or more, and personal accounts range from a few weeks to well over a year.
+
+The biggest factor is whether the load comes down. Burnout that is given room to recover tends to lift gradually. Burnout where you go back to the same job, the same masking and the same pace as soon as you feel slightly better tends to return, often faster the second time.
+
+Recovery is rarely a straight line. Good weeks followed by a crash are common, and a good week is usually a sign that you have a little capacity back, which is easy to spend all at once.
+
+### Autistic burnout, shutdown and depression
+
+A shutdown lasts minutes or hours, perhaps a day. Burnout is the state where shutdowns become more frequent because your reserves are low all the time. If you are having shutdowns most days, that can be an early sign of burnout.
+
+Depression is harder to separate, and the two can happen together. One useful difference people describe is that in burnout you still want things and can't do them, while in depression the wanting itself fades. Burnout also tends to ease when demands drop, and depression often doesn't. The article on [autistic burnout, ADHD burnout and depression](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) goes through the differences, including what it looks like if you are [both autistic and ADHD](https://jmstruijk.com/blog/audhd-autistic-and-adhd/).
+
+### What helps recovery
+
+In the 2020 study, the things autistic adults linked to recovery were acceptance and social support, time off or lower expectations, and doing things in an autistic way, including unmasking. The National Autistic Society and Ambitious about Autism give similar advice. In practice that tends to mean:
+
+Take things off the list. Cancel what can be cancelled, postpone what can wait, and say no to new commitments for a while. Plan in months, because recovery tends to take that long.
+
+Rest somewhere quiet. Low light, low noise and no one needing anything from you. Many people find they need far more time alone than usual.
+
+Mask less where it is safe. Stim, wear what is comfortable, skip the eye contact and leave social events early. Masking is often the biggest single cost, and the one nobody else can see.
+
+Count your energy. The National Autistic Society suggests energy accounting: estimate what each activity takes and what gives energy back, set a limit for the day or week, and plan to stay inside it. The [spoon theory planner](https://jmstruijk.com/tools/spoon-planner/) does this on one page, and the article on [spoon theory](https://jmstruijk.com/blog/spoon-theory/) explains the idea.
+
+Do the things that restore you. Special interests, familiar routines, time outside and people who don't need you to perform. Put them in the plan on purpose, because left until everything else is done they rarely happen.
+
+Change what caused it. Time off helps, and going back to the same conditions usually undoes it. Adjustments at work, covered in [autistic at work](https://jmstruijk.com/blog/autism-at-work/), are often where the lasting change comes from.
+
+### When to get help
+
+Talk to a doctor if you are not improving after a few months of lighter load, if you are losing the ability to look after yourself, or if low mood, hopelessness or loss of interest are taking hold. Autistic adults in the 2020 study described suicidal behaviour among the effects of burnout. If you are having suicidal thoughts, get help now rather than waiting for the burnout to lift.
+
+If you think you might be autistic and have never been assessed, the [adult assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes. If you are thinking about ending your life, call or text 988 in the US, or see the [crisis lines for other countries](https://jmstruijk.com/resources/#crisis).
+
+### Sources
+
+- [Raymaker DM, Teo AR, Steckler NA, et al. "Having All of Your Internal Resources Exhausted Beyond Measure and Being Left with No Clean-Up Crew": Defining Autistic Burnout. Autism in Adulthood, 2020](https://doi.org/10.1089/aut.2019.0079).
+- [Higgins JM, Arnold SR, Weise J, Pellicano E, Trollor JN. Defining autistic burnout through experts by lived experience. Autism, 2021](https://doi.org/10.1177/13623613211019858).
+- [Autistic fatigue: a guide for autistic adults](https://www.autism.org.uk/advice-and-guidance/mental-health/autistic-fatigue/autistic-adults), National Autistic Society.
+- [What is autistic burnout?](https://www.ambitiousaboutautism.org.uk/understanding-autism/health-and-wellbeing/physical-mental-wellbeing/autistic-burnout), Ambitious about Autism.
+
+### Common questions
+
+### What is autistic burnout?
+
+A long period of exhaustion, loss of skills and lower tolerance for sensory input, caused by a build-up of stress and demands without enough support. The first study of it described it as typically lasting three months or more. It is described by autistic people and in research, but it is not a formal diagnosis.
+
+### What are the signs of autistic burnout?
+
+Exhaustion that rest doesn't fix, losing skills such as speech, cooking or keeping track of things, lower tolerance for noise, light and people, more meltdowns or shutdowns, masking becoming impossible, and withdrawing from people and plans.
+
+### How long does autistic burnout last?
+
+Usually months. The working definition from a 2020 study says typically three months or more, and personal accounts range from weeks to over a year. It tends to last longer, or come back, when the load that caused it stays the same.
+
+### How do you recover from autistic burnout?
+
+By lowering the load. Autistic adults in research linked recovery to acceptance and support, time off or lower expectations, and doing things in an autistic way, including masking less. Rest in quiet places, energy accounting and changes at work help many people. If it is not lifting, or your mood is low, talk to a doctor.
+
+### Is autistic burnout the same as depression?
+
+No, though they can happen together, and long burnout can lead to depression. Research describes autistic burnout as distinct from depression. People often notice that in burnout they still want things but can't do them, and that burnout eases when demands drop. A doctor can help tell them apart.
+
+### Can you have autistic burnout without a diagnosis?
+
+Yes. Many adults recognise autistic burnout years before they are diagnosed, and a burnout is often what leads them to seek an assessment. The experience doesn't depend on having the label, though a diagnosis can make it easier to get adjustments.
+
+### What is AuDHD burnout?
+
+People who are both autistic and ADHD often describe burnout with features of both: the sensory and social exhaustion of autistic burnout, and the backlog and crash cycle of ADHD burnout. The [AuDHD article](https://jmstruijk.com/blog/audhd-autistic-and-adhd/) covers how the two sets of needs pull against each other.
+
+## Article: Spoon theory explained: what it means, and how autistic and ADHD adults use it
+
+URL: https://jmstruijk.com/blog/spoon-theory/
+Published: 2026-12-16
+Summary: Spoon theory explained: your energy for the day is a handful of spoons, and everything costs some. Where it came from, why it fits autism and ADHD, and how to use it.
+
+Spoon theory is a way of explaining limited energy. You start each day with a set number of spoons, and everything you do costs some of them: getting up, showering, a phone call, a meeting, cooking. When the spoons are gone, you are done, however much is left on the list. Christine Miserandino came up with it in 2003 to explain life with lupus, and it has since been taken up by many disabled and neurodivergent people, including autistic and ADHD adults, because it explains why ordinary days can run you out of energy.
+
+Most people understand "I'm out of spoons" the first time they hear it, with no explanation, and that is a large part of why it caught on.
+
+### Key takeaways
+
+- Spoon theory treats energy as a small, fixed number of units for the day, and every activity costs some.
+- It began with Christine Miserandino's 2003 essay about living with lupus.
+- Autistic and ADHD adults use it because masking, sensory load and getting started cost spoons that nobody else sees.
+- Spending more than you have usually means starting tomorrow short.
+- Counting spoons in advance, and noting what gives some back, turns the metaphor into a plan.
+
+### Where spoon theory came from
+
+Christine Miserandino has lupus. She was in a diner late one night with her best friend, who asked what having lupus actually felt like. Miserandino grabbed every spoon on the table, and then some from the other tables, and handed them over. Her friend counted twelve. Then Miserandino asked her to talk through an ordinary day and took a spoon away for each thing: waking up, showering, getting dressed. Before her friend had even got to work, she was down to six, and the rest of the day became a series of choices about what to skip.
+
+Miserandino wrote the story up as The Spoon Theory and published it on her website, But You Don't Look Sick. It spread through the chronic illness community, where people started calling themselves spoonies, and from there to disabled and neurodivergent people more widely.
+
+### How spoon theory works
+
+The rules are simple.
+
+- You get a limited number of spoons each day. The number differs from person to person and from day to day.
+- Every activity costs spoons, including things other people do without thinking.
+- When you run out, you stop, or you borrow from tomorrow, as Miserandino put it.
+- Borrowing means tomorrow starts with fewer.
+
+The point of the spoons is that they are countable. "I'm tired" invites "everyone's tired". "I have three spoons left and the shopping costs two" explains a decision.
+
+### Why spoon theory fits autism and ADHD
+
+Spoon theory was written for a chronic illness, and it fits autism and ADHD for a related reason: a lot of what costs energy is invisible.
+
+For autistic adults the hidden costs are often social and sensory. A meeting costs spoons for the content, and then more for the masking: tracking faces, judging when to speak, sitting still under fluorescent light. A trip to a busy supermarket can cost more than an hour of hard work. The National Autistic Society names sensory overload, social situations, masking and suppressing stimming among the causes of autistic fatigue.
+
+For ADHD adults the hidden cost is more often getting started. A task you dread can take several spoons before you have done any of it, simply in the effort of beginning. Switching between tasks, keeping track of time and holding a list in your head all cost something too.
+
+Costs also change from day to day. A phone call might cost one spoon on a good day and four on a bad one. Spoon theory leaves room for that, which is one reason people find it more honest than a to-do list.
+
+### An example day
+
+Spoon costs are personal, so treat these numbers as an illustration of how the counting works.
+
+| Activity | Spoons |
+| --- | --- |
+| Getting up and showering | 2 |
+| Commute on a busy train | 2 |
+| Morning of meetings with masking | 4 |
+| Lunch in a noisy canteen | 1 |
+| Afternoon of focused work | 2 |
+| Supermarket on the way home | 2 |
+| Cooking dinner | 1 |
+| Total | 14 |
+
+On a day with twelve spoons, that plan runs two short. The evening is where it shows: dinner doesn't happen, or it happens and the next morning starts with ten. Moving the supermarket to a quieter day, or eating lunch somewhere quiet, is often enough to bring it back inside the limit.
+
+### Spoon theory and energy accounting
+
+Energy accounting is a related idea that the National Autistic Society suggests for autistic fatigue. You estimate which activities drain you and which restore you, set a daily or weekly limit, and plan to stay inside it.
+
+The difference from spoon theory is that energy accounting counts the things that give energy back as well. Time alone, a special interest, a walk or a quiet hour with headphones can add spoons back. For many autistic and ADHD adults that is the more useful version, because it puts recovery in the plan.
+
+The [spoon theory planner](https://jmstruijk.com/tools/spoon-planner/) does both: it lets you list what the day will cost, mark what gives energy back, and see whether the plan fits the spoons you have.
+
+### How to use spoon theory day to day
+
+Start by noticing. For a week, jot down what you did and how depleted you felt afterwards. Patterns show up quickly: one kind of meeting, the commute, the phone, a particular person.
+
+Then plan with it. Before a busy day, count roughly what it will cost. If it is over, decide in advance what to drop, rather than finding out at seven in the evening. The [restraint collapse article](https://jmstruijk.com/blog/why-you-shut-down-after-work/) is about what happens when that decision gets made for you.
+
+Use it to talk to people. "I'm low on spoons today" or "that would cost too many spoons" is often easier to say, and easier to hear, than a long explanation. It works with partners, friends and, depending on the workplace, colleagues.
+
+Watch the borrowing. Running over now and then is normal. Running over every day, for weeks, is how many people describe the road into [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/). If your spoons keep shrinking however carefully you plan, that is worth talking to a doctor about.
+
+### Spoons, batteries and other metaphors
+
+Some people prefer a [social battery](https://jmstruijk.com/blog/social-battery/), which drains with contact and recharges with time alone. Others think in terms of a fuel tank or a budget. They describe the same experience. Use whichever one the people around you understand fastest.
+
+Spoon theory started in the chronic illness community, and many people there are glad to see it used more widely. It is worth remembering where it came from, and crediting Miserandino when you explain it.
+
+### Sources
+
+- [The Spoon Theory](https://butyoudontlooksick.com/articles/written-by-christine/the-spoon-theory/), Christine Miserandino, But You Don't Look Sick, 2003.
+- [Autistic fatigue: a guide for autistic adults](https://www.autism.org.uk/advice-and-guidance/mental-health/autistic-fatigue/autistic-adults), National Autistic Society, on energy accounting.
+
+### Common questions
+
+### What is spoon theory?
+
+A metaphor for limited energy. Each day you have a set number of spoons, and every activity costs some. When they run out you have to stop, or borrow from tomorrow and start the next day short. It was created by Christine Miserandino in 2003 to explain living with lupus.
+
+### What does "I'm out of spoons" mean?
+
+That the person has used up their energy for the day and can't take on anything else without paying for it later. It is a quick way to say "I have nothing left" without a long explanation.
+
+### Is spoon theory used for autism?
+
+Yes. Many autistic adults use it, because social contact, masking and sensory input cost energy that other people don't see. Energy accounting, which the National Autistic Society suggests for autistic fatigue, is a similar approach that also counts the activities that give energy back.
+
+### Does spoon theory apply to ADHD?
+
+Many ADHD adults find it useful, especially for the effort of starting tasks, switching between them and keeping track of time. It helps explain why a day with nothing dramatic in it can still leave you with nothing left.
+
+### How many spoons do you get in a day?
+
+There is no set number. In the original story the friend counted twelve, simply because that was how many spoons Miserandino handed her. What matters is your own count: roughly how much a normal day costs you, and how that changes on a bad day.
+
+### What is a spoonie?
+
+Someone who uses spoon theory to describe their own limited energy. The word began in the chronic illness community and is now used by many disabled and neurodivergent people.
+
+## Article: Social battery: what it means when yours runs low, and why autistic and ADHD adults drain faster
+
+URL: https://jmstruijk.com/blog/social-battery/
+Published: 2026-12-16
+Summary: Your social battery is how much contact you can manage before you need time alone. Signs it's low, why autistic and ADHD adults drain faster, and how to recharge.
+
+A social battery is an informal way of describing how much social contact you can manage before you need time alone to recover. Talking, listening and being around people drain it, and quiet time on your own recharges it. When it is low, conversation feels like hard work, you want to leave, and even messages from people you like can feel like too much. Everyone has one. Many autistic adults, and plenty of ADHD adults, find theirs drains much faster, because of the extra work going on underneath the conversation.
+
+You can have a good evening with friends you love and still need most of the next day to yourself. Plenty of people read that as a sign that something is wrong with them, or with the friendship. It is easier to live with once you treat it as a cost you can plan for.
+
+### Key takeaways
+
+- A social battery is a metaphor for how much social contact you can manage before you need to recover.
+- It is not a clinical term, and needing to recharge does not mean you dislike people.
+- Masking, sensory input and decoding conversation make it drain faster for many autistic adults.
+- For ADHD adults, tracking a conversation and holding back interruptions can be the expensive part.
+- Time alone with low input recharges it, and planning that time in advance works better than waiting to run out.
+
+### Signs your social battery is low
+
+People describe a fairly consistent set of signs:
+
+- Wanting to leave, often suddenly, even from something you were enjoying.
+- Finding it hard to follow what people are saying or to think of anything to say.
+- Shorter answers, a flatter voice and less eye contact than usual.
+- Irritation at small things, especially noise and interruptions.
+- Dreading messages and calls, and leaving them unanswered.
+- A heavy, empty or foggy feeling once you are on your own.
+
+The day after a big social event is sometimes called a social hangover: tired, slow and craving quiet, even though nothing went wrong.
+
+### Why autistic adults drain faster
+
+For many autistic people, socialising involves a great deal of background work. There is [masking](https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/): watching your own face and tone, judging when to speak, making eye contact you would rather not make. There is translating: working out what people mean when it isn't what they say. And there is usually sensory load on top, in the form of a loud restaurant, a crowded room or several conversations at once.
+
+The National Autistic Society lists social situations, sensory overload and masking among the causes of autistic fatigue. None of that load shows from outside, which is why an autistic person can seem to be having a good time and then need two days alone afterwards.
+
+The battery often drains faster with people who don't know you well, because that is where masking is heaviest. Time with people who accept you as you are can cost far less, and some people find it gives energy back.
+
+### Why ADHD adults drain too
+
+ADHD adults describe a different set of costs. Keeping up with a conversation while your attention keeps moving takes effort. So does holding back the interruptions, remembering names and what someone told you last time, and monitoring yourself for saying too much. [Rejection sensitivity](https://jmstruijk.com/blog/rejection-sensitive-dysphoria/) can add a replay afterwards, going back over every sentence.
+
+Plenty of ADHD adults are energised by people at the time and crash later. The battery can feel full right up until it is suddenly empty.
+
+If you are [both autistic and ADHD](https://jmstruijk.com/blog/audhd-autistic-and-adhd/), you may want people and need to be alone in the same evening, which is a confusing combination until you know it is common.
+
+### How to recharge your social battery
+
+The general rule is time alone with low input. What counts as low input varies, but common choices are:
+
+- Somewhere quiet with dim light, or headphones in.
+- A special interest or a familiar game, show or book.
+- A walk, preferably somewhere without many people.
+- Lying down, a bath or a shower.
+- No messages for a while. Putting the phone in another room counts.
+
+Scrolling looks like rest but often isn't, because it is still a stream of other people. Notice whether you come away from it recharged.
+
+The recharge usually takes longer than people expect. A few hours after an evening out is common, and a full day or more after something big like a wedding or a work conference.
+
+### Planning around it
+
+A social battery is easier to manage when you count it in advance, the way [spoon theory](https://jmstruijk.com/blog/spoon-theory/) counts energy. A few things help:
+
+Space out big social days. Two in a row will usually cost more than two days apart.
+
+Plan the recharge before the event, and treat it as part of the event. If Saturday is a party, Sunday morning is already booked.
+
+Lower the cost where you can. Smaller groups, quieter places, an agreed time to leave, and arriving early before it gets loud all help.
+
+Have an exit. Driving yourself, knowing where the quiet room is, or agreeing a signal with a partner makes it easier to stay as long as you can and no longer.
+
+Tell people what is going on. "My social battery is low, I'll reply tomorrow" or "I loved it, and I need a quiet day now" saves a lot of misunderstanding. Most people take it far better than silence.
+
+The [spoon theory planner](https://jmstruijk.com/tools/spoon-planner/) can help you see what a week of plans will cost, including the time that gives energy back.
+
+### When it is more than a low battery
+
+A drained social battery recovers with time alone. It is worth paying attention if it stops recovering, if you are avoiding everyone for weeks, or if things you used to enjoy no longer appeal at all. That pattern can point to [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/) or to depression, and a doctor can help work out which.
+
+The same goes if social contact has started to bring on fear or panic, rather than tiredness. That is worth talking to a professional about too.
+
+If the crash comes every evening after work, the article on [restraint collapse in adults](https://jmstruijk.com/blog/why-you-shut-down-after-work/) is about that specific pattern.
+
+### Sources
+
+- [Autistic fatigue: a guide for autistic adults](https://www.autism.org.uk/advice-and-guidance/mental-health/autistic-fatigue/autistic-adults), National Autistic Society.
+- [Raymaker DM, et al. Defining Autistic Burnout. Autism in Adulthood, 2020](https://doi.org/10.1089/aut.2019.0079), on cumulative load and recovery.
+
+### Common questions
+
+### What does social battery mean?
+
+It is a way of describing how much social interaction you can handle before you need time alone to recover. Being with people drains it and quiet time recharges it. It is a metaphor, not a medical term.
+
+### What does it mean when your social battery is drained?
+
+That you have used up your capacity for people for now. Conversation feels hard, you may want to leave or go quiet, and messages feel like too much. It usually recovers with time alone and low input.
+
+### Why does my social battery drain so fast?
+
+For many autistic adults, masking, decoding conversation and sensory input make socialising far more expensive than it looks. For ADHD adults, following the conversation and monitoring yourself take effort. Tiredness, hunger, stress and noisy places make it drain faster for anyone.
+
+### How do I recharge my social battery?
+
+Time alone with as little input as possible: quiet, dim light, a familiar activity, a walk, and a break from messages. Plan that time in advance after big social events, and expect it to take longer than you would like.
+
+### Is a low social battery the same as being introverted?
+
+They overlap, and many introverts use the phrase. A low social battery can also come from masking, sensory overload or burnout, which is why some people who enjoy company still run out quickly.
+
+### What is a social hangover?
+
+The tiredness, flatness and need for quiet that can follow a big social event, often the next day. It is a common way to describe a social battery that is still recharging.
+
+### How do I tell someone my social battery is low?
+
+Keep it short and say when you will be back. "My social battery is low today, I'll call you tomorrow" tells them it is about your energy, not about them.
+
+## Article: ADHD rage in adults: why the anger comes so fast, and what helps
+
+URL: https://jmstruijk.com/blog/adhd-rage/
+Published: 2026-12-16
+Summary: ADHD rage is sudden, intense anger that flares over small things and fades just as fast, often followed by shame. Why it happens in adults with ADHD and what helps.
+
+ADHD rage is an informal name for sudden, intense anger that seems out of proportion to what set it off. It flares within seconds, often over something small like a lost key, an interruption or a tone of voice, and it can fade almost as fast, leaving guilt and shame behind. It is not a diagnosis. Difficulty regulating emotions is common in ADHD in both children and adults, and reviews of the research describe it as widespread and a major source of problems. What helps most is noticing the build-up early, putting distance between the feeling and what you do next, and lowering the load that makes the fuse short.
+
+Many ADHD adults describe the same pattern. The anger arrives before any thought does, it is out of all proportion, and ten minutes later it has gone and they are apologising for something they can barely explain.
+
+### Key takeaways
+
+- ADHD rage describes fast, intense anger that rises over small triggers and usually passes quickly.
+- Emotional dysregulation is common in ADHD, though it is not part of the formal diagnostic criteria.
+- Overload, frustration, rejection sensitivity, hunger and poor sleep all shorten the fuse.
+- The feeling itself is hard to stop. The gap between feeling and acting can be trained.
+- Anger that frightens the people around you, or leads to harm, needs professional help.
+
+### What ADHD rage feels like
+
+People describe it as going from zero to furious with nothing in between. A heat in the face or chest, a narrowing of attention, and words coming out before there is any chance to check them. Some people shout or slam doors. Others go cold and say something cutting.
+
+Then it is over, often quickly. The person who was angry may feel calm within minutes, while everyone around them is still shaken. What follows is usually shame, and a replay of what was said.
+
+Many ADHD adults also describe a lower-level irritability that runs through the day: snapping at interruptions, losing patience with slow queues or slow people, getting wound up by noise.
+
+### Why ADHD and anger go together
+
+ADHD affects self-regulation, which includes regulating emotions as well as attention. A 2014 review in the American Journal of Psychiatry found emotional dysregulation widespread in ADHD. A 2019 practitioner review found emotional symptoms common and persistent in both young people and adults with ADHD, and noted the debate over whether emotional impulsivity should be treated as a core feature. It is not currently in the formal diagnostic criteria.
+
+Emotional impulsivity is a useful phrase. The same quickness that makes you blurt out an answer or buy something on a whim also applies to feelings. The emotion arrives at full strength, and the pause in which most people would weigh it up is shorter or missing.
+
+Several other things feed it:
+
+- Frustration from executive dysfunction. Losing things, forgetting things and being interrupted mid-task are maddening, especially when they happen every day.
+- Overload. Too many demands at once can tip into anger as easily as into an [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/).
+- [Rejection sensitivity](https://jmstruijk.com/blog/rejection-sensitive-dysphoria/). Criticism, real or imagined, can turn into anger as fast as it turns into hurt.
+- Sensory input. Noise, mess and being touched when you are already stretched.
+- Hunger, poor sleep and the end of a long day. All of them shorten the fuse.
+- Shame. Years of being told off can leave a person primed to hear blame, and to react to it.
+
+### ADHD rage or an autistic meltdown?
+
+From outside they can look alike. An [autistic meltdown](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/) is a loss of control caused by overload, often sensory, and it isn't aimed at anyone. It may involve crying, shouting or needing to escape, and recovery takes a long time. ADHD anger is usually more directed: it attaches to a person or a frustration, flares fast and fades fast. People who are [both autistic and ADHD](https://jmstruijk.com/blog/audhd-autistic-and-adhd/) can have both, and the response is similar for each: less input, fewer words, and time.
+
+### What helps in the moment
+
+The feeling usually can't be argued away while it is happening. What you can work on is the space between the feeling and what you do.
+
+Leave before you speak. "I need ten minutes" and walking out of the room is better than anything you would say in the next ten minutes. Agree this with the people you live with in advance, so leaving is understood and not read as storming off.
+
+Give your body something to do. A walk, cold water on your face or hands, or pacing outside helps some people. Anything that gets you out of the room and moving.
+
+Don't send it. Messages and emails written while angry can wait an hour. Write them if it helps and keep them unsent.
+
+Check the basics. Before deciding the other person is the problem, check whether you have eaten, slept or had any quiet today.
+
+### What helps longer term
+
+Learn your early signs. Most people have a build-up before the flare, even if it is short: clenched jaw, rising volume, a tightness in the chest, everything starting to feel irritating. Catching that stage gives you a chance to step away.
+
+Notice the patterns. A short note after each outburst, covering what happened beforehand, the time of day and what you had eaten, tends to show clusters fairly quickly. Late afternoons, transitions, the hour after work and particular kinds of interruption come up often.
+
+Lower the baseline load. The fuse is shortest when you are already overloaded, so the same things that help with [restraint collapse](https://jmstruijk.com/blog/why-you-shut-down-after-work/) and burnout help here too: fewer decisions in the hard parts of the day, gaps between demands, food and sleep.
+
+Repair afterwards. A short, specific apology once everyone is calm does more than a long explanation. "I snapped at you about the keys. That wasn't fair, and I'm sorry" is enough. The [ADHD and relationships](https://jmstruijk.com/blog/adhd-and-relationships/) article has more on how this plays out between partners.
+
+Talk to whoever treats your ADHD. Emotional regulation is part of what ADHD treatment and talking therapies can work on, and it is worth raising explicitly, because many people only mention attention. If your mood or temper changed after starting, stopping or changing a medication, tell your prescriber.
+
+### When to get help
+
+Get professional help if your anger is damaging relationships or work, if you have broken things or hurt anyone, or if people around you are frightened of you. The same goes if anger comes with long periods of low mood, or if the outbursts are getting worse.
+
+Irritability and anger can also be part of other conditions, including depression and anxiety, so a doctor's view is useful, especially if you have not been assessed for ADHD. The [adult assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes.
+
+If anyone is in immediate danger, call emergency services. If you are thinking about ending your life, call or text 988 in the US, or see the [crisis lines for other countries](https://jmstruijk.com/resources/#crisis).
+
+### Sources
+
+- [Shaw P, Stringaris A, Nigg J, Leibenluft E. Emotion dysregulation in attention deficit hyperactivity disorder. American Journal of Psychiatry, 2014](https://doi.org/10.1176/appi.ajp.2013.13070966).
+- [Faraone SV, Rostain AL, Blader J, et al. Practitioner Review: Emotional dysregulation in attention-deficit/hyperactivity disorder, implications for clinical recognition and intervention. Journal of Child Psychology and Psychiatry, 2019](https://doi.org/10.1111/jcpp.12899).
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
+- [Attention-Deficit/Hyperactivity Disorder (ADHD)](https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd), National Institute of Mental Health.
+
+### Common questions
+
+### Is ADHD rage real?
+
+The term is informal, but the experience is well described. Research reviews find difficulty regulating emotions common in adults with ADHD, and many ADHD adults describe anger that comes on fast, feels out of proportion and fades quickly.
+
+### Is anger a symptom of ADHD?
+
+It is not one of the formal diagnostic criteria. Emotional dysregulation, which includes quick temper and irritability, is common in ADHD, and researchers have debated whether it should be treated as a core feature.
+
+### Why do I get so angry over small things?
+
+Usually because the small thing lands on top of a lot of load: overload, frustration, hunger, poor sleep or a feeling of being criticised. With ADHD the emotion can arrive at full strength with very little pause, so the reaction seems out of proportion to the trigger.
+
+### How do I calm down from ADHD rage?
+
+Leave the room before you say anything, give your body something to do, and wait before replying to anyone. Once you are calm, eat, rest and repair with a short apology if you need to. Longer term, learning your early warning signs gives you a chance to step away sooner.
+
+### Can ADHD medication affect anger?
+
+Any change in mood or temper after starting, stopping or changing a medication is worth telling your prescriber about, so they can adjust the treatment if needed. Emotional regulation is also worth raising directly, because it is part of what ADHD treatment can address.
+
+### Is ADHD rage the same as rejection sensitive dysphoria?
+
+They overlap. Rejection sensitive dysphoria is intense pain at real or perceived rejection, and for some people it comes out as anger. ADHD rage is broader and can be set off by frustration, overload or interruptions as well as criticism.
+
 ## Article: ADHD shutdown: what it is, what it looks like, and how it differs from autistic shutdown
 
 URL: https://jmstruijk.com/blog/adhd-shutdown/
@@ -1488,6 +1967,8 @@ Usually several things adding up. Common ingredients include:
 - Hunger, poor sleep, or the end of a demanding day. Many people notice it most when they [get home from work](https://jmstruijk.com/blog/why-you-shut-down-after-work/).
 
 As with autistic meltdowns and shutdowns, the last straw is rarely the cause. It is just the moment the total crossed your limit.
+
+Overwhelm doesn't always come out as a freeze. For some people the same pile-up comes out as a sudden flash of anger instead, which the article on [ADHD rage](https://jmstruijk.com/blog/adhd-rage/) covers.
 
 ### ADHD shutdown vs autistic shutdown
 
@@ -1696,7 +2177,7 @@ Free, not-for-profit debt advice services exist in most countries: NFCC agencies
 
 URL: https://jmstruijk.com/blog/why-you-shut-down-after-work/
 Published: 2026-10-30
-Summary: Restraint collapse in adults: home from work and unable to move, talk or start anything. Why autistic and ADHD adults hit a wall after the day, and what helps.
+Summary: Restraint collapse in adults: home from work and unable to move, talk or start anything. The signs, why autistic and ADHD adults crash after work, and what helps.
 
 Restraint collapse in adults is the crash that comes after holding it together all day. You manage at work, then get home and can't move, talk, decide or start anything. It is common in autistic and ADHD adults, because masking, sensory load and constant decisions cost far more than they appear to, and the bill arrives once you are somewhere safe enough to stop. It is not a diagnosis. The term comes from writing about children, and it describes an experience many adults recognise. A short, protected gap after work that asks nothing of you usually helps more than pushing through.
 
@@ -1713,6 +2194,20 @@ This is extremely common among ADHD and autistic adults, and the explanation is 
 - It tends to arrive at home because home is where it is finally safe to stop.
 - ADHD paralysis, autistic shutdown and ordinary tiredness feel similar but respond to different things.
 - A short, protected gap between work and the rest of the evening helps more than pushing through.
+
+### Signs of restraint collapse in adults
+
+It tends to show up within minutes of getting home, or of the last demand of the day ending. Adults describe:
+
+- Sitting down "for a minute" and being unable to get up again.
+- Being unable to start anything, even small things like eating or changing clothes.
+- Finding it hard to talk, or answering in single words.
+- Snapping at the people you live with over very little, or crying without a clear reason.
+- Not being able to answer simple questions, especially ones that involve a choice.
+- Needing quiet, low light and no one touching you.
+- Scrolling for hours, because it asks nothing of you.
+
+Most people also notice it is worse after days that involved more masking, more people or more noise, even when the work itself was easy.
 
 ### The cost of the day arrives all at once
 
@@ -1761,6 +2256,8 @@ Pick one thing. If something has to happen tonight, choose it before you leave w
 
 Lower the input on the way home. Headphones, the quieter route, a different carriage. Some of the overload happens on the commute itself.
 
+Count the day in advance. On days you know will be heavy, plan a lighter evening before you leave the house. The [spoon theory planner](https://jmstruijk.com/tools/spoon-planner/) shows whether a day's plans fit the energy you have, including what gives some back.
+
 ### Reducing what the day takes
 
 The first hour helps you recover. Making the day itself cheaper means there is less to recover from, and that is where the bigger change usually sits.
@@ -1771,7 +2268,7 @@ That might mean fewer meetings back to back, a quieter desk, written instruction
 
 A flat evening after a demanding day is normal. Every evening being like that is different.
 
-The warning signs are mostly about recovery. If weekends no longer restore you, if a holiday helps for a few days and then the flatness returns, if things you used to manage without thinking are becoming hard, that points towards [burnout](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) rather than tiredness. Burnout does not respond to rest alone, because what needs to change is the load.
+The warning signs are mostly about recovery. If weekends no longer restore you, if a holiday helps for a few days and then the flatness returns, if things you used to manage without thinking are becoming hard, that points towards [burnout](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) rather than tiredness. The guide to [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/) describes what that looks like and how long it tends to last. Burnout does not respond to rest alone, because what needs to change is the load.
 
 If that sounds familiar, or if low mood is creeping in alongside it, it is worth speaking to a doctor. It is also worth looking hard at what the working week is costing, because that is usually the part that has to change.
 
@@ -1800,6 +2297,14 @@ Often a shutdown soon after getting home: speech gets hard, you need quiet and l
 ### Do ADHD adults get restraint collapse?
 
 Many describe it. For ADHD adults the cost of the day is more often the number of decisions, interruptions and tasks held in mind, and the collapse tends to look like paralysis: sitting for an hour unable to start anything. Deciding the evening's one task in advance and taking decisions out of the first hour tend to help.
+
+### How long does restraint collapse last?
+
+It varies. For many adults it is the first hour or two after getting home, and a protected gap with no demands shortens it. After a particularly heavy day it can take the whole evening. If it lasts into the next day, or every evening is lost to it, that points to a load that is too high overall, or to burnout.
+
+### Is restraint collapse the same as a low social battery?
+
+They overlap. A [drained social battery](https://jmstruijk.com/blog/social-battery/) is about people specifically, and it recharges with time alone. Restraint collapse is the wider crash after a whole day of holding it together, including sensory load, decisions and work. [Spoon theory](https://jmstruijk.com/blog/spoon-theory/) is another way of counting the same cost.
 
 ### Is it normal to be too tired to do anything after work?
 
@@ -3597,7 +4102,7 @@ Sensory changes, because they are immediate and cheap, and reading autistic auth
 
 URL: https://jmstruijk.com/blog/audhd-autistic-and-adhd/
 Published: 2026-10-21
-Summary: AuDHD means being both autistic and ADHD. The two sets of needs pull against each other, which is why advice for either one alone tends to fail.
+Summary: AuDHD means being both autistic and ADHD. The signs adults commonly describe, why the two sets of needs pull against each other, and where to get help.
 
 For a long time these two were not allowed to coexist. Diagnostic rules in several countries actively prevented clinicians from recording both, which means a generation of people were given whichever label was noticed first and sent away with half an explanation.
 
@@ -3628,6 +4133,22 @@ Social life runs on the same fault line. You want contact and you want to be lef
 Planning is similar. A real need to know what is happening next, and a complete inability to reliably do the thing that was planned.
 
 > The usual advice fails because it was written for one half. Follow it faithfully and you make the other half worse.
+
+### Signs of AuDHD in adults
+
+There is no AuDHD checklist, because it isn't a diagnosis in its own right, and only an assessment can tell you whether you are autistic, ADHD or both. These are the patterns adults who are both describe most often:
+
+- Needing routine, then getting bored of it and breaking it.
+- Wanting company and needing to be alone, sometimes in the same evening.
+- Being bothered by noise, light or textures while also needing stimulation, such as background noise to concentrate.
+- Interests that become all-consuming, then drop away completely.
+- Being highly organised about some things and chaotic about others.
+- Hyperfocusing for hours on one task and being unable to start another that matters more.
+- Masking twice over: hiding social differences and hiding disorganisation.
+- Being told you can't be autistic because you are too chaotic, or can't be ADHD because you are too organised.
+- Burning out more than once, with each recovery slower than the last.
+
+Plenty of people with only one of the two will recognise some of these. The sign that points towards both is the contradiction: strategies that help one part of your life keep making another part worse.
 
 ### Why it goes unnoticed
 
@@ -3661,7 +4182,15 @@ It is worth saying plainly that AuDHD burnout tends to be severe.
 
 You are running both sets of demands at once. The masking, the sensory management, the social translation, plus the constant executive effort of initiating, remembering, and finishing. Each is tiring. Together they can consume everything without producing much that looks like output, which makes the exhaustion hard to justify to yourself or anyone else.
 
-Recovery is slower than people expect, and it is frequently interrupted. The ADHD side gets bored of resting and starts a project, which delays the recovery the autistic side needed, which deepens the burnout. If you have never managed to rest properly through a burnout, that mechanism may be why.
+Recovery is slower than people expect, and it is frequently interrupted. The ADHD side gets bored of resting and starts a project, which delays the recovery the autistic side needed, which deepens the burnout. If you have never managed to rest properly through a burnout, that mechanism may be why. The guide to [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/) covers the signs and recovery in more detail, and the [spoon theory planner](https://jmstruijk.com/tools/spoon-planner/) can help you see what a day is costing.
+
+### Getting help with AuDHD
+
+If you suspect you are both and have been assessed for only one, the first step is usually going back to whoever assessed you, or to your doctor, and asking about the other. Say specifically what doesn't fit the diagnosis you have. Some services assess for autism and ADHD together and some only do one, so it is worth asking before you are referred. The [adult assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes, and in England the [Right to Choose](https://jmstruijk.com/blog/nhs-right-to-choose-adhd-autism/) article covers choosing a provider.
+
+Day to day, the help that tends to work is practical: adjustments at work that cover both sides, such as a quiet place to work and written instructions with deadlines, covered in [ADHD at work](https://jmstruijk.com/blog/adhd-at-work/) and [autistic at work](https://jmstruijk.com/blog/autism-at-work/). Talking to other AuDHD adults helps many people too, because the contradictions are much easier to explain to someone who lives with them. The [resources page](https://jmstruijk.com/resources/) lists autistic-led and ADHD organisations.
+
+If you are struggling right now, with low mood, exhaustion that isn't lifting or thoughts of ending your life, please talk to a doctor, and see the [crisis lines](https://jmstruijk.com/resources/#crisis).
 
 ### Common questions
 
@@ -3672,6 +4201,14 @@ Yes, and it is common. Diagnostic rules in several countries previously prohibit
 ### Is AuDHD an official diagnosis?
 
 No. It is a community term for having both autism and ADHD. You would be diagnosed with each separately, and no clinician will write AuDHD on a form. The word exists because the combination produces experiences that neither diagnosis describes on its own.
+
+### What are the signs of AuDHD?
+
+Adults who are both autistic and ADHD often describe contradictions: needing routine and getting bored of it, wanting company and needing to be alone, sensory sensitivity alongside a need for stimulation, and being organised about some things and chaotic about others. Only an assessment can tell you whether you are autistic, ADHD or both.
+
+### Where can I get help for AuDHD?
+
+Start with your doctor or the service that assessed you, and ask to be assessed for whichever condition you haven't been. Some services assess both together. Practical help usually means adjustments at work and at home that cover both sets of needs, and many people find it useful to talk to other AuDHD adults.
 
 ### How do I know if I am AuDHD rather than just one?
 
@@ -3715,7 +4252,7 @@ Executive function drops sharply. Cooking, washing, replying to anything. The ca
 
 What causes it is sustained demand without adequate recovery. Masking all day. Managing sensory input you cannot control. Meeting social expectations that require constant translation. None of it registers as work, which is why the exhaustion seems to come from nowhere, and why people experiencing it frequently insist they have no reason to be this tired.
 
-What helps is subtraction. Fewer demands, less sensory input, more time alone, and permission to stop masking. Recovery is often measured in months, not days, and people underestimate this consistently. Pushing through, which is the response most of us learned, makes it substantially worse.
+What helps is subtraction. Fewer demands, less sensory input, more time alone, and permission to stop masking. Recovery is often measured in months, not days, and people underestimate this consistently. Pushing through, which is the response most of us learned, makes it substantially worse. The full guide to [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/) covers the signs, how long it lasts and recovery in more detail.
 
 ### ADHD burnout
 
@@ -3771,7 +4308,7 @@ No. It is a well-described experience in autistic communities and has been the s
 
 ### How long does autistic burnout last?
 
-Accounts vary widely, from weeks to well over a year, and the length depends heavily on whether the demands causing it actually come down. Recovery that keeps being interrupted by a return to the same load tends to extend indefinitely. This is one of the main reasons it is so often underestimated.
+Accounts vary widely, from weeks to well over a year, and the length depends heavily on whether the demands causing it actually come down. The [autistic burnout guide](https://jmstruijk.com/blog/autistic-burnout/) has more on recovery. Recovery that keeps being interrupted by a return to the same load tends to extend indefinitely. This is one of the main reasons it is so often underestimated.
 
 ### Can you have burnout and depression at once?
 
@@ -3827,7 +4364,7 @@ On top of that, suppressing stimming removes your main regulation tool at exactl
 
 The bill arrives afterwards, which is why it is hard to connect to its cause. You were fine at the event. You were fine on the way home. Then you are flat for two days and it looks like nothing happened, because from outside nothing did.
 
-Sustained over years, this is one of the main routes into autistic burnout. It is also associated with anxiety and depression, and with a particular kind of loneliness: being surrounded by people who like a version of you that you built and maintain at considerable expense.
+Sustained over years, this is one of the main routes into [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/). Day to day, it is a large part of why a [social battery](https://jmstruijk.com/blog/social-battery/) runs down so fast. It is also associated with anxiety and depression, and with a particular kind of loneliness: being surrounded by people who like a version of you that you built and maintain at considerable expense.
 
 > People liking the mask is not the same as being known, and the gap between those two is where the loneliness lives.
 
@@ -4207,7 +4744,7 @@ Perfectionism is another. Work gets polished far past the point of usefulness be
 
 Avoidance is the quietest one. Not applying for the job. Not sending the message. Not starting the project, the relationship, the hobby, because trying means the possibility of failing, and failing means the burn. From outside this reads as a lack of ambition. From inside it is a reasonable calculation by someone who knows exactly how much it will hurt.
 
-And sometimes it looks like anger. The pain turns outward, fast, at whoever triggered it. That tends to damage the relationships the sensitivity was trying to protect, which then feeds more fear of rejection.
+And sometimes it looks like anger. The pain turns outward, fast, at whoever triggered it. That tends to damage the relationships the sensitivity was trying to protect, which then feeds more fear of rejection. If anger is the main way it shows up for you, the article on [ADHD rage](https://jmstruijk.com/blog/adhd-rage/) goes into it.
 
 > From outside, RSD often looks like a personality: the people-pleaser, the perfectionist, the person who never quite tries.
 
@@ -4710,7 +5247,7 @@ With a sensory audit and one or two cheap changes, often earplugs and lighting. 
 
 URL: https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/
 Published: 2026-10-21
-Summary: Meltdowns and shutdowns are involuntary responses to overload, one outward and one inward. What each feels like, and what helps during one.
+Summary: Autistic meltdowns and shutdowns are involuntary responses to overload, one outward and one inward. The signs of each in adults, how long a shutdown lasts, and what helps.
 
 An autistic meltdown and an autistic shutdown are both involuntary reactions to overload. In a meltdown the overload comes out: crying, shouting, pacing, a desperate need to get away. In a shutdown it goes in: you go quiet, stop responding, and may find it hard or impossible to speak or move. Both usually follow a build-up of sensory, social or emotional load, neither is chosen, and the same things help with both: less input, fewer questions, space and time.
 
@@ -4757,6 +5294,14 @@ Adult shutdowns are easy to miss, sometimes even by the person having one. Signs
 
 Ambitious about Autism lists going quiet or being unable to speak, feeling frozen or unable to respond, and extreme exhaustion among the signs of a shutdown.
 
+### How long does an autistic shutdown last?
+
+There is no fixed length. Autistic adults commonly describe anything from a few minutes to several hours, and sometimes most of a day. It tends to be shorter when you can get somewhere quiet quickly and nobody is asking you anything, and longer when the input and the questions keep coming.
+
+Recovery usually takes longer than the shutdown itself. Speech may come back before you feel able to use much of it, and many people need the rest of the day, or a long sleep, before they feel normal again.
+
+If a shutdown-like state lasts for days, or you seem to be in one most of the time, that is more likely to be [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/), and it is worth talking to a doctor.
+
 > A meltdown is the system overflowing. A shutdown is the system switching itself off. Both are protection.
 
 ### Meltdown vs shutdown at a glance
@@ -4780,7 +5325,9 @@ The visible trigger is often minor: a plan changing, a noise, a question at the 
 
 That is why the same event can be completely fine one day and the final straw the next. The event did not change. Your remaining capacity did.
 
-Being in autistic burnout lowers the threshold considerably, so meltdowns and shutdowns often become more frequent during burnout, which can be frightening if you do not know why.
+### Meltdowns, shutdowns and burnout
+
+Being in [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/) lowers the threshold considerably, so meltdowns and shutdowns often become more frequent during burnout, which can be frightening if you do not know why. A meltdown or shutdown passes within hours. Burnout lasts months, and meltdowns and shutdowns becoming more frequent can be an early sign of it.
 
 ### Warning signs
 
@@ -4843,6 +5390,14 @@ Usually quiet. The person may stop talking or find speech very hard, stare or st
 ### What is the difference between autistic shutdown and ADHD shutdown?
 
 Autistic shutdown usually follows sensory and social overload and often affects speech and processing. ADHD shutdown usually follows too many demands, decisions or feelings at once and mostly affects starting and choosing. They can look the same from outside, and people who are both autistic and ADHD can have both. See [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/) for more.
+
+### How long does an autistic shutdown last?
+
+It varies. Many autistic adults describe shutdowns lasting from a few minutes to several hours, and recovery afterwards often takes the rest of the day. Quiet and no demands tend to shorten it. A shutdown that seems to last for days is more likely to be autistic burnout.
+
+### How long does an autistic meltdown last?
+
+It varies from person to person. Many people describe meltdowns lasting minutes, and the exhaustion afterwards often lasts much longer. Reducing input and not asking questions tends to help it pass.
 
 ### Do autistic adults have meltdowns?
 
@@ -5228,7 +5783,7 @@ The way out is rarely more reminding. It is moving the managing work out of the 
 
 ### Emotional intensity
 
-Rejection sensitivity can make ordinary relationship friction feel catastrophic. A partner's mild irritation lands as rejection. A request to change something sounds like a judgement of your whole person. The response can be withdrawal, defensiveness, or anger that is out of proportion to what was said.
+Rejection sensitivity can make ordinary relationship friction feel catastrophic. A partner's mild irritation lands as rejection. A request to change something sounds like a judgement of your whole person. The response can be withdrawal, defensiveness, or anger that is out of proportion to what was said. The article on [ADHD rage](https://jmstruijk.com/blog/adhd-rage/) covers that fast, outsized anger and how to handle it between partners.
 
 Emotional intensity runs the other way too. ADHD often brings warmth, enthusiasm, spontaneity and generosity, the qualities many partners fell for in the first place.
 
