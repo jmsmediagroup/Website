@@ -74,7 +74,7 @@ The two can look almost the same from outside: someone goes quiet, stops respond
 | What tends to help | Fewer demands, one tiny next step, often another person nearby | Less sensory input, quiet, low light, no questions, time alone |
 | Often confused with | Laziness, procrastination, not caring | Sulking, rudeness, being withdrawn |
 
-These are tendencies, and plenty of people don't fit them neatly. Plenty of ADHD adults are sensory sensitive, and an autistic shutdown can be triggered by demands as well as noise. If you are [both autistic and ADHD](/blog/audhd-autistic-and-adhd/), you may well have both kinds, sometimes together. The practical test is what helps. If quiet and being alone bring you back, treat it as sensory overload. If a clear, small next step and some company bring you back, treat it as demand overload. The [autistic meltdown vs shutdown](/blog/autistic-meltdown-vs-shutdown/) article covers the autistic side in more detail.
+These are tendencies, and plenty of people don't fit them neatly. Plenty of ADHD adults are sensory sensitive, and an autistic shutdown can be triggered by demands as well as noise. If you are [both autistic and ADHD](/blog/audhd-autistic-and-adhd/), you may well have both kinds, sometimes together. The practical test is what helps. If quiet and being alone bring you back, treat it as sensory overload. If a clear, small next step and some company bring you back, treat it as demand overload. The guide to [autistic shutdown](/blog/autistic-shutdown/) covers the autistic side in more detail, and [autistic meltdown vs shutdown](/blog/autistic-meltdown-vs-shutdown/) compares the two autistic responses.
 
 ## Shutdown, task paralysis and burnout
 

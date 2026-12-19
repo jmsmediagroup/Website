@@ -410,7 +410,7 @@ h3 { font-family: var(--sans); font-weight: 700; font-size: 20px; line-height: 1
 @media (max-width: 560px) { .book-cta { grid-template-columns: 1fr; padding: 22px; } .book-cta-cover .cover-frame img { width: 104px; } }
 
 .author-box { display: flex; gap: 20px; align-items: center; padding: 26px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-top: 40px; }
-.author-box img { width: 76px; height: 76px; flex: none; border-radius: 50%; object-fit: cover; object-position: center top; }
+.author-box img { width: 76px; height: 76px; flex: none; border-radius: 50%; object-fit: cover; object-position: center 40%; }
 .author-label { font-family: var(--cond); font-weight: 600; font-size: 13.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
 .author-box p { font-size: 16px; line-height: 1.55; color: var(--ink-2); }
 .author-box a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }

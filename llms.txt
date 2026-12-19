@@ -2,7 +2,7 @@
 
 > J.M. Struijk writes practical books for adults with ADHD, autism, or both. J.M. was diagnosed as an adult with Asperger's (now part of the autism spectrum) and ADHD, and has raised a son alone since the boy was about three. The books come from that experience and from published research. J.M. is not a clinician.
 
-The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 45 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
+The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 50 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
 
 ## Author
 
@@ -87,6 +87,11 @@ The burnout guide links the other groups, because burnout often grows out of mon
 
 Long-form writing on ADHD and autism, from lived experience. Not clinical guidance.
 
+- [Autistic shutdown in adults: what it is, the signs, how long it lasts and what helps](https://jmstruijk.com/blog/autistic-shutdown/): An autistic shutdown is an involuntary freeze when overload gets too much: speech, movement and thinking go offline. Signs in adults, causes, and what helps. Published 2026-12-19.
+- [Autistic inertia: why starting, stopping and switching are so hard](https://jmstruijk.com/blog/autistic-inertia/): Autistic inertia is trouble starting, stopping or switching activities, even ones you enjoy. What it feels like, how it differs from ADHD paralysis, what helps. Published 2026-12-19.
+- [Monotropism: the attention tunnel theory of autism, explained for adults](https://jmstruijk.com/blog/monotropism/): Monotropism is a theory that autistic attention is pulled into a few interests at a time. Who proposed it, what it explains in daily life and how people use it. Published 2026-12-19.
+- [AuDHD burnout: the signs, why it is easy to miss, and how people recover](https://jmstruijk.com/blog/audhd-burnout/): AuDHD burnout is burnout in adults who are both autistic and ADHD. The signs, why the mix makes it easy to miss, how it differs from depression, and what helps. Published 2026-12-19.
+- [Hyperfixation: what it means, how it shows up in ADHD and autism, and when it's a problem](https://jmstruijk.com/blog/hyperfixation/): Hyperfixation is an informal word for an intense interest that takes over your attention for a while. What it means in ADHD and autism, and when it's a problem. Published 2026-12-19.
 - [Autistic burnout in adults: signs, how long it lasts, and recovery](https://jmstruijk.com/blog/autistic-burnout/): Autistic burnout is long-lasting exhaustion, loss of skills and lower tolerance for noise, light and people. The signs in adults, how long it lasts, and what helps recovery. Published 2026-12-16.
 - [Spoon theory explained: what it means, and how autistic and ADHD adults use it](https://jmstruijk.com/blog/spoon-theory/): Spoon theory explained: your energy for the day is a handful of spoons, and everything costs some. Where it came from, why it fits autism and ADHD, and how to use it. Published 2026-12-16.
 - [Social battery: what it means when yours runs low, and why autistic and ADHD adults drain faster](https://jmstruijk.com/blog/social-battery/): Your social battery is how much contact you can manage before you need time alone. Signs it's low, why autistic and ADHD adults drain faster, and how to recharge. Published 2026-12-16.

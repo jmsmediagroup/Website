@@ -94,7 +94,7 @@ It is worth saying plainly that AuDHD burnout tends to be severe.
 
 You are running both sets of demands at once. The masking, the sensory management, the social translation, plus the constant executive effort of initiating, remembering, and finishing. Each is tiring. Together they can consume everything without producing much that looks like output, which makes the exhaustion hard to justify to yourself or anyone else.
 
-Recovery is slower than people expect, and it is frequently interrupted. The ADHD side gets bored of resting and starts a project, which delays the recovery the autistic side needed, which deepens the burnout. If you have never managed to rest properly through a burnout, that mechanism may be why. The guide to [autistic burnout](/blog/autistic-burnout/) covers the signs and recovery in more detail, and the [spoon theory planner](/tools/spoon-planner/) can help you see what a day is costing.
+Recovery is slower than people expect, and it is frequently interrupted. The ADHD side gets bored of resting and starts a project, which delays the recovery the autistic side needed, which deepens the burnout. If you have never managed to rest properly through a burnout, that mechanism may be why. The guide to [autistic burnout](/blog/autistic-burnout/) covers the signs and recovery in more detail, and the [spoon theory planner](/tools/spoon-planner/) can help you see what a day is costing. [AuDHD burnout](/blog/audhd-burnout/) has its own article, with the signs and what helps recovery.
 
 ## Getting help with AuDHD
 

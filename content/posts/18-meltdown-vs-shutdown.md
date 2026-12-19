@@ -46,7 +46,7 @@ You become less responsive, sometimes almost unresponsive. Speech can become ver
 
 Shutdowns are missed constantly, because they are quiet. From outside they can look like sulking, rudeness or being withdrawn. People get criticised for not replying or for "going silent", when what was happening was a system protecting itself from more input.
 
-Many people, particularly those who learned early that outward reactions were unacceptable, have far more shutdowns than meltdowns.
+Many people, particularly those who learned early that outward reactions were unacceptable, have far more shutdowns than meltdowns. The guide to [autistic shutdown in adults](/blog/autistic-shutdown/) covers shutdowns on their own: the signs, what sets them off and what helps afterwards.
 
 ## Signs of an autistic shutdown in adults
 

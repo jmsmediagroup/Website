@@ -134,4 +134,4 @@ Yes. Many adults recognise autistic burnout years before they are diagnosed, and
 
 ### What is AuDHD burnout?
 
-People who are both autistic and ADHD often describe burnout with features of both: the sensory and social exhaustion of autistic burnout, and the backlog and crash cycle of ADHD burnout. The [AuDHD article](/blog/audhd-autistic-and-adhd/) covers how the two sets of needs pull against each other.
+People who are both autistic and ADHD often describe burnout with features of both: the sensory and social exhaustion of autistic burnout, and the backlog and crash cycle of ADHD burnout. The [AuDHD article](/blog/audhd-autistic-and-adhd/) covers how the two sets of needs pull against each other, and [AuDHD burnout](/blog/audhd-burnout/) goes through the burnout itself.

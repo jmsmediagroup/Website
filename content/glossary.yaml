@@ -60,7 +60,7 @@
     An informal term for someone who is both autistic and ADHD. It is not a separate diagnosis, since each
     condition is diagnosed on its own. The word exists because the combination produces conflicts, such as
     needing routine while craving novelty, that neither diagnosis describes alone.
-  see: [/blog/audhd-autistic-and-adhd/]
+  see: [/blog/audhd-burnout/, /blog/audhd-autistic-and-adhd/]
 
 - term: Autism
   slug: autism
@@ -80,7 +80,7 @@
     usually caused by sustained masking and demands that exceed capacity over months or years. It is widely
     described by autistic adults but is not a formal diagnosis. It differs from depression, although the two
     can occur together.
-  see: [/blog/autistic-burnout/, /blog/autistic-burnout-vs-adhd-burnout-vs-depression/]
+  see: [/blog/audhd-burnout/, /blog/autistic-burnout/, /blog/autistic-burnout-vs-adhd-burnout-vs-depression/]
 
 - term: Body doubling
   slug: body-doubling
@@ -188,7 +188,7 @@
     A theory of autism proposing that autistic attention tends to concentrate deeply on a small number of
     interests at once, instead of spreading across many. It is used to explain both the depth of autistic focus
     and the difficulty of switching between tasks.
-  see: [/blog/audhd-autistic-and-adhd/]
+  see: [/blog/monotropism/, /blog/audhd-autistic-and-adhd/]
 
 - term: Neurodiversity
   slug: neurodiversity
@@ -238,7 +238,7 @@
     A response to overwhelm in which a person withdraws and becomes less responsive, sometimes temporarily losing
     the ability to speak or move easily. Like a meltdown it is involuntary, but the reaction turns inward rather
     than outward.
-  see: [/blog/autistic-meltdown-vs-shutdown/]
+  see: [/blog/autistic-shutdown/, /blog/autistic-meltdown-vs-shutdown/]
 
 - term: Special interest
   slug: special-interest
@@ -246,6 +246,7 @@
   definition: >-
     An intense, long-lasting interest that an autistic person finds deeply absorbing. Many autistic adults
     describe their special interests as a source of joy and regulation rather than simply a hobby.
+  see: [/blog/hyperfocus-vs-hyperfixation-vs-special-interest/, /blog/hyperfixation/]
 
 - term: Spoon theory
   slug: spoon-theory

@@ -103,7 +103,7 @@ The quick fixes get you through an afternoon. These make the afternoons less fre
 
 This is worth saying plainly, because most of us were told otherwise for years.
 
-Laziness is not wanting to do something and choosing not to. Task paralysis is wanting to do something, choosing to do it, and finding that the choice does not turn into action. The two look the same from outside and feel nothing alike from inside.
+Laziness is not wanting to do something and choosing not to. Task paralysis is wanting to do something, choosing to do it, and finding that the choice does not turn into action. The two look the same from outside and feel nothing alike from inside. Autistic adults describe a similar stuck feeling called [autistic inertia](/blog/autistic-inertia/), which also makes it hard to stop once they have started.
 
 The confusion does real damage. If you believe you are lazy, the obvious fix is to try harder: more pressure, more self-criticism, more weight on the task. The harder you push on the wall, the taller it gets.
 

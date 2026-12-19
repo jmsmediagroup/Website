@@ -54,7 +54,7 @@ Hyperfixation is not a diagnostic term and does not appear in any clinical frame
 
 That is a real pattern and worth having a word for. Six weeks where you learn everything about bread, buy the equipment, bake constantly, and then one day do not. The flour stays in the cupboard. Nothing went wrong, and the interest does not come back on request.
 
-The word gets used by both ADHD and autistic people, and the ambiguity is the problem with it. When someone says hyperfixation they might mean a long hyperfocus state, a short-lived special interest, or something closer to a phase. Context usually sorts it out, but not always.
+The word gets used by both ADHD and autistic people, and the ambiguity is the problem with it. When someone says hyperfixation they might mean a long hyperfocus state, a short-lived special interest, or something closer to a phase. Context usually sorts it out, but not always. There is more on the word itself, and on when a hyperfixation starts to cost you, in [what hyperfixation means](/blog/hyperfixation/).
 
 ## Side by side
 
@@ -73,7 +73,7 @@ The table is tidier than life. Plenty of people experience all three, and [AuDHD
 
 There is one idea that explains the overlap better than any amount of defining terms, and it is worth knowing about.
 
-Monotropism describes a mind that pulls most of its available attention into a small number of channels at a time, rather than spreading it thinly across many. It came from autistic thinkers describing their own attention rather than from observation of autistic people by others, which is part of why it tends to land.
+Monotropism describes a mind that pulls most of its available attention into a small number of channels at a time, rather than spreading it thinly across many. It came from autistic thinkers describing their own attention rather than from observation of autistic people by others, which is part of why it tends to land. The full article on [monotropism](/blog/monotropism/) explains the theory and what it accounts for.
 
 If attention works that way, then a lot of things follow without needing separate explanations. Deep absorption is the normal mode rather than a special event. Interruption is genuinely painful, not merely annoying, because it costs the whole channel rather than a moment. Switching tasks is expensive. And the experience of being inside an interest is much the same whether the interest lasts a fortnight or thirty years.
 
