@@ -4,7 +4,7 @@ seo_title: "AuDHD in adults: signs, traits and what actually helps"
 slug: audhd-autistic-and-adhd
 description: "AuDHD means being both autistic and ADHD. The signs adults commonly describe, why the two sets of needs pull against each other, and where to get help."
 date: 2026-10-21
-updated: 2026-12-16
+updated: 2026-12-20
 featured: 3
 keywords: audhd, audhd symptoms, audhd signs, audhd help, audhd traits in adults, autistic and adhd, adhd and autism together, audhd traits, autism adhd comorbidity, audhd burnout
 book: late-diagnosed-adhd-workbook
@@ -16,18 +16,18 @@ related:
   - rejection-sensitive-dysphoria
 ---
 
-For a long time these two were not allowed to coexist. Diagnostic rules in several countries actively prevented clinicians from recording both, which means a generation of people were given whichever label was noticed first and sent away with half an explanation.
+For a long time these two were not allowed to coexist. Until 2013 the American diagnostic manual, the DSM-IV, [did not allow ADHD to be diagnosed alongside autism](https://doi.org/10.1186/s13229-016-0072-1), and the World Health Organization's ICD-10 also [treated the two as mutually exclusive](https://doi.org/10.3389/fpsyt.2022.837424). That meant many people were given whichever label was noticed first and sent away with half an explanation.
 
-That changed. Plenty of us had already spent decades finding that advice for one condition kept failing in ways that advice for the other would have predicted.
+That changed when the DSM-5 removed the rule in 2013. Plenty of us had already spent decades finding that advice for one condition kept failing in ways that advice for the other would have predicted.
 
 AuDHD is the informal term for being both. It is not two conditions sitting side by side, politely taking turns. The interaction produces something with its own shape.
 
 ## Key takeaways
 
 - AuDHD is autism and ADHD together, and the two sets of needs frequently contradict each other.
-- Advice written for either condition alone tends to fail, because following it worsens the other side.
+- In my experience, advice written for either condition alone tends to fail, because following it worsens the other side.
 - The contradictions can make people appear less affected than they are, which delays identification.
-- Burnout tends to arrive harder, because both sets of demands are being managed at once.
+- In my experience, and in what other AuDHD adults describe, burnout arrives harder, because both sets of demands are being managed at once.
 - Designing for the conflict directly works better than picking a side.
 
 ## The contradiction
@@ -38,7 +38,7 @@ One part of you needs routine, predictability, and sameness. The same meal, the 
 
 So you build a beautiful system. It works. The autistic part relaxes into the structure, which is a real relief. Then around week three the ADHD part has had enough, the system becomes intolerable, and you abandon something that was working perfectly well for reasons you cannot defend.
 
-This happens with food, with work, with sleep, with hobbies, with the layout of a room. It is the defining pattern.
+This happens with food, with work, with sleep, with hobbies, with the layout of a room. For me it is the defining pattern.
 
 Social life runs on the same fault line. You want contact and you want to be left alone, often within the same hour. Socialising is draining in the autistic way and sought out in the ADHD way, which produces a cycle of overcommitting, enjoying it, and then needing to vanish for a fortnight.
 
@@ -64,13 +64,13 @@ Plenty of people with only one of the two will recognise some of these. The sign
 
 ## Why it goes unnoticed
 
-The two sides partially cancel out, which makes AuDHD people look more functional than they are.
+A common idea in the AuDHD community is that the two sides partly hide each other, which can make people look more functional than they are. There isn't research on this yet, but it matches my experience.
 
 The ADHD chaos is dampened by autistic systems and rule-following, so you are not as visibly disorganised as ADHD alone would predict. The autistic rigidity is softened by ADHD flexibility and distractibility, so you are not as visibly rigid as autism alone would predict. From outside, neither picture is complete, so neither gets investigated.
 
 What shows up instead is cost. Anxiety, depression, exhaustion, a sense of working extraordinarily hard for ordinary results. Those get treated, sometimes for years, with mixed results, because the treatment is aimed at the smoke.
 
-The other reason is sequencing. Many people get one diagnosis, work hard on it, and find that a stubborn remainder does not respond. That remainder is frequently the other condition. If you have been told you have ADHD and the ADHD strategies only partly work, or you have been identified as autistic and your life is still chaotic in ways autism does not explain, it is worth considering.
+The other reason is sequencing. Many people get one diagnosis, work hard on it, and find that a stubborn remainder does not respond. That remainder can be the other condition. If you have been told you have ADHD and the ADHD strategies only partly work, or you have been identified as autistic and your life is still chaotic in ways autism does not explain, it is worth considering.
 
 ## What actually helps
 
@@ -82,19 +82,19 @@ Keep several systems in rotation rather than searching for the perfect one. Expe
 
 Protect the non-negotiable sensory things absolutely, and let the novelty happen elsewhere. Sensory overload does not become more tolerable because the ADHD side wants excitement. Keep the environment stable and let the stimulation come from ideas, projects or people.
 
-Make rest more specific than the word suggests. Autistic recovery usually means low sensory input and no demands. ADHD recovery usually means stimulation and novelty. Doing one when you need the other leaves you unrested, and most people have to learn to tell the difference deliberately, because both register vaguely as tiredness.
+Make rest more specific than the word suggests. For me, autistic recovery means low sensory input and no demands, and ADHD recovery means stimulation and novelty. Doing one when you need the other leaves me unrested, and I had to learn to tell the difference deliberately, because both register vaguely as tiredness.
 
-Shrink transitions wherever you can. Switching tasks is costly for the autistic side and the ADHD side both, for different reasons, which makes it unusually expensive for AuDHD people. Fewer, longer blocks beat a day full of context switches.
+Shrink transitions wherever you can. In my experience switching tasks is costly for the autistic side and the ADHD side both, for different reasons, which makes it unusually expensive. Fewer, longer blocks beat a day full of context switches.
 
 Learn which kind of overload you are in. Shutdowns can come from either side: sensory and social overload on the autistic side, too many demands and decisions on the ADHD side. They need different things, and the articles on [ADHD shutdown](/blog/adhd-shutdown/) and [autistic meltdown vs shutdown](/blog/autistic-meltdown-vs-shutdown/) explain how to tell which is which.
 
 ## About burnout
 
-It is worth saying plainly that AuDHD burnout tends to be severe.
+There is little research on AuDHD burnout specifically, but in my experience, and in what other AuDHD adults describe, it tends to be severe.
 
 You are running both sets of demands at once. The masking, the sensory management, the social translation, plus the constant executive effort of initiating, remembering, and finishing. Each is tiring. Together they can consume everything without producing much that looks like output, which makes the exhaustion hard to justify to yourself or anyone else.
 
-Recovery is slower than people expect, and it is frequently interrupted. The ADHD side gets bored of resting and starts a project, which delays the recovery the autistic side needed, which deepens the burnout. If you have never managed to rest properly through a burnout, that mechanism may be why. The guide to [autistic burnout](/blog/autistic-burnout/) covers the signs and recovery in more detail, and the [spoon theory planner](/tools/spoon-planner/) can help you see what a day is costing. [AuDHD burnout](/blog/audhd-burnout/) has its own article, with the signs and what helps recovery.
+Recovery is often slower than people expect, and it is often interrupted. The ADHD side gets bored of resting and starts a project, which delays the recovery the autistic side needed, which deepens the burnout. If you have never managed to rest properly through a burnout, that mechanism may be why. The guide to [autistic burnout](/blog/autistic-burnout/) covers the signs and recovery in more detail, and the [spoon theory planner](/tools/spoon-planner/) can help you see what a day is costing. [AuDHD burnout](/blog/audhd-burnout/) has its own article, with the signs and what helps recovery.
 
 ## Getting help with AuDHD
 
@@ -102,13 +102,19 @@ If you suspect you are both and have been assessed for only one, the first step 
 
 Day to day, the help that tends to work is practical: adjustments at work that cover both sides, such as a quiet place to work and written instructions with deadlines, covered in [ADHD at work](/blog/adhd-at-work/) and [autistic at work](/blog/autism-at-work/). Talking to other AuDHD adults helps many people too, because the contradictions are much easier to explain to someone who lives with them. The [resources page](/resources/) lists autistic-led and ADHD organisations.
 
-If you are struggling right now, with low mood, exhaustion that isn't lifting or thoughts of ending your life, please talk to a doctor, and see the [crisis lines](/resources/#crisis).
+If you are struggling right now, with low mood or exhaustion that isn't lifting, please talk to a doctor. If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](/resources/#crisis).
+
+## Sources
+
+- [Grzadzinski R, Dick C, Lord C, Bishop S. Parent-reported and clinician-observed autism spectrum disorder (ASD) symptoms in children with attention deficit/hyperactivity disorder (ADHD): implications for practice under DSM-5. Molecular Autism, 2016](https://doi.org/10.1186/s13229-016-0072-1).
+- [Hours C, Recasens C, Baleyte JM. ASD and ADHD Comorbidity: What Are We Talking About? Frontiers in Psychiatry, 2022](https://doi.org/10.3389/fpsyt.2022.837424).
+- [What is autism?](https://www.nhs.uk/conditions/autism/what-is-autism/), NHS.
 
 ## Common questions
 
 ### Can you have both autism and ADHD?
 
-Yes, and it is common. Diagnostic rules in several countries previously prohibited recording both, which is why many adults were given only one. Those rules have changed, though clinical practice has not caught up everywhere, and some assessors still look for one at a time.
+Yes. The [NHS](https://www.nhs.uk/conditions/autism/what-is-autism/) says ADHD is more common in autistic people, and [studies report](https://doi.org/10.3389/fpsyt.2022.837424) that half or more of autistic people also meet the criteria for ADHD, though some researchers question how much of that overlap is real. Until 2013 the DSM-IV did not allow both to be diagnosed together, which is why many adults were given only one. The DSM-5 removed that rule, but services still differ in whether they assess for both.
 
 ### Is AuDHD an official diagnosis?
 
@@ -128,8 +134,8 @@ Usually through the contradictions. Needing routine and destroying it. Wanting p
 
 ### Do the traits cancel each other out?
 
-They mask each other from the outside, which is different from cancelling out internally. The effort of managing both continues regardless of how it appears. This is a large part of why AuDHD people are often identified late and are frequently told they seem fine.
+Many AuDHD adults describe them hiding each other from the outside, which is different from cancelling out internally. The effort of managing both continues regardless of how it appears. I think this is part of why AuDHD people are often identified late and told they seem fine.
 
 ### Where should I start?
 
-With the conflict itself rather than with either condition separately. Work out which of your needs are sensory and non-negotiable, and which are about stimulation and can be moved. [The Late-Diagnosed ADHD Workbook](https://www.amazon.com/dp/B0HBLVP38R) and [The Late-Diagnosed Autistic Workbook](https://www.amazon.com/dp/B0HBNKNWZC) are written to be used together for exactly this reason.
+With the conflict itself rather than with either condition separately. Work out which of your needs are sensory and non-negotiable, and which are about stimulation and can be moved. My books [The Late-Diagnosed ADHD Workbook](https://www.amazon.com/dp/B0HBLVP38R) and [The Late-Diagnosed Autistic Workbook](https://www.amazon.com/dp/B0HBNKNWZC) are written to be used together for exactly this reason.

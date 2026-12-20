@@ -4,6 +4,7 @@ seo_title: "The ADHD tax: what it costs and why budgeting misses it"
 slug: adhd-tax-what-it-costs
 description: "The ADHD tax is money lost to late fees, forgotten subscriptions and replacing things you own. Where it goes, and why budgeting advice misses it."
 date: 2026-10-21
+updated: 2026-12-20
 featured: 1
 keywords: adhd tax, adhd and money, adhd late fees, adhd impulsive spending, adhd forgotten subscriptions, adhd finances
 book: adhd-tax
@@ -27,7 +28,7 @@ I have paid this tax for most of my adult life, and for most of that time I thou
 - It hides in small amounts across many categories, which is exactly why it never shows up as a line in a budget.
 - Shame keeps the number unknown, and an unknown number cannot be reduced.
 - Systems that survive a bad week work. Systems that need you to remember do not.
-- Counting it once, honestly, is usually the thing that changes the most.
+- Counting it once, honestly, was the thing that changed the most for me.
 
 ## Where the money actually goes
 
@@ -87,9 +88,22 @@ Count the last three months.
 
 Open your statements, write down anything that was a fee, a forgotten renewal, a replacement, or a late charge, and total it. Do not categorise it, do not judge it, do not plan yet. Just get the number.
 
-Most people find it is larger than the feeling they had, and more fixable than they feared, because four or five sources usually account for the bulk of it. That is a tractable problem. The feeling of being bad with money is not.
+When I did it, the total was larger than the feeling I'd had and more fixable than I'd feared, because four or five sources made up most of it. That is a tractable problem. The feeling of being bad with money is not.
 
 If you would rather not do it on paper, the [ADHD Tax Calculator](/tools/adhd-tax-calculator/) walks through the same seven categories as the worksheet in the book and adds them up for you.
+
+## When to get help
+
+If bills or debt have got beyond what you can sort out yourself, free, confidential debt advice is listed on the [resources page](/resources/#money). If anyone wants a fee to manage your debt, try one of those first.
+
+If you think you might have ADHD and have never been assessed, see a GP if it is affecting your work, studies or relationships, which is the point at which the NHS suggests booking an appointment. The [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes.
+
+Money trouble and mental health feed each other. In the Swedish study, financial distress in adults with ADHD was linked with a fourfold higher risk of suicide. If money worries have left you thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](/resources/#crisis).
+
+## Sources
+
+- [Beauchaine TP, Ben-David I, Bos M. ADHD, financial distress, and suicide in adulthood: A population study. Science Advances, 2020](https://doi.org/10.1126/sciadv.aba1551).
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
 
 ## Common questions
 
@@ -99,7 +113,7 @@ No, and it is worth being clear about that. It is a community term, not a clinic
 
 ### Does this mean people with ADHD are bad with money?
 
-It means executive function and money management overlap heavily, and ADHD affects executive function. Plenty of people with ADHD are thoughtful about money and still pay this tax, because the cost comes from initiation and follow-through rather than from values or intelligence. That distinction matters for choosing what to fix.
+No, though the link with money trouble is real. The NHS lists being forgetful, finding it hard to organise your time and making quick decisions without thinking about the result among the signs of [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), and all three cost money. A study of credit records in Sweden found that adults with ADHD start out with normal default rates, but in middle age they [default on far more payments and end up with poorer credit](https://doi.org/10.1126/sciadv.aba1551). Plenty of people with ADHD are thoughtful about money and still pay this tax, because the cost comes from initiation and follow-through rather than from values or intelligence. That distinction matters for choosing what to fix.
 
 ### How do I know if a purchase was impulsive or just convenient?
 
@@ -107,8 +121,8 @@ Ask whether you would make the same choice again knowing what it cost. Paying ex
 
 ### Will medication fix the ADHD tax?
 
-That is a question for a prescriber, not for me, and the answer varies a great deal between people. What I can say is that medication changes capacity, and systems change how much capacity a task requires. People I know who have found the most relief usually did both, and still needed the systems on the days capacity was low.
+That is a question for a prescriber, not for me, and the answer varies a great deal between people. In the Swedish credit study, ADHD stimulant prescriptions were not linked with better financial behaviour. What I can say is that medication changes capacity, and systems change how much capacity a task requires. People I know who have found the most relief usually did both, and still needed the systems on the days capacity was low.
 
 ### Where should I start if the whole thing feels overwhelming?
 
-Start with autopay on your three largest recurring bills, because late fees and interest tend to be the most expensive single category and the easiest to remove permanently. One afternoon of setup removes a recurring failure point for years. Everything else can wait until that is done.
+Start with autopay on your three largest recurring bills. In my experience late fees and interest are the most expensive category, and the easiest to remove. One afternoon of setup takes away a failure point that would otherwise come round every month. Everything else can wait until that is done.
