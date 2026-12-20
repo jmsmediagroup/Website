@@ -83,7 +83,7 @@ Get professional help if your anger is damaging relationships or work, if you ha
 
 Irritability and anger can also be part of other conditions, including depression and anxiety, so a doctor's view is useful, especially if you have not been assessed for ADHD. The [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes.
 
-If anyone is in immediate danger, call emergency services. If you are thinking about ending your life, call or text 988 in the US, or see the [crisis lines for other countries](/resources/#crisis).
+If anyone is in immediate danger, call emergency services. If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](/resources/#crisis).
 
 ## Sources
 

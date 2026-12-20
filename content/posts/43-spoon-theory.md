@@ -4,6 +4,7 @@ seo_title: "Spoon theory explained, and how autistic and ADHD adults use it"
 slug: spoon-theory
 description: "Spoon theory explained: your energy for the day is a handful of spoons, and everything costs some. Where it came from, why it fits autism and ADHD, and how to use it."
 date: 2026-12-16
+updated: 2026-12-20
 keywords: spoon theory, spoon theory explained, spoon theory autism, spoon theory adhd, what is spoon theory, out of spoons, spoonie, energy accounting autism, christine miserandino spoon theory
 book: adhd-burnout-recovery
 about: [spoon-theory, autism, adhd]
@@ -94,10 +95,18 @@ Some people prefer a [social battery](/blog/social-battery/), which drains with 
 
 Spoon theory started in the chronic illness community, and many people there are glad to see it used more widely. It is worth remembering where it came from, and crediting Miserandino when you explain it.
 
+## When to get help
+
+Running short of spoons now and then is part of life. It is worth talking to a doctor if your energy keeps shrinking however carefully you plan, if rest and weekends no longer restore you, or if low mood, hopelessness or loss of interest are setting in. The National Autistic Society notes that autistic fatigue can lead to burnout, and the [first study of autistic burnout](https://doi.org/10.1089/aut.2019.0079) described exhaustion, loss of skills and lower tolerance of noise and light, typically lasting three months or more. The NHS also suggests [seeing a GP](https://www.nhs.uk/symptoms/tiredness-and-fatigue/) if you have felt tired for a few weeks without knowing why, because tiredness that does not get better can be a sign of a medical condition.
+
+If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](/resources/#crisis).
+
 ## Sources
 
-- [The Spoon Theory](https://butyoudontlooksick.com/articles/written-by-christine/the-spoon-theory/), Christine Miserandino, But You Don't Look Sick, 2003.
+- [The Spoon Theory](https://butyoudontlooksick.com/articles/written-by-christine/the-spoon-theory/), Christine Miserandino, But You Don't Look Sick, 2003 ([PDF copy](https://cdn.totalcomputersusa.com/butyoudontlooksick.com/uploads/2010/02/BYDLS-TheSpoonTheory.pdf)).
 - [Autistic fatigue: a guide for autistic adults](https://www.autism.org.uk/advice-and-guidance/mental-health/autistic-fatigue/autistic-adults), National Autistic Society, on energy accounting.
+- [Tiredness and fatigue](https://www.nhs.uk/symptoms/tiredness-and-fatigue/), NHS.
+- [Raymaker DM, Teo AR, Steckler NA, et al. "Having All of Your Internal Resources Exhausted Beyond Measure and Being Left with No Clean-Up Crew": Defining Autistic Burnout. Autism in Adulthood, 2020;2(2):132-143](https://doi.org/10.1089/aut.2019.0079).
 
 ## Common questions
 

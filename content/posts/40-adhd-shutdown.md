@@ -4,6 +4,7 @@ seo_title: "ADHD shutdown in adults: signs, causes, and ADHD vs autistic shutdow
 slug: adhd-shutdown
 description: "An ADHD shutdown is when overwhelm makes you freeze: you stop responding, deciding or starting anything. What it looks like, how it differs from autistic shutdown, and what helps."
 date: 2026-12-10
+updated: 2026-12-20
 keywords: adhd shutdown, adhd shutdown in adults, adhd shutdown symptoms, adhd freeze, adhd overwhelmed shut down, adhd shutdown vs autistic shutdown, adhd emotional shutdown
 book: adhd-burnout-recovery
 about: [adhd, autism, executive-dysfunction]
@@ -28,7 +29,7 @@ An ADHD shutdown is what happens when there is too much to handle at once and yo
 
 ## What an ADHD shutdown is
 
-ADHD affects executive function, the set of mental skills you use to plan, prioritise, start tasks and switch between them. These skills have limited capacity in everyone. With ADHD the capacity tends to be smaller and less reliable, and it runs out sooner.
+ADHD affects executive function, the set of mental skills you use to plan, prioritise, start tasks and switch between them. These skills have limited capacity in everyone. Many ADHD adults describe that capacity as smaller and less reliable than other people's, and say it runs out sooner.
 
 A shutdown is what it looks like when it runs out. The demands keep arriving, the brain can't sort them into an order, and instead of picking one it stops picking at all.
 
@@ -127,7 +128,7 @@ Talk to a doctor if shutdowns are happening most days, lasting for days at a tim
 
 A shutdown-like state can also be part of other conditions, including depression, anxiety and trauma-related responses, so a professional view is worth having. If you don't have an ADHD diagnosis and think you might have ADHD, the [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes.
 
-If you are ever in danger or thinking about ending your life, call or text 988 in the US, or see the [crisis lines for other countries](/resources/#crisis).
+If you are ever in danger or thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](/resources/#crisis).
 
 ## Sources
 

@@ -101,7 +101,7 @@ To plan it out, the free [autistic burnout recovery planner](/tools/autistic-bur
 
 See a doctor if you are not improving after a few months of lighter load, if you are losing the ability to look after yourself, or if low mood, hopelessness or loss of interest are setting in. People in the 2020 study described suicidal behaviour among the effects of autistic burnout, and in the 2026 interview study not knowing why it was happening led a few people to think about suicide. If you are having thoughts of ending your life, get help now rather than waiting for the burnout to lift.
 
-If you think you might be autistic, ADHD or both and have never been assessed, the [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes. If you are in danger, call or text 988 in the US, or see the [crisis lines for other countries](/resources/#crisis).
+If you think you might be autistic, ADHD or both and have never been assessed, the [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes. If you are in danger, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](/resources/#crisis).
 
 ## Sources
 

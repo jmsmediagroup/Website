@@ -15,18 +15,18 @@ related:
   - autistic-burnout-vs-adhd-burnout-vs-depression
 ---
 
-Restraint collapse in adults is the crash that comes after holding it together all day. You manage at work, then get home and can't move, talk, decide or start anything. It is common in autistic and ADHD adults, because masking, sensory load and constant decisions cost far more than they appear to, and the bill arrives once you are somewhere safe enough to stop. It is not a diagnosis. The term comes from writing about children, and it describes an experience many adults recognise. A short, protected gap after work that asks nothing of you usually helps more than pushing through.
+Restraint collapse in adults is the crash that comes after holding it together all day. You manage at work, then get home and can't move, talk, decide or start anything. Many autistic and ADHD adults describe it. Masking, sensory load and constant decisions cost far more than they appear to, and the bill tends to arrive once you are somewhere safe enough to stop. It is not a diagnosis. The term was coined for children who fall apart after school, and many adults recognise the same thing in themselves. In my experience, a short, protected gap after work that asks nothing of you helps more than pushing through.
 
 You get home, sit down for a minute in your coat, and an hour later you are still there. The phone is in your hand, unread. You meant to eat, reply to a message, put a wash on. Nothing has happened, and the part of you that would normally make it happen is not answering.
 
 Then someone asks what you want for dinner and the question feels physically impossible to answer.
 
-This is extremely common among ADHD and autistic adults, and the explanation is fairly ordinary: the working day cost a great deal more than it appeared to.
+Plenty of ADHD and autistic adults describe exactly this, and the likely explanation is fairly ordinary: the working day cost a great deal more than it appeared to.
 
 ## Key takeaways
 
 - The collapse usually reflects how much the working day cost, not how hard the evening is.
-- Masking, sensory load and constant decisions all draw on the same limited capacity.
+- Masking, sensory load, other people and constant decisions all add to the cost of the day.
 - It tends to arrive at home because home is where it is finally safe to stop.
 - ADHD paralysis, autistic shutdown and ordinary tiredness feel similar but respond to different things.
 - A short, protected gap between work and the rest of the evening helps more than pushing through.
@@ -43,17 +43,17 @@ It tends to show up within minutes of getting home, or of the last demand of the
 - Needing quiet, low light and no one touching you.
 - Scrolling for hours, because it asks nothing of you.
 
-Most people also notice it is worse after days that involved more masking, more people or more noise, even when the work itself was easy. Being around people is the part a [drained social battery](/blog/social-battery/) describes.
+Many people also notice it is worse after days that involved more masking, more people or more noise, even when the work itself was easy. Being around people is the part a [drained social battery](/blog/social-battery/) describes.
 
 ## The cost of the day arrives all at once
 
 A working day asks for a great deal that never appears on a job description.
 
-There is the masking: monitoring your face and tone, judging when to speak, laughing at the right moment, suppressing the movement that helps you think. There is the sensory load of an office, a shop floor or a commute. And there are the decisions, hundreds of them, each small and each drawing on the same executive function you would need later to cook a meal or answer a text.
+There is the [masking](https://www.autism.org.uk/advice-and-guidance/behaviour/masking): monitoring your face and tone, judging when to speak, laughing at the right moment, suppressing the movement that helps you think. There is the sensory load of an office, a shop floor or a commute. And there are the decisions, a steady stream of small ones, which for many ADHD adults draw on the same executive function they would need later to cook a meal or answer a text.
 
 None of that feels dramatic while it is happening. You are coping, and coping looks like nothing from outside. The bill comes when the demands stop. The moment you are somewhere you no longer have to hold it together, the system that has been holding it together goes quiet.
 
-There is a name for this, borrowed from parents: restraint collapse. It was first used about children who are perfectly composed at school and fall apart within minutes of getting home. The pattern is the same in adults. The composure was real, and it was expensive, and home is where the payment is collected.
+There is a name for this, borrowed from parenting: restraint collapse. Counsellor and parenting educator Andrea Loewen Nair came up with the term "after-school restraint collapse" for children who hold their emotions in all day at school and fall apart once they get home, [according to Understood](https://www.understood.org/en/articles/restraint-collapse-why-kids-fall-apart-after-school). The same article says it does not only happen to young children: teens and adults who have spent the day working, socialising and masking may feel an intense need to decompress once they are home. The composure was real, and it was expensive, and home is where the payment is collected.
 
 > Getting through the day and the day costing you nothing are two different things. The evening is where the difference shows up.
 
@@ -74,15 +74,15 @@ These overlap and plenty of people get all three, but they are worth telling apa
 
 People are sometimes told, or tell themselves, that if they can manage at work they ought to manage at home. It runs the other way.
 
-Holding it together takes effort that only feels sustainable while something is enforcing it: a manager, a deadline, colleagues who would notice. Home removes the enforcement. That is exactly what makes it safe to stop, and exactly why the stopping happens there and not at three in the afternoon.
+Holding it together takes effort that only feels sustainable while something is enforcing it: a manager, a deadline, colleagues who would notice. Home removes the enforcement. That is what makes it safe to stop, and why the stopping happens there and not at three in the afternoon. Understood makes the same point about children: restraint collapse typically happens at home because that is where they feel safest.
 
-For autistic adults the [masking](/blog/autistic-masking-and-what-it-costs/) is often the largest single cost, and it is invisible to everyone, including sometimes the person doing it. For ADHD adults it is more often the sheer number of decisions and interruptions. Most people who identify as both recognise both.
+For autistic adults [masking](/blog/autistic-masking-and-what-it-costs/) is often a large part of the cost, and because it can happen without you deciding to, even the person doing it may not notice. The National Autistic Society lists [masking, suppressing stimming, sensory overload and social situations](https://www.autism.org.uk/advice-and-guidance/mental-health/autistic-fatigue/autistic-adults) among the causes of autistic fatigue, and autistic adults in a [2017 study of camouflaging](https://doi.org/10.1007/s10803-017-3166-5) named exhaustion as one of its costs. ADHD adults more often describe the sheer number of decisions and interruptions, which fits the [NHS list of adult ADHD symptoms](https://www.nhs.uk/conditions/adhd-adults/): being easily distracted, finding it hard to organise your time, and finding it hard to finish tasks. People who are both often recognise both.
 
 ## The first hour after you walk in
 
 The evening tends to go better if the first stretch of it asks nothing of you. A few things that make that more likely:
 
-Build in a gap before anything else is expected. Twenty or thirty minutes with no conversation, no decisions and no screen that demands replies. Sitting in the car, a walk round the block, a shower, lying on the floor. It looks like wasted time and it usually saves the rest of the evening.
+Build in a gap before anything else is expected. Twenty or thirty minutes with no conversation, no decisions and no screen that demands replies. Sitting in the car, a walk round the block, a shower, lying on the floor. It looks like wasted time, and in my experience it often saves the rest of the evening. The National Autistic Society's advice on autistic fatigue includes building in time to relax and recover.
 
 Tell the people you live with what is going on. "I need half an hour before I can talk" lands very differently from silence, and stops the shutdown from being read as coldness.
 
@@ -102,21 +102,33 @@ All of this is easier decided on a calm weekend than at the front door. The free
 
 The first hour helps you recover. Making the day itself cheaper means there is less to recover from, and that is where the bigger change usually sits.
 
-That might mean fewer meetings back to back, a quieter desk, written instructions in place of verbal ones, or permission to work with headphones on. Many of these are ordinary requests that a reasonable employer will agree to, and they are covered in [ADHD at work](/blog/adhd-at-work/) and [autistic at work](/blog/autism-at-work/). It can also mean masking a little less where it is safe to, which is easier said than done and still worth working towards.
+That might mean fewer meetings back to back, a quieter desk, written instructions in place of verbal ones, or permission to work with headphones on. Acas lists [adjustments for neurodivergent workers](https://www.acas.org.uk/reasonable-adjustments/adjustments-for-neurodiversity) that include noise-cancelling headphones, a quiet place to work, regular breaks and instructions broken down into clear steps, and they are covered in [ADHD at work](/blog/adhd-at-work/) and [autistic at work](/blog/autism-at-work/). It can also mean masking a little less where it is safe to, which is easier said than done and still worth working towards.
 
 ## When it is more than a hard evening
 
 A flat evening after a demanding day is normal. Every evening being like that is different.
 
-The warning signs are mostly about recovery. If weekends no longer restore you, if a holiday helps for a few days and then the flatness returns, if things you used to manage without thinking are becoming hard, that points towards [burnout](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) rather than tiredness. The guide to [autistic burnout](/blog/autistic-burnout/) describes what that looks like and how long it tends to last, and the [autistic burnout recovery planner](/tools/autistic-burnout-recovery-planner/) helps you plan a way through it. Burnout does not respond to rest alone, because what needs to change is the load.
+The warning signs are mostly about recovery. If weekends no longer restore you, if a holiday helps for a few days and then the flatness returns, if things you used to manage without thinking are becoming hard, that points towards [burnout](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) rather than tiredness. The [first study of autistic burnout](https://doi.org/10.1089/aut.2019.0079) described chronic exhaustion, loss of skills and lower tolerance of noise, light and other input, typically lasting three months or more. The guide to [autistic burnout](/blog/autistic-burnout/) describes what that looks like and how long it tends to last, and the [autistic burnout recovery planner](/tools/autistic-burnout-recovery-planner/) helps you plan a way through it. Autistic adults in that study linked recovery to time off or lower expectations, acceptance and support, and masking less, so rest on its own may not be enough while the load stays the same.
 
-If that sounds familiar, or if low mood is creeping in alongside it, it is worth speaking to a doctor. It is also worth looking hard at what the working week is costing, because that is usually the part that has to change.
+If that sounds familiar, or if low mood is creeping in alongside it, speak to a doctor. The NHS suggests seeing a GP if ADHD symptoms are affecting your work or relationships. It is also worth looking hard at what the working week is costing, because that is usually the part that has to change.
+
+If you are thinking about ending your life, get help now: call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](/resources/#crisis).
+
+## Sources
+
+- [Belsky G. Restraint collapse: why kids fall apart after school](https://www.understood.org/en/articles/restraint-collapse-why-kids-fall-apart-after-school), Understood.
+- [Masking](https://www.autism.org.uk/advice-and-guidance/behaviour/masking), National Autistic Society.
+- [Autistic fatigue: a guide for autistic adults](https://www.autism.org.uk/advice-and-guidance/mental-health/autistic-fatigue/autistic-adults), National Autistic Society.
+- [Hull L, Petrides KV, Allison C, Smith P, Baron-Cohen S, Lai MC, Mandy W. "Putting on My Best Normal": Social Camouflaging in Adults with Autism Spectrum Conditions. Journal of Autism and Developmental Disorders, 2017;47(8):2519-2534](https://doi.org/10.1007/s10803-017-3166-5).
+- [Raymaker DM, Teo AR, Steckler NA, et al. "Having All of Your Internal Resources Exhausted Beyond Measure and Being Left with No Clean-Up Crew": Defining Autistic Burnout. Autism in Adulthood, 2020;2(2):132-143](https://doi.org/10.1089/aut.2019.0079).
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
+- [Adjustments for neurodiversity](https://www.acas.org.uk/reasonable-adjustments/adjustments-for-neurodiversity), Acas.
 
 ## Common questions
 
 ### Why do I shut down after work?
 
-Usually because the working day used up more capacity than it appeared to. Masking, sensory load and constant small decisions all draw on the same limited resource, and the effects tend to arrive once the demands stop, which is when you get home. It is very common among ADHD and autistic adults.
+Usually because the working day used up more capacity than it appeared to. Masking, sensory load and constant small decisions all draw on the same limited resource, and the effects tend to arrive once the demands stop, which is when you get home. Many ADHD and autistic adults describe it.
 
 ### Why can't I move or start anything after work?
 
@@ -128,7 +140,7 @@ A state where processing slows, speech gets difficult and you need to withdraw, 
 
 ### What is restraint collapse in adults?
 
-A term first used for children who stay composed at school and fall apart at home. Adults experience the same thing: holding it together through the working day, then losing the ability to function once they are somewhere safe enough to stop.
+A term coined by parenting educator Andrea Loewen Nair for children who hold it together at school and fall apart at home. Many adults describe the same thing: holding it together through the working day, then losing the ability to function once they are somewhere safe enough to stop.
 
 ### What does restraint collapse look like in autistic adults?
 
@@ -140,7 +152,7 @@ Many describe it. For ADHD adults the cost of the day is more often the number o
 
 ### How long does restraint collapse last?
 
-It varies. For many adults it is the first hour or two after getting home, and a protected gap with no demands shortens it. After a particularly heavy day it can take the whole evening. If it lasts into the next day, or every evening is lost to it, that points to a load that is too high overall, or to burnout.
+It varies, and there is no research on adults that gives a typical length. A protected gap with no demands can shorten it, and after a particularly heavy day it can take the whole evening. If it lasts into the next day, or every evening is lost to it, that points to a load that is too high overall, or to burnout.
 
 ### Is restraint collapse the same as a low social battery?
 
@@ -152,7 +164,7 @@ Occasionally, after a hard day, yes. If it happens every evening and weekends no
 
 ### How do I stop shutting down after work?
 
-Two things help most. Protect the first twenty to thirty minutes at home from any demands, and make the working day itself cheaper through adjustments, fewer back-to-back demands and less masking where it is safe. Recovery strategies help, but reducing the load is what changes the pattern. The [decompression planner](/tools/decompression-planner/) helps with the first part.
+Two things are worth trying first. Protect the first twenty to thirty minutes at home from any demands, and make the working day itself cheaper through adjustments, fewer back-to-back demands and less masking where it is safe. Recovery strategies help, but reducing the load is what changes the pattern. The [decompression planner](/tools/decompression-planner/) helps with the first part.
 
 ### Is shutting down after work a sign of burnout?
 

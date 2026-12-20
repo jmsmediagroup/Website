@@ -4,6 +4,7 @@ seo_title: "ADHD and money problems: why they happen and what helps"
 slug: adhd-and-money-problems
 description: "Why ADHD and money problems so often go together: late bills, impulse spending, forgotten subscriptions and debt. Plus the money systems that keep working when you don't."
 date: 2026-12-10
+updated: 2026-12-20
 keywords: adhd and money problems, adhd and money, adhd money management, help managing money with adhd, adhd financial problems, adhd and finances, managing money with adhd, adhd spending
 book: adhd-tax
 about: [adhd, executive-dysfunction]
@@ -72,7 +73,7 @@ Get company. Doing money admin on a call with a friend, or while someone sits in
 
 ## When money problems become debt
 
-If you are behind on payments or can't see a way through, talk to a free, not-for-profit debt adviser sooner rather than later. In the US that means an agency in the NFCC network, and in the UK StepChange or National Debtline. The [resources page](/resources/#money) lists services for other countries. They can look at your whole situation, talk to creditors for you, and set up plans that a bank will agree to. Avoid companies that charge large upfront fees to "fix" debt.
+If you are behind on payments or can't see a way through, talk to a free, not-for-profit debt adviser sooner rather than later. In the US that means an agency in the NFCC network, and in the UK StepChange or National Debtline. The [resources page](/resources/#money) lists services for other countries. They can look at your whole situation, talk to creditors for you, and help set up repayment plans. Avoid companies that charge large upfront fees to "fix" debt.
 
 It also helps to tell the people you owe early. Many lenders and utility companies have hardship arrangements, and a phone call before a payment is missed usually goes better than one after.
 
@@ -80,7 +81,7 @@ It also helps to tell the people you owe early. Many lenders and utility compani
 
 Money problems and mental health affect each other, and with ADHD that loop deserves to be taken seriously. A [2020 study of Swedish population and credit records](https://doi.org/10.1126/sciadv.aba1551) found that adults with ADHD started adulthood with ordinary rates of loan default, which then rose sharply in middle age. It also found that financial distress went with a much higher risk of suicide among people with ADHD.
 
-If money worries are keeping you awake, making you feel hopeless or leading to thoughts of harming yourself, please talk to someone now, not once the finances are sorted. In the US you can call or text 988, and the [crisis lines page](/resources/#crisis) lists other countries. A GP or doctor can also help, and getting ADHD itself assessed or treated may make the money side easier to manage.
+If money worries are keeping you awake, making you feel hopeless or leading to thoughts of harming yourself, please talk to someone now, not once the finances are sorted. In the US you can call or text 988, in the UK and Ireland you can call Samaritans free on 116 123, and the [crisis lines page](/resources/#crisis) lists other countries. A GP or doctor can also help, and getting ADHD itself assessed or treated may make the money side easier to manage.
 
 ## Sources
 

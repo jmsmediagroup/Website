@@ -4,6 +4,7 @@ seo_title: "Autistic inertia: why starting and stopping are so hard"
 slug: autistic-inertia
 description: "Autistic inertia is trouble starting, stopping or switching activities, even ones you enjoy. What it feels like, how it differs from ADHD paralysis, what helps."
 date: 2026-12-19
+updated: 2026-12-20
 keywords: autistic inertia, autism inertia, inertia autism, what is autistic inertia, autistic inertia vs adhd paralysis, autistic inertia symptoms, autistic inertia help, monotropism inertia, can't start or stop tasks autism
 book: late-diagnosed-autistic-workbook
 about: [autism, executive-dysfunction, monotropism]
@@ -35,7 +36,7 @@ A 2023 study by Rapaport and colleagues interviewed 24 autistic adults in Austra
 - Inertial rest is being stuck or frozen when trying to do an everyday task.
 - Inertial motion is being so absorbed in something that you cannot stop, or do not want to, until something interrupts you.
 
-Participants called starting and stopping "two sides of the same coin," with a "can't start" mode and a "can't stop" mode and nothing in between. Some called inertia the single most disabling part of being autistic.
+Participants called starting and stopping "two sides of the same coin," with a "can't start" mode and a "can't stop" mode and nothing in between. One participant called inertia the single most disabling part of being autistic.
 
 Neither study measured how common it is. Both are small, and their participants were adults able to talk or write about it at length, so what follows is what many autistic people report, not settled science.
 
@@ -118,13 +119,13 @@ See a doctor if:
 - you have low mood, hopelessness or loss of interest most of the day, every day, for more than two weeks, which the NHS says is a reason to see a GP
 - you are not eating, drinking or sleeping enough to stay well
 
-If you think you might be autistic and have never been assessed, the [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes. If you are thinking about ending your life, call or text 988 in the US, or see the [crisis lines for other countries](/resources/#crisis).
+If you think you might be autistic and have never been assessed, the [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes. If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](/resources/#crisis).
 
 ## Sources
 
 - [Buckle KL, Leadbitter K, Poliakoff E, Gowen E. "No Way Out Except From External Intervention": First-Hand Accounts of Autistic Inertia. Frontiers in Psychology, 2021;12:631596](https://doi.org/10.3389/fpsyg.2021.631596).
 - [Rapaport H, Clapham H, Adams J, Lawson W, Porayska-Pomsta K, Pellicano E. "I live in extremes": A qualitative investigation of Autistic adults' experiences of inertial rest and motion. Autism, 2024;28(5):1305-1315](https://doi.org/10.1177/13623613231198916).
-- [Explanations](https://monotropism.org/explanations/), monotropism.org.
+- [Monotropism](https://monotropism.org/) and [Explanations](https://monotropism.org/explanations/), monotropism.org.
 - [Catatonia: a guide for parents and carers](https://www.autism.org.uk/advice-and-guidance/mental-health/catatonia/parents), National Autistic Society.
 - [Catatonia](https://www.rcpsych.ac.uk/mental-health/mental-illnesses-and-mental-health-problems/catatonia), Royal College of Psychiatrists.
 - [Symptoms: depression in adults](https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/), NHS.
