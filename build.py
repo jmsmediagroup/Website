@@ -2403,6 +2403,188 @@ def render_spoon_planner(by_book):
         book_cta=book_cta(by_book["adhd-burnout-recovery"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
 
 
+DECOMP_PATH = "/tools/decompression-planner/"
+
+DECOMP_EXPLAINER = """## What restraint collapse is
+
+Restraint collapse is the crash that comes after holding yourself together all day. The term comes from parenting. Andrea Loewen Nair, a counsellor and parenting educator, came up with it for children who manage at school and then let out their pent-up emotions once they get home, usually in the place they feel safest. Understood, a US nonprofit for people who learn and think differently, says it is especially common in children with ADHD, autism or both. It adds that teens and adults who have been working, socialising and masking all day may feel an intense need to decompress once they are home.
+
+It is not a diagnosis, and research on it in adults is thin. The term comes from writing for parents, and the closest studies look at masking and autistic burnout. The article on [restraint collapse in adults](/blog/why-you-shut-down-after-work/) goes through the signs and how it differs from ADHD paralysis, shutdown and ordinary tiredness.
+
+## Why an ordinary working day costs so much
+
+Some of this has been studied. In a 2017 study, 92 autistic adults described camouflaging their autistic traits, and exhaustion was by far the most consistent consequence they reported. Many said they needed time to recover afterwards. The National Autistic Society says masking can lead to mental and physical exhaustion and to [autistic burnout](/blog/autistic-burnout/), and suggests allowing time to recover after social interactions. Its guide to autistic fatigue lists sensory overload and dealing with social situations alongside masking among the causes autistic adults have suggested.
+
+That is why the drains section of the planner has groups for masking, noise and people, along with decisions and the commute. Marking them shows you where the evening's bill comes from, and which days to expect it to be large. The articles on your [social battery](/blog/social-battery/) and [spoon theory](/blog/spoon-theory/) look at the same cost from two other angles.
+
+## How to use the planner
+
+Fill in your collapse window first: when you usually get home, when the crash tends to start, how long it lasts and what it looks like. Rough answers are fine.
+
+Then mark what drains you during the day, and build the buffer. Pick what you will do in the first stretch after walking in and give each step rough minutes. The planner adds them up, and if you gave a time you get home, it shows when the buffer ends. That time is useful to give the people you live with.
+
+Decide the evening's one thing and a fallback dinner before you leave work, so the evening has fewer decisions in it. Then write what you will say at home, and log the week before bed. After a week or two, the panel compares the evenings with a buffer and the ones without.
+
+## What goes in a buffer
+
+Understood's advice to parents is to plan decompression time as soon as a child gets home, offer a snack, give them quiet space and calming things, and hold off on asking about problems. It was written for children, and most of it carries over to adults: something to eat, quiet, and no questions about the day until later.
+
+In the 2020 study that first defined autistic burnout, the things autistic adults said helped included decompression time and sensory breaks. The National Autistic Society suggests building time into your day for things like stimming.
+
+Low-demand means nothing in it needs a reply or a decision: sitting in the car, a shower, lying on the floor. Sensory options turn the input down, with headphones, low light, soft clothes or a closed door. Use the same buffer every day if you can, so the routine itself needs no deciding.
+
+## When it is more than a hard evening
+
+If every evening is lost, if weekends no longer restore you, or if things you used to manage are getting harder, that points towards burnout rather than a hard day. The [autistic burnout recovery planner](/tools/autistic-burnout-recovery-planner/) is built for that, and the [autistic shutdown](/blog/autistic-shutdown/) guide covers the shutdowns that often come with it. If low mood is setting in as well, talk to a doctor.
+
+## Sources
+
+- [Restraint collapse: Why kids fall apart after school](https://www.understood.org/en/articles/restraint-collapse-why-kids-fall-apart-after-school), Understood.
+- [Hull L, Petrides KV, Allison C, et al. "Putting on My Best Normal": Social Camouflaging in Adults with Autism Spectrum Conditions. Journal of Autism and Developmental Disorders, 2017](https://doi.org/10.1007/s10803-017-3166-5).
+- [Masking](https://www.autism.org.uk/advice-and-guidance/behaviour/masking), National Autistic Society.
+- [Autistic fatigue: a guide for autistic adults](https://www.autism.org.uk/advice-and-guidance/mental-health/autistic-fatigue/autistic-adults), National Autistic Society.
+- [Raymaker DM, Teo AR, Steckler NA, et al. "Having All of Your Internal Resources Exhausted Beyond Measure and Being Left with No Clean-Up Crew": Defining Autistic Burnout. Autism in Adulthood, 2020](https://doi.org/10.1089/aut.2019.0079).
+
+## Common questions
+
+### What is restraint collapse in adults?
+
+The crash after holding it together all day: home from work and unable to talk, decide or start anything. The term was coined for children who fall apart after school, and Understood notes that adults who spend the day working, socialising and masking may feel the same need to decompress at home. It is not a diagnosis.
+
+### How do I decompress after work?
+
+Protect the first stretch at home from demands. Pick a short routine with nothing in it that needs a reply or a decision, such as a shower, lying down in a quiet room or time with headphones, and tell the people you live with about it in advance. Lowering the input on the way home can help too.
+
+### How long should I decompress after work?
+
+There is no research on the right length. Twenty or thirty minutes is a reasonable place to start. Log a week or two in the tracker and see whether a longer buffer changes how the evening goes.
+
+### What should I say to my partner about needing time after work?
+
+Something short, said at a calm moment rather than in the middle of a crash. Say how long you need, that the quiet is about the day and not about them, and when you will be back. The planner writes a starting point you can change until it sounds like you.
+
+### Is restraint collapse the same as burnout?
+
+No. Restraint collapse is the crash at the end of a demanding day. Burnout, as a 2020 study defined it, is long-term exhaustion, loss of skills and lower tolerance for stimulus, typically lasting three months or more. If the evenings are getting worse and weekends no longer help, read about [autistic burnout](/blog/autistic-burnout/) and consider talking to a doctor.
+
+### Is anything I enter stored or sent anywhere?
+
+No. The planner runs entirely in your browser. Your plan and your week are kept only on this device, if your browser allows it, and the Clear button removes them."""
+
+
+def render_decompression_planner(by_book):
+    url = SITE + DECOMP_PATH
+    body, _, _, faq = render_markdown(DECOMP_EXPLAINER)
+    graph = [
+        tool_app(url, "After-Work Decompression Planner",
+                 "Plan a buffer for restraint collapse after work: note when the crash comes and what drains you, "
+                 "build a timed decompression routine, write what to tell the people at home, and track a week.",
+                 ["autism", "adhd", "masking"]),
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("After-Work Decompression Planner", DECOMP_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "decompression-planner.html",
+        nav="/tools/",
+        seo=seo_head("After-Work Decompression Planner for Restraint Collapse in Adults",
+                     "A free planner for restraint collapse in adults: plan how to decompress after work, what to "
+                     "tell the people at home, and track a week. Prints on two pages.",
+                     DECOMP_PATH, og_image("tool", "decompression-planner")),
+        schema=schema(graph), explainer=autolink_glossary(body),
+        book_cta=book_cta(by_book["adhd-burnout-recovery"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
+
+
+BURNOUT_PATH = "/tools/autistic-burnout-recovery-planner/"
+
+BURNOUT_EXPLAINER = """## What autistic burnout is
+
+Autistic burnout is a long stretch of exhaustion, lost skills and lower tolerance for sensory input. The term came from autistic people before researchers took it up. The first study of it, published in 2020, described it as the result of chronic life stress and a mismatch between what is expected of you and what you can do, without enough support, typically lasting three months or more. In a 2021 study, autistic adults who had been through it agreed a definition: exhaustion, withdrawal, problems with executive function, generally reduced functioning, and autistic traits becoming more obvious. It is not a formal diagnosis.
+
+The signs in the planner come from those two studies and from the National Autistic Society. You don't need all of them, and ticking them gives no score. The [guide to autistic burnout](/blog/autistic-burnout/) covers the signs and causes in more depth, and [AuDHD burnout](/blog/audhd-burnout/) covers it for people who are ADHD as well.
+
+## The research is young
+
+The 2020 study describes itself as the first empirical study of autistic burnout, and its authors call it a small qualitative study from a convenience sample. The 2021 definition came from 23 people. A 2023 survey of 141 autistic adults could not settle how long burnout lasts or how often it comes back, because people described both short and long episodes.
+
+So nobody can give you a recovery timeline, and this planner doesn't try. It works in weeks because a week is a manageable unit to plan, and each step can last as long as you need.
+
+## Why the plan starts by taking things away
+
+In the 2020 study, the things autistic adults linked to recovery were acceptance and social support, time off or lower expectations, and doing things in an autistic way, including unmasking. They also named knowing yourself better, formal supports such as adjustments at work, and decompression time and sensory breaks. The National Autistic Society says time off from work and other high-stress activities is key to managing stress levels. It also suggests energy accounting: estimating what drains you and what gives you energy, setting a limit, and planning to stay inside it.
+
+The planner follows that order. Take load off first, set a floor with the minimum day, and put what restores you into the plan on purpose. The people section is there because acceptance and support came up in that research, and because handing a job to someone else takes load off quickly. For day-to-day energy accounting, the [spoon theory planner](/tools/spoon-planner/) does one day on a page.
+
+## Coming back slowly
+
+The National Autistic Society's summary of the 2020 study notes that participants found setting boundaries, asking for help, and looking after sleep, diet and exercise helped once they had enough energy to do them. The return plan works the same way: start from the minimum day and add back one small thing at a time. If a week brings the signs back, go back a step.
+
+If work is part of the load, the National Autistic Society suggests keeping track of your workload, telling your manager when it becomes unmanageable, and taking regular breaks. [Autistic at work](/blog/autism-at-work/) covers adjustments you can ask for. [Masking](/blog/autistic-masking-and-what-it-costs/) less where it is safe is part of doing things in an autistic way, and the [decompression planner](/tools/decompression-planner/) helps with the crash after a working day once you are back.
+
+## When to get help
+
+Talk to a doctor if you are not improving after a few months with a lighter load, if you are struggling to look after yourself, or if low mood, hopelessness or loss of interest are taking hold. Participants in the 2020 study described burnout leading to self-injury, suicidal thoughts and suicide attempts. If you are having thoughts of ending your life, get help now: call or text 988 in the US, or see the [crisis lines for other countries](/resources/#crisis).
+
+The 2021 study warns that psychological treatments for depression could potentially make autistic burnout worse, so tell whoever you see that you are autistic and what burnout looks like for you. Take the printed plan with you. If you are not sure whether it is burnout or depression, the article on [telling them apart](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) may help before the appointment.
+
+## Sources
+
+- [Raymaker DM, Teo AR, Steckler NA, et al. "Having All of Your Internal Resources Exhausted Beyond Measure and Being Left with No Clean-Up Crew": Defining Autistic Burnout. Autism in Adulthood, 2020](https://doi.org/10.1089/aut.2019.0079).
+- [Higgins JM, Arnold SR, Weise J, Pellicano E, Trollor JN. Defining autistic burnout through experts by lived experience: Grounded Delphi method investigating #AutisticBurnout. Autism, 2021](https://doi.org/10.1177/13623613211019858).
+- [Arnold SRC, Higgins JM, Weise J, Desai A, Pellicano E, Trollor JN. Confirming the nature of autistic burnout. Autism, 2023](https://doi.org/10.1177/13623613221147410).
+- [Understanding autistic burnout](https://www.autism.org.uk/advice-and-guidance/professional-practice/autistic-burnout), Dora Raymaker, National Autistic Society.
+- [Autistic fatigue: a guide for autistic adults](https://www.autism.org.uk/advice-and-guidance/mental-health/autistic-fatigue/autistic-adults), National Autistic Society.
+
+## Common questions
+
+### How do you recover from autistic burnout?
+
+By lowering the load. Autistic adults in research linked recovery to acceptance and support, time off or lower expectations, and doing things in an autistic way, including unmasking. Decompression time, sensory breaks and energy accounting are among the other things suggested. Add things back slowly, and talk to a doctor if it isn't lifting.
+
+### How long does autistic burnout recovery take?
+
+Nobody can say for a given person. The 2020 definition describes burnout as typically lasting three months or more, and a 2023 survey found both short and long episodes and could not settle a typical length. Plan in small steps rather than to a deadline.
+
+### What should I stop doing during autistic burnout?
+
+Whatever can be dropped, reduced, put off or handed to someone else for a while. Optional social plans, extra work and anything that needs a lot of masking are good places to look first. List everything, then decide one thing at a time.
+
+### What is a minimum day?
+
+The few basics a day needs on the worst days, such as eating something, drinking water, any prescribed medication and rest somewhere quiet. Anything beyond it is a bonus. Having it written down means a bad day has a plan too.
+
+### Is this an autistic burnout test?
+
+No. There is no score and no result. The signs come from published descriptions of autistic burnout, and ticking them is a way to notice and record what is happening, not to diagnose it. A doctor can help if you are unsure what you are dealing with.
+
+### Is anything I enter stored or sent anywhere?
+
+No. The planner runs entirely in your browser. Your plan is kept only on this device, if your browser allows it, and the Clear button removes it."""
+
+
+def render_burnout_recovery_planner(by_book):
+    url = SITE + BURNOUT_PATH
+    body, _, _, faq = render_markdown(BURNOUT_EXPLAINER)
+    graph = [
+        tool_app(url, "Autistic Burnout Recovery Planner",
+                 "Plan autistic burnout recovery: note the signs, decide what to drop, set a minimum day, list what "
+                 "restores you and who can help, plan a slow week-by-week return, and know when to get help.",
+                 ["autism", "masking", "sensory-overload"]),
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("Autistic Burnout Recovery Planner", BURNOUT_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "burnout-recovery-planner.html",
+        nav="/tools/",
+        seo=seo_head("Autistic Burnout Recovery Planner: Free Printable Plan",
+                     "A free autistic burnout recovery planner: the signs, what to drop, a minimum day, what restores "
+                     "you and a slow return, week by week. Not a test. Printable.",
+                     BURNOUT_PATH, og_image("tool", "autistic-burnout-recovery-planner")),
+        schema=schema(graph), explainer=autolink_glossary(body),
+        book_cta=book_cta(by_book["autism-masking-reset"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
+
+
 TOOLS = [
     (BUDGET_PATH, "ADHD Budget Template",
      "Bills with due days and autopay, three flexible categories and one weekly number. Use it online "
@@ -2434,6 +2616,12 @@ TOOLS = [
     (SPOON_PATH, "Spoon Theory Planner",
      "Set your spoons for the day, give each activity a cost, count what gives energy back and see whether "
      "the day fits. Prints as a spoon worksheet.", "Interactive and printable"),
+    (DECOMP_PATH, "After-Work Decompression Planner",
+     "For restraint collapse: note when the crash comes and what drains you, plan a buffer for when you get "
+     "home, write what to tell the people you live with, and track a week.", "Interactive and printable"),
+    (BURNOUT_PATH, "Autistic Burnout Recovery Planner",
+     "Note the signs, decide what to drop, set a minimum day, list what restores you and plan a slow return, "
+     "week by week. Not a test.", "Interactive and printable"),
     (SENSORY_PATH, "Sensory Checklist for Adults",
      "Go sense by sense and mark what bothers you, what you seek and what you hardly notice. Prints as a map "
      "to take to a clinician. Not a diagnosis.", "Interactive and printable"),
@@ -2883,6 +3071,10 @@ def render_og_images(posts, books, topics, force):
     jobs.append(("tool", "dopamine-menu", "The Dopamine Menu Builder", "Free tool", "adhd-decision-reset"))
     jobs.append(("tool", "bill-tracker", "The Monthly Bill Tracker", "Free tool", "adhd-budget-planner"))
     jobs.append(("tool", "spoon-planner", "The Spoon Theory Planner", "Free tool", "adhd-burnout-recovery"))
+    jobs.append(("tool", "decompression-planner", "The After-Work Decompression Planner", "Free tool",
+                 "adhd-burnout-recovery"))
+    jobs.append(("tool", "autistic-burnout-recovery-planner", "The Autistic Burnout Recovery Planner", "Free tool",
+                 "autism-masking-reset"))
     jobs.append(("page", "about", "J.M. Struijk", "About the author", "late-diagnosed-adhd-workbook"))
     jobs.append(("page", "toolkit", "The free toolkit", "Free printable tools", "adhd-burnout-recovery"))
     jobs.append(("page", "home", "Practical books for the brain you actually have", "Books for adults with ADHD, autism, or both", "adhd-overthinking-reset"))
@@ -2987,6 +3179,7 @@ def main():
                    CLEAN_PATH: "ADHD Cleaning Checklist", MEAL_PATH: "ADHD Meal Planner",
                    SENSORY_PATH: "Sensory Checklist for Adults", TIMER_PATH: "Visual Timer",
                    DOPAMINE_PATH: "Dopamine Menu Builder", BILLS_PATH: "Monthly Bill Tracker", SPOON_PATH: "Spoon Theory Planner",
+                   DECOMP_PATH: "After-Work Decompression Planner", BURNOUT_PATH: "Autistic Burnout Recovery Planner",
                    "/adhd-tax-worksheets/": "ADHD Tax printable worksheets", TOOLKIT_PATH: "The free toolkit"})
     TITLES.update(("/blog/%s/" % p["slug"], p["title"]) for p in posts)
     TITLES.update(("/books/%s/" % b["slug"], b["title"]) for b in books)
@@ -3021,6 +3214,8 @@ def main():
     pages[DOPAMINE_PATH] = render_dopamine_menu(by_book)
     pages[BILLS_PATH] = render_bill_tracker(by_book)
     pages[SPOON_PATH] = render_spoon_planner(by_book)
+    pages[DECOMP_PATH] = render_decompression_planner(by_book)
+    pages[BURNOUT_PATH] = render_burnout_recovery_planner(by_book)
     pages["/tools/"] = render_tools_index()
     pages["/about/"] = render_about(books, posts)
     home = render_home(posts, books, by_book, situations)
@@ -3058,6 +3253,8 @@ def main():
         (DOPAMINE_PATH, tool_date("dopamine-menu.js"), "monthly", "0.9"),
         (BILLS_PATH, tool_date("bill-tracker.js"), "monthly", "0.9"),
         (SPOON_PATH, tool_date("spoon-planner.js"), "monthly", "0.9"),
+        (DECOMP_PATH, tool_date("decompression-planner.js"), "monthly", "0.9"),
+        (BURNOUT_PATH, tool_date("burnout-recovery-planner.js"), "monthly", "0.9"),
     ]))
     llms = render_llms(posts, books, terms, topics, resources)
     write("llms.txt", llms)

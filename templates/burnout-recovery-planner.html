@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page has-sheet">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>Autistic Burnout <em>Recovery Planner</em></h1>
+      <p class="page-lede">
+        A plan for getting through autistic burnout and coming back from it slowly. Note the signs you are seeing, decide what to drop, set the minimum that a day needs, list what restores you and who can help, sketch a gradual return, and write down when you will get help. Print it as a two-page plan.
+      </p>
+    </header>
+
+    <p class="sen-notice"><strong>This is a planning aid, not a test.</strong> Autistic burnout is not a formal diagnosis, and ticking signs here does not measure or diagnose anything. Research on burnout is young, and recovery times vary a great deal, so the plan has no fixed timeline. If your mood is low or you are struggling to look after yourself, talk to a doctor.</p>
+
+    <ol class="calc-steps">
+      <li><strong>Start with what you notice</strong> and what can come off your plate now. Fill the rest in over a few days if that is easier.</li>
+      <li><strong>Set your minimum day</strong> and list what restores you, so there is something to fall back on.</li>
+      <li><strong>Plan the return in small steps,</strong> one week at a time, and step back when a week is too much.</li>
+    </ol>
+
+    <p class="calc-privacy">Everything stays in your browser. Nothing you type is sent anywhere.</p>
+
+    <noscript><p class="calc-noscript">This planner needs JavaScript. The paper version works the same way: list the signs you notice, what you will drop or reduce, the basics a day needs, what restores you, who can take something on, one small step per week for your return, and the signs that mean you will contact a doctor.</p></noscript>
+
+    <div class="calc-layout">
+      <form class="calc-form" id="br-form" novalidate>
+        <fieldset class="calc-cat">
+          <legend>Signs I'm noticing</legend>
+          <p class="calc-blurb">Taken from published descriptions of autistic burnout. Tick what you recognise right now. Burnout looks different from person to person, so add your own.</p>
+          <ul class="rp-checks" id="br-signs"></ul>
+          <label class="rp-group" for="br-signs-other">Other things I notice</label>
+          <input type="text" class="rp-text" id="br-signs-other" placeholder="For example: I can't follow conversations in groups">
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>What to drop or reduce now</legend>
+          <p class="calc-blurb">Everything you are doing at the moment, big and small. Decide for each one: drop it, do less of it, put it off, or hand it to someone.</p>
+          <div id="br-drop"></div>
+          <button type="button" class="dm-add" id="br-drop-add">Add something</button>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>My minimum day</legend>
+          <p class="calc-blurb">The basics only, for days when nothing else is possible. Anything beyond this list is a bonus. Edit it until it fits your life.</p>
+          <div id="br-min"></div>
+          <button type="button" class="dm-add" id="br-min-add">Add a basic</button>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>What restores me</legend>
+          <p class="calc-blurb">Things that give energy back rather than take it. Tap an idea to add it, or write your own.</p>
+          <div class="rp-chips" id="br-ideas"></div>
+          <div id="br-restore"></div>
+          <button type="button" class="dm-add" id="br-restore-add">Add something</button>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>People who can take something on</legend>
+          <p class="calc-blurb">Who could take a job off you for a while, and which one. Shopping, a phone call, a school run, explaining things to family.</p>
+          <div id="br-people"></div>
+          <button type="button" class="dm-add" id="br-people-add">Add a person</button>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>A slow return, week by week</legend>
+          <p class="calc-blurb">One small thing to add back each week, starting from the minimum day. Only move on when the week before felt manageable. If a step brings the signs back, mark it as too much and repeat the step before.</p>
+          <div id="br-steps"></div>
+          <button type="button" class="dm-add" id="br-step-add">Add a week</button>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>When I get help</legend>
+          <p class="calc-blurb">Tick any that apply now. Write down who you will contact, so the decision is already made if things get worse.</p>
+          <ul class="rp-checks" id="br-help"></ul>
+          <label class="rp-group" for="br-contact">Who I will contact</label>
+          <input type="text" class="rp-text" id="br-contact" placeholder="For example: my GP, and my sister to come with me">
+        </fieldset>
+      </form>
+
+      <aside class="calc-results" aria-live="polite">
+        <div class="calc-results-inner">
+          <div class="calc-label">Your recovery plan</div>
+          <div class="calc-total"><span id="br-off">0</span><small> things coming off your plate</small></div>
+          <dl class="sp-split">
+            <div><dt>Restores me</dt><dd id="br-restore-count">0</dd></div>
+            <div><dt>Return plan</dt><dd id="br-week-count">0 weeks</dd></div>
+          </dl>
+          <p class="sp-verdict" id="br-verdict"></p>
+          <p class="rp-alert" id="br-alert"></p>
+          <div class="calc-actions">
+            <button type="button" id="br-print">Print</button>
+            <button type="button" id="br-reset">Clear</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+    <section class="print-sheet" id="br-sheet" aria-hidden="true"></section>
+
+  </article>
+
+  <script src="/assets/burnout-recovery-planner.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>

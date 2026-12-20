@@ -95,6 +95,8 @@ Look at the ADHD side too. Autistica lists medication, talking therapies and ADH
 
 Change what caused it. Time off is only part of it: if the job, the pace and the masking that built the load stay the same, the load builds up again. [The Late-Diagnosed AuDHD Workbook](/books/late-diagnosed-audhd-workbook/) covers what is specific to having both, such as routine versus novelty, combined burnout and planning energy for both sides.
 
+To plan it out, the free [autistic burnout recovery planner](/tools/autistic-burnout-recovery-planner/) walks through what to drop, a minimum day, what restores you and a gradual return, and prints on two pages.
+
 ## When to get help
 
 See a doctor if you are not improving after a few months of lighter load, if you are losing the ability to look after yourself, or if low mood, hopelessness or loss of interest are setting in. People in the 2020 study described suicidal behaviour among the effects of autistic burnout, and in the 2026 interview study not knowing why it was happening led a few people to think about suicide. If you are having thoughts of ending your life, get help now rather than waiting for the burnout to lift.
