@@ -31,7 +31,7 @@ Most people understand "I'm out of spoons" the first time they hear it, with no 
 
 Christine Miserandino has lupus. She was in a diner late one night with her best friend, who asked what having lupus actually felt like. Miserandino grabbed every spoon on the table, and then some from the other tables, and handed them over. Her friend counted twelve. Then Miserandino asked her to talk through an ordinary day and took a spoon away for each thing: waking up, showering, getting dressed. Before her friend had even got to work, she was down to six, and the rest of the day became a series of choices about what to skip.
 
-Miserandino wrote the story up as The Spoon Theory and published it on her website, But You Don't Look Sick. It spread through the chronic illness community, where people started calling themselves spoonies, and from there to disabled and neurodivergent people more widely.
+Miserandino wrote the story up as The Spoon Theory and published it on her website, But You Don't Look Sick. Many chronically ill, disabled, autistic and ADHD people now use it, and some call themselves spoonies.
 
 ## How spoon theory works
 
