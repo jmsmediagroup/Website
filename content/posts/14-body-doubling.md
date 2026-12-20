@@ -4,6 +4,7 @@ seo_title: "Body doubling for ADHD: why it works and how to do it"
 slug: adhd-body-doubling
 description: "Body doubling means working with someone present who is not helping. Why it helps ADHD adults start tasks, and how to set it up."
 date: 2026-10-21
+updated: 2026-12-20
 keywords: body doubling, body doubling adhd, adhd body double, virtual body doubling, adhd focus with others, adhd coworking
 book: late-diagnosed-adhd-workbook
 about: [adhd, body-doubling]
@@ -17,7 +18,7 @@ For years I could not do my tax paperwork. I could do it, technically. I underst
 
 Then someone sat on the other end of the sofa reading a book, and I finished the whole lot in an afternoon. They did not help. They did not even look at it. They were just there.
 
-That is body doubling, and it sounds far too simple to work. For a lot of ADHD adults it is the single most reliable way of getting started on anything.
+That is body doubling, and it sounds far too simple to work. Many ADHD adults say it is the most reliable way they have found of getting started.
 
 ## Key takeaways
 
@@ -33,11 +34,11 @@ The definition is short. You do your task. Another person is present while you d
 
 It can be a partner on the sofa, a friend at the kitchen table, a colleague in a quiet room, a video call where both of you work silently with cameras on, or a recorded video of someone studying. Some people go to a café for the same reason, and get the effect from strangers.
 
-People with ADHD often discover it by accident and then feel slightly embarrassed about it, as though needing an audience to do the washing up is something to hide. It is not. It is a tool that suits a particular brain, the same way glasses suit particular eyes.
+Many people discover it by accident. In a [2024 survey of 220 people](https://doi.org/10.1145/3689648), many had no name for it, and recognised it as something they had done for years once they heard the term. It is easy to feel slightly embarrassed about it, as though needing an audience to do the washing up is something to hide. It is not. It is a tool that suits a particular brain, the same way glasses suit particular eyes.
 
 ## Why it works
 
-I want to be careful here, because the honest answer is that nobody has a complete explanation, and plenty of confident ones circulate online. What I can describe is what people with ADHD consistently report.
+I want to be careful here, because the honest answer is that nobody has a complete explanation, and plenty of confident ones circulate online. What I can describe is what people report. In the 2024 survey, the reasons people gave included building momentum and staying on task.
 
 The presence of another person seems to anchor attention. Alone, the mind drifts, and there is nothing pulling it back. With someone there, there is a gentle external reference point. You notice when you have wandered off, because you are briefly aware of being seen doing nothing.
 
@@ -49,7 +50,7 @@ And it breaks the starting problem. The hardest moment in most ADHD tasks is the
 
 ## Ways to do it
 
-In person is the strongest version for most people. Agree a time, sit in the same space, each work on your own thing. A few words at the start about what you are each doing helps. Then stop talking.
+In person is the strongest version for me and for many people I have talked to. Agree a time, sit in the same space, each work on your own thing. A few words at the start about what you are each doing helps. Then stop talking.
 
 Virtual body doubling works surprisingly well. A video call with a friend, both muted, both working. Cameras on seems to matter for many people, even though nobody is watching.
 
@@ -77,11 +78,19 @@ For some autistic people, and some AuDHD people, the presence of another person 
 
 It can also become a dependency if it is the only way you can start anything. That is not a disaster, but it is worth keeping a few other starting tools alongside it, for the days when nobody is available.
 
+## When to get help
+
+Body doubling is a way of getting started, not a treatment. If you cannot start anything even with company, or the stuck feeling comes with low mood, loss of interest or exhaustion that lasts for weeks, talk to a doctor. Those can be signs of depression or [burnout](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/), which need different help. If you think you have ADHD and have never been assessed, the [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes.
+
+## Sources
+
+- [Eagle T, Baltaxe-Admony LB, Ringland KE. "It Was Something I Naturally Found Worked and Heard About Later": An Investigation of Body Doubling with Neurodivergent Participants. ACM Transactions on Accessible Computing, 2024](https://doi.org/10.1145/3689648).
+
 ## Common questions
 
 ### Is body doubling a real ADHD strategy?
 
-It is a widely used and widely recommended strategy among people with ADHD and the coaches who work with them. The research base is still small, so it is better described as a well-established practical tool than as a proven treatment. Plenty of people find it works when other things have not.
+It is widely used by people with ADHD and recommended by many coaches who work with them. The research base is still small. One of the few studies, a 2024 survey of 220 people, described how and why people use it but did not test whether it works. So it is better described as a popular practical tool than as a proven treatment. Plenty of people find it works when other things have not.
 
 ### Does the other person have to be doing the same task?
 
@@ -89,7 +98,7 @@ No. Usually they are doing something completely different. The point is their pr
 
 ### Does virtual body doubling work as well as in person?
 
-For many people it works well, though in-person tends to be stronger. Cameras on and a brief statement of goals at the start seem to help a virtual session a lot.
+For many people it works well, though plenty find in-person stronger. Cameras on and a brief statement of goals at the start seem to help a virtual session a lot.
 
 ### Why can I only clean when someone is coming over?
 
@@ -97,4 +106,4 @@ That is closely related. An approaching visitor creates urgency and a sense of b
 
 ### What if I have no one to ask?
 
-Use structured co-working sessions with strangers or recorded study-with-me videos. Both are free or cheap and available at any hour. [The Late-Diagnosed ADHD Workbook](/books/late-diagnosed-adhd-workbook/) covers starting tasks and the wall between knowing and doing in more depth.
+Use structured co-working sessions with strangers or recorded study-with-me videos. Both are free or cheap and available at any hour. My book [The Late-Diagnosed ADHD Workbook](/books/late-diagnosed-adhd-workbook/) covers starting tasks and the wall between knowing and doing in more depth.

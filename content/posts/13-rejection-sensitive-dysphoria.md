@@ -3,6 +3,7 @@ title: "Rejection sensitive dysphoria: when criticism feels physical"
 slug: rejection-sensitive-dysphoria
 description: "Rejection sensitive dysphoria makes criticism feel physical. How RSD shows up in adults with ADHD, how it hides, and what takes the edge off."
 date: 2026-10-21
+updated: 2026-12-20
 featured: 2
 keywords: rejection sensitive dysphoria, rsd adhd, adhd rejection sensitivity, rsd symptoms adults, adhd criticism sensitivity, rejection sensitivity
 book: adhd-overthinking-reset
@@ -26,7 +27,7 @@ If that pattern is familiar, the term you may be looking for is rejection sensit
 - The reaction arrives fast, feels physical, and is wildly out of proportion to the trigger.
 - It often hides behind people-pleasing, perfectionism, or avoiding anything you might fail at.
 - The feeling cannot be argued away in the moment, but the response to it can be delayed.
-- It is common in ADHD and overlaps with anxiety, so persistent distress is worth taking to a professional.
+- It is commonly described in ADHD, and ADHD often comes with anxiety and depression, so persistent distress is worth taking to a professional.
 
 ## What it feels like
 
@@ -42,7 +43,7 @@ People describe it as a burn, or a punch, or the floor going. Those are not exag
 
 RSD does not always look like an emotional reaction from outside. Often it looks like a personality.
 
-People-pleasing is one of the most common disguises. If disapproval hurts that much, preventing it becomes a full-time job: saying yes to everything, never disagreeing, reading every room for signs of displeasure, apologising pre-emptively.
+People-pleasing is a disguise many people describe. If disapproval hurts that much, preventing it becomes a full-time job: saying yes to everything, never disagreeing, reading every room for signs of displeasure, apologising pre-emptively.
 
 Perfectionism is another. Work gets polished far past the point of usefulness because handing it in means exposing it to judgement. Or it never gets handed in at all.
 
@@ -54,7 +55,7 @@ And sometimes it looks like anger. The pain turns outward, fast, at whoever trig
 
 ## Why ADHD and RSD go together
 
-The honest answer is that the mechanism is not fully understood, and I am not going to pretend otherwise. What is well described is that emotional dysregulation, difficulty managing the intensity of emotions, is extremely common in adults with ADHD, even though it is not part of the formal diagnostic criteria. RSD reads like a specific, sharp form of that.
+The honest answer is that the mechanism is not fully understood, and I am not going to pretend otherwise. What research does describe is emotional dysregulation, difficulty managing the intensity of emotions. A [2014 review in the American Journal of Psychiatry](https://doi.org/10.1176/appi.ajp.2013.13070966) found it common in ADHD throughout life and a major source of difficulty, even though it is not part of the formal diagnostic criteria. RSD reads like a specific, sharp form of that, though RSD itself has barely been studied.
 
 There is also a history argument that many people find persuasive from their own lives. If you grew up with undiagnosed ADHD, you probably received a great deal of correction. Forgotten homework, lost belongings, "you're not applying yourself", "why can't you just". Years of that can build a very sensitive alarm around criticism, because criticism was frequent and often aimed at things you could not control.
 
@@ -66,7 +67,7 @@ The feeling itself does not respond well to logic in the moment. Telling yoursel
 
 Name it, specifically. "This is RSD" is more useful than "I'm upset", because it labels the reaction as a known pattern rather than accurate information about the situation. It does not stop the pain. It does stop you treating the pain as evidence.
 
-Put a delay between the feeling and any response. No replies, no decisions, no resignation emails for a fixed period. An hour is often enough. The flood usually passes faster than it feels like it will, and almost every regrettable action happens inside it.
+Put a delay between the feeling and any response. No replies, no decisions, no resignation emails for a fixed period. In my experience an hour is often enough. The flood usually passes faster than it feels like it will, and most of the things I have regretted saying were said inside it.
 
 Check the story against the facts once the intensity has dropped. Write down what actually happened, in neutral language, and then write down the story your brain built on top of it. "Manager asked to chat tomorrow" and "I am about to be fired" are very different sentences, and seeing them side by side is often enough. If you want somewhere to keep these notes, the free [emotional regulation worksheet](/tools/emotional-regulation-worksheet/) has room for what happened, how strong the feeling got and what helped.
 
@@ -78,9 +79,14 @@ And tell one or two trusted people. Partners and close friends who know about RS
 
 ## When to get help
 
-If the reactions are frequent, severe, or are pushing you away from work and relationships you care about, it is worth raising with a professional. RSD overlaps heavily with anxiety and depression, and those deserve proper assessment rather than self-management alone. Some people with ADHD find that treatment changes their emotional reactivity, and that is a conversation to have with a prescriber.
+If the reactions are frequent, severe, or are pushing you away from work and relationships you care about, it is worth raising with a professional. The [NHS notes](https://www.nhs.uk/conditions/adhd-adults/) that people with ADHD may be more likely to have anxiety and depression, and those deserve proper assessment rather than self-management alone. The 2014 review also found that ADHD treatments often ease emotional dysregulation as well. Whether that applies to you is a conversation to have with a prescriber.
 
-If criticism or rejection ever leaves you thinking about harming yourself, please contact a crisis line or emergency services where you are.
+If criticism or rejection ever leaves you thinking about harming yourself, call or text 988 in the US, or call Samaritans free on 116 123 in the UK and Ireland. The [crisis lines page](/resources/#crisis) lists numbers for other countries, and if you are in immediate danger, call your local emergency number.
+
+## Sources
+
+- [Shaw P, Stringaris A, Nigg J, Leibenluft E. Emotion Dysregulation in Attention Deficit Hyperactivity Disorder. American Journal of Psychiatry, 2014](https://doi.org/10.1176/appi.ajp.2013.13070966).
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
 
 ## Common questions
 
@@ -98,8 +104,8 @@ Mainly in speed, scale and physicality. People with RSD describe an almost insta
 
 ### Can RSD be treated?
 
-Some people find that ADHD treatment reduces their emotional reactivity, and therapy can help with the patterns built around it, such as avoidance and people-pleasing. Those are conversations for a doctor or therapist. The practical strategies here help with managing reactions, not with treating anything.
+Research suggests ADHD treatment often eases emotional dysregulation too, and therapy can help with the patterns built around it, such as avoidance and people-pleasing. Those are conversations for a doctor or therapist. The practical strategies here help with managing reactions, not with treating anything.
 
 ### What can I do in the moment?
 
-Label it as RSD, then delay any response for at least an hour. The feeling will be loud, but most of the damage comes from acting inside it. [The ADHD Overthinking Reset](/books/adhd-overthinking-reset/) has a section on RSD spirals specifically.
+Label it as RSD, then delay any response, for an hour if you can. The feeling will be loud, but most of the damage comes from acting inside it. My book [The ADHD Overthinking Reset](/books/adhd-overthinking-reset/) has a section on RSD spirals specifically.

@@ -3,6 +3,7 @@ title: "Time blindness: why ADHD makes you late, and what actually helps"
 slug: adhd-time-blindness
 description: "Time blindness makes ADHD adults late despite caring. Why time splits into now and not now, and how to move time out of your head."
 date: 2026-10-21
+updated: 2026-12-20
 keywords: adhd time blindness, time blindness, adhd always late, adhd time management, adhd sense of time, adhd waiting mode
 book: late-diagnosed-adhd-workbook
 about: [adhd, executive-dysfunction]
@@ -15,17 +16,17 @@ related:
 
 You know the meeting is at ten. You know it takes twenty minutes to get there. At 9:52 you are still in the shower, and you could not tell anyone how it got to be 9:52.
 
-People who are reliably on time tend to assume lateness means not caring. For a lot of ADHD adults it is closer to the opposite: you cared enough to think about the meeting all morning, and still had no felt sense of the morning passing.
+People who are reliably on time tend to assume lateness means not caring. Many ADHD adults describe something closer to the opposite: you cared enough to think about the meeting all morning, and still had no felt sense of the morning passing.
 
-The usual name for this is time blindness. It is a community term rather than a clinical one, and it describes the experience well.
+The usual name for this is time blindness. It is a community term rather than a clinical one, and it describes the experience well. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) lists finding it hard to organise your time among the signs of ADHD in adults.
 
 ## Key takeaways
 
 - Time blindness is difficulty feeling time pass and estimating how long things take.
-- ADHD time tends to split into "now" and "not now", with very little in between.
-- It is a perception problem, so effort and caring do not fix it.
+- Many people with ADHD describe time splitting into "now" and "not now", with very little in between.
+- It feels like a perception problem, so effort and caring alone rarely fix it.
 - The solution is to make time visible and external, rather than trying to feel it better.
-- Estimates can be calibrated, but only by measuring, never by guessing harder.
+- Estimates improve by measuring how long things really take, not by guessing harder.
 
 ## Now and not now
 
@@ -37,9 +38,9 @@ It also explains the shower at 9:52. Ten o'clock was not now while you were gett
 
 ## Estimates that are always wrong
 
-The second part is estimation, and it fails in a consistent direction.
+The second part is estimation, and for many people it fails in the same direction every time.
 
-Most people with ADHD underestimate how long things take, often by a lot. Not because of optimism exactly, but because the estimate is built from the core of the task and leaves out everything around it. Getting to the shop takes ten minutes, in the sense that the drive takes ten minutes. It does not include finding keys, finding the other shoe, going back for the bag, the queue at the junction.
+Many people with ADHD describe underestimating how long things take, often by a lot. The research is less tidy than that: a [2023 review of studies in adults with ADHD](https://doi.org/10.3390/ijerph20043098) found some showing clear problems with estimating and managing time and others finding no clear link, and noted how few studies there are. In my experience the guess goes wrong because it is built from the core of the task and leaves out everything around it. Getting to the shop takes ten minutes, in the sense that the drive takes ten minutes. It does not include finding keys, finding the other shoe, going back for the bag, the queue at the junction.
 
 Transitions are where most of the time goes and where the estimate has nothing. Stopping one thing, getting up, moving, starting another. Each feels instant and each takes several minutes.
 
@@ -67,7 +68,7 @@ Alarms for leaving, not for the event. An alarm at ten for a ten o'clock meeting
 
 Pad every estimate by a fixed multiplier. Take your gut estimate and multiply it. Many people use 1.5 or 2. It feels absurd and it will still occasionally be wrong in the other direction, but it is much closer than the raw guess.
 
-Calibrate with real measurement. For one week, time a handful of recurring tasks: getting ready, the commute, a load of washing, the weekly shop. Write the real numbers down. Real data beats intuition every time, and it is the only thing that actually improves your estimates.
+Calibrate with real measurement. For one week, time a handful of recurring tasks: getting ready, the commute, a load of washing, the weekly shop. Write the real numbers down. A measured number is a better guide than a feeling, and in my experience measuring is what improves estimates.
 
 Put everything in a calendar, including things that do not feel like appointments. Travel time. Getting-ready time. Lunch. If it is not in the calendar, it does not exist in your sense of time. The free [ADHD planner](/tools/adhd-planner/) on this site lays the day out hour by hour and keeps the time left on screen.
 
@@ -77,17 +78,26 @@ And for waiting mode, set the alarm, trust the alarm, and deliberately start som
 
 ## Telling other people
 
-Time blindness is very easy to read as disrespect, and it costs relationships. A short honest explanation tends to help more than repeated apologies, especially paired with visible effort: "I'm terrible with time, so I've set three alarms for this." People are generally more forgiving of a known difficulty being managed than of what looks like carelessness.
+Time blindness is very easy to read as disrespect, and it costs relationships. A short honest explanation tends to help more than repeated apologies, especially paired with visible effort: "I'm terrible with time, so I've set three alarms for this." In my experience people are more forgiving of a known difficulty being managed than of what looks like carelessness.
+
+## When to get help
+
+The tools here help with everyday lateness. If time problems are costing you jobs, money or relationships, and you have never been assessed for ADHD, the NHS advises seeing a GP when ADHD symptoms affect your work, studies or relationships. The [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes. If the waiting-mode worry has grown into anxiety that fills most days, that is worth raising with a doctor too.
+
+## Sources
+
+- [Mette C. Time Perception in Adult ADHD: Findings from a Decade, A Review. International Journal of Environmental Research and Public Health, 2023](https://doi.org/10.3390/ijerph20043098).
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
 
 ## Common questions
 
 ### Is time blindness an official ADHD symptom?
 
-The term is informal and does not appear in diagnostic criteria. Difficulty with time management and with estimating time is very commonly reported by people with ADHD, and it relates to the executive functions involved in planning and organising.
+The term is informal and does not appear in diagnostic criteria. The NHS lists finding it hard to organise your time among the signs of ADHD in adults, and difficulty estimating time is widely reported, though research on time estimation in adult ADHD is limited and mixed.
 
 ### Why am I always late even when I try hard?
 
-Because effort does not fix a perception problem. If you cannot feel time passing accurately, trying harder to feel it does not help. External tools such as visible clocks, leaving alarms and padded estimates work because they replace the perception you do not have.
+Because effort alone rarely fixes it. If you cannot feel time passing accurately, trying harder to feel it does not help much. External tools such as visible clocks, leaving alarms and padded estimates work because they replace the perception you do not have.
 
 ### What is ADHD waiting mode?
 
@@ -99,4 +109,4 @@ Many people with ADHD find them easier, because the remaining time is visible as
 
 ### What should I try first?
 
-Leaving alarms, set backwards from the time you need to walk out the door. That single change prevents more lateness than anything else. [The Late-Diagnosed ADHD Workbook](/books/late-diagnosed-adhd-workbook/) covers time blindness as part of its section on executive function.
+Leaving alarms, set backwards from the time you need to walk out the door. For me that single change prevented more lateness than anything else. My book [The Late-Diagnosed ADHD Workbook](/books/late-diagnosed-adhd-workbook/) covers time blindness as part of its section on executive function.
