@@ -4,6 +4,7 @@ seo_title: "Autistic shutdown in adults: signs, causes and recovery"
 slug: autistic-shutdown
 description: "An autistic shutdown is an involuntary freeze when overload gets too much: speech, movement and thinking go offline. Signs in adults, causes, and what helps."
 date: 2026-12-19
+updated: 2026-12-20
 keywords: autistic shutdown, autism shutdown in adults, what is an autistic shutdown, autistic shutdown symptoms, signs of autistic shutdown, how long does an autistic shutdown last, autistic shutdown recovery, autistic shutdown vs dissociation, autistic shutdown adults
 book: late-diagnosed-autistic-workbook
 about: [autism, sensory-overload, masking]
@@ -66,7 +67,7 @@ You may not notice these until well after the fact. Some adults lose touch with 
 
 ## What sets off a shutdown
 
-The adults in the earlier study by the same research team described shutdowns as generally triggered by social, sensory, information or emotional stressors. Ambitious about Autism and Autism Space give similar lists:
+Paris and colleagues report that their team's earlier work found shutdowns were generally triggered by social, sensory, informational or emotional stressors. Ambitious about Autism and Autism Space give similar lists:
 
 - Sensory: loud or unpredictable noise, bright lights, crowds, strong smells, unwanted touch.
 - Social: large groups, difficult conversations, pressure to socialise, feeling misunderstood.
@@ -132,11 +133,12 @@ Shutdowns are part of life for many autistic adults, and having them doesn't mea
 - you are noticing a gradual loss of movement, speech, activity or self-care. The National Autistic Society says Shah regards prolonged or frequent shutdowns, along with other signs, as a possible early warning of catatonia, a rare condition affecting movement, speech and responsiveness that needs medical assessment;
 - a shutdown has put you at risk, for example by leaving you unable to move or ask for help somewhere unsafe.
 
-If you think you might be autistic and have never been assessed, the [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes. If you are in immediate danger, contact emergency services. If you are thinking about ending your life, call or text 988 in the US, or see the [crisis lines for other countries](/resources/#crisis).
+If you think you might be autistic and have never been assessed, the [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes. If you are in immediate danger, contact emergency services. If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](/resources/#crisis).
 
 ## Sources
 
 - [Paris K, Lodestone AZ, Houser M, Lewis LF. "Shutdowns Are Like You're Stuck on the Blue Screen of Death": A Metaphor Analysis of Autistic Shutdowns. Autism in Adulthood, 2026](https://doi.org/10.1089/aut.2024.0193).
+- Shah A. Catatonia, Shutdown and Breakdown in Autism: A Psycho-Ecological Approach. Jessica Kingsley Publishers, 2019.
 - [Phung J, Penner M, Pirlot C, Welch C. What I Wish You Knew: Insights on Burnout, Inertia, Meltdown, and Shutdown From Autistic Youth. Frontiers in Psychology, 2021](https://doi.org/10.3389/fpsyg.2021.741421).
 - [Meltdowns and shutdowns](https://www.ambitiousaboutautism.org.uk/understanding-autism/behaviour/meltdowns-and-shutdowns), Ambitious about Autism.
 - [Understanding autistic meltdowns and shutdowns](https://www.inclusivespace.co.uk/autism/meltdowns-and-shutdowns/), Autism Space, Leicestershire Partnership NHS Trust.

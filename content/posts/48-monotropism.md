@@ -4,6 +4,7 @@ seo_title: "Monotropism: what it is and what it explains"
 slug: monotropism
 description: "Monotropism is a theory that autistic attention is pulled into a few interests at a time. Who proposed it, what it explains in daily life and how people use it."
 date: 2026-12-19
+updated: 2026-12-20
 keywords: monotropism, monotropism autism, what is monotropism, monotropic, monotropic mind, attention tunnels autism, attention tunnel, polytropic, monotropism questionnaire, monotropism adhd
 book: late-diagnosed-autistic-workbook
 about: [monotropism, autism, special-interest, interoception]
@@ -107,6 +108,12 @@ Set outside reminders for your body. If hunger and thirst don't get through whil
 Use your interests on purpose. The 2005 paper recommended connecting new things to the person's own interests. Fergus Murray names connecting with special interests and reducing cognitive load as two of the few things that reliably help with burnout.
 
 At work, uninterrupted time and warning before changes are things you can ask for as adjustments. The article on [autism at work](/blog/autism-at-work/) covers how to ask. For short definitions of the other terms here, see the [glossary](/glossary/).
+
+## When to get help
+
+Monotropism is a way of understanding attention, not a diagnosis, and it does not need treating. It is worth talking to a doctor if switching and interruptions are leaving you exhausted most days, if you are heading towards [burnout](/blog/autistic-burnout/), or if low mood or anxiety are building. If you think you might be autistic and have never been assessed, the [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes.
+
+If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](/resources/#crisis).
 
 ## Sources
 
