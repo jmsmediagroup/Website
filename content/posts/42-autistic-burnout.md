@@ -93,6 +93,8 @@ Do the things that restore you. Special interests, familiar routines, time outsi
 
 Change what caused it. Time off helps, and going back to the same conditions usually undoes it. Adjustments at work, covered in [autistic at work](/blog/autism-at-work/), are often where the lasting change comes from.
 
+Put it on paper. The free [autistic burnout recovery planner](/tools/autistic-burnout-recovery-planner/) takes you through each of these: what to drop, a minimum day, what restores you, who can help and a slow return, week by week.
+
 ## When to get help
 
 Talk to a doctor if you are not improving after a few months of lighter load, if you are losing the ability to look after yourself, or if low mood, hopelessness or loss of interest are taking hold. Autistic adults in the 2020 study described suicidal behaviour among the effects of burnout. If you are having suicidal thoughts, get help now rather than waiting for the burnout to lift.

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page has-sheet">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>After-Work Decompression <em>Planner</em></h1>
+      <p class="page-lede">
+        For the crash that comes after holding it together all day, sometimes called restraint collapse. Write down when it usually hits and what drains you, plan a buffer between walking in and anything being asked of you, find the words for the people at home, and track a week to see what helps. Print it as a two-page plan.
+      </p>
+    </header>
+
+    <p class="sen-notice"><strong>This is a planning aid, not a test.</strong> Restraint collapse is not a diagnosis, and nothing here measures or diagnoses anything. If every evening is lost to it, or weekends no longer help, talk to a doctor.</p>
+
+    <ol class="calc-steps">
+      <li><strong>Describe your collapse window:</strong> when you get home, when it starts, how long it lasts and what it looks like.</li>
+      <li><strong>Mark what drains you</strong> during the day, then build a buffer for the first stretch at home.</li>
+      <li><strong>Write what you will tell the people at home,</strong> and log the week to see whether the buffer makes a difference.</li>
+    </ol>
+
+    <p class="calc-privacy">Everything stays in your browser. Nothing you type is sent anywhere.</p>
+
+    <noscript><p class="calc-noscript">This planner needs JavaScript. The paper version works the same way: note when the crash usually comes, list what drains you during the day, write a short routine for your first half hour at home with minutes beside each step, and write one or two sentences to say to the people you live with.</p></noscript>
+
+    <div class="calc-layout">
+      <form class="calc-form" id="dp-form" novalidate>
+        <fieldset class="calc-cat">
+          <legend>My collapse window</legend>
+          <div class="rp-fields">
+            <label class="rp-field">I usually get home at <input type="time" id="dp-home"></label>
+            <label class="rp-field">It usually starts
+              <select id="dp-start">
+                <option value="">Choose</option>
+                <option>Within minutes of getting in</option>
+                <option>In the first hour</option>
+                <option>Later in the evening</option>
+                <option>It varies</option>
+              </select>
+            </label>
+            <label class="rp-field">It usually lasts
+              <select id="dp-length">
+                <option value="">Choose</option>
+                <option>Under half an hour</option>
+                <option>About an hour</option>
+                <option>One to two hours</option>
+                <option>Most of the evening</option>
+                <option>Into the next day</option>
+              </select>
+            </label>
+          </div>
+          <p class="rp-group">What it looks like for me</p>
+          <ul class="rp-checks" id="dp-signs"></ul>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>What drains me during the day</legend>
+          <p class="calc-blurb">Mark what applies on an ordinary working day, including the things that don't look like work, such as keeping your face right in a meeting or the noise on the train.</p>
+          <div id="dp-drains"></div>
+          <label class="rp-group" for="dp-drain-other">Anything else</label>
+          <input type="text" class="rp-text" id="dp-drain-other" placeholder="For example: the open-plan office on Mondays">
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>My buffer when I get home</legend>
+          <p class="calc-blurb">What you do between walking in and anything being asked of you. Keep it low-demand: no conversation, no decisions, nothing that needs a reply. Tap an idea to add it, then set the minutes.</p>
+          <p class="rp-group">Low-demand ideas</p>
+          <div class="rp-chips" id="dp-ideas-low"></div>
+          <p class="rp-group">Sensory ideas</p>
+          <div class="rp-chips" id="dp-ideas-sense"></div>
+          <div id="dp-rows"></div>
+          <button type="button" class="dm-add" id="dp-add">Add a step</button>
+          <label class="rp-group" for="dp-way">On the way home</label>
+          <input type="text" class="rp-text" id="dp-way" placeholder="For example: headphones on, the quieter route, a different carriage">
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>The rest of the evening</legend>
+          <p class="calc-blurb">Decide these before you leave work, so the evening has fewer choices in it.</p>
+          <div class="rp-fields">
+            <label class="rp-field">The one thing that has to happen tonight <input type="text" id="dp-one" placeholder="Put the bins out"></label>
+            <label class="rp-field">A fallback dinner that needs no thought <input type="text" id="dp-dinner" placeholder="Toast and eggs"></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>What I tell the people at home</legend>
+          <p class="calc-blurb">A sentence or two, said once at a calm moment, stops the quiet from being read as coldness. Write your own, or press the button for a starting point and change it until it sounds like you.</p>
+          <textarea class="rp-script" id="dp-script" aria-label="What I tell the people at home"></textarea>
+          <div class="sub-actions">
+            <button type="button" id="dp-write">Write a starting point</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>This week</legend>
+          <p class="calc-blurb">One line a day, filled in before bed. After a week or two, compare the evenings with a buffer and the ones without.</p>
+          <div class="rp-week rp-week-head" aria-hidden="true"><span>Day</span><span>The day was</span><span>Buffer?</span><span>The evening</span></div>
+          <div id="dp-week"></div>
+          <div class="sub-actions">
+            <button type="button" id="dp-newweek">Start a new week</button>
+          </div>
+        </fieldset>
+      </form>
+
+      <aside class="calc-results" aria-live="polite">
+        <div class="calc-results-inner">
+          <div class="calc-label">Your buffer</div>
+          <div class="calc-total"><span id="dp-total">0</span><small> minutes after you get in</small></div>
+          <dl class="sp-split">
+            <div><dt>Drains marked</dt><dd id="dp-drain-count">0</dd></div>
+            <div><dt>Buffer this week</dt><dd id="dp-week-count">0 of 7</dd></div>
+          </dl>
+          <p class="sp-verdict" id="dp-verdict"></p>
+          <div class="calc-top" id="dp-top"></div>
+          <div class="calc-actions">
+            <button type="button" id="dp-print">Print</button>
+            <button type="button" id="dp-reset">Clear</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+    <section class="print-sheet" id="dp-sheet" aria-hidden="true"></section>
+
+  </article>
+
+  <script src="/assets/decompression-planner.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>

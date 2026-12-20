@@ -4,7 +4,7 @@ seo_title: "Restraint collapse in adults: why you shut down after work"
 slug: why-you-shut-down-after-work
 description: "Restraint collapse in adults: home from work and unable to move, talk or start anything. The signs, why autistic and ADHD adults crash after work, and what helps."
 date: 2026-10-30
-updated: 2026-12-16
+updated: 2026-12-20
 keywords: restraint collapse in adults, restraint collapse in autistic adults, restraint collapse adhd adults, why do i shut down after work, adhd paralysis after work, autistic shutdown after work, unable to move after work, restraint collapse adults, too tired to do anything after work adhd
 book: adhd-burnout-recovery
 about: [adhd, autism, masking, executive-dysfunction]
@@ -43,7 +43,7 @@ It tends to show up within minutes of getting home, or of the last demand of the
 - Needing quiet, low light and no one touching you.
 - Scrolling for hours, because it asks nothing of you.
 
-Most people also notice it is worse after days that involved more masking, more people or more noise, even when the work itself was easy.
+Most people also notice it is worse after days that involved more masking, more people or more noise, even when the work itself was easy. Being around people is the part a [drained social battery](/blog/social-battery/) describes.
 
 ## The cost of the day arrives all at once
 
@@ -92,7 +92,11 @@ Pick one thing. If something has to happen tonight, choose it before you leave w
 
 Lower the input on the way home. Headphones, the quieter route, a different carriage. Some of the overload happens on the commute itself.
 
-Count the day in advance. On days you know will be heavy, plan a lighter evening before you leave the house. The [spoon theory planner](/tools/spoon-planner/) shows whether a day's plans fit the energy you have, including what gives some back.
+Count the day in advance. On days you know will be heavy, plan a lighter evening before you leave the house. The [spoon theory planner](/tools/spoon-planner/) shows whether a day's plans fit the energy you have, including what gives some back, and the article on [spoon theory](/blog/spoon-theory/) explains the idea behind it.
+
+## Plan your decompression in advance
+
+All of this is easier decided on a calm weekend than at the front door. The free [after-work decompression planner](/tools/decompression-planner/) puts it on one page: when the collapse usually comes, what drains you during the day, a buffer with minutes beside each step, a few sentences for the people at home, and a week tracker to show whether the buffer is making a difference. It prints on two pages, so the plan can go on the fridge.
 
 ## Reducing what the day takes
 
@@ -104,7 +108,7 @@ That might mean fewer meetings back to back, a quieter desk, written instruction
 
 A flat evening after a demanding day is normal. Every evening being like that is different.
 
-The warning signs are mostly about recovery. If weekends no longer restore you, if a holiday helps for a few days and then the flatness returns, if things you used to manage without thinking are becoming hard, that points towards [burnout](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) rather than tiredness. The guide to [autistic burnout](/blog/autistic-burnout/) describes what that looks like and how long it tends to last. Burnout does not respond to rest alone, because what needs to change is the load.
+The warning signs are mostly about recovery. If weekends no longer restore you, if a holiday helps for a few days and then the flatness returns, if things you used to manage without thinking are becoming hard, that points towards [burnout](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) rather than tiredness. The guide to [autistic burnout](/blog/autistic-burnout/) describes what that looks like and how long it tends to last, and the [autistic burnout recovery planner](/tools/autistic-burnout-recovery-planner/) helps you plan a way through it. Burnout does not respond to rest alone, because what needs to change is the load.
 
 If that sounds familiar, or if low mood is creeping in alongside it, it is worth speaking to a doctor. It is also worth looking hard at what the working week is costing, because that is usually the part that has to change.
 
@@ -120,7 +124,7 @@ For many ADHD adults this is task paralysis: wanting to do things but being unab
 
 ### What is an autistic shutdown after work?
 
-A state where processing slows, speech gets difficult and you need to withdraw, usually after sensory and social overload has built up through the day. It is a protective response rather than a choice, and it eases with quiet, low light and time.
+A state where processing slows, speech gets difficult and you need to withdraw, usually after sensory and social overload has built up through the day. It is a protective response rather than a choice, and it eases with quiet, low light and time. The guide to [autistic shutdown](/blog/autistic-shutdown/) covers the signs and what helps.
 
 ### What is restraint collapse in adults?
 
@@ -148,7 +152,7 @@ Occasionally, after a hard day, yes. If it happens every evening and weekends no
 
 ### How do I stop shutting down after work?
 
-Two things help most. Protect the first twenty to thirty minutes at home from any demands, and make the working day itself cheaper through adjustments, fewer back-to-back demands and less masking where it is safe. Recovery strategies help, but reducing the load is what changes the pattern.
+Two things help most. Protect the first twenty to thirty minutes at home from any demands, and make the working day itself cheaper through adjustments, fewer back-to-back demands and less masking where it is safe. Recovery strategies help, but reducing the load is what changes the pattern. The [decompression planner](/tools/decompression-planner/) helps with the first part.
 
 ### Is shutting down after work a sign of burnout?
 
