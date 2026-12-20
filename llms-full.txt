@@ -3746,7 +3746,7 @@ Presentations can also shift. Many adults describe hyperactivity that was more v
 
 The strategies are much the same as for ADHD generally, with a couple of emphases.
 
-External structure matters more than usual, because nothing about this presentation announces itself. If a task is not written down somewhere you will physically see it, it does not exist. Visible lists, visible clocks, alarms for leaving rather than for the event.
+External structure matters more than usual, because nothing about this presentation announces itself. If a task is not written down somewhere you will physically see it, it does not exist. Visible lists, visible clocks, alarms for leaving rather than for the event. The free [ADHD planner](https://jmstruijk.com/tools/adhd-planner/) keeps a short daily list, the day's hours and a brain-dump box on one page.
 
 Closing loops is the specific relief. Mental clutter is the defining experience here, and the fix is not better memory but fewer open items: finish small things immediately, write the rest down, and formally abandon what you are never going to do.
 
@@ -5674,7 +5674,7 @@ Pad every estimate by a fixed multiplier. Take your gut estimate and multiply it
 
 Calibrate with real measurement. For one week, time a handful of recurring tasks: getting ready, the commute, a load of washing, the weekly shop. Write the real numbers down. Real data beats intuition every time, and it is the only thing that actually improves your estimates.
 
-Put everything in a calendar, including things that do not feel like appointments. Travel time. Getting-ready time. Lunch. If it is not in the calendar, it does not exist in your sense of time.
+Put everything in a calendar, including things that do not feel like appointments. Travel time. Getting-ready time. Lunch. If it is not in the calendar, it does not exist in your sense of time. The free [ADHD planner](https://jmstruijk.com/tools/adhd-planner/) on this site lays the day out hour by hour and keeps the time left on screen.
 
 Use timers inside tasks. A timer every twenty or thirty minutes during absorbed work gives you a regular check-in with reality, and it works against hyperfocus quietly eating an afternoon.
 
@@ -5772,7 +5772,7 @@ What helps most: cutting the input before you try to do anything, then picking o
 
 ### How to get out of ADHD paralysis right now
 
-Every method that works does one of two things: it makes the first step smaller, or it adds something that pushes you across the gap. Pick one to try.
+Every method that works does one of two things: it makes the first step smaller, or it adds something that pushes you across the gap. Pick one to try. The free [task initiation worksheet](https://jmstruijk.com/tools/task-initiation-worksheet/) takes one stuck task through these steps on a single page.
 
 1. Shrink the first step until it is almost silly. Skip "do the tax return", and skip "find the tax documents" too. "Open the drawer where the tax documents might be." Refusing a step that small feels absurd. Once you have started, momentum often carries you further than you planned, and if it does not, you have still done one thing.
 2. Set a timer for five minutes, and let yourself stop when it rings. Five minutes is tolerable for almost anything, and after five minutes the task is no longer unstarted. The free [visual timer](https://jmstruijk.com/tools/visual-timer/) on this site shows the time draining away, which many people find easier to work against than a number.

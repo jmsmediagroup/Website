@@ -81,7 +81,7 @@ Presentations can also shift. Many adults describe hyperactivity that was more v
 
 The strategies are much the same as for ADHD generally, with a couple of emphases.
 
-External structure matters more than usual, because nothing about this presentation announces itself. If a task is not written down somewhere you will physically see it, it does not exist. Visible lists, visible clocks, alarms for leaving rather than for the event.
+External structure matters more than usual, because nothing about this presentation announces itself. If a task is not written down somewhere you will physically see it, it does not exist. Visible lists, visible clocks, alarms for leaving rather than for the event. The free [ADHD planner](/tools/adhd-planner/) keeps a short daily list, the day's hours and a brain-dump box on one page.
 
 Closing loops is the specific relief. Mental clutter is the defining experience here, and the fix is not better memory but fewer open items: finish small things immediately, write the rest down, and formally abandon what you are never going to do.
 
