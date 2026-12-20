@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page has-sheet">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>Body Doubling <em>Timer</em></h1>
+      <p class="page-lede">
+        Body doubling means doing a task while someone else is there, in the room or on a call, without them helping. A web page can't be that person. What it can do is run the session for the two of you: what you are each going to do, one clock you both watch, short breaks if you want them, and a check-out at the end. Send the link and you will both see the same countdown.
+      </p>
+    </header>
+
+    <ol class="calc-steps">
+      <li><strong>Check in.</strong> Write what you are each going to do, as specifically as you can.</li>
+      <li><strong>Set the length and start.</strong> Start now, or pick a time and send your body double the link. It opens the same plan and counts down to the same moment on their screen.</li>
+      <li><strong>Check out.</strong> When the time is up, say what you got done. Print a session sheet if you work better on paper.</li>
+    </ol>
+
+    <p class="calc-privacy">Runs in your browser. The plan travels only inside the link you send. Nothing is stored on a server.</p>
+
+    <noscript><p class="calc-noscript">This timer needs JavaScript. Without it: agree a start time with your body double, each say what you are going to do, set a timer on your phone, and tell each other what you got done when it rings.</p></noscript>
+
+    <section class="vt" aria-label="Body doubling session">
+      <div class="vt-stage bd-stage" id="bd-stage">
+        <div class="vt-phase bd-phase" id="bd-phase" aria-live="polite"></div>
+        <svg class="vt-dial" viewBox="0 0 200 200" role="img" aria-labelledby="bd-dial-label">
+          <title id="bd-dial-label">Time left in this part of the session</title>
+          <circle cx="100" cy="100" r="96" class="vt-face"/>
+          <g id="bd-ticks"></g>
+          <path id="bd-wedge" class="vt-wedge" d=""/>
+          <circle cx="100" cy="100" r="7" class="vt-hub"/>
+        </svg>
+        <div class="vt-readout" id="bd-readout" aria-live="off">60:00</div>
+        <p class="bd-when" id="bd-when"></p>
+        <ul class="bd-live" id="bd-live"></ul>
+        <div class="vt-controls">
+          <button type="button" class="vt-main" id="bd-start">Start now</button>
+          <button type="button" id="bd-stop" hidden>End session</button>
+          <button type="button" id="bd-full">Full screen</button>
+        </div>
+      </div>
+
+      <form class="vt-settings" id="bd-form" novalidate>
+        <fieldset class="calc-cat">
+          <legend>Check in</legend>
+          <p class="calc-blurb">What are you each going to do? "Open the three letters from the bank" works better than "admin". Add a name if there are two of you.</p>
+          <div id="bd-tasks"></div>
+          <button type="button" class="dm-add" id="bd-add">Add a task</button>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>How long</legend>
+          <div class="vt-presets bd-presets" id="bd-presets">
+            <button type="button" data-min="25">25 min</button>
+            <button type="button" data-min="45">45 min</button>
+            <button type="button" data-min="60" aria-pressed="true">60 min</button>
+            <button type="button" data-min="90">90 min</button>
+          </div>
+          <label class="vt-custom">Or type minutes
+            <input type="number" id="bd-len" min="5" max="240" step="5" inputmode="numeric" value="60">
+          </label>
+          <div class="imp-checks bd-breaks">
+            <label><input type="checkbox" id="bd-breaks" checked> Short breaks</label>
+          </div>
+          <div class="bd-break-set" id="bd-break-set">
+            <label class="vt-custom">Work for
+              <select id="bd-focus" class="imp-select">
+                <option value="15">15 min</option>
+                <option value="20">20 min</option>
+                <option value="25" selected>25 min</option>
+                <option value="30">30 min</option>
+                <option value="45">45 min</option>
+                <option value="50">50 min</option>
+              </select>
+            </label>
+            <label class="vt-custom">then break for
+              <select id="bd-brk" class="imp-select">
+                <option value="5" selected>5 min</option>
+                <option value="10">10 min</option>
+                <option value="15">15 min</option>
+              </select>
+            </label>
+          </div>
+          <p class="bd-plan" id="bd-plan"></p>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>Start later and share</legend>
+          <label class="vt-custom">Start at
+            <input type="time" id="bd-at" class="bd-at">
+          </label>
+          <div class="sub-actions">
+            <button type="button" id="bd-schedule">Set this start time</button>
+          </div>
+          <label class="bd-link-label">Link for your body double
+            <input type="text" id="bd-link" readonly>
+          </label>
+          <div class="sub-actions">
+            <button type="button" id="bd-copy">Copy link</button>
+          </div>
+          <p class="imp-note" id="bd-note"></p>
+          <div class="imp-checks">
+            <label><input type="checkbox" id="bd-sound" checked> Chime when a work block or break ends</label>
+          </div>
+        </fieldset>
+      </form>
+    </section>
+
+    <section class="calc-cat bd-out" aria-labelledby="bd-out-title">
+      <h2 class="bd-out-title" id="bd-out-title">Check out</h2>
+      <p class="calc-blurb">At the end, go through what you said you would do. "Some of it" counts. So does "not this time": it tells you something about the task.</p>
+      <div id="bd-checkout"></div>
+      <label class="bd-done-label">I got done
+        <textarea id="bd-done" rows="3" placeholder="Opened all three letters, paid one bill, put the other two on the calendar."></textarea>
+      </label>
+      <div class="sub-actions">
+        <button type="button" id="bd-print">Print session sheet</button>
+        <button type="button" id="bd-reset">Clear</button>
+      </div>
+    </section>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+    <section class="print-sheet" id="bd-sheet" aria-hidden="true"></section>
+
+  </article>
+
+  <script src="/assets/body-doubling.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>

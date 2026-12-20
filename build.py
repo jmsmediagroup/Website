@@ -3078,6 +3078,216 @@ def render_burnout_recovery_planner(by_book):
         book_cta=book_cta(by_book["autism-masking-reset"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
 
 
+CARDS_PATH = "/tools/communication-cards/"
+
+CARDS_EXPLAINER = """## Why speech can go
+
+Some autistic adults who talk most of the time lose speech for a while: in a shutdown, around a meltdown, or somewhere that is simply too much. Ambitious about Autism lists going quiet or being unable to speak among the signs of a shutdown. In a 2026 study, autistic adults described their shutdowns with images such as "being frozen", "a computer crash" and "going inside myself". The guides to [autistic shutdown](/blog/autistic-shutdown/) and to [meltdowns and shutdowns](/blog/autistic-meltdown-vs-shutdown/) cover what is going on and what helps.
+
+Autism Space, an information site from Leicestershire Partnership NHS Trust, notes that this is sometimes called "situational mutism" or "speech shutdown". People in it usually want to speak and can't at that moment, and they may use gestures, writing or typing on a phone instead. The page says so directly: "This is not a choice. It is a body response." It adds that being pressured or criticised for not speaking can make it harder the next time.
+
+In a 2019 paper in Autism in Adulthood, Alyssa Hillary Zisk and Elizabeth Dalton describe speech in autistic people who talk as sometimes intermittent, unreliable or not enough for what needs saying. Illness and stress can cause a temporary inability to speak, and some people treat speech as a limited resource they ration so it doesn't run out in an emergency.
+
+## Cards are a form of AAC
+
+AAC stands for augmentative and alternative communication: anything that adds to speech or stands in for it. A National Autistic Society article by a specialist speech and language therapist covers the range, from gestures and pointing to paper-based tools and electronic apps, and notes that electronic AAC can support autistic adults without a learning disability by reducing social demand and anxiety.
+
+Zisk and Dalton list communication cards and colour-coded badges among the tools speaking autistic adults use, alongside texting, typing something in advance and showing it, apps and sign language. They also take on the belief that AAC is only for people who can't speak at all. Most adult AAC users also speak, using AAC does not get in the way of speech, and being able to communicate by whatever route works matters more than speech for its own sake.
+
+The research here is thin, and the authors say so: there is little academic work on AAC use by autistic adults, and most of it is about nonspeaking children. A small 2021 study of six speaking autistic adults who use AAC found that the participants came to AAC as adults after using speech in childhood, and that they wanted AAC treated as a normal way to communicate. A 2026 review of 18 studies on how autistic people communicate when distressed found that little is known, and that a calm, supportive setting and communication aids were among the things that made communicating easier.
+
+## Cards for other people to read
+
+Some cards are written for strangers rather than for people who know you. The National Autistic Society sells a business-card-sized "I am autistic" card for your wallet and offers a free download of it. A 2025 study in the journal Autism looked at an Australian autism alert card. Of the people who had used theirs, most got mostly positive reactions. Some were doubted, some found that police or health staff barely glanced at the card, and some were spoken to in a condescending way. The authors concluded that how well a card works depends heavily on what the person reading it knows and believes about autism.
+
+So a card that asks for one concrete thing ("Please write it down", "Please ask yes or no questions") may do more than one that only explains. And who sees a card is always your choice.
+
+## How to use the cards
+
+Make them on a good day. In a shutdown, finding the words is the hard part, so the words need to exist already. Keep the set small and the sentences short, and change the wording until each one sounds like you.
+
+On your phone, tap a card to show it full screen in large type, with arrows to move between cards. The Yes / No / Not now card shows the three answers as big buttons, and tapping one fills the screen with it. If a bright screen is too much, the Dark button switches to white text on black. To reach the cards fast, bookmark this page with #show on the end or add it to your home screen: it then opens straight to your first card.
+
+On paper, print the set at actual size and cut along the dashed lines. Single cards are credit card size. Fold-over cards put a front and a back side by side, so you can carry a short explanation and your contact on the back. A paper card works when the phone is flat, and a card in the wallet or phone case is easier to hand over than an unlocked phone.
+
+Show the cards to the people close to you before you need them, and agree what helps. Autism Space suggests that people around someone who can't speak offer pen and paper or a phone, ask simple choice questions rather than open ones, and don't speak for the person without checking what they want. Ambitious about Autism suggests avoiding lots of questions and giving extra processing time.
+
+## When to get help
+
+These cards are a communication aid. They don't diagnose anything, and they are not a replacement for support. Talk to a GP or doctor if you are losing speech more often or for longer than you used to, if it isn't coming back the way it did, or if speech, movement or looking after yourself are slipping gradually. The guide to [autistic shutdown](/blog/autistic-shutdown/) explains why that last pattern needs checking.
+
+If you want to explore AAC beyond cards, the National Autistic Society article recommends involving a speech and language therapist for a full assessment. Autism Space notes that support for selective mutism through adult mental health services usually needs a GP referral. If you think you may be autistic and have never been assessed, the [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes.
+
+## Sources
+
+- [Meltdowns and shutdowns](https://www.ambitiousaboutautism.org.uk/understanding-autism/behaviour/meltdowns-and-shutdowns), Ambitious about Autism.
+- [Autism and selective mutism](https://www.inclusivespace.co.uk/autism/autism-and-situational-mutism/), Autism Space, Leicestershire Partnership NHS Trust.
+- [Paris K, Lodestone AZ, Houser M, Lewis LF. "Shutdowns Are Like You're Stuck on the Blue Screen of Death": A Metaphor Analysis of Autistic Shutdowns. Autism in Adulthood, 2026](https://doi.org/10.1089/aut.2024.0193).
+- [Zisk AH, Dalton E. Augmentative and Alternative Communication for Speaking Autistic Adults: Overview and Recommendations. Autism in Adulthood, 2019](https://doi.org/10.1089/aut.2018.0007).
+- [Donaldson AL, corbin e, McCoy J. "Everyone Deserves AAC": Preliminary Study of the Experiences of Speaking Autistic Adults Who Use Augmentative and Alternative Communication. Perspectives of the ASHA Special Interest Groups, 2021](https://doi.org/10.1044/2021_PERSP-20-00220).
+- [Oldenburg K, Gibbons T, Welch C, Tint A, Albin M. Describing the communication of autistic people during experiences of distress: A scoping review. Autism, 2026](https://doi.org/10.1177/13623613261417933).
+- [Edwards C, Love AMA, Flower RL, Cai RY, Gibbs V. "Just knowing it's there gives me comfort": Exploring the benefits and challenges of autism alert cards. Autism, 2025](https://doi.org/10.1177/13623613241286025).
+- [What is Augmentative and Alternative Communication and how can it benefit autistic people?](https://www.autism.org.uk/learn/knowledge-hub/professional-practice/aug-alt-comm), National Autistic Society.
+- [I am autistic card](https://www.autism.org.uk/shop/products/merchandise/alert-card), National Autistic Society.
+
+## Common questions
+
+### What are nonverbal communication cards?
+
+Short written messages you can show instead of speaking, such as "I can't talk right now. I'm OK." or "Please text me instead." They can be printed and carried in a wallet, or shown on a phone screen. They are one of the simplest kinds of AAC, augmentative and alternative communication.
+
+### Why would an autistic adult who can talk need communication cards?
+
+Because speech isn't always available. Some autistic adults lose speech for a while in a shutdown, around a meltdown or in overwhelming places, while still wanting to communicate. Researchers describe speech in some speaking autistic people as intermittent or unreliable, and stress and illness can take it away for a time.
+
+### Are communication cards a type of AAC?
+
+Yes. AAC covers anything that adds to speech or replaces it, from gestures and cards to text-to-speech apps. A 2019 overview of AAC for speaking autistic adults lists communication cards among the tools they use.
+
+### Will using cards make my speech worse?
+
+The authors of that overview write that using AAC does not get in the way of speech, and that being able to communicate matters more than whether it happens through speech. Research on AAC in autistic adults is still limited.
+
+### Should I show a card to the police or at a doctor's?
+
+That is your choice. In a study of an autism alert card, most people who used theirs had mostly positive reactions, but some were doubted or dismissed, including by police and health staff. A card that asks for something specific, such as yes or no questions or writing things down, gives the reader something to do.
+
+### How big are the printed cards?
+
+Single cards are 85.6 by 54 mm, the size of a bank card, when printed at 100%. Fold-over cards print as a strip twice that width that folds in half to the same size. Turn off "fit to page" in the print settings so they come out at actual size.
+
+### How do I get to my cards quickly?
+
+Bookmark this page with #show at the end of the address, or add that bookmark to your phone's home screen. Opening it goes straight to your first card in full screen. Your cards are saved in this browser on this device.
+
+### Is anything I type stored or sent anywhere?
+
+No. The cards and your contact stay in your browser on this device, if your browser allows it, and nothing is sent to a server. The Clear button removes everything."""
+
+
+def render_communication_cards(by_book):
+    url = SITE + CARDS_PATH
+    body, _, _, faq = render_markdown(CARDS_EXPLAINER)
+    graph = [
+        tool_app(url, "Nonverbal Communication Cards",
+                 "Communication cards for autistic adults who lose speech in a shutdown or meltdown: choose and "
+                 "edit cards, add an emergency contact, show a card full screen or print wallet-sized cards.",
+                 ["autism", "sensory-overload"]),
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("Nonverbal Communication Cards", CARDS_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "communication-cards.html",
+        nav="/tools/",
+        seo=seo_head("Nonverbal Communication Cards for Autistic Adults (Printable)",
+                     "Free nonverbal communication cards for autistic adults who lose speech in a shutdown. "
+                     "Edit them, show one full screen on your phone or print wallet cards.",
+                     CARDS_PATH, og_image("tool", "communication-cards")),
+        schema=schema(graph), explainer=autolink_glossary(body),
+        book_cta=book_cta(by_book["late-diagnosed-autistic-workbook"]), author_box=AUTHOR_BOX,
+        disclaimer=DISCLAIMER_HTML)
+
+
+DOUBLING_PATH = "/tools/body-doubling/"
+
+DOUBLING_EXPLAINER = """## What body doubling means
+
+Body doubling means doing a task while someone else is present, without them helping. Usually they are getting on with their own work. Researchers who surveyed 220 people in 2024 describe it as a practice used mainly by neurodivergent people, which the community defines roughly as using the presence of others to start, stay focused on, or finish a task. The other person can be in the same room or somewhere else, live or recorded, someone you know or a stranger. People used it for studying and work, washing up, cleaning and exercise, and many had been doing it for years before they heard the name.
+
+The [article on body doubling](/blog/adhd-body-doubling/) explains why so many ADHD adults find it helps, and when it may not suit you.
+
+## Why this is a timer and not a body double
+
+A web page can't be a person. What this page does is the organising: what you are each going to do, one clock you both work to, breaks, and a check-out at the end. You bring the person.
+
+That can be someone in the room, a friend on a video call, or a colleague in a quiet meeting room. Cleveland Clinic suggests that a video session works best if everyone keeps their camera on. If you can't be on a call, sending the link and a message at the start and the end is the lightest version, and only trying it will tell you whether it is enough.
+
+## What the research says
+
+There is very little so far. Understood.org puts it plainly: "There isn't much research yet to prove whether or not it's effective." The 2024 survey described how and why people body double; it didn't test whether it works. I couldn't find a clinical trial of body doubling for ADHD.
+
+So treat it as a practical strategy that many people say helps, not a treatment. It also doesn't suit everyone. Understood notes that some people find another person distracting, or worry about coming to depend on someone being there.
+
+## How to set up a session
+
+Agree a time, and make it a habit if it helps: Cleveland Clinic suggests planning regular set times with a partner or a group.
+
+Check in specifically. "I'm going to open the three letters from the bank" gives you a clear start in a way that "admin" doesn't. Write it in the check-in box and say it out loud.
+
+Pick a length that suits the task. Cleveland Clinic says sessions usually run from 20 to 90 minutes, and that body doubling can be paired with the Pomodoro technique of 25 minutes of work and a five-minute break. Turn on short breaks and the timer works the blocks out for you, never ending on a break.
+
+Keep the talking short while you work. Understood notes that chatting can help with tedious tasks, as long as it doesn't pull you off yours. For focused work, a few words at the start and the end are usually enough.
+
+Check out when the time is up. Go through what you said you would do. "Some of it" is a fine answer, and so is "not this time", which may tell you the task was too big or too vague to start.
+
+If starting tasks is a struggle most days, the articles on [ADHD paralysis](/blog/adhd-task-paralysis/) and [time blindness](/blog/adhd-time-blindness/) cover other things that help. A plain countdown without the session plan is on the [visual timer](/tools/visual-timer/).
+
+## When to get help
+
+This timer is a planning aid. It doesn't diagnose or treat anything. If difficulty starting or finishing things is affecting your work, money or home most days, it is worth raising with a GP or doctor, and the [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes to an ADHD assessment.
+
+## Sources
+
+- [Eagle T, Baltaxe-Admony LB, Ringland KE. "It Was Something I Naturally Found Worked and Heard About Later": An Investigation of Body Doubling with Neurodivergent Participants. ACM Transactions on Accessible Computing, 2024](https://doi.org/10.1145/3689648).
+- [Body doubling for ADHD: What it is and how it works](https://www.understood.org/articles/body-doubling-for-adhd-what-it-is-and-how-it-works), Understood.
+- [Body doubling for ADHD](https://health.clevelandclinic.org/body-doubling-for-adhd), Cleveland Clinic.
+
+## Common questions
+
+### What does body doubling mean?
+
+Doing a task while another person is present, in the room, on a call or online, without them helping. The other person is usually doing their own thing. Many people with ADHD find it easier to start and keep going this way, especially with boring or avoided tasks.
+
+### Does body doubling work for ADHD?
+
+Many people with ADHD say it helps them start and stay on a task, but there is not much research yet to show whether it works. A 2024 survey described how people use it without testing its effect. It is best seen as a practical strategy to try, not a treatment.
+
+### What is virtual body doubling?
+
+Body doubling at a distance: a video call where both people work quietly, a phone call while you each clean, or an online co-working session. Cleveland Clinic suggests keeping cameras on. This timer gives a virtual session a shared start, a shared clock and a check-in and check-out.
+
+### Can this page be my body double?
+
+No. A body double is a person, and a timer on its own is just a timer. The page runs the session for you and the person you are working with, whether they are next to you, on a call or in another country.
+
+### How long should a body doubling session be?
+
+Whatever suits the task. Cleveland Clinic says sessions usually run 20 to 90 minutes. A short session is easier to start, and breaks every 25 minutes or so make a longer one more manageable.
+
+### How does the shared link work?
+
+The link carries the whole plan: the start time, the length, the breaks and the tasks. When your body double opens it, their page counts down to the same moment, shown in their own time zone. If you change the plan, send the new link. Nothing goes through a server.
+
+### Is anything stored or sent anywhere?
+
+No. The plan and your check-out are kept only in your browser on this device, if your browser allows it. The only copy that leaves your device is the link you choose to send. The Clear button removes everything."""
+
+
+def render_body_doubling(by_book):
+    url = SITE + DOUBLING_PATH
+    body, _, _, faq = render_markdown(DOUBLING_EXPLAINER)
+    graph = [
+        tool_app(url, "Body Doubling Timer",
+                 "A session kit for body doubling with a friend, colleague or online partner: check in, a shared "
+                 "countdown sent as a link, optional short breaks, a check-out and a printable session sheet.",
+                 ["body-doubling", "adhd"], category="UtilitiesApplication"),
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("Body Doubling Timer", DOUBLING_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "body-doubling.html",
+        nav="/tools/",
+        seo=seo_head("Body Doubling Timer: Free Tool for ADHD Focus Sessions",
+                     "A free body doubling timer: check in, share one countdown by link, take short breaks and "
+                     "check out together. For ADHD focus sessions. No sign-up.",
+                     DOUBLING_PATH, og_image("tool", "body-doubling")),
+        schema=schema(graph), explainer=autolink_glossary(body),
+        book_cta=book_cta(by_book["late-diagnosed-adhd-workbook"]), author_box=AUTHOR_BOX,
+        disclaimer=DISCLAIMER_HTML)
+
+
 TOOLS = [
     (BUDGET_PATH, "ADHD Budget Template",
      "Bills with due days and autopay, three flexible categories and one weekly number. Use it online "
@@ -3124,6 +3334,12 @@ TOOLS = [
     (BURNOUT_PATH, "Autistic Burnout Recovery Planner",
      "Note the signs, decide what to drop, set a minimum day, list what restores you and plan a slow return, "
      "week by week. Not a test.", "Interactive and printable"),
+    (CARDS_PATH, "Nonverbal Communication Cards",
+     "Cards for when speech goes in a shutdown or meltdown. Edit them, add a contact, show one full screen on "
+     "your phone or print wallet-sized cards.", "Interactive and printable"),
+    (DOUBLING_PATH, "Body Doubling Timer",
+     "Check in, share one countdown with your body double by link, take short breaks and check out. Prints "
+     "as a session sheet.", "Interactive and printable"),
     (SENSORY_PATH, "Sensory Checklist for Adults",
      "Go sense by sense and mark what bothers you, what you seek and what you hardly notice. Prints as a map "
      "to take to a clinician. Not a diagnosis.", "Interactive and printable"),
@@ -3586,6 +3802,9 @@ def render_og_images(posts, books, topics, force):
                  "adhd-burnout-recovery"))
     jobs.append(("tool", "autistic-burnout-recovery-planner", "The Autistic Burnout Recovery Planner", "Free tool",
                  "autism-masking-reset"))
+    jobs.append(("tool", "communication-cards", "Nonverbal Communication Cards", "Free tool",
+                 "late-diagnosed-autistic-workbook"))
+    jobs.append(("tool", "body-doubling", "The Body Doubling Timer", "Free tool", "late-diagnosed-adhd-workbook"))
     jobs.append(("page", "about", "J.M. Struijk", "About the author", "late-diagnosed-adhd-workbook"))
     jobs.append(("page", "toolkit", "The free toolkit", "Free printable tools", "adhd-burnout-recovery"))
     jobs.append(("page", "home", "Practical books for the brain you actually have", "Books for adults with ADHD, autism, or both", "adhd-overthinking-reset"))
@@ -3694,6 +3913,7 @@ def main():
                    PLANNER_PATH: "ADHD Planner", INITIATION_PATH: "Task Initiation Worksheet",
                    ER_PATH: "Emotional Regulation Worksheet", EF_PATH: "Executive Function Checklist for Adults",
                    DECOMP_PATH: "After-Work Decompression Planner", BURNOUT_PATH: "Autistic Burnout Recovery Planner",
+                   CARDS_PATH: "Nonverbal Communication Cards", DOUBLING_PATH: "Body Doubling Timer",
                    "/adhd-tax-worksheets/": "ADHD Tax printable worksheets", TOOLKIT_PATH: "The free toolkit"})
     TITLES.update(("/blog/%s/" % p["slug"], p["title"]) for p in posts)
     TITLES.update(("/books/%s/" % b["slug"], b["title"]) for b in books)
@@ -3734,6 +3954,8 @@ def main():
     pages[EF_PATH] = render_executive_function_checklist(ef_areas, by_book)
     pages[DECOMP_PATH] = render_decompression_planner(by_book)
     pages[BURNOUT_PATH] = render_burnout_recovery_planner(by_book)
+    pages[CARDS_PATH] = render_communication_cards(by_book)
+    pages[DOUBLING_PATH] = render_body_doubling(by_book)
     pages["/tools/"] = render_tools_index()
     pages["/about/"] = render_about(books, posts)
     home = render_home(posts, books, by_book, situations)
@@ -3777,6 +3999,8 @@ def main():
         (EF_PATH, tool_date("executive-function-checklist.js", "executive-function.yaml"), "monthly", "0.9"),
         (DECOMP_PATH, tool_date("decompression-planner.js"), "monthly", "0.9"),
         (BURNOUT_PATH, tool_date("burnout-recovery-planner.js"), "monthly", "0.9"),
+        (CARDS_PATH, tool_date("communication-cards.js"), "monthly", "0.9"),
+        (DOUBLING_PATH, tool_date("body-doubling.js"), "monthly", "0.9"),
     ]))
     llms = render_llms(posts, books, terms, topics, resources)
     write("llms.txt", llms)

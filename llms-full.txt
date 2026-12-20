@@ -1533,7 +1533,7 @@ If it is happening to you:
 - Cut the input you control: headphones, eyes closed, phone face down.
 - Don't make decisions or agree to anything while you are in it, if you can avoid it. Given the "yes man" effect above, "I'll let you know tomorrow" is a useful stock answer.
 - Some people find slow breathing helps. Autism Space suggests breathing in for three, holding for three and out for six.
-- Use whatever you have prepared in advance: a card or a saved text that says you are overloaded and will talk later.
+- Use whatever you have prepared in advance: a card or a saved text that says you are overloaded and will talk later. The free [communication cards](https://jmstruijk.com/tools/communication-cards/) let you write these ahead of time, show one full screen on your phone or print them for your wallet.
 
 If you are with someone in a shutdown:
 
@@ -5588,7 +5588,7 @@ Say the task out loud at the start. Specifically. "I'm going to open the three l
 
 Keep the talking to a minimum during focused tasks. Body doubling turns into socialising very easily, which is pleasant and produces nothing.
 
-Schedule it. The value is partly in the appointment. "We'll do it some time" has the same problem as every other ADHD intention.
+Schedule it. The value is partly in the appointment. "We'll do it some time" has the same problem as every other ADHD intention. The [body doubling timer](https://jmstruijk.com/tools/body-doubling/) turns the plan into a link you can send, so you both start and stop on the same clock.
 
 Reciprocate if you can. Being someone else's body double costs very little and makes it easier to ask again.
 
@@ -6077,7 +6077,7 @@ If you are the one experiencing it, the priority is getting somewhere with less 
 
 If you are supporting someone, do not ask lots of questions, do not try to reason with them, and do not touch them unless you know they want that. Say very little, calmly. Reduce the input around them. Make sure they are safe and stay nearby if that helps, at a distance if it does not. Wait.
 
-For shutdowns in particular, do not demand answers. A shutdown often removes the ability to speak, and pressure to respond adds load.
+For shutdowns in particular, do not demand answers. A shutdown often removes the ability to speak, and pressure to respond adds load. If speech goes for you, [nonverbal communication cards](https://jmstruijk.com/tools/communication-cards/) prepared in advance give you something to show instead.
 
 ### Afterwards
 

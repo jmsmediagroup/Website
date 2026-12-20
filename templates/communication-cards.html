@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page has-sheet">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>Nonverbal Communication <em>Cards</em></h1>
+      <p class="page-lede">
+        Cards for the times speech goes: in a shutdown, a meltdown, or any moment when the words are there and won't come out. Pick the cards you want, change the wording until it sounds like you, add your own and an emergency contact. Then show a card full screen on your phone, or print a sheet of wallet-sized cards to cut out.
+      </p>
+    </header>
+
+    <ol class="calc-steps">
+      <li><strong>Choose your cards.</strong> Tick the ones you want and rewrite them in your own words. Fewer is better: five or six you know well are easier to reach for than twenty.</li>
+      <li><strong>Add a contact</strong> if you want one: someone who can be called when you can't explain yourself.</li>
+      <li><strong>Show or print.</strong> Tap a card to show it full screen, or print the set at actual size and cut along the dashed lines.</li>
+    </ol>
+
+    <p class="calc-privacy">Everything stays in your browser. Nothing you type is sent anywhere.</p>
+
+    <noscript><p class="calc-noscript">These cards need JavaScript. The paper version works the same way: write one short sentence per card on stiff paper about the size of a bank card, such as "I can't talk right now. I'm OK." or "Please text me instead", and keep them in your wallet or phone case.</p></noscript>
+
+    <div class="calc-layout cc-layout">
+      <form class="calc-form" id="cc-form" novalidate>
+        <fieldset class="calc-cat">
+          <legend>Your cards</legend>
+          <p class="calc-blurb">Ticked cards go in your set. Edit any line. The second line is optional and prints smaller.</p>
+          <div id="cc-groups"></div>
+          <button type="button" class="dm-add" id="cc-add">Add your own card</button>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>Emergency contact</legend>
+          <p class="calc-blurb">Someone who knows you and can be called if you can't speak. It shows on its own card, and you can put it on every printed card too.</p>
+          <div class="cc-contact">
+            <label>Name <input type="text" id="cc-name" autocomplete="off" placeholder="Sam (my partner)"></label>
+            <label>Phone <input type="tel" id="cc-phone" autocomplete="off" placeholder="Their number"></label>
+          </div>
+          <div class="imp-checks">
+            <label><input type="checkbox" id="cc-contact-all" checked> Put the contact on every printed card</label>
+          </div>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>Printing</legend>
+          <div class="imp-checks">
+            <label><input type="radio" name="cc-mode" value="flat" checked> Single cards, credit card size (85.6 × 54 mm)</label>
+            <label><input type="radio" name="cc-mode" value="fold"> Fold-over cards: a front and a back side by side. Cut around the outside, fold along the dotted line, and glue or laminate.</label>
+          </div>
+          <label class="cc-back">Back of each fold-over card
+            <textarea id="cc-back" rows="3"></textarea>
+          </label>
+          <p class="calc-blurb">Print at actual size (100%), not "fit to page", or the cards will not be wallet sized.</p>
+        </fieldset>
+
+        <div class="sub-actions">
+          <button type="button" id="cc-starter">Go back to the starter set</button>
+        </div>
+      </form>
+
+      <aside class="calc-results" aria-live="polite">
+        <div class="calc-results-inner">
+          <div class="calc-label">Show a card</div>
+          <p class="cc-count" id="cc-count"></p>
+          <ul class="cc-quick" id="cc-quick"></ul>
+          <div class="calc-actions">
+            <button type="button" id="cc-show-btn">Full screen</button>
+            <button type="button" id="cc-print">Print cards</button>
+            <button type="button" id="cc-reset">Clear</button>
+          </div>
+          <p class="cc-tip">Tip: bookmark this page with <strong>#show</strong> at the end, or add it to your home screen, and it opens straight to your first card.</p>
+        </div>
+      </aside>
+    </div>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+    <section class="print-sheet" id="cc-sheet" aria-hidden="true"></section>
+
+  </article>
+
+  <div class="cc-show" id="cc-show" hidden role="dialog" aria-modal="true" aria-label="Communication card">
+    <div class="cc-show-card" id="cc-show-card"></div>
+    <div class="cc-show-bar">
+      <button type="button" id="cc-prev" aria-label="Previous card">&lsaquo;</button>
+      <span id="cc-pos"></span>
+      <button type="button" id="cc-next" aria-label="Next card">&rsaquo;</button>
+      <button type="button" id="cc-invert">Dark</button>
+      <button type="button" id="cc-close">Close</button>
+    </div>
+  </div>
+
+  <script src="/assets/communication-cards.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>
