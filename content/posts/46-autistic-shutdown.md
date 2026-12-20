@@ -95,7 +95,7 @@ If it is happening to you:
 - Cut the input you control: headphones, eyes closed, phone face down.
 - Don't make decisions or agree to anything while you are in it, if you can avoid it. Given the "yes man" effect above, "I'll let you know tomorrow" is a useful stock answer.
 - Some people find slow breathing helps. Autism Space suggests breathing in for three, holding for three and out for six.
-- Use whatever you have prepared in advance: a card or a saved text that says you are overloaded and will talk later.
+- Use whatever you have prepared in advance: a card or a saved text that says you are overloaded and will talk later. The free [communication cards](/tools/communication-cards/) let you write these ahead of time, show one full screen on your phone or print them for your wallet.
 
 If you are with someone in a shutdown:
 

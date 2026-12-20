@@ -116,7 +116,7 @@ If you are the one experiencing it, the priority is getting somewhere with less 
 
 If you are supporting someone, do not ask lots of questions, do not try to reason with them, and do not touch them unless you know they want that. Say very little, calmly. Reduce the input around them. Make sure they are safe and stay nearby if that helps, at a distance if it does not. Wait.
 
-For shutdowns in particular, do not demand answers. A shutdown often removes the ability to speak, and pressure to respond adds load.
+For shutdowns in particular, do not demand answers. A shutdown often removes the ability to speak, and pressure to respond adds load. If speech goes for you, [nonverbal communication cards](/tools/communication-cards/) prepared in advance give you something to show instead.
 
 ## Afterwards
 
