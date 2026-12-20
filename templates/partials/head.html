@@ -11,14 +11,16 @@
 <link rel="stylesheet" href="/assets/site.css">
 
 <!-- Visitor log for the site owner: one beacon on arrival, one on leaving.
-     No cookies; read it in the Worker logs (worker.js, /api/visit). -->
+     This beacon sets no cookies and sends the path only (no query string, no IP or location is kept);
+     Worker logs are off, so it is only visible during `wrangler tail`. Google Analytics below does set
+     cookies. Both are described on /privacy/. -->
 <script>
   (function () {
     var start = Date.now(), maxScroll = 0;
     var base = function () {
       var c = navigator.connection || {};
       return {
-        page: location.pathname + location.search, ref: document.referrer,
+        page: location.pathname, ref: document.referrer.split(/[?#]/)[0],
         screen: screen.width + 'x' + screen.height + '@' + devicePixelRatio,
         viewport: innerWidth + 'x' + innerHeight,
         tz: (Intl.DateTimeFormat().resolvedOptions() || {}).timeZone,

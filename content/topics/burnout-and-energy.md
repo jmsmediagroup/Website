@@ -9,7 +9,7 @@ resources: [crisis, community]
 about: [adhd, autism]
 ---
 
-Neurodivergent brains tend to cost more to run. Masking, filtering sensory input, starting tasks through sheer effort, compensating for difficulties nobody else can see: all of it draws on the same limited supply, and most of it does not register as work. That is why burnout so often seems to come from nowhere.
+In my experience, a neurodivergent brain costs more to run. Masking, filtering sensory input, starting tasks through sheer effort, compensating for difficulties nobody else can see: all of it draws on the same limited supply, and most of it does not register as work. That is why burnout so often seems to come from nowhere.
 
 The articles here are about that supply. How to tell autistic burnout from ADHD burnout and from depression, which need very different responses. Why a brilliant hyperfocus day can cost you the rest of the week. Why sleep keeps sliding later, and why a meltdown or a shutdown says something about load rather than character. There is a guide to [autistic meltdowns and shutdowns](/blog/autistic-meltdown-vs-shutdown/), another to [ADHD shutdown](/blog/adhd-shutdown/), and one on [restraint collapse](/blog/why-you-shut-down-after-work/), the crash after holding it together all day. [Autistic burnout](/blog/autistic-burnout/) has its own guide, covering the signs, how long it lasts and recovery.
 

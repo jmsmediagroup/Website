@@ -28,13 +28,13 @@
     <section class="toolkit-card light-form" aria-labelledby="get-h">
       <h2 id="get-h">Get the toolkit</h2>
       <p>Enter your email address and the toolkit arrives as a PDF by email.</p>
-      <form class="signup-form" action="/toolkit/" method="get" novalidate>
+      <form class="signup-form" action="/api/subscribe" method="post" novalidate>
         <label for="kit-email">Email address</label>
         <input type="email" id="kit-email" name="email" autocomplete="email" placeholder="you@example.com" required>
         <button type="submit">Send me the toolkit</button>
       </form>
       <p class="form-status" role="status" aria-live="polite"></p>
-      <p class="fine">Signing up adds you to the J.M. Struijk email list, and every email has a one-click unsubscribe link. Your address is kept by MailerLite, the email service, and is not shared with anyone else. The books are complete without the toolkit.</p>
+      <p class="fine">We'll email you the toolkit, then occasional emails about ADHD, autism and new books. Every email has a one-click unsubscribe link. Your address is kept by MailerLite, the email service, and is not shared with anyone else. See the <a href="/privacy/">privacy policy</a>. The books are complete without the toolkit.</p>
 
       <div class="downloads-ready" data-after-signup hidden tabindex="-1">
         <h3>Your downloads</h3>

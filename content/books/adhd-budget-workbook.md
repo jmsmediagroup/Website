@@ -10,7 +10,7 @@ about: [adhd]
 pitch: "Walks you through 12 weeks of short daily tasks to set up a first budget, put your bills on autopay and start an emergency fund."
 ---
 
-Most people with ADHD have tried budgeting and lasted about three weeks. This workbook is designed around that fact instead of pretending it will not happen again.
+Many people with ADHD have tried budgeting and given up within a few weeks. This workbook is designed around that instead of pretending it will not happen again.
 
 It is a guided 12-week program of 84 daily pages. Each day has one task, so you are never deciding what to do next. Most tasks take 15 to 30 minutes, each page shows its own estimate, and the structure expects you to miss days.
 

@@ -149,7 +149,7 @@ Plain-language definitions, each linked to a longer article where one exists.
 - [ARFID](https://jmstruijk.com/glossary/#arfid): Avoidant/restrictive food intake disorder, an eating disorder in which intake is limited by sensory sensitivity, fear of consequences such as choking, or low interest in food, rather than by concern about weight or body shape.
 - [AuDHD](https://jmstruijk.com/glossary/#audhd): An informal term for someone who is both autistic and ADHD.
 - [Autism](https://jmstruijk.com/glossary/#autism): A lifelong neurodevelopmental difference affecting social communication, sensory processing, and a preference for predictability and focused interests.
-- [Autistic burnout](https://jmstruijk.com/glossary/#autistic-burnout): A period of long-term exhaustion, loss of previously held skills, and reduced tolerance for sensory input, usually caused by sustained masking and demands that exceed capacity over months or years.
+- [Autistic burnout](https://jmstruijk.com/glossary/#autistic-burnout): A period of long-term exhaustion, loss of previously held skills, and reduced tolerance for sensory input, which autistic adults describe as coming from built-up life stress and a lack of support, with masking often part of the load (Raymaker and colleagues, 2020).
 - [Body doubling](https://jmstruijk.com/glossary/#body-doubling): Doing a task while another person is present, in the room or on a video call, without them helping.
 - [Doom pile](https://jmstruijk.com/glossary/#doom-pile): A pile or container of mixed items swept together to clear a surface quickly, meant to be sorted later.
 - [Double empathy problem](https://jmstruijk.com/glossary/#double-empathy-problem): The idea that communication difficulties between autistic and non-autistic people run in both directions, rather than coming from an autistic deficit alone.
@@ -256,7 +256,7 @@ If you are new to this, start with [finding out you are autistic in adulthood](h
 
 URL: https://jmstruijk.com/topics/burnout-and-energy/
 
-Neurodivergent brains tend to cost more to run. Masking, filtering sensory input, starting tasks through sheer effort, compensating for difficulties nobody else can see: all of it draws on the same limited supply, and most of it does not register as work. That is why burnout so often seems to come from nowhere.
+In my experience, a neurodivergent brain costs more to run. Masking, filtering sensory input, starting tasks through sheer effort, compensating for difficulties nobody else can see: all of it draws on the same limited supply, and most of it does not register as work. That is why burnout so often seems to come from nowhere.
 
 The articles here are about that supply. How to tell autistic burnout from ADHD burnout and from depression, which need very different responses. Why a brilliant hyperfocus day can cost you the rest of the week. Why sleep keeps sliding later, and why a meltdown or a shutdown says something about load rather than character. There is a guide to [autistic meltdowns and shutdowns](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/), another to [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/), and one on [restraint collapse](https://jmstruijk.com/blog/why-you-shut-down-after-work/), the crash after holding it together all day. [Autistic burnout](https://jmstruijk.com/blog/autistic-burnout/) has its own guide, covering the signs, how long it lasts and recovery.
 
@@ -274,7 +274,7 @@ The seven categories here come from the ADHD Tax Calculator worksheet in Chapter
 
 ### Reading your result
 
-The ten-year figure is there to make the number concrete, not to make you feel bad. Most people find the total is larger than they expected and more fixable than they feared, because a handful of sources usually account for most of it.
+The ten-year figure is there to make the number concrete, not to make you feel bad. In my experience the total is often larger than expected and more fixable than feared, because a handful of sources tend to account for most of it.
 
 Start with your top category and nothing else. For most people that means putting bills on autopay or doing one subscription audit. One change that sticks is worth more than a plan to fix everything. The article on [what the ADHD tax costs](https://jmstruijk.com/blog/adhd-tax-what-it-costs/) explains each category in more depth.
 
@@ -357,7 +357,7 @@ Usually because the budget needs daily attention, and the first week that attent
 
 ### How often should I check my budget if I have ADHD?
 
-Once a week, for about ten minutes, is a rhythm a lot of people with ADHD can actually keep. Daily checking tends to collapse within a few weeks, and monthly leaves too long between looks to catch problems early.
+Once a week, for about ten minutes, is a rhythm a lot of people with ADHD can actually keep. In my experience daily checking is hard to keep up, and monthly leaves too long between looks to catch problems early.
 
 ### How much should the ADHD tax buffer be?
 
@@ -389,7 +389,7 @@ The wait is fixed for each item when you add it. Shortening it later only affect
 
 ### The situations matter more than the items
 
-Most regretted spending clusters in a handful of repeating situations rather than spreading evenly across the month: late evenings, payday, the hours after something went badly at work. Tagging each item with its situation turns the list into a record of where your money actually goes.
+Regretted spending often clusters in a few repeating situations rather than spreading evenly across the month: late evenings, payday, the hours after something went badly at work. Tagging each item with its situation turns the list into a record of where your money actually goes.
 
 Once you can see those four or five situations, each can be designed around directly. A different route home, the phone charging in another room after ten, no browsing on payday. That is a much smaller and more solvable problem than being bad with money.
 
@@ -407,7 +407,7 @@ A short check you run before buying, which names the state you are in, combined 
 
 ### How do I stop impulse buying with ADHD?
 
-Adding distance between the impulse and the purchase works better than trying to want things less. Put anything over a set limit on a dated list and decide after a fixed wait, and take saved card details off the two or three sites where most of your spending happens.
+In my experience, adding distance between the impulse and the purchase works better than trying to want things less. Put anything over a set limit on a dated list and decide after a fixed wait, and take saved card details off the two or three sites where most of your spending happens.
 
 ### How long should I wait before buying something?
 
@@ -577,6 +577,11 @@ At work, the printout gives you specific things to ask for, such as a quieter de
 
 For the signals you hardly notice, use outside reminders: alarms for meals and water, or a check-in at set times of day. When the body's signal arrives late or not at all, a clock can stand in for it.
 
+### Sources
+
+- [Clinical Testing and Diagnosis for Autism Spectrum Disorder](https://www.cdc.gov/autism/hcp/diagnosis/index.html), Centers for Disease Control and Prevention. Lists the DSM-5 autism criteria, including hyper- or hyporeactivity to sensory input.
+- [Sensory Integration Therapies for Children With Developmental and Behavioral Disorders](https://doi.org/10.1542/peds.2012-0876), American Academy of Pediatrics, Pediatrics, 2012. Says there is no universally accepted framework for diagnosing sensory processing disorder.
+
 ### Common questions
 
 ### Is there a sensory checklist for adults?
@@ -644,7 +649,7 @@ Official information on how adult assessment works. Routes, waits and costs diff
 
 - NHS: ADHD in adults (United Kingdom): How adult ADHD shows up and how assessment works on the NHS, starting with an appointment with a GP. https://www.nhs.uk/conditions/adhd-adults/
 - NHS: Autism assessments (United Kingdom): What an NHS autism assessment involves and how to ask for one as an adult. https://www.nhs.uk/conditions/autism/assessments/
-- ADHD UK: Right to Choose (England): In England you have a legal right to choose who carries out your NHS ADHD or autism assessment, which can shorten long local waits. This guide explains how to ask your GP. https://adhduk.co.uk/right-to-choose/
+- ADHD UK: Right to Choose (England): In England you have a legal right to choose who carries out your NHS ADHD or autism assessment. Many areas now cap Right to Choose referrals or add extra checks, so waits vary; ADHD UK keeps a tracker of local changes at adhduk.co.uk/nhs-right-to-choose-changes. This guide explains how to ask your GP. https://adhduk.co.uk/right-to-choose/
 - NICE guideline NG87: ADHD (United Kingdom): The clinical guideline UK services follow for diagnosing and managing ADHD, including in adults. https://www.nice.org.uk/guidance/ng87
 - NICE guideline CG142: Autism in adults (United Kingdom): The clinical guideline for recognising, referring and diagnosing autism in adults in the UK. https://www.nice.org.uk/guidance/cg142
 - NIMH: ADHD (United States): Plain-language information on ADHD from the US National Institute of Mental Health. https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd
@@ -760,7 +765,7 @@ Formats: Paperback https://www.amazon.com/dp/B0G1HH2M25; Hardcover https://www.a
 
 Published: 2025-11-08
 
-Most people with ADHD have tried budgeting and lasted about three weeks. This workbook is designed around that fact instead of pretending it will not happen again.
+Many people with ADHD have tried budgeting and given up within a few weeks. This workbook is designed around that instead of pretending it will not happen again.
 
 It is a guided 12-week program of 84 daily pages. Each day has one task, so you are never deciding what to do next. Most tasks take 15 to 30 minutes, each page shows its own estimate, and the structure expects you to miss days.
 
@@ -1010,7 +1015,7 @@ No. The tools are quick, practical interrupts rather than meditation practices o
 
 ### Does it cover intrusive thoughts or OCD?
 
-No. This edition is about everyday ADHD overthinking (replaying, worrying, spiraling) and does not cover intrusive thoughts or OCD. Unwanted thoughts that feel disturbing and keep coming back can be a sign of OCD, especially if you check, ask for reassurance or do rituals to get relief. Pushing those thoughts away and seeking reassurance can keep OCD going, so the tools in this book are the wrong fit for it. The established treatments are exposure and response prevention (ERP) with a trained therapist, and medication. The International OCD Foundation (iocdf.org) has a directory of therapists. Unwanted thoughts are not intentions. If you have urges or plans to hurt yourself or someone else, that is different: call or text 988 in the US, or 911 in an emergency, or find a [crisis line](https://jmstruijk.com/resources/#crisis) where you live.
+No. This edition is about everyday ADHD overthinking (replaying, worrying, spiraling) and does not cover intrusive thoughts or OCD. Unwanted thoughts that feel disturbing and keep coming back can be a sign of OCD, especially if you check, ask for reassurance or do rituals to get relief. Pushing those thoughts away and seeking reassurance can keep OCD going, so the tools in this book are the wrong fit for it. The NHS says [therapy for OCD](https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/treatment/) is usually a type of CBT with exposure and response prevention (ERP), and medication can also be offered. The International OCD Foundation (iocdf.org) has a directory of therapists. Unwanted thoughts are not intentions. If you have urges or plans to hurt yourself or someone else, that is different: call or text 988 in the US, or 911 in an emergency, call Samaritans on 116 123 in the UK and Ireland, or find a [crisis line](https://jmstruijk.com/resources/#crisis) where you live.
 
 ## Book: The ADHD Eating Reset
 
@@ -1370,7 +1375,7 @@ The book is laid out for how you will actually arrive at it. If you are crashing
 
 ### Where it fits
 
-This is a standalone book. If you are autistic, [The Late-Diagnosed Autistic Workbook](https://jmstruijk.com/books/late-diagnosed-autistic-workbook/) covers autistic burnout alongside masking, and if you are both ADHD and autistic, [The Late-Diagnosed AuDHD Workbook](https://jmstruijk.com/books/late-diagnosed-audhd-workbook/) has a part on energy and burnout when you have both. The book warns against going off ADHD medication during burnout. If your medication seems to have stopped working, [The ADHD Medication Companion](https://jmstruijk.com/books/adhd-medication-companion/) helps you log what you notice and take it to your prescriber. The article on [autistic burnout, ADHD burnout and depression](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) explains how to tell them apart, and [hyperfocus without the crash](https://jmstruijk.com/blog/adhd-hyperfocus-without-burnout/) covers one of the four patterns.
+This is a standalone book. If you are autistic, [The Late-Diagnosed Autistic Workbook](https://jmstruijk.com/books/late-diagnosed-autistic-workbook/) covers autistic burnout alongside masking, and if you are both ADHD and autistic, [The Late-Diagnosed AuDHD Workbook](https://jmstruijk.com/books/late-diagnosed-audhd-workbook/) has a part on energy and burnout when you have both. The book says not to stop or change ADHD medication during burnout without talking to your prescriber first. If your medication seems to have stopped working, [The ADHD Medication Companion](https://jmstruijk.com/books/adhd-medication-companion/) helps you log what you notice and take it to your prescriber. The article on [autistic burnout, ADHD burnout and depression](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) explains how to tell them apart, and [hyperfocus without the crash](https://jmstruijk.com/blog/adhd-hyperfocus-without-burnout/) covers one of the four patterns.
 
 ### Common questions
 
@@ -6833,7 +6838,7 @@ A lifelong neurodevelopmental difference affecting social communication, sensory
 
 ### Autistic burnout
 
-A period of long-term exhaustion, loss of previously held skills, and reduced tolerance for sensory input, usually caused by sustained masking and demands that exceed capacity over months or years. It is widely described by autistic adults but is not a formal diagnosis. It differs from depression, although the two can occur together.
+A period of long-term exhaustion, loss of previously held skills, and reduced tolerance for sensory input, which autistic adults describe as coming from built-up life stress and a lack of support, with masking often part of the load (Raymaker and colleagues, 2020). It is widely described by autistic adults but is not a formal diagnosis. It differs from depression, although the two can occur together.
 
 ### Body doubling
 
@@ -6861,11 +6866,11 @@ Difficulty with the executive functions: the mental processes used to plan, star
 
 ### Functioning labels
 
-Informal terms describing how well an autistic person appears to be managing from the outside. They are not diagnostic categories, and most autistic adults reject them: "high functioning" is often used to deny support to people coping at hidden cost, and "low functioning" is read as an absence of ability.
+Informal terms describing how well an autistic person appears to be managing from the outside. They are not diagnostic categories, and many autistic adults reject them: "high functioning" is often used to deny support to people coping at hidden cost, and "low functioning" is read as an absence of ability.
 
 ### Hyperfocus
 
-Intense absorption in a task that is hard to break, often with lost awareness of time, hunger or tiredness. It is not under voluntary control: it attaches to whatever is interesting or urgent enough, which is not always the thing that needs doing.
+Intense absorption in a task that is hard to break, often with lost awareness of time, hunger or tiredness. It is often hard to control or break: it attaches to whatever is interesting or urgent enough, which is not always the thing that needs doing.
 
 ### Inattentive ADHD
 
@@ -6917,7 +6922,7 @@ Staying up late, even when tired, to reclaim personal time that the day did not 
 
 ### Right to Choose
 
-In England, the right to choose which provider carries out your first NHS appointment for a new problem, rather than being referred automatically to the local service. Commonly used to shorten long waits for ADHD and autism assessment. It does not apply in Scotland, Wales or Northern Ireland.
+In England, the right to choose which provider carries out your first NHS appointment for a new problem, rather than being referred automatically to the local service. Often used for ADHD and autism assessment, although many areas now cap these referrals or add extra checks. It does not apply in Scotland, Wales or Northern Ireland.
 
 ### Rumination
 

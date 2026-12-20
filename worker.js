@@ -53,9 +53,6 @@ async function visit(request) {
   const cf = request.cf || {};
   const record = {
     t: new Date().toISOString(),
-    ip: request.headers.get('cf-connecting-ip'),
-    city: cf.city,
-    region: cf.region,
     country: cf.country,
     page: clip(c.page),
     ref: clip(c.ref),
@@ -86,9 +83,13 @@ async function subscribe(request, env) {
   if (!apiKey) {
     return new Response(JSON.stringify({ error: 'Email service not configured.' }), { status: 500, headers });
   }
+  // A plain form post (no JavaScript) arrives form-encoded; answer it with a redirect instead of JSON.
+  // The address is never put in a URL.
+  const isForm = (request.headers.get('content-type') || '').includes('application/x-www-form-urlencoded');
   let email;
   try {
-    ({ email } = JSON.parse((await request.text()) || '{}'));
+    if (isForm) email = new URLSearchParams(await request.text()).get('email');
+    else ({ email } = JSON.parse((await request.text()) || '{}'));
   } catch {
     return new Response(JSON.stringify({ error: 'Invalid request.' }), { status: 400, headers });
   }
@@ -108,7 +109,10 @@ async function subscribe(request, env) {
       // import, which does not fire "subscriber joins group" automations such as the welcome email.
       body: JSON.stringify({ email, fields: { source: 'jmstruijk.com' }, groups: [groupId] }),
     });
-    if (res.ok) return new Response(JSON.stringify({ ok: true }), { status: 200, headers });
+    if (res.ok) {
+      if (isForm) return Response.redirect(new URL('/toolkit/#signed-up', request.url).toString(), 303);
+      return new Response(JSON.stringify({ ok: true }), { status: 200, headers });
+    }
     console.error('MailerLite error', res.status, await res.text());
   } catch (err) {
     console.error('MailerLite request failed', err);
@@ -135,6 +139,11 @@ export default {
     if (PRIVATE.some((r) => r.test(path))) {
       const res = await env.ASSETS.fetch(new Request(new URL('/404.html', url), request));
       return new Response(res.body, { status: 404, headers: { 'Content-Type': 'text/html; charset=utf-8', ...SECURITY } });
+    }
+
+    // The ADHD Tax worksheets PDF prints jmstruijk.com/adhd-budget-workbook, which never existed.
+    if (path === '/adhd-budget-workbook' || path === '/adhd-budget-workbook/') {
+      return Response.redirect(new URL('/books/adhd-budget-workbook/', url).toString(), 301);
     }
 
     // Every page lives at a trailing slash. The books print jmstruijk.com/toolkit and link to

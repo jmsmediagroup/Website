@@ -96,9 +96,11 @@ BIO_SHORT = ("an author diagnosed as an adult with Asperger's (now part of the a
 DISCLAIMER = (
     "General information from lived experience and published sources, not medical, psychological "
     "or financial advice. J.M. Struijk is not a clinician, and nothing here diagnoses anything or "
-    "replaces a doctor, therapist or other qualified professional. No product, app or service named "
-    "on this site pays the author or the publisher. If you are in danger or thinking about ending "
-    "your life, call or text 988 in the US, or see the crisis lines for other countries."
+    "replaces a doctor, therapist or other qualified professional. The books recommended here are "
+    "J.M. Struijk's own, and JMS Media Group LLC earns a royalty when one is bought; no other product, "
+    "app or service named on this site pays the author or the publisher. If you are in danger or "
+    "thinking about ending your life, call or text 988 in the US, call Samaritans on 116 123 in the UK "
+    "and Ireland, or see the crisis lines for other countries."
 )
 DISCLAIMER_HTML = html.escape(DISCLAIMER).replace(
     "see the crisis lines for other countries", '<a href="/resources/#crisis">see the crisis lines for other countries</a>')
@@ -763,10 +765,10 @@ def signup_box(heading="The free toolkit", form_id="signup"):
       <div>
         <h2 id="{id}-h">{heading}</h2>
         <p>Printable one-page tools for the weeks when things are hard: a daily check-in, early warning signs of burnout, a weekly energy budget and more. Free, as a PDF by email.</p>
-        <p class="fine">Signing up adds you to the J.M. Struijk email list. Every email has a one-click unsubscribe link. <a href="/toolkit/" style="color:#fff;text-decoration:underline">What is in the toolkit</a></p>
+        <p class="fine">We'll email you the toolkit, then occasional emails about ADHD, autism and new books. Every email has a one-click unsubscribe link. <a href="/toolkit/" style="color:#fff;text-decoration:underline">What is in the toolkit</a> · <a href="/privacy/" style="color:#fff;text-decoration:underline">Privacy</a></p>
       </div>
       <div>
-        <form class="signup-form" action="/toolkit/" method="get" novalidate>
+        <form class="signup-form" action="/api/subscribe" method="post" novalidate>
           <label for="{id}-email">Email address</label>
           <input type="email" id="{id}-email" name="email" autocomplete="email" placeholder="you@example.com" required>
           <button type="submit">Send me the toolkit</button>
@@ -1014,8 +1016,9 @@ def get_the_book(book):
     if book.get("kindle_subtitle") and any(f["kind"] == "kindle" for f in book["formats"]) \
             and book["kindle_subtitle"].strip() != book["subtitle"].strip():
         notes.append("The Kindle edition is listed with an earlier subtitle: <em>%s</em>." % esc(book["kindle_subtitle"]))
-    notes.append("Each button opens the book's Amazon page in a new tab. This site sells nothing and earns "
-                 "nothing from these links.")
+    notes.append("Each button opens the book's Amazon page in a new tab. This is J.M. Struijk's own book, "
+                 "published by JMS Media Group LLC, which earns a royalty on each sale. The links carry "
+                 "no affiliate tag.")
     n = len(book["formats"])
     return ('<section class="get-book" id="get-the-book" aria-labelledby="get-h"><h2 id="get-h">Get the book</h2>'
             '<p>Available in %s format%s.</p><ul class="formats">%s</ul>%s</section>'
@@ -1433,7 +1436,7 @@ The seven categories here come from the ADHD Tax Calculator worksheet in Chapter
 
 ## Reading your result
 
-The ten-year figure is there to make the number concrete, not to make you feel bad. Most people find the total is larger than they expected and more fixable than they feared, because a handful of sources usually account for most of it.
+The ten-year figure is there to make the number concrete, not to make you feel bad. In my experience the total is often larger than expected and more fixable than feared, because a handful of sources tend to account for most of it.
 
 Start with your top category and nothing else. For most people that means putting bills on autopay or doing one subscription audit. One change that sticks is worth more than a plan to fix everything. The article on [what the ADHD tax costs](/blog/adhd-tax-what-it-costs/) explains each category in more depth.
 
@@ -1546,6 +1549,25 @@ def render_about(books, posts):
         book_count=len(books), post_count=len(posts), disclaimer=DISCLAIMER_HTML)
 
 
+def render_privacy():
+    path = "/privacy/"
+    meta, body = read_source(os.path.join(CONTENT, "privacy.md"))
+    require(meta, ("title", "description", "updated"), "content/privacy.md")
+    rendered, _, _, _ = render_markdown(body)
+    graph = [
+        {"@type": "WebPage", "@id": SITE + path, "url": SITE + path, "name": meta["title"],
+         "description": meta["description"], "isPartOf": {"@id": WEBSITE_ID}, "inLanguage": "en-US"},
+        publisher_ref(),
+        breadcrumbs((AUTHOR, "/"), ("Privacy", path)),
+    ]
+    return render(
+        "privacy.html",
+        nav="",
+        seo=seo_head("Privacy Policy | J.M. Struijk", meta["description"], path),
+        schema=schema(graph), description=esc(meta["description"]), body=rendered,
+        updated=esc(str(meta["updated"])))
+
+
 # ---------------------------------------------------------------- tools
 
 SUB_PATH = "/tools/subscription-audit/"
@@ -1554,13 +1576,13 @@ SUB_EXPLAINER = """## Why subscriptions are the ADHD tax at its purest
 
 Nothing about a forgotten subscription was ever a decision. You signed up once, for a reason that was good at the time, and the charge kept arriving because cancelling needs you to remember something boring at a moment when nothing is prompting you.
 
-That is why they are also the most recoverable part. Unlike impulse spending, which needs a system and some self-knowledge, this one is a single afternoon's work with a permanent result. One pass through a statement, a handful of cancellations, and the money stops leaving for good.
+That is why they are also the most recoverable part. Unlike impulse spending, which needs a system and some self-knowledge, this one can often be dealt with in an afternoon. One pass through a statement and a handful of cancellations stops those charges.
 
 ## Doing it properly
 
 Work from statements, not memory. Almost everyone underestimates, because the ones you forget are precisely the ones you cannot recall. Check a second card and any payment service you use, since those are where the oldest ones hide.
 
-Watch for annual charges. A yearly renewal will not appear on one month's statement and is usually the largest single item people find. If you can, scan a full year.
+Watch for annual charges. A yearly renewal will not appear on one month's statement and is often the largest single item people find. If you can, scan a full year.
 
 Treat "unsure" as a real answer rather than a reason to stop. Mark it, finish the list, and come back. Unsure items are often free trials you forgot converted, and the decision is easier once you can see the yearly figure next to it.
 
@@ -1574,7 +1596,7 @@ Something automatic, ideally the same week, or it will quietly be absorbed. Movi
 
 ### How do I find subscriptions I have forgotten about?
 
-Work through bank and credit card statements line by line rather than from memory, including any second card and payment services such as PayPal. Scan a full year if you can, because annual renewals will not show up in a single month and are usually the biggest items.
+Work through bank and credit card statements line by line rather than from memory, including any second card and payment services such as PayPal. Scan a full year if you can, because annual renewals will not show up in a single month and are often the biggest items.
 
 ### Is my information stored or sent anywhere?
 
@@ -1676,7 +1698,7 @@ Usually because the budget needs daily attention, and the first week that attent
 
 ### How often should I check my budget if I have ADHD?
 
-Once a week, for about ten minutes, is a rhythm a lot of people with ADHD can actually keep. Daily checking tends to collapse within a few weeks, and monthly leaves too long between looks to catch problems early.
+Once a week, for about ten minutes, is a rhythm a lot of people with ADHD can actually keep. In my experience daily checking is hard to keep up, and monthly leaves too long between looks to catch problems early.
 
 ### How much should the ADHD tax buffer be?
 
@@ -1740,7 +1762,7 @@ The wait is fixed for each item when you add it. Shortening it later only affect
 
 ## The situations matter more than the items
 
-Most regretted spending clusters in a handful of repeating situations rather than spreading evenly across the month: late evenings, payday, the hours after something went badly at work. Tagging each item with its situation turns the list into a record of where your money actually goes.
+Regretted spending often clusters in a few repeating situations rather than spreading evenly across the month: late evenings, payday, the hours after something went badly at work. Tagging each item with its situation turns the list into a record of where your money actually goes.
 
 Once you can see those four or five situations, each can be designed around directly. A different route home, the phone charging in another room after ten, no browsing on payday. That is a much smaller and more solvable problem than being bad with money.
 
@@ -1758,7 +1780,7 @@ A short check you run before buying, which names the state you are in, combined 
 
 ### How do I stop impulse buying with ADHD?
 
-Adding distance between the impulse and the purchase works better than trying to want things less. Put anything over a set limit on a dated list and decide after a fixed wait, and take saved card details off the two or three sites where most of your spending happens.
+In my experience, adding distance between the impulse and the purchase works better than trying to want things less. Put anything over a set limit on a dated list and decide after a fixed wait, and take saved card details off the two or three sites where most of your spending happens.
 
 ### How long should I wait before buying something?
 
@@ -1965,6 +1987,11 @@ At work, the printout gives you specific things to ask for, such as a quieter de
 
 For the signals you hardly notice, use outside reminders: alarms for meals and water, or a check-in at set times of day. When the body's signal arrives late or not at all, a clock can stand in for it.
 
+## Sources
+
+- [Clinical Testing and Diagnosis for Autism Spectrum Disorder](https://www.cdc.gov/autism/hcp/diagnosis/index.html), Centers for Disease Control and Prevention. Lists the DSM-5 autism criteria, including hyper- or hyporeactivity to sensory input.
+- [Sensory Integration Therapies for Children With Developmental and Behavioral Disorders](https://doi.org/10.1542/peds.2012-0876), American Academy of Pediatrics, Pediatrics, 2012. Says there is no universally accepted framework for diagnosing sensory processing disorder.
+
 ## Common questions
 
 ### Is there a sensory checklist for adults?
@@ -2117,7 +2144,7 @@ TIMER_EXPLAINER = """## Why a visual timer helps with ADHD
 
 Many people with ADHD find time hard to feel. Ten minutes and forty minutes can seem the same until suddenly they are gone, which is what people mean by [time blindness](/blog/adhd-time-blindness/). A number on a screen has to be read and turned into "how long is that", and that step often doesn't happen when you are absorbed or stuck.
 
-A visual timer shows the time as a shape. The coloured part is the time you have left, and you can see it shrinking from across the room without stopping to read anything. Analogue clocks work on the same idea, which is why many ADHD adults find them easier than digital ones.
+A visual timer shows the time as a shape. The coloured part is the time you have left, and you can see it shrinking from across the room without stopping to read anything. Analogue clocks work on the same idea, which is why some people with ADHD prefer them to digital ones.
 
 ## Ways to use it
 
@@ -2352,6 +2379,11 @@ If the plan is over, change it before the day starts. Drop something, make it sm
 A single day is useful. A week of them is more useful, because patterns show up: the meeting that always costs four, the commute that costs more on Mondays, the friend who leaves you with more spoons than you started with. Print a blank sheet for each day, or keep the planner open and adjust it each morning.
 
 If you plan carefully and the spoons keep shrinking anyway, or nothing gives any back, that is worth taking seriously. It can be a sign of [autistic burnout](/blog/autistic-burnout/), ADHD burnout or depression, and the article on [telling those apart](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) is a place to start. A doctor can help if it doesn't lift.
+
+## Sources
+
+- [The Spoon Theory](https://butyoudontlooksick.com/articles/written-by-christine/the-spoon-theory/), Christine Miserandino, But You Don't Look Sick, 2003.
+- [Autistic fatigue: a guide for autistic adults](https://www.autism.org.uk/advice-and-guidance/topics/mental-health/autistic-fatigue/autistic-adults), National Autistic Society. Describes energy accounting.
 
 ## Common questions
 
@@ -3389,6 +3421,10 @@ KIT_ITEMS = ["A daily check-in", "Early warning signs of burnout", "A weekly ene
 # and the book appears on /toolkit/ (listed openly, linked after sign-up). Nothing is promised
 # for a book until its PDF exists.
 WORKSHEETS_DIR = os.path.join(ROOT, "assets", "downloads", "worksheets")
+# Worksheet PDFs made from a revised manuscript that has pages the edition on sale lacks (the medication
+# companion PDF names medications; the debt workbook PDF covers debt collectors). Labelled on /toolkit/
+# so nobody buys the book expecting them. Remove a slug once its revised edition is on sale.
+NEWER_THAN_BOOK = {"adhd-medication-companion", "adhd-debt-payoff-workbook"}
 
 
 def worksheet_books(books):
@@ -3411,8 +3447,10 @@ def render_toolkit(books):
     items = "".join("<li>%s</li>" % esc(i) for i in KIT_ITEMS)
     sheet_section, sheet_links = "", ""
     if sheets:
-        rows = "".join('<li>%s<div><strong>%s</strong><span>Printable worksheets, PDF, %d KB</span></div></li>'
-                       % (cover_frame(b, SIZES_TINY), esc(b["title"]), round(size / 1024)) for b, _, size in sheets)
+        rows = "".join('<li>%s<div><strong>%s</strong><span>Printable worksheets, PDF, %d KB%s</span></div></li>'
+                       % (cover_frame(b, SIZES_TINY), esc(b["title"]), round(size / 1024),
+                          ". Includes pages that are not in the edition on sale now" if b["slug"] in NEWER_THAN_BOOK else "")
+                       for b, _, size in sheets)
         sheet_section = ('<section class="section" aria-labelledby="ws-h"><h2 id="ws-h">Printable worksheets from the books</h2>'
                          '<p class="lede">Copies of the worksheets in these books, so you can print them and fill them in '
                          'more than once. They are part of the toolkit: the download links appear on this page after you sign up.</p>'
@@ -3958,6 +3996,7 @@ def main():
     pages[DOUBLING_PATH] = render_body_doubling(by_book)
     pages["/tools/"] = render_tools_index()
     pages["/about/"] = render_about(books, posts)
+    pages["/privacy/"] = render_privacy()
     home = render_home(posts, books, by_book, situations)
     not_found = render_404(posts, books)
 

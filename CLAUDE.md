@@ -14,8 +14,9 @@ committed HTML at the repo root, and the repo root is what gets served.
   out of the Worker's asset store, and `PRIVATE` in `worker.js` refuses the same paths at request
   time in case something new slips past the list. Check both when adding a directory.
 - Two endpoints used to be Netlify functions and now live in `worker.js`:
-  `/api/visit` writes a line to the Worker logs for each arrival and departure (read them under
-  Workers, jmstruijk, Logs), and `/api/subscribe`, also served at the old
+  `/api/visit` logs a line for each arrival and departure (path only, country, device details; no IP,
+  city or query string). Worker logs are OFF (owner's decision, kept off for cost), so these lines are only
+  visible during a live `npx wrangler tail`. `/api/subscribe`, also served at the old
   `/.netlify/functions/subscribe` path the pages still call, adds an email to MailerLite.
   The MailerLite key is a Worker secret, not in this repo: `npx wrangler secret put
   MAILERLITE_API_KEY`. Without it that endpoint answers "Email service not configured."
@@ -67,3 +68,21 @@ committed HTML at the repo root, and the repo root is what gets served.
 
 - The author photo `assets/images/author.jpg` is a tall portrait. The round `.author-box img`
   needs `object-position: center 40%`; `center top` shows only the forehead.
+
+## Legal and privacy (audit of 2026-12-20)
+
+- `/privacy/` (`content/privacy.md`, `render_privacy`) describes exactly what the site collects: GA4 (kept
+  as is at the owner's decision, no consent banner yet), the visit beacon, MailerLite, Cloudflare, and tool
+  data in localStorage only. Change it in the same commit as anything that changes data collection.
+- The books recommended across the site are J.M. Struijk's own and earn JMS Media Group LLC a royalty.
+  Every place that says nothing pays the author must say so (DISCLAIMER, the book-page note, home FAQ,
+  about). Never write "this site earns nothing".
+- Crisis lines: always US 988 and UK/Ireland Samaritans 116 123, with a link to /resources/#crisis.
+- Tools are self-reflection aids: no scores, cut-offs or results that read as a diagnosis.
+- Two PDFs were patched by hand (PyMuPDF) on 2026-12-20 because their generators are not in this repo:
+  `assets/files/ADHD-Survival-Kit.pdf` (score bands on p.5 replaced with when-to-get-help text and a
+  not-medical-advice line; p.6 "interrupts the loop more reliably" softened) and
+  `assets/downloads/worksheets/adhd-burnout-recovery.pdf` (p.4 recovery ranges labelled as the author's
+  experience, plus see-a-doctor line). If either is regenerated from the book sources, make the same
+  changes there. The book manuscript still has the original burnout table text.
+- `NEWER_THAN_BOOK` in build.py labels worksheet PDFs that contain pages the edition on sale lacks.

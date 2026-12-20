@@ -25,7 +25,7 @@ J.M. is not a doctor, therapist, dietitian, lawyer or financial adviser, and no 
 
 ## Publishing
 
-The books are published independently by JMS Media Group LLC and sold on Amazon. No product, app or service named in the books or on this site pays the author or the publisher.
+The books are published independently by JMS Media Group LLC and sold on Amazon. Each sale earns JMS Media Group LLC a royalty. No other product, app or service named in the books or on this site pays the author or the publisher.
 
 ## Where to find things
 

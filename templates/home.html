@@ -63,13 +63,13 @@
       <p>Printable one-page tools for the weeks when things are hard:</p>
       <ul class="check-list">{kit_items}</ul>
       <div style="margin-top:24px">
-        <form class="signup-form" action="/toolkit/" method="get" novalidate>
+        <form class="signup-form" action="/api/subscribe" method="post" novalidate>
           <label for="home-email">Email address</label>
           <input type="email" id="home-email" name="email" autocomplete="email" placeholder="you@example.com" required>
           <button type="submit">Send me the toolkit</button>
         </form>
         <p class="form-status" role="status" aria-live="polite"></p>
-        <p style="font-size:14.5px;margin-top:8px">Signing up adds you to the J.M. Struijk email list. Every email has a one-click unsubscribe link. <a href="/toolkit/" style="color:#fff;text-decoration:underline">More about the toolkit</a></p>
+        <p style="font-size:14.5px;margin-top:8px">We'll email you the toolkit, then occasional emails about ADHD, autism and new books. Every email has a one-click unsubscribe link. <a href="/toolkit/" style="color:#fff;text-decoration:underline">More about the toolkit</a> · <a href="/privacy/" style="color:#fff;text-decoration:underline">Privacy</a></p>
       </div>
     </div>
   </section>
