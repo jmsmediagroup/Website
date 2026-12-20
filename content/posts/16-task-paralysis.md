@@ -116,7 +116,7 @@ ADHD paralysis on its own is common and usually manageable with the methods abov
 - it is affecting your work, studies, money or relationships and the usual tricks no longer help
 - you think you may have ADHD and have never been assessed
 
-Persistent inability to start anything at all, especially with low mood or exhaustion, can be a sign of depression or [burnout](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) rather than ordinary task paralysis, and those need different help. The NHS advises seeing a GP if ADHD symptoms are affecting your work, studies or relationships, and the GP can refer you for an assessment. [How to get an adult ADHD assessment](/blog/adult-adhd-autism-assessment/) walks through the process.
+Persistent inability to start anything at all, especially with low mood or exhaustion, can be a sign of depression or [burnout](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) rather than ordinary task paralysis, and those need different help. The NHS advises seeing a GP if ADHD symptoms are affecting your work, studies or relationships, and the GP can refer you for an assessment. [How to get an adult ADHD assessment](/blog/adult-adhd-autism-assessment/) walks through the process, and the free [executive function checklist](/tools/executive-function-checklist/) gives you a printed list of where starting, planning and time get hard, to take with you.
 
 If you are having thoughts of harming yourself, contact a crisis line or emergency services now.
 

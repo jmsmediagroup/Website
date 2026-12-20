@@ -54,6 +54,8 @@ Flexibility over when you work, where that is possible. Many people with ADHD ha
 
 And tools that move things out of your head: shared task lists, calendar reminders, templates for recurring work. The less the job depends on memory, the better ADHD tends to do in it.
 
+If you are not sure which of these to ask for first, the free [executive function checklist](/tools/executive-function-checklist/) maps where everyday tasks are hardest for you and prints as a page you can take into the conversation.
+
 > The most useful adjustment is usually the one that removes a reliance on remembering.
 
 ## Your rights, briefly

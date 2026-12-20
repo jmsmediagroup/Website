@@ -68,7 +68,7 @@ Name it, specifically. "This is RSD" is more useful than "I'm upset", because it
 
 Put a delay between the feeling and any response. No replies, no decisions, no resignation emails for a fixed period. An hour is often enough. The flood usually passes faster than it feels like it will, and almost every regrettable action happens inside it.
 
-Check the story against the facts once the intensity has dropped. Write down what actually happened, in neutral language, and then write down the story your brain built on top of it. "Manager asked to chat tomorrow" and "I am about to be fired" are very different sentences, and seeing them side by side is often enough.
+Check the story against the facts once the intensity has dropped. Write down what actually happened, in neutral language, and then write down the story your brain built on top of it. "Manager asked to chat tomorrow" and "I am about to be fired" are very different sentences, and seeing them side by side is often enough. If you want somewhere to keep these notes, the free [emotional regulation worksheet](/tools/emotional-regulation-worksheet/) has room for what happened, how strong the feeling got and what helped.
 
 Ask, if it is safe to. "Is everything okay between us?" or "Was there something specific about this you'd like changed?" feels terrifying and usually produces a mundane answer. Many people with RSD have spent years avoiding questions that would have resolved the uncertainty in a sentence.
 

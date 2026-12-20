@@ -1,0 +1,94 @@
+# Executive Function Checklist for Adults, rendered to /tools/executive-function-checklist/.
+# A self-reflection tool, not a test: there is no score, no cut-off and no result.
+# Each item is marked often hard, sometimes, or rarely hard; skipping is fine.
+# The wording is written for this site and is not taken from any published
+# questionnaire (BRIEF2A, BDEFS or others). Item ids are stored in the reader's
+# browser, so do not rename them once published.
+
+- id: starting
+  name: Starting tasks
+  blurb: Getting from knowing what to do to actually beginning it.
+  helps: A five-minute timer, someone working alongside me
+  items:
+    - [wanted, "Starting something I want to do, even when I know exactly what to do"]
+    - [admin, "Starting dull admin: forms, emails, phone calls"]
+    - [morning, Getting going in the morning]
+    - [no-deadline, Starting anything that has no deadline]
+    - [return, Getting back into a task after a break]
+
+- id: planning
+  name: Planning and priorities
+  blurb: Working out the steps and the order before you start.
+  helps: A written list, planning out loud with someone
+  items:
+    - [steps, Breaking a big job into smaller steps]
+    - [first, Deciding what to do first when everything feels urgent]
+    - [events, "Planning something with many parts: a trip, a party, a move"]
+    - [follow, Sticking to a plan once I have made it]
+    - [ahead, "Thinking ahead to what I will need later in the day or week"]
+
+- id: time
+  name: Time
+  blurb: Feeling time pass and fitting things into it.
+  helps: Alarms for leaving, a clock I can see from my desk
+  items:
+    - [estimate, Guessing how long something will take]
+    - [leaving, Leaving the house on time]
+    - [passing, Noticing how much time has gone by]
+    - [deadlines, Meeting deadlines without a last-minute rush]
+    - [dates, "Keeping appointments, birthdays and due dates in mind"]
+
+- id: memory
+  name: Working memory
+  blurb: Holding information in your head while you use it.
+  helps: Writing everything down at once, voice notes
+  items:
+    - [instructions, Holding spoken instructions in my head long enough to follow them]
+    - [room, Remembering why I walked into a room]
+    - [conversation, Keeping hold of what I wanted to say while someone else is talking]
+    - [later, "Remembering to do something later: a reply, a tablet, a call back"]
+    - [compare, Comparing options or doing sums in my head]
+
+- id: switching
+  name: Switching and flexibility
+  blurb: Stopping, changing course and finding another way.
+  helps: A warning before a change, a short routine between tasks
+  items:
+    - [stopping, Stopping something I am absorbed in]
+    - [plans, Changing plans at short notice]
+    - [interrupted, Getting back on track after an interruption]
+    - [between, Moving between very different kinds of task]
+    - [other-way, Finding another way when my first approach is not working]
+
+- id: organisation
+  name: Organisation
+  blurb: Keeping track of things, papers and space.
+  helps: One fixed place for keys, a tray for post
+  items:
+    - [keys, "Keeping track of my keys, wallet and phone"]
+    - [paperwork, Keeping paperwork and bills in order]
+    - [space, Keeping my home or desk usable]
+    - [digital, "Finding files, emails and messages when I need them"]
+    - [packing, Packing what I need for a day out or a trip]
+
+- id: emotions
+  name: Emotional control
+  blurb: Managing feelings while you get things done.
+  helps: Leaving the room, waiting an hour before replying
+  items:
+    - [calming, Calming down after something upsets me]
+    - [frustration, Keeping frustration from spilling out at people]
+    - [setback, Carrying on when something goes wrong halfway through]
+    - [bad-feeling, Sticking with a task that makes me feel anxious or ashamed]
+    - [criticism, Moving on after criticism]
+
+- id: monitoring
+  name: Self-monitoring
+  blurb: Noticing how you are doing while you are doing it.
+  helps: A checklist before I send anything, a second pair of eyes
+  items:
+    - [mistakes, Spotting mistakes before I hand something in]
+    - [coming-across, Noticing how I am coming across in a conversation]
+    - [overload, Noticing I am tired or overloaded before it is too late]
+    - [asked, Checking my work against what was actually asked]
+    - [drift, Noticing that I have drifted off task]

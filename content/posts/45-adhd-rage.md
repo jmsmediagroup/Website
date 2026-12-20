@@ -69,7 +69,7 @@ Check the basics. Before deciding the other person is the problem, check whether
 
 Learn your early signs. Most people have a build-up before the flare, even if it is short: clenched jaw, rising volume, a tightness in the chest, everything starting to feel irritating. Catching that stage gives you a chance to step away.
 
-Notice the patterns. A short note after each outburst, covering what happened beforehand, the time of day and what you had eaten, tends to show clusters fairly quickly. Late afternoons, transitions, the hour after work and particular kinds of interruption come up often.
+Notice the patterns. A short note after each outburst, covering what happened beforehand, the time of day and what you had eaten, tends to show clusters fairly quickly. Late afternoons, transitions, the hour after work and particular kinds of interruption come up often. The free [emotional regulation worksheet](/tools/emotional-regulation-worksheet/) keeps those notes in one log and prints with a plan card for the next time you feel it building.
 
 Lower the baseline load. The fuse is shortest when you are already overloaded, so the same things that help with [restraint collapse](/blog/why-you-shut-down-after-work/) and burnout help here too: fewer decisions in the hard parts of the day, gaps between demands, food and sleep.
 
