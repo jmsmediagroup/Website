@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page has-sheet">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>Free ADHD <em>Planner</em></h1>
+      <p class="page-lede">
+        A daily and weekly planner with very few boxes, made for adults with ADHD. Each day has three things that matter, one line for what you are doing right now, the day laid out hour by hour with the time left always on screen, and a box to empty your head into. The weekly page holds fixed appointments, the week's three and a short reset. Use it here, or print daily and weekly sheets.
+      </p>
+    </header>
+
+    <ol class="calc-steps">
+      <li><strong>Put the fixed things in first</strong>: appointments, travel and getting ready go in their hours.</li>
+      <li><strong>Pick three things</strong> for today and give each one an hour. Anything else goes in the brain dump.</li>
+      <li><strong>Write what you are doing now</strong>, and look at the clock panel when you lose track of the time.</li>
+    </ol>
+
+    <p class="calc-privacy">Everything stays in your browser. Nothing you type is sent anywhere.</p>
+
+    <noscript><p class="calc-noscript">This planner needs JavaScript. The paper version works the same way: list your hours down the left of a page, put fixed appointments in first, choose three things and give each one an hour, and keep a box at the side for everything else.</p></noscript>
+
+    <div class="pl-tabs" role="tablist" aria-label="Planner pages">
+      <button type="button" role="tab" id="pl-tab-day" aria-controls="pl-day" aria-selected="true">Today</button>
+      <button type="button" role="tab" id="pl-tab-week" aria-controls="pl-week" aria-selected="false">This week</button>
+    </div>
+
+    <div class="calc-layout pl-layout">
+      <form class="calc-form" id="pl-form" novalidate>
+
+        <div id="pl-day" role="tabpanel" aria-labelledby="pl-tab-day">
+          <div class="pl-stale" id="pl-stale" hidden>
+            <span id="pl-stale-text"></span>
+            <button type="button" id="pl-stale-new">Start today's page</button>
+          </div>
+          <fieldset class="calc-cat">
+            <legend>Doing now</legend>
+            <p class="calc-blurb">One thing, the one in front of you. When something pulls you away, this line tells you what to come back to.</p>
+            <input type="text" class="pl-now" id="pl-now" placeholder="For example: replying to the email from the school" aria-label="Doing now">
+          </fieldset>
+          <fieldset class="calc-cat">
+            <legend>Today's top three</legend>
+            <p class="calc-blurb">Three things that would make today count. Give each one an hour below. If you want to add a fourth, put it in the brain dump.</p>
+            <div id="pl-top"></div>
+          </fieldset>
+          <fieldset class="calc-cat">
+            <legend>Hour by hour</legend>
+            <p class="calc-blurb">Fixed things first, including travel and getting ready. Then the top three. The current hour is highlighted and fills up as it passes.</p>
+            <div class="pl-range">
+              <label>From <select id="pl-start"></select></label>
+              <label>to <select id="pl-end"></select></label>
+            </div>
+            <div id="pl-hours"></div>
+          </fieldset>
+          <fieldset class="calc-cat">
+            <legend>Brain dump</legend>
+            <p class="calc-blurb">Everything else that comes into your head: errands, ideas, worries, the thing you just remembered. Write it here and go back to what you were doing.</p>
+            <textarea class="pl-dump" id="pl-dump" rows="7" aria-label="Brain dump"></textarea>
+          </fieldset>
+          <div class="sub-actions">
+            <button type="button" id="pl-newday">Start a new day</button>
+            <button type="button" id="pl-print-blank">Print blank sheets</button>
+          </div>
+        </div>
+
+        <div id="pl-week" role="tabpanel" aria-labelledby="pl-tab-week" hidden>
+          <fieldset class="calc-cat">
+            <legend>Three things that matter this week</legend>
+            <p class="calc-blurb">Not a to-do list. The three things you would be glad to have done by the end of the week.</p>
+            <div id="pl-wtop"></div>
+          </fieldset>
+          <fieldset class="calc-cat">
+            <legend>Fixed appointments</legend>
+            <p class="calc-blurb">Only things with a time attached: appointments, calls, school runs, travel. Tasks go in the daily page.</p>
+            <label class="pl-wstart">Week starting <input type="date" id="pl-wstart"></label>
+            <div id="pl-days"></div>
+          </fieldset>
+          <fieldset class="calc-cat">
+            <legend>Weekly reset</legend>
+            <p class="calc-blurb">Ten minutes at the end of the week. Short answers are fine.</p>
+            <label class="pl-review">What worked<textarea id="pl-r-worked" rows="2"></textarea></label>
+            <label class="pl-review">What slipped (no blame, just what happened)<textarea id="pl-r-slipped" rows="2"></textarea></label>
+            <label class="pl-review">One thing to change next week<textarea id="pl-r-change" rows="2"></textarea></label>
+          </fieldset>
+          <div class="sub-actions">
+            <button type="button" id="pl-newweek">Start a new week</button>
+            <button type="button" id="pl-print-blank-w">Print blank sheets</button>
+          </div>
+        </div>
+      </form>
+
+      <aside class="calc-results" aria-label="The time now">
+        <div class="calc-results-inner">
+          <div class="calc-label">It is now</div>
+          <div class="calc-total"><span id="pl-clock">&nbsp;</span></div>
+          <p class="pl-date" id="pl-today"></p>
+          <div class="pl-left-bar" aria-hidden="true"><span id="pl-left-fill"></span></div>
+          <p class="pl-left" id="pl-left" aria-live="polite"></p>
+          <p class="pl-this" id="pl-this"></p>
+          <p class="pl-next" id="pl-next"></p>
+          <div class="pl-doing">
+            <div class="calc-label">Doing now</div>
+            <p id="pl-doing-out"></p>
+          </div>
+          <p class="pl-progress" id="pl-progress"></p>
+          <div class="calc-actions">
+            <button type="button" id="pl-print-day">Print day</button>
+            <button type="button" id="pl-print-week">Print week</button>
+            <button type="button" id="pl-reset">Clear</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+    <section class="print-sheet" id="pl-sheet" aria-hidden="true"></section>
+
+  </article>
+
+  <script src="/assets/adhd-planner.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>

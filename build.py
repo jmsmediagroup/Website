@@ -2402,6 +2402,230 @@ def render_spoon_planner(by_book):
         schema=schema(graph), explainer=autolink_glossary(body),
         book_cta=book_cta(by_book["adhd-burnout-recovery"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
 
+PLANNER_PATH = "/tools/adhd-planner/"
+
+PLANNER_EXPLAINER = """## Why ordinary planners stop working
+
+Most paper planners and planner apps ask for a lot every day: goals, habits, a long to-do list, notes, water, mood. On the first morning that feels motivating. A week or two later the pages are a record of what you didn't do, and the planner ends up in a drawer with the others.
+
+ADHD makes that pattern more likely. The NHS lists finding it hard to organise your time, and being easily distracted or forgetful, among the signs of ADHD in adults. A 2013 meta-analysis of 38 studies found that working memory problems in ADHD carry on into adulthood, with differences of moderate size compared with adults without ADHD. In everyday terms, a plan made at breakfast can be gone by eleven.
+
+Then there is [time blindness](/blog/adhd-time-blindness/), the community term for having little felt sense of time passing. A 2021 review argued that differences in time perception are a central symptom of adult ADHD and should not be treated as a side issue. The differences it describes include a feeling that time moves faster and less accurate estimates of how long things take.
+
+A planner with forty boxes leans on all of these at once. Every extra field is another decision in the morning and another gap to feel bad about by Friday.
+
+## What this planner does instead
+
+The daily page has four parts.
+
+- Top three: the three things that would make today count. A fourth idea goes in the brain dump.
+- Doing now: one line for what you are doing at this moment. When you get pulled away, it tells you what to go back to.
+- Hour by hour: the day as a column of hours. The current hour is highlighted and fills up as it passes, and the panel beside it shows the time now, how long is left of your planned day and what comes next.
+- Brain dump: a box for whatever else turns up in your head. Once it is written down you can stop holding on to it.
+
+The weekly page has fixed appointments for each day, the three things that matter this week, and a short reset to fill in at the end of the week.
+
+Outside structure is also what some psychological help for adult ADHD works on. Meta-cognitive therapy teaches time management, organisation and planning skills. In a 2010 randomised trial with 88 adults it reduced inattention symptoms more than supportive therapy did. The NHS also lists having help from another person to plan and structure your tasks among the adjustments that can help at work. Nobody has tested this particular planner, and a page is not a treatment, but it gives you somewhere to keep that kind of structure outside your head.
+
+## How to use it each day
+
+Do it in the morning, or the evening before if mornings are hard. Start with the fixed things: appointments, travel time, getting ready, collecting someone. Put them in their hours first, because those are the parts of the day that will happen whatever you plan.
+
+Then choose your top three and give each one an hour. If a top-three item has no hour, there is a good chance the day will fill up around it. Write the first one in the doing-now line.
+
+During the day, look at the panel when you lose track. When something comes into your head that isn't the thing you are doing, put it in the brain dump and go back. Tick a top-three item when it is done and change the doing-now line.
+
+At the end of the day, or the next morning, press Start a new day. Anything from the top three you didn't tick moves into the brain dump, so nothing is lost, and you choose again tomorrow instead of copying the whole list forward. The [article on time blindness](/blog/adhd-time-blindness/) has more on alarms for leaving and padding your estimates, which go well with the hour column.
+
+## How to use it each week
+
+Pick one regular time, such as Sunday evening or Monday morning, and give it ten minutes.
+
+Write the fixed appointments into each day. Then choose the three things that matter this week, and look at the reset box from the week before. Write down what worked so you keep doing it, and what slipped without blaming yourself for it. The one change for next week should be small enough to actually do.
+
+Go through the brain dump while you are there. Cross out what no longer matters and move one or two items into the week. If the dump has grown into a list you avoid looking at, it has become the paper version of a [doom pile](/blog/adhd-doom-piles/), and the same approach works on it: a little at a time, with no need to clear it all at once.
+
+## Printing it
+
+Print day and Print week give you today's page or this week's page with what you have filled in. Print blank sheets gives you an empty daily page and an empty weekly page to copy or print as often as you like. They fit A4 and US Letter, and you can save them as a PDF from the print dialog. Some people find paper easier than a screen, because it stays on the desk where they can see it.
+
+## When a planner is not enough
+
+If the top three never get started, however well they are planned, the problem is starting, which is a different thing from planning. The article on [task paralysis](/blog/adhd-task-paralysis/) covers why that happens, and the free [task initiation worksheet](/tools/task-initiation-worksheet/) walks one stuck task through to a first step. [Body doubling](/blog/adhd-body-doubling/), working with someone else present, is another way many people get started.
+
+This planner is a planning aid. It does not test for ADHD or diagnose anything. If trouble with time and organising is affecting your work, studies or relationships, the NHS advises making an appointment with a GP, who can tell you what support is available.
+
+## Sources
+
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS: symptoms, support at work and when to see a GP.
+- [Alderson RM, Kasper LJ, Hudec KL, Patros CHG. ADHD and working memory in adults: a meta-analytic review. Neuropsychology, 2013](https://doi.org/10.1037/a0032371), a meta-analysis of 38 studies.
+- [Weissenberger S, Schonova K, Büttiker P, et al. Time perception is a focal symptom of attention-deficit/hyperactivity disorder in adults. Medical Science Monitor, 2021](https://doi.org/10.12659/MSM.933766), a review.
+- [Solanto MV, Marks DJ, Wasserstein J, et al. Efficacy of meta-cognitive therapy for adult ADHD. American Journal of Psychiatry, 2010](https://doi.org/10.1176/appi.ajp.2009.09081123), a randomised trial with 88 adults.
+
+## Common questions
+
+### What is the best planner for ADHD?
+
+I have not found any research comparing planners for ADHD, so I can't point to a best one. The one that helps is the one you are still using in a month. For many people that means few fields, time you can see, and a place to put everything that isn't today's priority. This planner is built around those three.
+
+### Is this ADHD planner free?
+
+Yes. It is free with no sign-up and no account. It runs in your browser, and you can print as many daily and weekly sheets as you like.
+
+### Can I print the ADHD planner?
+
+Yes. You can print today's page or this week's page with your plan filled in, or blank daily and weekly sheets. They are laid out to fit both A4 and US Letter, and you can save them as a PDF from the print dialog.
+
+### Why only three priorities a day?
+
+Three is a deliberate limit, and it doesn't come from a study. A list that short fits in one glance, and it leaves room in the day for the things that come up anyway. Everything else still has a place, in the brain dump, so limiting the list doesn't mean losing anything.
+
+### Is a daily or weekly planner better for ADHD?
+
+They do different jobs, so this one has both. The weekly page shows the fixed points and the few things that matter, so they don't arrive as a surprise. The daily page turns today into hours. Many people use the weekly page once a week and the daily page every day.
+
+### What is time blocking, and does it help with ADHD?
+
+Time blocking means giving a task a particular hour of the day instead of keeping it on a list. I have not found research testing it in ADHD specifically. It makes the day visible, and it shows quickly when there are more tasks than hours, which helps if your estimates tend to run short. The [time blindness article](/blog/adhd-time-blindness/) has tips on padding those estimates.
+
+### Can this planner tell me if I have ADHD?
+
+No. It is a planning aid, not a test or a diagnosis. If you think you might have ADHD, [how to get an adult ADHD assessment](/blog/adult-adhd-autism-assessment/) explains the process.
+
+### Is anything I enter stored or sent anywhere?
+
+No. The planner runs entirely in your browser. Your plan is kept only on this device, if your browser allows it, and the Clear button removes it."""
+
+
+def render_adhd_planner(by_book):
+    url = SITE + PLANNER_PATH
+    body, _, _, faq = render_markdown(PLANNER_EXPLAINER)
+    graph = [
+        tool_app(url, "ADHD Planner",
+                 "A free daily and weekly planner for adults with ADHD: a top three, a doing-now line, the day hour "
+                 "by hour with the time left on screen, a brain dump, a weekly reset, and printable daily and weekly "
+                 "sheets.",
+                 ["adhd", "executive-dysfunction"]),
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("ADHD Planner", PLANNER_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "adhd-planner.html",
+        nav="/tools/",
+        seo=seo_head("Free ADHD Planner for Adults: Daily, Weekly and Printable",
+                     "A free ADHD planner with few boxes: top three, doing now, the day hour by hour with the time "
+                     "left on screen, and a brain dump. Daily and weekly, printable.",
+                     PLANNER_PATH, og_image("tool", "adhd-planner")),
+        schema=schema(graph), explainer=autolink_glossary(body),
+        book_cta=book_cta(by_book["late-diagnosed-adhd-workbook"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
+
+
+INITIATION_PATH = "/tools/task-initiation-worksheet/"
+
+INITIATION_EXPLAINER = """## What task initiation means
+
+Task initiation is getting started: the step between deciding to do something and actually beginning it. It is one of the executive functions, the mental skills that plan, organise and begin things. For a lot of adults with ADHD it is the hardest part of any task. The NHS lists finding it hard to organise your time and to finish tasks among the signs of ADHD in adults.
+
+When starting won't happen at all, people often call it [task paralysis](/blog/adhd-task-paralysis/). That article covers what it feels like, the types people describe and the full set of ways out. This worksheet takes the methods that work on a single stuck task and puts them in order on one page.
+
+## Why some tasks won't start
+
+Most of the research on not starting is about procrastination in general, not ADHD. A 2007 meta-analysis that pooled 691 correlations found that among the strongest and most consistent predictors of procrastination were how unpleasant the task feels (task aversiveness), how far away the deadline or reward is, how confident people are that they can do it, and impulsiveness.
+
+Research on ADHD itself is thin. A small 2014 study of 54 university students found that inattention, and not hyperactivity or impulsivity, was linked with procrastination in general, and its authors called the finding preliminary.
+
+In practice, the reason one particular task won't start is often specific to that task. A boring task needs some interest added. An unclear one needs a first move. A big one needs to look smaller, and one you are afraid of getting wrong needs permission to be rough. That is why the worksheet asks what makes this task hard before it asks for a plan, and shows a suggestion for each reason you tick.
+
+## How to fill it in
+
+1. Name the task in a few words, specific enough that you would know whether you had started.
+2. Tick what makes it hard to start. Switching cost means stopping whatever you are in the middle of, which can be harder than the task itself.
+3. Shrink it to a first step that takes under two minutes and that you can see or touch, like "open the drawer where the tax documents might be". Two minutes is a rule of thumb, not a number from a study. The point is a step so small that refusing it feels silly. If you like, also write what counts as done for today, so the task has an end.
+4. Choose when you will start: a clock time, or something you already do every day, such as "right after I make my morning coffee". The panel turns it into one sentence.
+5. Pick one thing that will help. A short timer, a [body double](/blog/adhd-body-doubling/), music, a different room or your phone somewhere else are the usual ones. The [visual timer](/tools/visual-timer/) works for the timer.
+6. Come back afterwards and note whether you started and what helped or got in the way.
+
+## Why the start trigger matters
+
+Step 4 is what psychologists call an implementation intention, an if-then plan: "if it is two o'clock, then I open the envelope". A 2006 meta-analysis of 94 tests found that plans spelling out when, where and how to act had a medium-to-large effect on reaching goals, and that they helped people get started. That research was not about ADHD, so treat it as promising rather than proven for ADHD, though it only costs one line on the worksheet.
+
+## Using it more than once
+
+The after-note is easy to skip, but it is the part that adds up over time. After a few worksheets you can usually see a pattern: the tasks that stall are mostly the unclear ones, or the ones with a phone call in them, or the ones you try to start at four in the afternoon. That tells you which fix to reach for first next time. Print a few blank copies and keep them where the stuck tasks tend to live.
+
+For planning a whole day around the tasks you do start, the free [ADHD planner](/tools/adhd-planner/) has a top three, the day hour by hour, and a brain dump for everything else.
+
+## When to get help
+
+Getting stuck on some tasks is common with ADHD, and a worksheet like this is a self-help aid. It does not diagnose anything. Talk to a doctor if:
+
+- almost nothing will start, including things you used to enjoy
+- it comes with low mood, hopelessness or exhaustion that has lasted for weeks
+- it is affecting your work, studies, money or relationships and the usual tricks no longer help
+
+Not being able to start anything at all, especially with low mood, can be a sign of depression or [burnout](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/), which need different help. The NHS advises making an appointment with a GP if ADHD symptoms are affecting your studies, work or relationships.
+
+## Sources
+
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS: symptoms in adults and when to see a GP.
+- [Steel P. The nature of procrastination: a meta-analytic and theoretical review of quintessential self-regulatory failure. Psychological Bulletin, 2007](https://doi.org/10.1037/0033-2909.133.1.65), a meta-analysis of 691 correlations.
+- [Niermann HC, Scheres A. The relation between procrastination and symptoms of attention-deficit hyperactivity disorder (ADHD) in undergraduate students. International Journal of Methods in Psychiatric Research, 2014](https://doi.org/10.1002/mpr.1440), a study of 54 students.
+- [Gollwitzer PM, Sheeran P. Implementation intentions and goal achievement: a meta-analysis of effects and processes. Advances in Experimental Social Psychology, 2006](https://doi.org/10.1016/S0065-2601%2806%2938002-1), a meta-analysis of 94 tests.
+
+## Common questions
+
+### What is task initiation in ADHD?
+
+It is the ability to start a task once you have decided to do it. Starting is one of the executive functions, and many adults with ADHD find it the hardest step: the task is clear, the time is there, and the start still doesn't happen. Being stuck there is often called [task paralysis](/blog/adhd-task-paralysis/).
+
+### Is there a task initiation worksheet for adults?
+
+Yes, this page is one. You fill it in for one stuck task: what makes it hard, a first step under two minutes, when you will start, what will help, and a note afterwards. It works on screen or as a one-page printable, and it is free.
+
+### Why can't I start tasks I actually want to do?
+
+Wanting to do a task and being able to start it are separate things, and ADHD tends to affect the starting. Tasks that are dull, unclear, big or emotionally loaded are usually the hardest to begin. The worksheet asks which of those applies, because each one has a different fix.
+
+### Why a first step under two minutes?
+
+A step that small is hard to argue with. Two minutes is a rule of thumb, and I don't know of research on that exact number. Once the first step is done the task has started, and you can decide whether to carry on.
+
+### What is an if-then plan?
+
+It is a plan that names the moment you will act: "if it is two o'clock, then I open the envelope", or "after I make coffee, I open the laptop". A 2006 meta-analysis of 94 tests found these plans helped people start and reach goals. That research was not specific to ADHD.
+
+### Is this a test for ADHD?
+
+No. It is a self-help worksheet, not a screening test or a diagnosis. If you think you might have ADHD, [how to get an adult ADHD assessment](/blog/adult-adhd-autism-assessment/) explains the process.
+
+### Is anything I enter stored or sent anywhere?
+
+No. The worksheet runs entirely in your browser. What you write is kept only on this device, if your browser allows it, and the Clear button removes it."""
+
+
+def render_task_initiation(by_book):
+    url = SITE + INITIATION_PATH
+    body, _, _, faq = render_markdown(INITIATION_EXPLAINER)
+    graph = [
+        tool_app(url, "ADHD Task Initiation Worksheet",
+                 "A free worksheet for one stuck task: what makes it hard to start, a first step under two minutes, "
+                 "a start time or trigger, a support, and a note afterwards. Interactive and printable.",
+                 ["adhd", "executive-dysfunction"]),
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("Task Initiation Worksheet", INITIATION_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "task-initiation-worksheet.html",
+        nav="/tools/",
+        seo=seo_head("ADHD Task Initiation Worksheet (Free, Printable)",
+                     "A free ADHD task initiation worksheet: name what makes a task hard to start, shrink it to a "
+                     "two-minute first step, choose when to start. Printable.",
+                     INITIATION_PATH, og_image("tool", "task-initiation-worksheet")),
+        schema=schema(graph), explainer=autolink_glossary(body),
+        book_cta=book_cta(by_book["adhd-decision-reset"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
+
 
 TOOLS = [
     (BUDGET_PATH, "ADHD Budget Template",
@@ -2434,6 +2658,12 @@ TOOLS = [
     (SPOON_PATH, "Spoon Theory Planner",
      "Set your spoons for the day, give each activity a cost, count what gives energy back and see whether "
      "the day fits. Prints as a spoon worksheet.", "Interactive and printable"),
+    (PLANNER_PATH, "ADHD Planner",
+     "A daily and weekly planner with few boxes: a top three, a doing-now line, the day hour by hour with the "
+     "time left on screen, and a brain dump. Prints as daily and weekly sheets.", "Interactive and printable"),
+    (INITIATION_PATH, "Task Initiation Worksheet",
+     "For one task that won't start: what makes it hard, a first step under two minutes, when you will start and "
+     "what will help. Prints as a one-page worksheet.", "Interactive and printable"),
     (SENSORY_PATH, "Sensory Checklist for Adults",
      "Go sense by sense and mark what bothers you, what you seek and what you hardly notice. Prints as a map "
      "to take to a clinician. Not a diagnosis.", "Interactive and printable"),
@@ -2883,6 +3113,8 @@ def render_og_images(posts, books, topics, force):
     jobs.append(("tool", "dopamine-menu", "The Dopamine Menu Builder", "Free tool", "adhd-decision-reset"))
     jobs.append(("tool", "bill-tracker", "The Monthly Bill Tracker", "Free tool", "adhd-budget-planner"))
     jobs.append(("tool", "spoon-planner", "The Spoon Theory Planner", "Free tool", "adhd-burnout-recovery"))
+    jobs.append(("tool", "adhd-planner", "The ADHD Planner", "Free tool", "late-diagnosed-adhd-workbook"))
+    jobs.append(("tool", "task-initiation-worksheet", "The Task Initiation Worksheet", "Free tool", "adhd-decision-reset"))
     jobs.append(("page", "about", "J.M. Struijk", "About the author", "late-diagnosed-adhd-workbook"))
     jobs.append(("page", "toolkit", "The free toolkit", "Free printable tools", "adhd-burnout-recovery"))
     jobs.append(("page", "home", "Practical books for the brain you actually have", "Books for adults with ADHD, autism, or both", "adhd-overthinking-reset"))
@@ -2987,6 +3219,7 @@ def main():
                    CLEAN_PATH: "ADHD Cleaning Checklist", MEAL_PATH: "ADHD Meal Planner",
                    SENSORY_PATH: "Sensory Checklist for Adults", TIMER_PATH: "Visual Timer",
                    DOPAMINE_PATH: "Dopamine Menu Builder", BILLS_PATH: "Monthly Bill Tracker", SPOON_PATH: "Spoon Theory Planner",
+                   PLANNER_PATH: "ADHD Planner", INITIATION_PATH: "Task Initiation Worksheet",
                    "/adhd-tax-worksheets/": "ADHD Tax printable worksheets", TOOLKIT_PATH: "The free toolkit"})
     TITLES.update(("/blog/%s/" % p["slug"], p["title"]) for p in posts)
     TITLES.update(("/books/%s/" % b["slug"], b["title"]) for b in books)
@@ -3021,6 +3254,8 @@ def main():
     pages[DOPAMINE_PATH] = render_dopamine_menu(by_book)
     pages[BILLS_PATH] = render_bill_tracker(by_book)
     pages[SPOON_PATH] = render_spoon_planner(by_book)
+    pages[PLANNER_PATH] = render_adhd_planner(by_book)
+    pages[INITIATION_PATH] = render_task_initiation(by_book)
     pages["/tools/"] = render_tools_index()
     pages["/about/"] = render_about(books, posts)
     home = render_home(posts, books, by_book, situations)
@@ -3058,6 +3293,8 @@ def main():
         (DOPAMINE_PATH, tool_date("dopamine-menu.js"), "monthly", "0.9"),
         (BILLS_PATH, tool_date("bill-tracker.js"), "monthly", "0.9"),
         (SPOON_PATH, tool_date("spoon-planner.js"), "monthly", "0.9"),
+        (PLANNER_PATH, tool_date("adhd-planner.js"), "monthly", "0.9"),
+        (INITIATION_PATH, tool_date("task-initiation.js"), "monthly", "0.9"),
     ]))
     llms = render_llms(posts, books, terms, topics, resources)
     write("llms.txt", llms)

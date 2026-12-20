@@ -76,7 +76,7 @@ What helps most: cutting the input before you try to do anything, then picking o
 
 ## How to get out of ADHD paralysis right now
 
-Every method that works does one of two things: it makes the first step smaller, or it adds something that pushes you across the gap. Pick one to try.
+Every method that works does one of two things: it makes the first step smaller, or it adds something that pushes you across the gap. Pick one to try. The free [task initiation worksheet](/tools/task-initiation-worksheet/) takes one stuck task through these steps on a single page.
 
 1. Shrink the first step until it is almost silly. Skip "do the tax return", and skip "find the tax documents" too. "Open the drawer where the tax documents might be." Refusing a step that small feels absurd. Once you have started, momentum often carries you further than you planned, and if it does not, you have still done one thing.
 2. Set a timer for five minutes, and let yourself stop when it rings. Five minutes is tolerable for almost anything, and after five minutes the task is no longer unstarted. The free [visual timer](/tools/visual-timer/) on this site shows the time draining away, which many people find easier to work against than a number.

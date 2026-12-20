@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page has-sheet">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>ADHD Task Initiation <em>Worksheet</em></h1>
+      <p class="page-lede">
+        For the task you keep meaning to start and don't. Name it, say what makes it hard to begin, shrink it to a first step that takes under two minutes, decide exactly when you will start and what will help, then write a short note afterwards. Fill it in here or print it as a one-page worksheet.
+      </p>
+    </header>
+
+    <ol class="calc-steps">
+      <li><strong>Pick one stuck task.</strong> One sheet per task.</li>
+      <li><strong>Work down the page.</strong> It takes a few minutes, and the start plan builds itself on the right.</li>
+      <li><strong>Start at the time you chose</strong>, with the first step only. Come back afterwards and fill in the last box.</li>
+    </ol>
+
+    <p class="calc-privacy">Everything stays in your browser. Nothing you type is sent anywhere.</p>
+
+    <noscript><p class="calc-noscript">This worksheet needs JavaScript. The paper version works the same way: write the task, note what makes it hard to start, write a first step that takes under two minutes, choose a time or an existing habit to start after, pick one thing that will help, and afterwards note how it went.</p></noscript>
+
+    <div class="calc-layout">
+      <form class="calc-form" id="ti-form" novalidate>
+        <fieldset class="calc-cat">
+          <legend>1. The task</legend>
+          <p class="calc-blurb">One task, in a few words. Something specific enough that you would know if you had started it.</p>
+          <input type="text" class="ti-input" id="ti-task" placeholder="For example: send the form back to the insurance company" aria-label="The task">
+        </fieldset>
+        <fieldset class="calc-cat">
+          <legend>2. What makes it hard to start?</legend>
+          <p class="calc-blurb">Tick everything that fits. Each one shows something to try.</p>
+          <div class="ti-pills" id="ti-reasons"></div>
+          <input type="text" class="ti-input ti-other" id="ti-other-reason" placeholder="Something else" aria-label="Something else that makes it hard to start">
+          <div class="ti-tips" id="ti-tips" aria-live="polite"></div>
+        </fieldset>
+        <fieldset class="calc-cat">
+          <legend>3. Shrink it</legend>
+          <p class="calc-blurb">A first step you could do in under two minutes, and that you can see or touch. "Put the form on the table and find a pen" will start; "do the form" usually won't.</p>
+          <label class="ti-label" for="ti-step">First step, under two minutes</label>
+          <input type="text" class="ti-input" id="ti-step" placeholder="For example: open the envelope and read the first page">
+          <label class="ti-label" for="ti-done">Done for today means (optional)</label>
+          <input type="text" class="ti-input" id="ti-done" placeholder="For example: page one filled in">
+        </fieldset>
+        <fieldset class="calc-cat">
+          <legend>4. When will you start?</legend>
+          <p class="calc-blurb">Choose a time, or something you already do every day that the first step will follow.</p>
+          <div class="ti-when">
+            <label class="ti-label">At <input type="time" class="ti-input" id="ti-time"></label>
+            <label class="ti-label">Or right after <input type="text" class="ti-input" id="ti-after" placeholder="I make my morning coffee"></label>
+          </div>
+        </fieldset>
+        <fieldset class="calc-cat">
+          <legend>5. What will help?</legend>
+          <p class="calc-blurb">One is enough. The <a href="/tools/visual-timer/">visual timer</a> on this site works for the timer.</p>
+          <div class="ti-pills" id="ti-supports"></div>
+          <input type="text" class="ti-input ti-other" id="ti-other-support" placeholder="Something else" aria-label="Something else that will help">
+        </fieldset>
+        <fieldset class="calc-cat">
+          <legend>6. Afterwards</legend>
+          <p class="calc-blurb">Come back once the start time has passed. This part is for noticing what happened. There is no score.</p>
+          <div class="ti-pills" id="ti-outcome" role="radiogroup" aria-label="Did you start?"></div>
+          <label class="ti-label" for="ti-note">What helped, or what got in the way?</label>
+          <textarea class="ti-input" id="ti-note" rows="3"></textarea>
+        </fieldset>
+        <div class="sub-actions">
+          <button type="button" id="ti-print-blank">Print a blank worksheet</button>
+        </div>
+      </form>
+
+      <aside class="calc-results" aria-live="polite">
+        <div class="calc-results-inner">
+          <div class="calc-label">Your start plan</div>
+          <p class="ti-task-out" id="ti-task-out"></p>
+          <p class="ti-plan" id="ti-plan"></p>
+          <p class="ti-meta" id="ti-done-out"></p>
+          <p class="ti-meta" id="ti-support-out"></p>
+          <button type="button" class="ti-timer" id="ti-timer">Start a 2-minute timer</button>
+          <p class="ti-meta" id="ti-timer-out"></p>
+          <div class="calc-actions">
+            <button type="button" id="ti-print">Print</button>
+            <button type="button" id="ti-reset">Clear</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+    <section class="print-sheet" id="ti-sheet" aria-hidden="true"></section>
+
+  </article>
+
+  <script src="/assets/task-initiation.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>
