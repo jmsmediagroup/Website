@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page has-sheet">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>An Emotional Regulation Worksheet <em>for Adults with ADHD</em></h1>
+      <p class="page-lede">
+        Look back at one moment when a feeling took over: what happened, what your body did, how strong it got and how far it has come down, what you felt like doing and what you did, and what helped. Save each entry to a log to see your patterns, and make a short plan card for the next time you are at 7 or more. Print it filled in or blank.
+      </p>
+    </header>
+
+    <p class="sen-notice"><strong>This is a self-reflection tool, not therapy.</strong> It does not diagnose or treat anything, and it is not taken from DBT, CBT or any other named therapy. If your feelings are hurting you or the people around you, talk to a doctor. The help section below says more.</p>
+
+    <ol class="calc-steps">
+      <li><strong>Fill it in once you are calm,</strong> not in the middle of the feeling.</li>
+      <li><strong>Go through the sections.</strong> Tick what fits, skip what does not, and rate the feeling from 0 to 10 at its peak and now.</li>
+      <li><strong>Save it to your log</strong> and start a fresh one next time. The summary shows what comes up most often.</li>
+      <li><strong>Make your plan card</strong> on a calm day, and print it to keep somewhere you will see it.</li>
+    </ol>
+
+    <p class="calc-privacy">Everything stays in your browser. Nothing you tick or type is sent anywhere.</p>
+
+    <noscript><p class="calc-noscript">The log and the printout need JavaScript. The paper version works the same way: write down what happened, what you noticed in your body, the feeling and how strong it was from 0 to 10 at its peak and afterwards, what you felt like doing and what you did, what helped, and what you would try next time.</p></noscript>
+
+    <div class="calc-layout">
+      <form class="calc-form" id="er-form" novalidate>
+        <fieldset class="calc-cat">
+          <legend>What happened</legend>
+          <p class="calc-blurb">The facts, as a camera would have recorded them: where you were, who said or did what.</p>
+          <label class="er-field"><span>When</span><input type="text" id="er-when" placeholder="For example: Tuesday, about 6 pm"></label>
+          <label class="er-field"><span>What happened</span><textarea id="er-what" rows="3" placeholder="For example: I was looking for my keys and was already late. My partner asked if I had checked my coat."></textarea></label>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>Body signals</legend>
+          <p class="calc-blurb">What you noticed in your body, before or during the feeling.</p>
+          <div class="cln-picks">{body_chips}</div>
+          <label class="er-field"><span>Anything else</span><input type="text" id="er-body-other" placeholder="For example: hands went cold"></label>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>The feeling</legend>
+          <p class="calc-blurb">Tick one or several. If you cannot name it, tick whatever comes closest.</p>
+          <div class="cln-picks">{feeling_chips}</div>
+          <label class="er-field"><span>In my own words</span><input type="text" id="er-feeling-other" placeholder="For example: like I was being told off again"></label>
+          <div class="er-scales">
+            <label class="er-scale"><span>How strong at its peak</span><input type="range" id="er-peak" min="0" max="10" step="1" value="0"><output id="er-peak-out" for="er-peak">0</output></label>
+            <label class="er-scale"><span>How strong now</span><input type="range" id="er-after" min="0" max="10" step="1" value="0"><output id="er-after-out" for="er-after">0</output></label>
+          </div>
+          <p class="calc-blurb er-scale-note">0 is no feeling at all, 10 is the strongest you can imagine. The numbers are yours; compare them with your own entries, not with anyone else.</p>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>The urge and what I did</legend>
+          <label class="er-field"><span>What I felt like doing</span><textarea id="er-urge" rows="2" placeholder="For example: shout, slam the door, send a long message"></textarea></label>
+          <label class="er-field"><span>What I actually did</span><textarea id="er-did" rows="2" placeholder="For example: snapped at her, then went outside"></textarea></label>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>What helped</legend>
+          <p class="calc-blurb">Anything that brought it down, even a little.</p>
+          <div class="cln-picks">{helped_chips}</div>
+          <label class="er-field"><span>Anything else</span><input type="text" id="er-helped-other" placeholder="For example: the dog"></label>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>Next time</legend>
+          <label class="er-field"><span>What I would try next time</span><textarea id="er-next" rows="2" placeholder="For example: keys on the hook the night before, say &quot;I need ten minutes&quot; and step out"></textarea></label>
+        </fieldset>
+
+        <div class="sub-actions">
+          <button type="button" id="er-save">Save to my log</button>
+          <button type="button" id="er-new">Start a new entry</button>
+        </div>
+        <p class="imp-note" id="er-saved" role="status"></p>
+
+        <fieldset class="calc-cat er-plan">
+          <legend>My plan for when I am at <select id="er-line" aria-label="The level the plan is for">
+            <option value="5">5</option><option value="6">6</option><option value="7" selected>7</option><option value="8">8</option><option value="9">9</option>
+          </select> or more</legend>
+          <p class="calc-blurb">Fill this in on a calm day, so the decisions are already made when you need them. Seven is only a starting point; pick the level where thinking straight gets hard for you.</p>
+          <label class="er-field"><span>Signs I am getting close</span><textarea id="er-plan-signs" rows="2" placeholder="For example: jaw tight, voice louder, everything is irritating"></textarea></label>
+          <label class="er-field"><span>The first thing I do</span><textarea id="er-plan-first" rows="2" placeholder="For example: say &quot;I need ten minutes&quot; and leave the room"></textarea></label>
+          <label class="er-field"><span>What calms my body</span><textarea id="er-plan-body" rows="2" placeholder="For example: walk round the block, cold water on my face"></textarea></label>
+          <label class="er-field"><span>What I say to the people around me</span><textarea id="er-plan-say" rows="2" placeholder="For example: &quot;This is not about you. I will come back when I am calmer.&quot;"></textarea></label>
+          <label class="er-field"><span>What waits until I am back down</span><textarea id="er-plan-wait" rows="2" placeholder="For example: sending messages, big decisions, finishing the argument"></textarea></label>
+        </fieldset>
+      </form>
+
+      <aside class="calc-results" aria-live="polite">
+        <div class="calc-results-inner">
+          <div class="calc-label">This entry</div>
+          <div class="calc-total"><span id="er-change">0 to 0</span><small> at its peak, then now</small></div>
+          <p class="sp-verdict" id="er-verdict"></p>
+          <dl class="calc-projection">
+            <div><dt>Entries saved</dt><dd id="er-count">0</dd></div>
+            <div><dt>Plan card for</dt><dd id="er-line-out">7+</dd></div>
+          </dl>
+          <div class="calc-top" id="er-summary">
+            <p class="calc-empty">Save a few entries and your most common body signals, feelings and helps show here.</p>
+          </div>
+          <div class="calc-actions">
+            <button type="button" id="er-print">Print</button>
+            <button type="button" id="er-print-blank">Print blank sheet</button>
+            <button type="button" id="er-reset">Clear</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+    <section class="print-sheet" id="er-sheet" aria-hidden="true"></section>
+
+  </article>
+
+  <script type="application/json" id="er-data">{data}</script>
+  <script src="/assets/emotional-regulation.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>

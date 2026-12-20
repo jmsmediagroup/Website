@@ -66,6 +66,8 @@ Take tests on a reasonably ordinary day. Answering in the middle of a crisis or 
 
 Do not take dozens. Repeating tests until you get the answer you are hoping for, in either direction, tends to produce anxiety rather than clarity.
 
+If what you want to describe is everyday trouble with starting, planning or time, the [executive function checklist](/tools/executive-function-checklist/) on this site has no score at all. It prints as a map of where things are hard and what helps.
+
 ## Common questions
 
 ### Are online ADHD tests accurate?

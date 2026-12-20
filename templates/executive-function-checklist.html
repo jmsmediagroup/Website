@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page has-sheet">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>An Executive Function Checklist <em>for Adults</em></h1>
+      <p class="page-lede">
+        Go through eight everyday areas, from starting tasks to keeping track of time, and mark what is often hard, sometimes hard or rarely hard for you. You end up with a map of where things get stuck and what already helps, to take to a clinician or to use at home and at work.
+      </p>
+    </header>
+
+    <p class="sen-notice"><strong>This is a self-reflection checklist, not a test.</strong> There is no score, no cut-off and no result. It cannot tell you whether you have executive dysfunction, ADHD, autism or anything else; that takes an assessment with a qualified clinician. What it gives you is a clear record to bring to one.</p>
+
+    <ol class="calc-steps">
+      <li><strong>Mark each line as it is in an ordinary week.</strong> Often hard, sometimes or rarely hard. Skip what does not apply.</li>
+      <li><strong>Note what already helps.</strong> There is a box under each area, and space at the end for when things get worse or better.</li>
+      <li><strong>Read the summary.</strong> It shows, area by area, where your "often hard" marks cluster.</li>
+      <li><strong>Print it, or save it as a PDF,</strong> and take it to an appointment or a conversation at work.</li>
+    </ol>
+
+    <p class="calc-privacy">Everything stays in your browser. Nothing you mark or type is sent anywhere.</p>
+
+    <noscript><p class="calc-noscript">The summary and printout need JavaScript. You can still go through the list and note your answers on paper.</p></noscript>
+
+    <div class="calc-layout">
+      <form class="calc-form" id="ef-form" novalidate>
+{areas}
+        <fieldset class="calc-cat" id="area-context"><legend>Worse and better</legend><p class="calc-blurb">Sleep, stress, busy periods, illness, a particular job, the time of day, medication: whatever changes things for you.</p><label class="sen-helps"><span>It gets worse when</span><textarea data-area="worse" rows="2" placeholder="For example: I have slept badly, several deadlines land at once"></textarea></label><label class="sen-helps"><span>It gets better when</span><textarea data-area="better" rows="2" placeholder="For example: someone else is working nearby, the task is interesting"></textarea></label></fieldset>
+      </form>
+
+      <aside class="calc-results" aria-live="polite">
+        <div class="calc-results-inner">
+          <div class="calc-label">Your executive function map</div>
+          <div class="calc-total"><span id="ef-answered">0 of 0</span><small> answered</small></div>
+          <dl class="calc-projection sen-counts">
+            <div><dt>Often hard</dt><dd id="ef-often">0</dd></div>
+            <div><dt>Sometimes</dt><dd id="ef-sometimes">0</dd></div>
+            <div><dt>Rarely hard</dt><dd id="ef-rarely">0</dd></div>
+          </dl>
+          <div class="calc-top" id="ef-summary">
+            <p class="calc-empty">Where things are hardest shows here, area by area, as you answer.</p>
+          </div>
+          <div class="calc-actions">
+            <button type="button" id="ef-print">Print</button>
+            <button type="button" id="ef-reset">Clear</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+    <section class="print-sheet" id="ef-sheet" aria-hidden="true"></section>
+
+  </article>
+
+  <script type="application/json" id="ef-data">{data}</script>
+  <script src="/assets/executive-function-checklist.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>

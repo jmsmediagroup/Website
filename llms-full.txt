@@ -2587,7 +2587,7 @@ Check the basics. Before deciding the other person is the problem, check whether
 
 Learn your early signs. Most people have a build-up before the flare, even if it is short: clenched jaw, rising volume, a tightness in the chest, everything starting to feel irritating. Catching that stage gives you a chance to step away.
 
-Notice the patterns. A short note after each outburst, covering what happened beforehand, the time of day and what you had eaten, tends to show clusters fairly quickly. Late afternoons, transitions, the hour after work and particular kinds of interruption come up often.
+Notice the patterns. A short note after each outburst, covering what happened beforehand, the time of day and what you had eaten, tends to show clusters fairly quickly. Late afternoons, transitions, the hour after work and particular kinds of interruption come up often. The free [emotional regulation worksheet](https://jmstruijk.com/tools/emotional-regulation-worksheet/) keeps those notes in one log and prints with a plan card for the next time you feel it building.
 
 Lower the baseline load. The fuse is shortest when you are already overloaded, so the same things that help with [restraint collapse](https://jmstruijk.com/blog/why-you-shut-down-after-work/) and burnout help here too: fewer decisions in the hard parts of the day, gaps between demands, food and sleep.
 
@@ -3782,7 +3782,7 @@ Mostly because it disrupts nobody else. Quiet drifting gets interpreted as daydr
 
 ### What should I do if this describes me?
 
-Collect concrete examples of how it affects you now and what you remember of childhood, then speak to a doctor about assessment. [How to get assessed as an adult](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) covers the process, and [The Late-Diagnosed ADHD Workbook](https://jmstruijk.com/books/late-diagnosed-adhd-workbook/) is written for the stage after you find out.
+Collect concrete examples of how it affects you now and what you remember of childhood, then speak to a doctor about assessment. The free [executive function checklist](https://jmstruijk.com/tools/executive-function-checklist/) is one way to collect the everyday examples on a single page. [How to get assessed as an adult](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) covers the process, and [The Late-Diagnosed ADHD Workbook](https://jmstruijk.com/books/late-diagnosed-adhd-workbook/) is written for the stage after you find out.
 
 ## Article: Doom piles and doom boxes: the ADHD clutter cycle
 
@@ -5484,7 +5484,7 @@ Name it, specifically. "This is RSD" is more useful than "I'm upset", because it
 
 Put a delay between the feeling and any response. No replies, no decisions, no resignation emails for a fixed period. An hour is often enough. The flood usually passes faster than it feels like it will, and almost every regrettable action happens inside it.
 
-Check the story against the facts once the intensity has dropped. Write down what actually happened, in neutral language, and then write down the story your brain built on top of it. "Manager asked to chat tomorrow" and "I am about to be fired" are very different sentences, and seeing them side by side is often enough.
+Check the story against the facts once the intensity has dropped. Write down what actually happened, in neutral language, and then write down the story your brain built on top of it. "Manager asked to chat tomorrow" and "I am about to be fired" are very different sentences, and seeing them side by side is often enough. If you want somewhere to keep these notes, the free [emotional regulation worksheet](https://jmstruijk.com/tools/emotional-regulation-worksheet/) has room for what happened, how strong the feeling got and what helped.
 
 Ask, if it is safe to. "Is everything okay between us?" or "Was there something specific about this you'd like changed?" feels terrifying and usually produces a mundane answer. Many people with RSD have spent years avoiding questions that would have resolved the uncertainty in a sentence.
 
@@ -5812,7 +5812,7 @@ ADHD paralysis on its own is common and usually manageable with the methods abov
 - it is affecting your work, studies, money or relationships and the usual tricks no longer help
 - you think you may have ADHD and have never been assessed
 
-Persistent inability to start anything at all, especially with low mood or exhaustion, can be a sign of depression or [burnout](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) rather than ordinary task paralysis, and those need different help. The NHS advises seeing a GP if ADHD symptoms are affecting your work, studies or relationships, and the GP can refer you for an assessment. [How to get an adult ADHD assessment](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) walks through the process.
+Persistent inability to start anything at all, especially with low mood or exhaustion, can be a sign of depression or [burnout](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) rather than ordinary task paralysis, and those need different help. The NHS advises seeing a GP if ADHD symptoms are affecting your work, studies or relationships, and the GP can refer you for an assessment. [How to get an adult ADHD assessment](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) walks through the process, and the free [executive function checklist](https://jmstruijk.com/tools/executive-function-checklist/) gives you a printed list of where starting, planning and time get hard, to take with you.
 
 If you are having thoughts of harming yourself, contact a crisis line or emergency services now.
 
@@ -6180,6 +6180,8 @@ Regular short check-ins with a manager. Not to be monitored, but to turn distant
 Flexibility over when you work, where that is possible. Many people with ADHD have reliable windows of good focus, and being able to put demanding work into them changes output dramatically.
 
 And tools that move things out of your head: shared task lists, calendar reminders, templates for recurring work. The less the job depends on memory, the better ADHD tends to do in it.
+
+If you are not sure which of these to ask for first, the free [executive function checklist](https://jmstruijk.com/tools/executive-function-checklist/) maps where everyday tasks are hardest for you and prints as a page you can take into the conversation.
 
 > The most useful adjustment is usually the one that removes a reliance on remembering.
 
@@ -6766,6 +6768,8 @@ Pay attention to which items resonate, more than the total. The items you recogn
 Take tests on a reasonably ordinary day. Answering in the middle of a crisis or a burnout can inflate scores in ways that do not reflect your baseline.
 
 Do not take dozens. Repeating tests until you get the answer you are hoping for, in either direction, tends to produce anxiety rather than clarity.
+
+If what you want to describe is everyday trouble with starting, planning or time, the [executive function checklist](https://jmstruijk.com/tools/executive-function-checklist/) on this site has no score at all. It prints as a map of where things are hard and what helps.
 
 ### Common questions
 

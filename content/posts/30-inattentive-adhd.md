@@ -117,4 +117,4 @@ Mostly because it disrupts nobody else. Quiet drifting gets interpreted as daydr
 
 ### What should I do if this describes me?
 
-Collect concrete examples of how it affects you now and what you remember of childhood, then speak to a doctor about assessment. [How to get assessed as an adult](/blog/adult-adhd-autism-assessment/) covers the process, and [The Late-Diagnosed ADHD Workbook](/books/late-diagnosed-adhd-workbook/) is written for the stage after you find out.
+Collect concrete examples of how it affects you now and what you remember of childhood, then speak to a doctor about assessment. The free [executive function checklist](/tools/executive-function-checklist/) is one way to collect the everyday examples on a single page. [How to get assessed as an adult](/blog/adult-adhd-autism-assessment/) covers the process, and [The Late-Diagnosed ADHD Workbook](/books/late-diagnosed-adhd-workbook/) is written for the stage after you find out.

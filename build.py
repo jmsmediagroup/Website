@@ -2627,6 +2627,275 @@ def render_task_initiation(by_book):
         book_cta=book_cta(by_book["adhd-decision-reset"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
 
 
+ER_PATH = "/tools/emotional-regulation-worksheet/"
+# Chips for the worksheet. Ids are stored in the reader's browser, so do not rename them once published.
+ER_BODY = [("hot-face", "Hot face"), ("tight-chest", "Tight chest"), ("racing-heart", "Racing heart"),
+           ("clenched", "Clenched jaw or fists"), ("shoulders", "Tense shoulders"), ("shaking", "Shaking"),
+           ("tears", "Tears"), ("stomach", "Stomach dropping"), ("breathing", "Fast breathing"),
+           ("get-out", "Wanting to get out"), ("loud", "Voice getting louder"), ("blank", "Going blank or numb")]
+ER_FEELINGS = [("angry", "Angry"), ("frustrated", "Frustrated"), ("hurt", "Hurt"), ("ashamed", "Ashamed"),
+               ("embarrassed", "Embarrassed"), ("anxious", "Anxious"), ("overwhelmed", "Overwhelmed"),
+               ("sad", "Sad"), ("rejected", "Rejected"), ("jealous", "Jealous"), ("panicky", "Panicky"),
+               ("numb", "Numb")]
+ER_HELPED = [("left", "Left the room"), ("waited", "Waited before replying"), ("moved", "Walked or moved"),
+             ("cold-water", "Cold water"), ("breathing", "Slow breathing"), ("ate", "Ate or drank something"),
+             ("quiet", "Somewhere quieter"), ("named", "Named the feeling"), ("talked", "Talked to someone"),
+             ("wrote", "Wrote it down"), ("music", "Music"), ("slept", "Slept on it")]
+
+ER_EXPLAINER = """## What this worksheet is for
+
+It is a record of one moment when a feeling got bigger than you wanted it to: what set it off, how it showed up in your body, how strong it was, what you felt like doing and what you did. Fill one in afterwards, once you have calmed down. Over a few weeks the entries show patterns that are hard to see from inside a single bad afternoon.
+
+It is a self-reflection tool. It does not diagnose or treat anything, and it is not taken from DBT, CBT or any other named therapy. If you see a therapist, they may have their own forms, and you can bring this one along as well.
+
+## Emotional dysregulation in adult ADHD
+
+Emotional dysregulation means difficulty managing how strong a feeling gets, how fast it arrives and how long it stays. It is not part of the formal diagnostic criteria for ADHD, but the overlap has been recognised for a long time. A 2014 review in the American Journal of Psychiatry by Shaw and colleagues described it as reactions that are bigger than the situation calls for, quick and poorly controlled swings in mood, and attention that gets pulled towards emotional things in unusual ways. The review found it common in ADHD at every age and a major source of difficulty, and estimated that between 30 and 70 percent of adults with ADHD are affected.
+
+A 2019 practitioner review by Faraone and colleagues found emotional symptoms common and persistent in adults with ADHD as well as in young people. It also set out a live debate about whether emotional impulsivity and deficient emotional self-regulation should count as core symptoms of ADHD. Two experiences many ADHD adults describe fit here: [ADHD rage](/blog/adhd-rage/), where the feeling turns outwards as anger, and [rejection sensitive dysphoria](/blog/rejection-sensitive-dysphoria/), where it lands as hurt.
+
+Research on what helps is thinner. Shaw's review reported that in several studies of adults, ADHD medication improved emotional symptoms along with the core symptoms, though not every trial found a benefit. Group therapy for adults that builds emotion regulation skills looked promising, but the results still needed repeating. Nobody has studied this worksheet. It is a way of paying closer attention to what already happens.
+
+## How to fill it in
+
+Wait until you are calm. Filling it in mid-feeling usually turns into a second round of the argument.
+
+Write what happened as a camera would have recorded it: who said what, where you were, what time it was. The story you told yourself about it can go later in the sheet, or nowhere.
+
+Tick the body signals you noticed. Many people feel a hot face, a tight jaw or a racing heart before they can put a name to the feeling. Those early signals are worth learning, because they come while there is still time to step away.
+
+Name the feeling, or several. Angry and ashamed often turn up together. If you cannot name it at all, tick whatever comes closest. Difficulty naming feelings has its own name, [alexithymia](/glossary/#alexithymia), and a blank here is worth noting too.
+
+Rate the feeling from 0 to 10 at its peak, and again now. The numbers are yours. There is no standard scale, and your 7 is not anyone else's 7. They become useful when you compare your own entries.
+
+Then the gap: what you felt like doing, and what you actually did. Sometimes the two are the same. When they differ, write down what made the difference, because that is something you already know how to do.
+
+Last, note what brought it down, even a little, and one thing you would try next time.
+
+## The plan card for when you are at 7 or more
+
+Near the top of your scale is a bad time to work out what to do. The card makes those decisions in advance, on a calm day: the signs that you are getting close, the first thing you will do, what calms your body, what you will say to the people around you, and what waits until you are back down.
+
+Seven is only a starting point, so move the line to wherever suits you. Keep the card short enough to read in ten seconds, and keep it where you will see it: a photo on your phone, a copy in your wallet, one on the fridge. Tell the people you live with what is on it, so that "I need ten minutes" is understood as the plan and not as storming off.
+
+## Spotting patterns over time
+
+Each time you save an entry it goes into a log on this device, and the summary shows which body signals, feelings and helps come up most often. After a few weeks, read the entries together and look for clusters. Time of day, hunger, poor sleep, too many demands at once, one particular person or one kind of interruption are all worth checking for.
+
+If the same thing keeps setting you off, either the situation can change or you can plan for it. When the trigger is overload, the [spoon theory planner](/tools/spoon-planner/) helps you see a too-full day coming, and the articles on [ADHD shutdown](/blog/adhd-shutdown/) and [restraint collapse](/blog/why-you-shut-down-after-work/) cover what happens when a day asks too much.
+
+## When to get help
+
+Talk to a doctor if your feelings are damaging your work or relationships, if anger has led to broken things or to anyone getting hurt, if people around you are frightened, or if low mood lasts for weeks. The NHS advises seeing a GP if ADHD symptoms are affecting your studies, work or relationships, and says talking therapies such as CBT may be recommended for adults with ADHD. NICE guidance says that when adults with ADHD need non-drug treatment, they should be offered at least a structured supportive psychological intervention focused on ADHD, with regular follow-up.
+
+If you take ADHD medication and your mood or temper changed after starting, stopping or changing it, tell your prescriber. If you have never been assessed, the [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes.
+
+If you are thinking about harming yourself or anyone else, contact a [crisis line](/resources/#crisis) or emergency services now.
+
+## Sources
+
+- [Shaw P, Stringaris A, Nigg J, Leibenluft E. Emotion dysregulation in attention deficit hyperactivity disorder. American Journal of Psychiatry, 2014](https://doi.org/10.1176/appi.ajp.2013.13070966).
+- [Faraone SV, Rostain AL, Blader J, et al. Practitioner Review: Emotional dysregulation in attention-deficit/hyperactivity disorder, implications for clinical recognition and intervention. Journal of Child Psychology and Psychiatry, 2019](https://doi.org/10.1111/jcpp.12899).
+- [Attention deficit hyperactivity disorder: diagnosis and management (NG87)](https://www.nice.org.uk/guidance/ng87), NICE.
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
+
+## Common questions
+
+### What is an emotional regulation worksheet?
+
+A form for looking back at a moment when a feeling took over: what set it off, what you noticed in your body, how strong the feeling was, what you did and what helped. Filled in regularly, it shows patterns. This one is free, works in your browser and prints on one or two pages.
+
+### Is emotional dysregulation part of ADHD?
+
+It is not in the formal diagnostic criteria. Reviews of the research find it common and persistent in adults with ADHD, and researchers are debating whether it should count as a core symptom. Shaw's 2014 review called it a major source of the difficulties people with ADHD face.
+
+### Is this a DBT worksheet?
+
+No. It is not taken from DBT, CBT or any other named therapy, and it does not replace one. It is a plain record of what happened and what helped. If you are in therapy, show it to your therapist and use whichever form suits the two of you.
+
+### What do the numbers from 0 to 10 mean?
+
+Whatever they mean to you. 0 is no feeling at all and 10 is the strongest you can imagine. The scale becomes useful when you compare your own entries: how high things go, and how far they have come down by the time you write about them.
+
+### Can I use it for ADHD rage or rejection sensitivity?
+
+Yes. Both come on fast and strong, which is exactly when a plan made in advance is worth having. The articles on [ADHD rage](/blog/adhd-rage/) and [rejection sensitive dysphoria](/blog/rejection-sensitive-dysphoria/) cover what helps in the moment and longer term.
+
+### Can I print a blank emotional regulation worksheet?
+
+Yes. Print blank sheet gives you an empty worksheet with space for a plan card. Print gives you the worksheet and plan card as you have filled them in.
+
+### Is anything I write stored or sent anywhere?
+
+No. Everything runs in your browser. Your worksheet, plan card and log are kept only on this device, if your browser allows it, and the Clear button removes them."""
+
+
+def er_chips(name, options):
+    return "".join('<label class="er-chip"><input type="checkbox" name="%s" value="%s"><span>%s</span></label>'
+                   % (name, value, esc(label)) for value, label in options)
+
+
+def render_emotional_regulation(by_book):
+    url = SITE + ER_PATH
+    body, _, _, faq = render_markdown(ER_EXPLAINER)
+    data = json_data({"body": [{"id": i, "label": l} for i, l in ER_BODY],
+                      "feelings": [{"id": i, "label": l} for i, l in ER_FEELINGS],
+                      "helped": [{"id": i, "label": l} for i, l in ER_HELPED]})
+    graph = [
+        tool_app(url, "Emotional Regulation Worksheet",
+                 "A free emotional regulation worksheet for adults with ADHD: what happened, body signals, the "
+                 "feeling and its intensity before and after, the urge and what you did, what helped, and a plan "
+                 "card for high moments. Printable. Not a diagnosis or a treatment.",
+                 ["adhd", "emotional-dysregulation"]),
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("Emotional Regulation Worksheet", ER_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "emotional-regulation.html",
+        nav="/tools/",
+        seo=seo_head("Emotional Regulation Worksheet for Adults with ADHD (Free)",
+                     "Free emotional regulation worksheet for adults with ADHD: what happened, body signals, "
+                     "intensity before and after, what helped, and a plan for 7 and up.",
+                     ER_PATH, og_image("tool", "emotional-regulation-worksheet")),
+        schema=schema(graph), body_chips=er_chips("body", ER_BODY), feeling_chips=er_chips("feeling", ER_FEELINGS),
+        helped_chips=er_chips("helped", ER_HELPED), data=data, explainer=autolink_glossary(body),
+        book_cta=book_cta(by_book["adhd-overthinking-reset"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
+
+
+# Areas and items live in content/executive-function.yaml. A self-reflection tool, never a test:
+# no score, no cut-off, and the page says plainly that it diagnoses nothing.
+EF_PATH = "/tools/executive-function-checklist/"
+EF_CHOICES = [("often", "Often hard"), ("sometimes", "Sometimes"), ("rarely", "Rarely hard")]
+
+EF_EXPLAINER = """## This is not a test
+
+There is no score here, no cut-off and no result that says you have executive dysfunction, ADHD or anything else. Most people who search for an executive dysfunction test want to know whether what they struggle with is real and what to call it. A checklist cannot settle that. What it can do is give you a specific account of where everyday life gets hard and what already helps, and that is what an assessment will ask you about.
+
+Mark each line as often hard, sometimes or rarely hard, note what helps in each area, and print the result. In a short appointment it is far easier to hand over a page than to come up with examples on the spot.
+
+## What executive functions are
+
+Executive functions are the mental skills you use to act on purpose: thinking before you act, holding ideas in mind and working with them, and adapting when things change. In a 2013 review in the Annual Review of Psychology, Adele Diamond named three core ones. Inhibition covers self-control, resisting acting on impulse, and keeping your attention where you want it. Working memory is holding information in mind and working with it. Cognitive flexibility is seeing things from another angle and adjusting quickly when circumstances change.
+
+In daily life those skills show up in the areas this checklist covers: starting, planning, time, working memory, switching, organisation, emotional control and noticing how you are doing. ADHD affects many of them. The NHS lists finding it hard to organise your time, finding it hard to follow instructions or finish tasks, and losing things often among the signs of ADHD in adults.
+
+Diamond's review also notes that stress, lack of sleep, loneliness and lack of exercise each impair executive functions. That is one reason the checklist asks when things get worse and when they get better.
+
+## What clinicians actually use
+
+Clinical and neuropsychological assessments commonly measure executive function in two ways. Performance-based tests are tasks done under controlled conditions, on a computer or with pen and paper. Rating scales are questionnaires about everyday life, filled in by you and sometimes by someone who knows you well.
+
+Two published rating scales for adults are the BRIEF2A (Behavior Rating Inventory of Executive Function, Second Edition, Adult Version), which has a self-report form and an informant form for ages 18 to 99, and the Barkley Deficits in Executive Functioning Scale (BDEFS), which has self and other reports and covers time management, organisation and problem solving, self-restraint, self-motivation and emotional self-regulation. Both are copyrighted questionnaires, and this checklist does not reproduce their items.
+
+The two kinds of measure often disagree. A 2013 review by Toplak, West and Stanovich looked at 20 studies that used both and found that only 24 percent of the correlations between them were statistically significant, with a median correlation of 0.19. The authors concluded that they measure different things: tests capture how efficiently your mental abilities work, and ratings capture how well you reach your goals in everyday life. A good result on one does not guarantee a good result on the other.
+
+For ADHD itself, NICE guidance is clear that a questionnaire is not enough. A diagnosis should come from a specialist with training in ADHD, after a full clinical and psychosocial assessment covering your behaviour in different parts of your everyday life, your developmental and psychiatric history, and reports from people who know you. NICE says a diagnosis should not be made on rating scales or observation alone. The article on [online ADHD and autism tests](/blog/online-adhd-autism-tests/) explains why self-tests mislead in both directions, and the [assessment guide](/blog/adult-adhd-autism-assessment/) walks through the process.
+
+## How to fill it in
+
+Go area by area and mark each line as it is in an ordinary week, not your best or your worst. Skip anything that does not apply. Nothing adds up to a score. The summary only shows where your "often hard" marks cluster.
+
+Use the box under each area for what already helps: an alarm, a list, a person, a routine. These notes are often the most useful part of the printout, because a clinician or a manager can build on something that already works for you.
+
+At the end, note when things get worse and when they get better. Sleep, stress, busy periods, illness, one particular job or the time of day all belong there.
+
+## Using the map
+
+At a GP appointment the printout gives you specific examples. The NHS says the GP will ask about your symptoms and how they affect your life, may consider other conditions that could explain them, such as autism, Tourette's or anxiety, and may refer you for a specialist assessment.
+
+At work, the areas you marked often hard can become requests. The NHS gives examples of reasonable adjustments for ADHD: a quiet workspace, written as well as spoken instructions, and help from another person to plan and structure tasks. The [ADHD at work article](/blog/adhd-at-work/) has more.
+
+At home, start with the area that costs you most. If starting is the hard part, the article on [task paralysis](/blog/adhd-task-paralysis/) has ways in, and the [visual timer](/tools/visual-timer/) shows time draining away. If time is the hard part, read about [time blindness](/blog/adhd-time-blindness/). For organisation, the [cleaning checklist](/tools/adhd-cleaning-checklist/) breaks household jobs into small steps. If emotional control stands out, the [emotional regulation worksheet](/tools/emotional-regulation-worksheet/) helps you look at one moment at a time.
+
+## When to get help
+
+The NHS advises seeing a GP if ADHD symptoms are affecting your studies, work or relationships. The same applies if you have never been assessed and this map looks familiar.
+
+See a doctor sooner if the difficulties are new or have suddenly got worse, or if they come with low mood, loss of interest or exhaustion lasting weeks. Stress and poor sleep wear executive functions down, and low mood or exhaustion can have causes such as depression or burnout that need different help. The article on [telling burnout and depression apart](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) is a place to start.
+
+If you are thinking about harming yourself, contact a [crisis line](/resources/#crisis) or emergency services now.
+
+## Sources
+
+- [Diamond A. Executive functions. Annual Review of Psychology, 2013](https://doi.org/10.1146/annurev-psych-113011-143750).
+- [Toplak ME, West RF, Stanovich KE. Practitioner Review: Do performance-based measures and ratings of executive function assess the same construct? Journal of Child Psychology and Psychiatry, 2013](https://doi.org/10.1111/jcpp.12001).
+- [Soto EF, Kofler MJ, Singh LJ, et al. Executive functioning rating scales: Ecologically valid or construct invalid? Neuropsychology, 2020](https://doi.org/10.1037/neu0000681).
+- [Attention deficit hyperactivity disorder: diagnosis and management (NG87)](https://www.nice.org.uk/guidance/ng87), NICE.
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
+- [BRIEF2A](https://www.parinc.com/BRIEF2A), PAR, the publisher.
+- [Barkley Deficits in Executive Functioning Scale (BDEFS for Adults)](https://www.guilford.com/books/Barkley-Deficits-Executive-Functioning-Scale-BDEFS-Adults/Russell-Barkley/9781606239346), Guilford Press, the publisher.
+
+## Common questions
+
+### Is there a test for executive dysfunction?
+
+Not a single one, and not online. In clinical assessments, executive function is measured with performance-based tasks and rating scales, and research shows the two often disagree. This checklist is neither. It is a self-reflection you can take to an appointment.
+
+### How is this different from an executive function test?
+
+Clinical measures are scored. The BRIEF2A, for example, compares your answers with norms drawn from other adults. This checklist compares you with nobody. It records your own view of your everyday life, area by area, with your own notes on what helps.
+
+### Can this checklist tell me if I have ADHD?
+
+No. NICE says ADHD should be diagnosed by a specialist after a full assessment, and not on rating scales alone. Other things make executive functions harder too, stress and lack of sleep among them. Use the printout to describe your experience to a clinician.
+
+### What are the executive functions?
+
+Adele Diamond's 2013 review names three core ones: inhibition, working memory and cognitive flexibility. In everyday life they show up as starting tasks, planning, managing time, keeping track of things, switching between tasks, managing feelings and noticing how you are doing.
+
+### What is an executive function worksheet for?
+
+For seeing where things go wrong and planning around it. The printout from this checklist works as a worksheet: the areas where things are often hard, what already helps, and when it gets worse or better, with space for your own questions.
+
+### Is my information stored or sent anywhere?
+
+No. Everything runs in your browser. Your answers and notes are kept only on this device, if your browser allows it, and the Clear button removes them."""
+
+
+def render_executive_function_checklist(areas, by_book):
+    blocks = []
+    for area in areas:
+        require(area, ("id", "name", "blurb", "helps", "items"), "executive function area %r" % area.get("id"))
+        rows = []
+        for item_id, text in area["items"]:
+            name = "%s-%s" % (area["id"], item_id)
+            opts = "".join('<label class="sen-opt"><input type="radio" name="%s" value="%s"><span>%s</span></label>'
+                           % (name, value, label) for value, label in EF_CHOICES)
+            rows.append('<fieldset class="sen-item"><legend>%s</legend><div class="sen-opts ef-opts">%s</div></fieldset>'
+                        % (esc(text), opts))
+        blocks.append(
+            '        <fieldset class="calc-cat sen-sense" id="area-%s"><legend>%s</legend><p class="calc-blurb">%s</p>'
+            '<div class="sen-items">%s</div><label class="sen-helps"><span>What helps me with %s</span>'
+            '<textarea data-area="%s" rows="2" placeholder="For example: %s"></textarea></label></fieldset>'
+            % (area["id"], esc(area["name"]), esc(area["blurb"]), "".join(rows), esc(area["name"].lower()),
+               area["id"], esc(area["helps"].lower())))
+    data = json_data([{"id": a["id"], "name": a["name"],
+                       "items": [{"id": "%s-%s" % (a["id"], i), "text": t} for i, t in a["items"]]} for a in areas])
+
+    url = SITE + EF_PATH
+    body, _, _, faq = render_markdown(EF_EXPLAINER)
+    graph = [
+        tool_app(url, "Executive Function Checklist for Adults",
+                 "A self-reflection checklist of everyday executive function across eight areas, each line marked "
+                 "often hard, sometimes or rarely hard, with notes on what helps and a printable map. Not a test.",
+                 ["executive-dysfunction", "adhd"]),
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("Executive Function Checklist for Adults", EF_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "executive-function-checklist.html",
+        nav="/tools/",
+        seo=seo_head("Executive Dysfunction Test? A Free Checklist for Adults",
+                     "Looking for an executive dysfunction test? This free checklist maps where everyday tasks get "
+                     "hard and what helps. Not a test: no score, no verdict.",
+                     EF_PATH, og_image("tool", "executive-function-checklist")),
+        schema=schema(graph), areas="\n".join(blocks), data=data, explainer=autolink_glossary(body),
+        book_cta=book_cta(by_book["late-diagnosed-adhd-workbook"]), author_box=AUTHOR_BOX,
+        disclaimer=DISCLAIMER_HTML)
+
+
 TOOLS = [
     (BUDGET_PATH, "ADHD Budget Template",
      "Bills with due days and autopay, three flexible categories and one weekly number. Use it online "
@@ -2664,9 +2933,15 @@ TOOLS = [
     (INITIATION_PATH, "Task Initiation Worksheet",
      "For one task that won't start: what makes it hard, a first step under two minutes, when you will start and "
      "what will help. Prints as a one-page worksheet.", "Interactive and printable"),
+    (ER_PATH, "Emotional Regulation Worksheet",
+     "Look back at one moment when a feeling took over: body signals, intensity before and after, what "
+     "helped. Keeps a log and prints with a plan card for when you are at 7 or more.", "Interactive and printable"),
     (SENSORY_PATH, "Sensory Checklist for Adults",
      "Go sense by sense and mark what bothers you, what you seek and what you hardly notice. Prints as a map "
      "to take to a clinician. Not a diagnosis.", "Interactive and printable"),
+    (EF_PATH, "Executive Function Checklist for Adults",
+     "Mark where everyday tasks are often hard, from starting and planning to time and switching, and note "
+     "what helps. Prints as a map to take to a clinician. Not a test.", "Interactive and printable"),
     ("/adhd-tax-worksheets/", "The ADHD Tax printable worksheets",
      "Five printable worksheets from the book: the ADHD Tax Calculator, a money personality quiz, a trigger "
      "map, a 48-hour action plan and a monthly check-in.", "PDF, A4 and US Letter"),
@@ -3115,6 +3390,10 @@ def render_og_images(posts, books, topics, force):
     jobs.append(("tool", "spoon-planner", "The Spoon Theory Planner", "Free tool", "adhd-burnout-recovery"))
     jobs.append(("tool", "adhd-planner", "The ADHD Planner", "Free tool", "late-diagnosed-adhd-workbook"))
     jobs.append(("tool", "task-initiation-worksheet", "The Task Initiation Worksheet", "Free tool", "adhd-decision-reset"))
+    jobs.append(("tool", "emotional-regulation-worksheet", "An Emotional Regulation Worksheet", "Free tool",
+                 "adhd-overthinking-reset"))
+    jobs.append(("tool", "executive-function-checklist", "An Executive Function Checklist for Adults", "Free tool",
+                 "late-diagnosed-adhd-workbook"))
     jobs.append(("page", "about", "J.M. Struijk", "About the author", "late-diagnosed-adhd-workbook"))
     jobs.append(("page", "toolkit", "The free toolkit", "Free printable tools", "adhd-burnout-recovery"))
     jobs.append(("page", "home", "Practical books for the brain you actually have", "Books for adults with ADHD, autism, or both", "adhd-overthinking-reset"))
@@ -3210,6 +3489,7 @@ def main():
     calculator, calculator_date = load_yaml_list("calculator.yaml")
     cleaning, _ = load_yaml_list("cleaning.yaml")
     senses, _ = load_yaml_list("sensory.yaml")
+    ef_areas, _ = load_yaml_list("executive-function.yaml")
 
     TITLES.update({"/": "Home", "/blog/": "All articles", "/books/": "All books", "/topics/": "Topics",
                    "/glossary/": "Glossary", "/start/": "Start here", "/resources/": "Resources directory",
@@ -3220,6 +3500,7 @@ def main():
                    SENSORY_PATH: "Sensory Checklist for Adults", TIMER_PATH: "Visual Timer",
                    DOPAMINE_PATH: "Dopamine Menu Builder", BILLS_PATH: "Monthly Bill Tracker", SPOON_PATH: "Spoon Theory Planner",
                    PLANNER_PATH: "ADHD Planner", INITIATION_PATH: "Task Initiation Worksheet",
+                   ER_PATH: "Emotional Regulation Worksheet", EF_PATH: "Executive Function Checklist for Adults",
                    "/adhd-tax-worksheets/": "ADHD Tax printable worksheets", TOOLKIT_PATH: "The free toolkit"})
     TITLES.update(("/blog/%s/" % p["slug"], p["title"]) for p in posts)
     TITLES.update(("/books/%s/" % b["slug"], b["title"]) for b in books)
@@ -3256,6 +3537,8 @@ def main():
     pages[SPOON_PATH] = render_spoon_planner(by_book)
     pages[PLANNER_PATH] = render_adhd_planner(by_book)
     pages[INITIATION_PATH] = render_task_initiation(by_book)
+    pages[ER_PATH] = render_emotional_regulation(by_book)
+    pages[EF_PATH] = render_executive_function_checklist(ef_areas, by_book)
     pages["/tools/"] = render_tools_index()
     pages["/about/"] = render_about(books, posts)
     home = render_home(posts, books, by_book, situations)
@@ -3295,6 +3578,8 @@ def main():
         (SPOON_PATH, tool_date("spoon-planner.js"), "monthly", "0.9"),
         (PLANNER_PATH, tool_date("adhd-planner.js"), "monthly", "0.9"),
         (INITIATION_PATH, tool_date("task-initiation.js"), "monthly", "0.9"),
+        (ER_PATH, tool_date("emotional-regulation.js"), "monthly", "0.9"),
+        (EF_PATH, tool_date("executive-function-checklist.js", "executive-function.yaml"), "monthly", "0.9"),
     ]))
     llms = render_llms(posts, books, terms, topics, resources)
     write("llms.txt", llms)

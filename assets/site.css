@@ -1037,4 +1037,40 @@ h3 { font-family: var(--sans); font-weight: 700; font-size: 20px; line-height: 1
   .ti-sheet-ticks { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 20px; font-size: 10.5pt; }
   .ti-sheet-ticks li { display: grid; grid-template-columns: 14px 1fr; gap: 8px; align-items: start; margin-bottom: 4px; break-inside: avoid; }
   .ti-sheet-inline { columns: 3; }
+/* emotional regulation worksheet, executive function checklist */
+.er-field { display: grid; gap: 6px; margin-top: 12px; font-size: 15.5px; font-weight: 600; color: var(--ink-2); }
+.er-field textarea, .er-field input { font: inherit; font-size: 16px; font-weight: 400; padding: 9px 10px; border: 1px solid var(--line-2); border-radius: 6px; background: #fff; color: var(--ink); width: 100%; }
+.er-field textarea { resize: vertical; }
+.er-field textarea:focus, .er-field input:focus, .er-scale input:focus, .er-plan select:focus { outline: 3px solid var(--focus); outline-offset: 0; border-color: var(--focus); }
+.er-scales { display: grid; gap: 10px; margin-top: 16px; }
+.er-scale { display: grid; grid-template-columns: 190px 1fr 36px; gap: 12px; align-items: center; font-size: 15.5px; font-weight: 600; color: var(--ink-2); }
+.er-scale input { width: 100%; accent-color: var(--navy); }
+.er-scale output { font-family: var(--display); font-size: 22px; text-align: right; color: var(--ink); }
+.er-scale-note { margin-top: 10px; }
+.er-plan { border-left: 5px solid var(--sage); }
+.er-plan select { font: inherit; font-size: 17px; padding: 2px 6px; border: 1px solid var(--line-2); border-radius: 6px; background: #fff; color: var(--ink); }
+.er-log-head { margin-top: 16px; font-weight: 700; }
+.er-log { list-style: none; display: grid; gap: 2px; font-size: 15px; color: #dbe4ea; }
+.er-log li { display: flex; justify-content: space-between; align-items: center; gap: 8px; border-bottom: 1px solid rgba(255,255,255,.14); }
+.er-log .sub-remove { color: #c9d6df; padding: 4px 8px; }
+.er-log .sub-remove:hover { color: var(--ink); }
+.ef-opts { grid-template-columns: repeat(3, 1fr); }
+.sen-opt.is-picked input[value="often"] + span { background: var(--navy); border-color: var(--navy); }
+.sen-opt.is-picked input[value="rarely"] + span { background: var(--sage); border-color: var(--sage); }
+@media (max-width: 620px) {
+  .er-scale { grid-template-columns: 1fr 36px; }
+  .er-scale span { grid-column: 1 / -1; }
+  .ef-opts { grid-template-columns: repeat(3, 1fr); }
+}
+@media print {
+  .er-sheet-field { margin-bottom: 6px; }
+  .er-sheet-label { font-weight: 700; font-size: 9.5pt; }
+  .er-sheet-text { font-size: 10.5pt; margin: 0 0 2px; white-space: pre-wrap; }
+  .er-lines .sheet-line { height: 22px; }
+  .er-sheet-opts { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px 10px; margin: 2px 0 4px; padding: 0; font-size: 9.5pt; }
+  .er-sheet-opts li { display: flex; gap: 6px; align-items: center; }
+  .er-sheet-opts .sheet-box { margin-top: 0; flex: 0 0 auto; }
+  .er-sheet-scale { font-size: 10.5pt; font-weight: 700; margin: 4px 0 0; white-space: pre; }
+  .er-sheet-card { break-inside: avoid; margin-top: 10px; }
+  .ef-sheet-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; align-items: start; }
 }
