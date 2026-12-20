@@ -19,7 +19,9 @@ committed HTML at the repo root, and the repo root is what gets served.
   visible during a live `npx wrangler tail`. `/api/subscribe`, also served at the old
   `/.netlify/functions/subscribe` path the pages still call, adds an email to MailerLite.
   The MailerLite key is a Worker secret, not in this repo: `npx wrangler secret put
-  MAILERLITE_API_KEY`. Without it that endpoint answers "Email service not configured."
+  MAILERLITE_API_KEY`. Without it that endpoint answers "Email service not configured." The sign-up
+  forms post to `/api/subscribe` (JSON from site.js; a no-JS form post is form-encoded and gets a 303 to
+  /toolkit/). Never let an email address end up in a URL: GA4 and the beacon would record it.
 - One address per page: `worker.js` sends www and plain http to `https://jmstruijk.com` in a single
   301, and the workers.dev subdomain is off so the site has no second indexable copy.
 - Cache and security headers are set in `worker.js` (`cacheControl`), carried over from the old
