@@ -128,7 +128,7 @@ Long-form writing on ADHD and autism, from lived experience. Not clinical guidan
 - [Time blindness: why ADHD makes you late, and what actually helps](https://jmstruijk.com/blog/adhd-time-blindness/): Time blindness makes ADHD adults late despite caring. Why time splits into now and not now, and how to move time out of your head. Published 2026-10-21.
 - [ADHD paralysis (task paralysis): what it is, the types, and how to get unstuck](https://jmstruijk.com/blog/adhd-task-paralysis/): ADHD paralysis is being stuck, unable to start something you want to do. The types people describe (task, choice, overload), what helps right now, what helps long term, and when to get help. Published 2026-10-21.
 - [Stimming and sensory overload in autistic adults](https://jmstruijk.com/blog/stimming-and-sensory-overload/): Stimming in adults is normal and it does a job. How it helps you regulate, how sensory overload builds through the day, and the small changes that help. Published 2026-10-21.
-- [Autistic meltdown vs shutdown in adults: signs, differences and what helps](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/): Autistic meltdowns and shutdowns are involuntary responses to overload, one outward and one inward. The signs of each in adults, how long a shutdown lasts, and what helps. Published 2026-10-21.
+- [Meltdown vs shutdown: how autistic meltdowns and shutdowns differ, and what helps](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/): Meltdown vs shutdown: both are involuntary autistic responses to overload, one outward and one inward. How to tell them apart, what causes both, and what helps during each. Published 2026-10-21.
 - [ADHD at work: what goes wrong, what helps, and asking for adjustments](https://jmstruijk.com/blog/adhd-at-work/): Why work is where ADHD often costs the most, the adjustments that make a real difference, and how to decide whether to tell your employer. Published 2026-10-21.
 - [Autistic at work: the hidden costs, and the adjustments that help](https://jmstruijk.com/blog/autism-at-work/): Why autistic adults often find work exhausting even when they are good at it, what the real costs are, and the adjustments and conversations that help. Published 2026-10-21.
 - [ADHD in women: why it is missed, and how it actually shows up](https://jmstruijk.com/blog/adhd-in-women/): Why so many women only find out they have ADHD as adults, how it looks different from the classic picture, and what changes once you know. Published 2026-10-21.
@@ -1477,7 +1477,7 @@ Dr Amitta Shah, in her 2019 book on catatonia, shutdown and breakdown in autism,
 
 Ambitious about Autism quotes autistic people describing it as a temporary computer crash in the brain and body. Many adults in the 2026 study used the same image. One said shutdowns are like being stuck on the blue screen of death for hours before rebooting.
 
-If you want the side-by-side comparison with meltdowns, the article on [autistic meltdown vs shutdown](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/) has a table. This page is about the shutdown itself.
+This page is about the shutdown itself. For the side-by-side comparison with meltdowns, see [autistic meltdown vs shutdown](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/). If you are also ADHD, or are not sure which kind of shutdown you have, the comparison of [ADHD shutdown vs autistic shutdown](https://jmstruijk.com/blog/adhd-shutdown/#adhd-shutdown-vs-autistic-shutdown) sets out how to tell them apart.
 
 ### What a shutdown feels like from inside
 
@@ -1494,7 +1494,7 @@ The last one has a practical side. One participant described becoming "a yes man
 
 ### Signs of an autistic shutdown in adults
 
-Signs people commonly describe, drawn from Ambitious about Autism, Autism Space and the 2026 study:
+Adult shutdowns are easy to miss, sometimes even by the person having one. Signs people commonly describe, drawn from Ambitious about Autism, Autism Space and the 2026 study:
 
 - Going quiet, giving very short answers, or being unable to speak at all.
 - Feeling frozen or stuck, with movement taking great effort.
@@ -1524,7 +1524,9 @@ Stress usually builds over time, and one particular event becomes the final trig
 
 There is no fixed length, and research hasn't pinned it down. In the 2026 study, autistic adults described shutdowns often lasting a matter of minutes to hours and occasionally lasting days. The authors also noted that some of the longer accounts might have been burnout, because the vocabulary is still new and people use the words differently.
 
-Recovery is a separate stretch after the shutdown itself. Participants talked about needing time alone afterwards to recover and replenish their energy.
+In my experience a shutdown is shorter when you can get somewhere quiet quickly and nobody is asking you anything, and longer when the input and the questions keep coming.
+
+Recovery is a separate stretch after the shutdown itself, and it can take a while. Participants in the study talked about needing time alone afterwards to recover and replenish their energy, and the [National Autistic Society](https://www.autism.org.uk/advice-and-guidance/behaviour/meltdowns/all-audiences) notes that it can take a while to recover from information or sensory overload.
 
 If shutdowns are happening most days, or the shut-down state never quite lifts, that points towards [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/), which lasts months rather than hours.
 
@@ -1548,7 +1550,7 @@ If you are with someone in a shutdown:
 - Don't get angry or upset with them, which makes it worse. The silence isn't aimed at you.
 - If they are stuck somewhere overwhelming and can't move, helping them leave may matter. One adult in the 2026 study said they needed someone to physically move them out of the situation. Agree in advance whether that is wanted.
 
-### What helps afterwards
+### How to recover from an autistic shutdown
 
 Time alone, usually. Expect tiredness, and don't plan anything demanding straight after if you can avoid it.
 
@@ -1584,6 +1586,7 @@ If you think you might be autistic and have never been assessed, the [adult asse
 - [Phung J, Penner M, Pirlot C, Welch C. What I Wish You Knew: Insights on Burnout, Inertia, Meltdown, and Shutdown From Autistic Youth. Frontiers in Psychology, 2021](https://doi.org/10.3389/fpsyg.2021.741421).
 - [Meltdowns and shutdowns](https://www.ambitiousaboutautism.org.uk/understanding-autism/behaviour/meltdowns-and-shutdowns), Ambitious about Autism.
 - [Understanding autistic meltdowns and shutdowns](https://www.inclusivespace.co.uk/autism/meltdowns-and-shutdowns/), Autism Space, Leicestershire Partnership NHS Trust.
+- [Meltdowns: a guide for all audiences](https://www.autism.org.uk/advice-and-guidance/behaviour/meltdowns/all-audiences), National Autistic Society.
 - [Catatonia: a guide for parents and carers](https://www.autism.org.uk/advice-and-guidance/mental-health/catatonia/parents), National Autistic Society.
 - [Dissociative disorders](https://www.nhs.uk/mental-health/conditions/dissociative-disorders/), NHS.
 - [Depression in adults](https://www.nhs.uk/mental-health/conditions/depression-in-adults/overview/), NHS.
@@ -1600,7 +1603,7 @@ Going quiet or losing speech, feeling frozen or stuck, slowed thinking, being un
 
 ### How long does an autistic shutdown last?
 
-Autistic adults in research described shutdowns often lasting minutes to hours and occasionally days. Recovery afterwards usually takes longer. A shutdown-like state that lasts for days or keeps coming back is more likely to be autistic burnout and is worth raising with a doctor.
+Autistic adults in research described shutdowns often lasting minutes to hours and occasionally days. Recovery afterwards can take a while, and usually needs time alone. A shutdown-like state that lasts for days or keeps coming back is more likely to be autistic burnout and is worth raising with a doctor.
 
 ### How do you recover from an autistic shutdown?
 
@@ -2668,19 +2671,19 @@ Summary: An ADHD shutdown is when overwhelm makes you freeze: you stop respondin
 
 An ADHD shutdown is what happens when there is too much to handle at once and your brain stops handling any of it. You freeze. Replies don't get written, decisions don't get made, and nothing gets started, even small things you would normally do without thinking. It usually comes after a pile-up of demands, decisions or strong feelings. It wears off with less input and some time, and pushing yourself to snap out of it rarely works.
 
-"ADHD shutdown" is not a diagnosis or a clinical term. It is the phrase many ADHD adults use for this experience, and it overlaps with autistic shutdown, task paralysis and burnout without being the same as any of them. The differences matter, because each one responds to something different.
+"ADHD shutdown" is not a diagnosis or a clinical term. It is the phrase many ADHD adults use for this experience, and it overlaps with autistic shutdown, task paralysis and burnout without being the same as any of them. The differences matter, because each one responds to something different. Autistic shutdown is the one most often confused with it: from outside the two look the same, but autistic shutdown is usually driven by sensory and social overload and more often takes away speech. The [comparison below](#adhd-shutdown-vs-autistic-shutdown) shows how to tell them apart.
 
 ### Key takeaways
 
 - An ADHD shutdown is a freeze in response to overwhelm: too many demands, decisions or feelings arriving at once.
 - It is not a diagnosis, and it is not laziness. The capacity to organise and start things is temporarily gone.
-- Autistic shutdown is usually driven by sensory and social overload and more often affects speech. ADHD shutdown is more often driven by demands and emotion.
+- Autistic shutdown is usually driven by sensory and social overload and more often affects speech. ADHD shutdown is more often driven by demands and emotion. What brings you back is the best clue to which one you had.
 - In the moment, the most useful thing is to reduce input and stop asking yourself for decisions.
 - Shutdowns that are frequent, last for days or come with low mood are worth raising with a doctor.
 
 ### What an ADHD shutdown is
 
-ADHD affects executive function, the set of mental skills you use to plan, prioritise, start tasks and switch between them. These skills have limited capacity in everyone. Many ADHD adults describe that capacity as smaller and less reliable than other people's, and say it runs out sooner.
+ADHD affects executive function, the set of mental skills you use to plan, prioritise, start tasks and switch between them. These skills have limited capacity in everyone. Many ADHD adults describe that capacity as smaller and less reliable than other people's, and say it runs out sooner. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) lists finding it hard to organise your time and to finish tasks among the symptoms of ADHD in adults, and the [National Institute of Mental Health](https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd) says the symptoms can make it hard to stay organised and get things done.
 
 A shutdown is what it looks like when it runs out. The demands keep arriving, the brain can't sort them into an order, and instead of picking one it stops picking at all.
 
@@ -2716,17 +2719,39 @@ Overwhelm doesn't always come out as a freeze. For some people the same pile-up 
 
 ### ADHD shutdown vs autistic shutdown
 
-The two can look almost the same from outside: someone goes quiet, stops responding and withdraws. The differences are mostly in what drives them and what helps.
+The two can look almost the same from outside: someone goes quiet, stops responding and withdraws. The differences are mostly in what drives them, what goes offline first and what brings you back.
+
+Neither has been studied much. ADHD shutdown is not a clinical term, and a [2026 study of how 86 autistic adults described their shutdowns](https://doi.org/10.1089/aut.2024.0193) opened by noting that few studies had explored first-hand accounts of autistic shutdown. The table below is the pattern people describe, with the research added where there is some.
 
 | | ADHD shutdown | Autistic shutdown |
 | --- | --- | --- |
-| Main driver | Too many demands, decisions or feelings at once | Sensory and social overload building up |
-| What goes offline first | Starting, choosing and organising | Processing and speech, which can become very hard or stop altogether |
-| How it feels | Frozen, foggy, unable to start anything | Switched off, slowed down, needing to be left alone |
+| Main driver | Too many demands, decisions or feelings at once | Overload building up, most often sensory and social, but information and emotion count too |
+| What goes offline first | Starting, choosing and organising | Processing, speech and movement, which can become very hard or stop altogether |
+| How it feels | Frozen, foggy, unable to start anything | Switched off, frozen or stuck, sometimes trapped inside your body while still aware of what is happening |
+| How long it lasts | Not studied, and it varies | Often minutes to hours, occasionally days, in the 2026 study |
 | What tends to help | Fewer demands, one tiny next step, often another person nearby | Less sensory input, quiet, low light, no questions, time alone |
 | Often confused with | Laziness, procrastination, not caring | Sulking, rudeness, being withdrawn |
 
-These are tendencies, and plenty of people don't fit them neatly. Plenty of ADHD adults are sensory sensitive, and an autistic shutdown can be triggered by demands as well as noise. If you are [both autistic and ADHD](https://jmstruijk.com/blog/audhd-autistic-and-adhd/), you may well have both kinds, sometimes together. The practical test is what helps. If quiet and being alone bring you back, treat it as sensory overload. If a clear, small next step and some company bring you back, treat it as demand overload. The guide to [autistic shutdown](https://jmstruijk.com/blog/autistic-shutdown/) covers the autistic side in more detail, and [autistic meltdown vs shutdown](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/) compares the two autistic responses.
+### Where they overlap
+
+These are tendencies, and plenty of people don't fit them neatly. Demands and emotion can set off an autistic shutdown as well as noise: the authors of the 2026 study report that their earlier work found autistic shutdowns were generally triggered by social, sensory, informational or emotional stressors. Plenty of ADHD adults are sensory sensitive, and emotion is a common ingredient on the ADHD side too, as [the 2014 review](https://doi.org/10.1176/appi.ajp.2013.13070966) of emotional regulation in ADHD found.
+
+### Signs that point to an autistic shutdown
+
+Some signs come up in autistic accounts and autism guidance and are not part of the usual description of ADHD shutdown:
+
+- Speech getting very hard or stopping altogether. ADHD shutdown can make you quiet and short with people, but losing speech is more typical of autistic shutdown.
+- Difficulty moving, or feeling trapped inside your body while aware of what is happening around you, both of which Ambitious about Autism lists among the signs of a shutdown.
+- Going along with things on autopilot. One adult in the 2026 study described becoming "a yes man" during a shutdown and agreeing to any request.
+- Following a long stretch of masking. "Playing a role" was one of the six images autistic adults in the study used for shutdown.
+
+### The practical test
+
+What helps is the most useful guide. If quiet and being alone bring you back, treat it as sensory overload. If a clear, small next step and some company bring you back, treat it as demand overload.
+
+### If you are both autistic and ADHD
+
+If you are [both autistic and ADHD](https://jmstruijk.com/blog/audhd-autistic-and-adhd/), you may well have both kinds, sometimes together, and the test above still tells you what to try first. The guide to [autistic shutdown in adults](https://jmstruijk.com/blog/autistic-shutdown/) covers the signs, how long one lasts and how to recover, and [autistic meltdown vs shutdown](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/) compares the two autistic responses to overload.
 
 ### Shutdown, task paralysis and burnout
 
@@ -2787,6 +2812,7 @@ If you are ever in danger or thinking about ending your life, call or text 988 i
 - [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
 - [Attention-Deficit/Hyperactivity Disorder (ADHD)](https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd), National Institute of Mental Health.
 - [Meltdowns and shutdowns](https://www.ambitiousaboutautism.org.uk/understanding-autism/behaviour/meltdowns-and-shutdowns), Ambitious about Autism, for the autistic side of the comparison.
+- [Paris K, Lodestone AZ, Houser M, Lewis LF. "Shutdowns Are Like You're Stuck on the Blue Screen of Death": A Metaphor Analysis of Autistic Shutdowns. Autism in Adulthood, 2026](https://doi.org/10.1089/aut.2024.0193), for the autistic side of the comparison.
 
 ### Common questions
 
@@ -2800,7 +2826,7 @@ People describe feeling frozen, foggy or blank, knowing what needs doing and bei
 
 ### What is the difference between ADHD shutdown and autistic shutdown?
 
-They can look the same from outside. ADHD shutdown is usually driven by too many demands, decisions or feelings, and mostly affects starting and choosing. Autistic shutdown is usually driven by sensory and social overload, and more often affects processing and speech. Quiet and being alone tend to help autistic shutdown, while fewer demands, one small next step and sometimes company tend to help ADHD shutdown. People who are both autistic and ADHD can have both.
+They can look the same from outside. ADHD shutdown is usually driven by too many demands, decisions or feelings, and mostly affects starting and choosing. Autistic shutdown is usually driven by sensory and social overload, and more often affects processing, speech and movement. Quiet and being alone tend to help autistic shutdown, while fewer demands, one small next step and sometimes company tend to help ADHD shutdown, so what brings you back is the best clue to which one you had. People who are both autistic and ADHD can have both.
 
 ### How long does an ADHD shutdown last?
 
@@ -2809,6 +2835,10 @@ It varies from person to person and from day to day. Many last minutes to a few 
 ### How do I get out of an ADHD shutdown?
 
 Reduce what is being asked of you rather than pushing harder. Stop making decisions for a while, cut the noise and screens, eat or drink something, move a little, and then pick one very small, concrete task. Having someone nearby helps some people start again.
+
+### Are there other names for ADHD shutdown?
+
+There is no official name, because it is not a diagnosis. This page also calls it a freeze in response to overwhelm. Two related terms describe something different: ADHD paralysis or [task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/) is narrower, and ADHD burnout lasts much longer.
 
 ### Is an ADHD shutdown the same as ADHD paralysis?
 
@@ -2976,7 +3006,7 @@ These overlap and plenty of people get all three, but they are worth telling apa
 | Ordinary tiredness | You want to rest, and resting works | A long or physically hard day | Food, sleep, an early night |
 | Burnout | The flatness does not lift after a weekend or a holiday | Months of demand with too little recovery | Reducing the load itself, which rest alone does not do |
 
-[ADHD task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/), [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/) and [autistic shutdown](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/) each have their own articles if one of these sounds most like you.
+[ADHD task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/), [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/) and [autistic shutdown](https://jmstruijk.com/blog/autistic-shutdown/) each have their own articles if one of these sounds most like you.
 
 ### Why it happens at home and not at work
 
@@ -3052,7 +3082,7 @@ A term coined by parenting educator Andrea Loewen Nair for children who hold it 
 
 ### What does restraint collapse look like in autistic adults?
 
-Often a shutdown soon after getting home: speech gets hard, you need quiet and low light, and questions feel impossible to answer. Some people have a meltdown instead. Masking through the day is usually a large part of the cost, which is why it can hit hardest after days that looked easy from outside.
+Often a shutdown soon after getting home: speech gets hard, you need quiet and low light, and questions feel impossible to answer. Some people have a meltdown instead, and the guide to [autistic meltdown vs shutdown](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/) explains the difference. Masking through the day is usually a large part of the cost, which is why it can hit hardest after days that looked easy from outside.
 
 ### Do ADHD adults get restraint collapse?
 
@@ -6355,11 +6385,11 @@ People describe a rising sense of pressure, irritability or panic, with sounds, 
 
 With a sensory audit and one or two cheap changes, often earplugs and lighting. My book [The Late-Diagnosed Autistic Workbook](https://jmstruijk.com/books/late-diagnosed-autistic-workbook/) has a full section on sensory life, including the audit and stimming without shame.
 
-## Article: Autistic meltdown vs shutdown in adults: signs, differences and what helps
+## Article: Meltdown vs shutdown: how autistic meltdowns and shutdowns differ, and what helps
 
 URL: https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/
 Published: 2026-10-21
-Summary: Autistic meltdowns and shutdowns are involuntary responses to overload, one outward and one inward. The signs of each in adults, how long a shutdown lasts, and what helps.
+Summary: Meltdown vs shutdown: both are involuntary autistic responses to overload, one outward and one inward. How to tell them apart, what causes both, and what helps during each.
 
 An autistic meltdown and an autistic shutdown are both involuntary reactions to overload. In a meltdown the overload comes out: crying, shouting, pacing, a desperate need to get away. In a shutdown it goes in: you go quiet, stop responding, and may find it hard or impossible to speak or move. Both usually follow a build-up of sensory, social or emotional load, neither is chosen, and the same things help with both: less input, fewer questions, space and time.
 
@@ -6381,7 +6411,7 @@ A meltdown happens when overwhelm exceeds the point where you can regulate your 
 
 It can look like crying that will not stop, shouting, intense agitation, pacing, hitting objects, or a need to escape immediately. Some people describe it from inside as a kind of storm, where they can sometimes observe what is happening and cannot stop it.
 
-The comparison to a tantrum comes up all the time and is worth answering directly. Autism organisations are clear that a meltdown is not a tantrum. The [National Autistic Society](https://www.autism.org.uk/advice-and-guidance/behaviour/meltdowns/all-audiences) says it is "not bad or naughty behaviour", and Ambitious about Autism describes meltdowns and shutdowns as involuntary responses to overwhelming stress, "not tantrums, attention-seeking or deliberate behaviour".
+The comparison to a tantrum comes up all the time and is worth answering directly. Autism organisations are clear that a meltdown is not a tantrum. The [National Autistic Society](https://www.autism.org.uk/advice-and-guidance/behaviour/meltdowns/all-audiences) says it is "not bad or naughty behaviour", and Ambitious about Autism describes meltdowns and shutdowns as involuntary responses to overwhelming stress, "not tantrums, attention-seeking or deliberate behaviour". The Open University's [OpenLearn guide](https://www.open.edu/openlearn/health-sports-psychology/why-autistic-meltdown-or-shutdown-not-tantrum) calls meltdowns and shutdowns a stress response, and a sign that the environment has become overwhelming.
 
 ### What a shutdown is
 
@@ -6391,28 +6421,11 @@ You become less responsive, sometimes almost unresponsive. Speech can become ver
 
 Shutdowns are often missed, because they are quiet. From outside they can look like sulking, rudeness or being withdrawn. People get criticised for not replying or for "going silent", when what was happening was a system protecting itself from more input.
 
-Many people, particularly those who learned early that outward reactions were unacceptable, say they have far more shutdowns than meltdowns. The guide to [autistic shutdown in adults](https://jmstruijk.com/blog/autistic-shutdown/) covers shutdowns on their own: the signs, what sets them off and what helps afterwards.
+Many people, particularly those who learned early that outward reactions were unacceptable, say they have far more shutdowns than meltdowns.
 
-### Signs of an autistic shutdown in adults
+Ambitious about Autism lists going quiet or being unable to speak, feeling frozen or unable to respond, and extreme exhaustion among the signs of a shutdown. The full list of [signs of an autistic shutdown in adults](https://jmstruijk.com/blog/autistic-shutdown/#signs-of-an-autistic-shutdown-in-adults) is in the guide to autistic shutdown, which covers shutdowns on their own.
 
-Adult shutdowns are easy to miss, sometimes even by the person having one. Signs people commonly describe include:
-
-- Going quiet, or finding speech very hard or impossible for a while.
-- Feeling frozen, stuck or unable to respond, even to simple questions.
-- Staring, or sitting or lying very still.
-- Slowed thinking, and difficulty following what people are saying.
-- A strong need to be alone, often somewhere dark and quiet, or in bed.
-- Sudden, extreme exhaustion, as if the energy has run out.
-
-Ambitious about Autism lists going quiet or being unable to speak, feeling frozen or unable to respond, and extreme exhaustion among the signs of a shutdown.
-
-### How long does an autistic shutdown last?
-
-There is no fixed length, and research has not pinned one down. In a [study of how 86 autistic adults described their shutdowns](https://doi.org/10.1089/aut.2024.0193), they often lasted minutes to hours and occasionally days, though the authors noted that some of the longer accounts may have been burnout. In my experience a shutdown is shorter when you can get somewhere quiet quickly and nobody is asking you anything, and longer when the input and the questions keep coming.
-
-Recovery often takes longer than the shutdown itself. The National Autistic Society notes that it can take a while to recover from information or sensory overload. Speech may come back before you feel able to use much of it, and many people describe needing the rest of the day, or a long sleep, before they feel normal again.
-
-If a shutdown-like state lasts for days, or you seem to be in one most of the time, that is more likely to be [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/), and it is worth talking to a doctor.
+How long one lasts varies. Autistic adults in a [study of 86 people's accounts of shutdowns](https://doi.org/10.1089/aut.2024.0193) described them often lasting minutes to hours and occasionally days. The autistic shutdown guide explains [how long an autistic shutdown lasts and how to recover](https://jmstruijk.com/blog/autistic-shutdown/#how-long-does-an-autistic-shutdown-last).
 
 > A meltdown is the system overflowing. A shutdown is the system switching itself off. Both are protection.
 
@@ -6439,7 +6452,7 @@ That is why the same event can be completely fine one day and the final straw th
 
 ### Meltdowns, shutdowns and burnout
 
-Reduced tolerance to noise, light and other input is one of the main features of [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/) in the [2020 study that defined it](https://doi.org/10.1089/aut.2019.0079), so meltdowns and shutdowns can become more frequent during burnout, which can be frightening if you do not know why. A meltdown or shutdown usually passes within hours. The same study describes burnout as typically lasting three months or more, and meltdowns and shutdowns becoming more frequent can be an early sign of it.
+Reduced tolerance to noise, light and other input is one of the main features of [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/) in the [2020 study that defined it](https://doi.org/10.1089/aut.2019.0079), so meltdowns and shutdowns can become more frequent during burnout, which can be frightening if you do not know why. Burnout is the longer state: that study describes it as typically lasting three months or more, where autistic adults describe a shutdown as often lasting minutes to hours. Meltdowns and shutdowns becoming more frequent can be an early sign of burnout.
 
 ### Warning signs
 
@@ -6451,7 +6464,7 @@ Interoception and alexithymia, difficulty sensing your internal state and naming
 
 ### Autistic shutdown vs ADHD shutdown
 
-ADHD adults also describe shutting down, and from outside the two can look the same. The difference people usually describe is in what drives them, though neither has been studied much. Autistic shutdown tends to follow sensory and social overload and often affects speech and processing. ADHD shutdown tends to follow too many demands, decisions or feelings at once, and mostly affects starting and choosing. If you are both autistic and ADHD, you may recognise both. The article on [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/) covers the ADHD side and how to tell them apart.
+ADHD adults also describe shutting down, and from outside the two can look the same. The usual difference is in what drives them: sensory and social overload for autistic shutdown, too many demands, decisions or feelings for ADHD shutdown. The comparison of [ADHD shutdown vs autistic shutdown](https://jmstruijk.com/blog/adhd-shutdown/#adhd-shutdown-vs-autistic-shutdown) sets out how to tell them apart.
 
 ### What helps during one
 
@@ -6495,18 +6508,6 @@ If you are not diagnosed and think you may be autistic, the [adult assessment gu
 ### What is the difference between a meltdown and a shutdown?
 
 Both are involuntary responses to overwhelm. A meltdown is outward: crying, shouting, agitation or a need to escape. A shutdown is inward: withdrawing, going quiet, and sometimes losing the ability to speak or move easily. The same person can have both.
-
-### What does an autistic shutdown look like in adults?
-
-Usually quiet. The person may stop talking or find speech very hard, stare or stay very still, struggle to follow conversation, and need to withdraw somewhere dark and quiet. Many describe sudden exhaustion. Because it is so quiet, it is often mistaken for sulking or ignoring people.
-
-### What is the difference between autistic shutdown and ADHD shutdown?
-
-Autistic shutdown usually follows sensory and social overload and often affects speech and processing. ADHD shutdown usually follows too many demands, decisions or feelings at once and mostly affects starting and choosing. They can look the same from outside, and people who are both autistic and ADHD can have both. See [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/) for more.
-
-### How long does an autistic shutdown last?
-
-It varies, and research has not pinned down a typical length. Autistic adults in one study described shutdowns often lasting minutes to hours and occasionally days, and recovery afterwards often takes longer. Many people find quiet and no demands shorten it. A shutdown that seems to last for days is more likely to be autistic burnout.
 
 ### How long does an autistic meltdown last?
 

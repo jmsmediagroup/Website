@@ -11,7 +11,7 @@ about: [autism, sensory-overload, masking]
 topics: [autism, burnout-and-energy]
 related:
   - autistic-meltdown-vs-shutdown
-  - autistic-burnout
+  - adhd-shutdown
   - why-you-shut-down-after-work
 ---
 
@@ -35,7 +35,7 @@ Dr Amitta Shah, in her 2019 book on catatonia, shutdown and breakdown in autism,
 
 Ambitious about Autism quotes autistic people describing it as a temporary computer crash in the brain and body. Many adults in the 2026 study used the same image. One said shutdowns are like being stuck on the blue screen of death for hours before rebooting.
 
-If you want the side-by-side comparison with meltdowns, the article on [autistic meltdown vs shutdown](/blog/autistic-meltdown-vs-shutdown/) has a table. This page is about the shutdown itself.
+This page is about the shutdown itself. For the side-by-side comparison with meltdowns, see [autistic meltdown vs shutdown](/blog/autistic-meltdown-vs-shutdown/). If you are also ADHD, or are not sure which kind of shutdown you have, the comparison of [ADHD shutdown vs autistic shutdown](/blog/adhd-shutdown/#adhd-shutdown-vs-autistic-shutdown) sets out how to tell them apart.
 
 ## What a shutdown feels like from inside
 
@@ -52,7 +52,7 @@ The last one has a practical side. One participant described becoming "a yes man
 
 ## Signs of an autistic shutdown in adults
 
-Signs people commonly describe, drawn from Ambitious about Autism, Autism Space and the 2026 study:
+Adult shutdowns are easy to miss, sometimes even by the person having one. Signs people commonly describe, drawn from Ambitious about Autism, Autism Space and the 2026 study:
 
 - Going quiet, giving very short answers, or being unable to speak at all.
 - Feeling frozen or stuck, with movement taking great effort.
@@ -82,7 +82,9 @@ Stress usually builds over time, and one particular event becomes the final trig
 
 There is no fixed length, and research hasn't pinned it down. In the 2026 study, autistic adults described shutdowns often lasting a matter of minutes to hours and occasionally lasting days. The authors also noted that some of the longer accounts might have been burnout, because the vocabulary is still new and people use the words differently.
 
-Recovery is a separate stretch after the shutdown itself. Participants talked about needing time alone afterwards to recover and replenish their energy.
+In my experience a shutdown is shorter when you can get somewhere quiet quickly and nobody is asking you anything, and longer when the input and the questions keep coming.
+
+Recovery is a separate stretch after the shutdown itself, and it can take a while. Participants in the study talked about needing time alone afterwards to recover and replenish their energy, and the [National Autistic Society](https://www.autism.org.uk/advice-and-guidance/behaviour/meltdowns/all-audiences) notes that it can take a while to recover from information or sensory overload.
 
 If shutdowns are happening most days, or the shut-down state never quite lifts, that points towards [autistic burnout](/blog/autistic-burnout/), which lasts months rather than hours.
 
@@ -106,7 +108,7 @@ If you are with someone in a shutdown:
 - Don't get angry or upset with them, which makes it worse. The silence isn't aimed at you.
 - If they are stuck somewhere overwhelming and can't move, helping them leave may matter. One adult in the 2026 study said they needed someone to physically move them out of the situation. Agree in advance whether that is wanted.
 
-## What helps afterwards
+## How to recover from an autistic shutdown
 
 Time alone, usually. Expect tiredness, and don't plan anything demanding straight after if you can avoid it.
 
@@ -142,6 +144,7 @@ If you think you might be autistic and have never been assessed, the [adult asse
 - [Phung J, Penner M, Pirlot C, Welch C. What I Wish You Knew: Insights on Burnout, Inertia, Meltdown, and Shutdown From Autistic Youth. Frontiers in Psychology, 2021](https://doi.org/10.3389/fpsyg.2021.741421).
 - [Meltdowns and shutdowns](https://www.ambitiousaboutautism.org.uk/understanding-autism/behaviour/meltdowns-and-shutdowns), Ambitious about Autism.
 - [Understanding autistic meltdowns and shutdowns](https://www.inclusivespace.co.uk/autism/meltdowns-and-shutdowns/), Autism Space, Leicestershire Partnership NHS Trust.
+- [Meltdowns: a guide for all audiences](https://www.autism.org.uk/advice-and-guidance/behaviour/meltdowns/all-audiences), National Autistic Society.
 - [Catatonia: a guide for parents and carers](https://www.autism.org.uk/advice-and-guidance/mental-health/catatonia/parents), National Autistic Society.
 - [Dissociative disorders](https://www.nhs.uk/mental-health/conditions/dissociative-disorders/), NHS.
 - [Depression in adults](https://www.nhs.uk/mental-health/conditions/depression-in-adults/overview/), NHS.
@@ -158,7 +161,7 @@ Going quiet or losing speech, feeling frozen or stuck, slowed thinking, being un
 
 ### How long does an autistic shutdown last?
 
-Autistic adults in research described shutdowns often lasting minutes to hours and occasionally days. Recovery afterwards usually takes longer. A shutdown-like state that lasts for days or keeps coming back is more likely to be autistic burnout and is worth raising with a doctor.
+Autistic adults in research described shutdowns often lasting minutes to hours and occasionally days. Recovery afterwards can take a while, and usually needs time alone. A shutdown-like state that lasts for days or keeps coming back is more likely to be autistic burnout and is worth raising with a doctor.
 
 ### How do you recover from an autistic shutdown?
 
