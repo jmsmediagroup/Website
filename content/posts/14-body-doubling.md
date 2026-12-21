@@ -52,7 +52,7 @@ And it breaks the starting problem. The hardest moment in most ADHD tasks is the
 
 In person is the strongest version for me and for many people I have talked to. Agree a time, sit in the same space, each work on your own thing. A few words at the start about what you are each doing helps. Then stop talking.
 
-Virtual body doubling works surprisingly well. A video call with a friend, both muted, both working. Cameras on seems to matter for many people, even though nobody is watching.
+Virtual body doubling works surprisingly well. A video call with a friend, both muted, both working, which also doubles as a way of [keeping in touch when ADHD makes friendships drift](/blog/adhd-loneliness/). Cameras on seems to matter for many people, even though nobody is watching.
 
 Structured co-working sessions are useful when you do not have a willing friend. There are services and community sessions built around this, where strangers join timed blocks, state a goal at the start, and report back at the end. The structure adds an extra layer of commitment.
 
