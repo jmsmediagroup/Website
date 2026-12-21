@@ -82,7 +82,7 @@ For autistic adults [masking](/blog/autistic-masking-and-what-it-costs/) is ofte
 
 The evening tends to go better if the first stretch of it asks nothing of you. A few things that make that more likely:
 
-Build in a gap before anything else is expected. Twenty or thirty minutes with no conversation, no decisions and no screen that demands replies. Sitting in the car, a walk round the block, a shower, lying on the floor. It looks like wasted time, and in my experience it often saves the rest of the evening. The National Autistic Society's advice on autistic fatigue includes building in time to relax and recover.
+Build in a gap before anything else is expected. Twenty or thirty minutes with no conversation, no decisions and no screen that demands replies. Sitting in the car, a walk round the block, a shower, lying on the floor. If something physical settles you better than stillness, [proprioceptive input](/blog/proprioceptive-input/) has everyday examples of heavy work for adults. It looks like wasted time, and in my experience it often saves the rest of the evening. The National Autistic Society's advice on autistic fatigue includes building in time to relax and recover.
 
 Tell the people you live with what is going on. "I need half an hour before I can talk" lands very differently from silence, and stops the shutdown from being read as coldness.
 

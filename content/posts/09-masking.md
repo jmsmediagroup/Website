@@ -1,11 +1,12 @@
 ---
-title: "Masking, and what it costs"
+title: "Autism masking: what it is, high masking, and what it costs"
+seo_title: "Autism masking in adults: high masking and what it costs"
 slug: autistic-masking-and-what-it-costs
-description: "Masking is the constant work of appearing normal. What it involves, why it is so exhausting, and how unmasking tends to go for autistic adults."
+description: "Autism masking means hiding autistic traits to fit in. What it involves, what high masking means, why it is so exhausting, and how unmasking tends to go."
 date: 2026-10-21
-updated: 2026-12-20
+updated: 2026-12-21
 featured: 5
-keywords: autistic masking, masking autism, unmasking autistic, adhd masking, autistic camouflaging, masking burnout
+keywords: autism masking, autistic masking, masking autism, high masking autism, high masking autistic, unmasking autism, autism masking examples, autistic camouflaging, camouflaging autistic traits questionnaire, masking burnout, adhd masking
 book: late-diagnosed-autistic-workbook
 about: [autism, masking]
 topics: [autism, burnout-and-energy]
@@ -15,7 +16,7 @@ related:
   - stimming-and-sensory-overload
 ---
 
-Masking is the work of appearing normal, and the people doing most of it are often the least aware of it.
+Autism masking is the work of hiding autistic traits so that you appear non-autistic, and the people doing most of it are often the least aware of it. It is also called camouflaging, and the autistic adults who do it so thoroughly that nobody notices, sometimes including themselves, are often described as "high masking".
 
 It is not always a performance you decide to give. The [National Autistic Society](https://www.autism.org.uk/advice-and-guidance/behaviour/masking) describes masking as something done consciously or unconsciously, to appear non-autistic and be more accepted. For many late-identified adults it was assembled in childhood out of trial and error, kept because it worked, and run so continuously that it stopped being distinguishable from personality. You cannot drop something you do not know you are holding.
 
@@ -24,12 +25,13 @@ The usual way people find out is by noticing the cost first, and working backwar
 ## Key takeaways
 
 - Masking is suppressing natural behaviour and performing expected behaviour, often automatically.
+- "High masking" is a community term, not a diagnosis. Heavy masking can hide autism from clinicians and delay diagnosis.
 - It is effortful in a way that does not register as effort, which is why the exhaustion seems unexplained.
 - It works, which is precisely why it is so hard to give up.
 - Research links it with autistic burnout, and with more anxiety and depression in autistic adults.
 - Unmasking is gradual and situational, and safety has to come first.
 
-## What it actually involves
+## What autism masking involves
 
 Masking is made of small, constant adjustments.
 
@@ -47,7 +49,7 @@ The cost comes from the fact that it never stops and never becomes free.
 
 Most skills become automatic and cheap with repetition. In my experience masking stays expensive because it requires continuous real-time monitoring, and autistic people quoted by the NAS describe the same hyper-vigilance. You are running the conversation and simultaneously running a process that checks your own output against a model of what is expected. That second process is the load, and it runs for the entire duration of every social interaction.
 
-On top of that, suppressing stimming removes your main regulation tool at exactly the moment you need it. Stimming is how many autistic people manage sensory and emotional load, and the NAS lists it among the coping mechanisms that masking suppresses. Masking means holding that load with the regulator switched off.
+On top of that, suppressing stimming removes your main regulation tool at exactly the moment you need it. Stimming is how many autistic people manage sensory and emotional load, and the NAS lists it among the coping mechanisms that masking suppresses. For some people that regulation includes pressure and muscle work, covered in [proprioceptive input for adults](/blog/proprioceptive-input/). Masking means holding that load with the regulator switched off.
 
 The bill arrives afterwards, which is why it is hard to connect to its cause. You were fine at the event. You were fine on the way home. Then, for me, there are a couple of flat days, and it looks like nothing happened, because from outside nothing did.
 
@@ -63,7 +65,33 @@ It gets you employed. It gets you through interviews, meetings and performance r
 
 So it is not a bad habit. It is a strategy that was correct at the time, that has a running cost, and that most people were never given the chance to opt out of. The question worth asking is not whether to mask, but where it is still buying you something and where you are paying for nothing.
 
-## How unmasking tends to go
+## High masking autism: what people mean by it
+
+"High masking" is a phrase from the autistic community, not a diagnosis or a clinical category. People use it for autistic adults whose masking is so thorough and so constant that colleagues, friends, doctors and sometimes they themselves do not see the autism. The research word for the wider behaviour is camouflaging.
+
+Two studies by Laura Hull and colleagues set out what camouflaging involves. In ["Putting on my best normal"](https://doi.org/10.1007/s10803-017-3166-5), a 2017 study of 92 autistic adults, people described camouflaging as a combination of masking and compensation techniques. Their reasons included fitting in and connecting with other people, and the consequences they described included exhaustion and threats to how they saw themselves.
+
+Hull and colleagues then built the [Camouflaging Autistic Traits Questionnaire](https://doi.org/10.1007/s10803-018-3792-6), or CAT-Q, from autistic adults' own accounts and tested it with 354 autistic and 478 non-autistic adults. It measures three kinds of camouflaging:
+
+- Compensation: strategies used to actively make up for difficulties in social situations.
+- Masking: strategies used to hide autistic characteristics or present a non-autistic persona.
+- Assimilation: strategies for trying to fit in with others in social situations you find uncomfortable.
+
+Autistic participants scored higher than non-autistic participants, and more camouflaging went with more anxiety and depression and lower wellbeing. The CAT-Q is a research questionnaire, not a diagnostic test. Its authors suggest it might one day help identify people missed by current diagnostic criteria because they camouflage, and they say its clinical use still needs more research.
+
+### High masking and late diagnosis
+
+The link with late diagnosis is the main reason the phrase gets used. The NHS page on [signs of autism in adults](https://www.nhs.uk/conditions/autism/signs/adults/) says you may have learned to adapt so that signs of autism are not always noticeable, and that this is called masking. The NAS lists misdiagnosis, late diagnosis and under-diagnosis among the consequences of masking, and says people diagnosed in adulthood may mask more than those diagnosed as children. The CAT-Q authors note that "high-level, successful camouflaging may result in missed clinical diagnoses".
+
+Gender seems to play a part, though not a simple one. In a [2017 study of 60 autistic adults](https://doi.org/10.1177/1362361316671012), Lai and colleagues found that women camouflaged more than men on average, with a lot of variation in both groups. In [interviews with 14 women](https://doi.org/10.1007/s10803-016-2872-8) diagnosed in late adolescence or adulthood, Bargiela, Steward and Mandy heard accounts of "pretending to be normal" and of professionals missing their autism because they were women. The NHS adds that autistic men can mask too.
+
+### High masking, burnout and mental health
+
+Masking that never stops is costly. Autistic adults in the [first study of autistic burnout](https://doi.org/10.1089/aut.2019.0079) linked recovery to unmasking, and the 2021 study above found a small association between camouflaging and anxiety and depression. A [2018 survey of 164 autistic adults](https://doi.org/10.1186/s13229-018-0226-4) by Cassidy and colleagues found that camouflaging, along with self-injury and unmet support needs, predicted suicidal thoughts and behaviour. That is a correlation in one survey, and it does not mean masking causes suicidality, but it is a reason to take the exhaustion seriously and to ask for help early.
+
+The NAS also describes a quieter cost. People who mask unconsciously for many years can find it hard to know what kind of person they would have been, and what they would have let themselves like, without it. That is often the hardest part of finding out late.
+
+## Unmasking autism: how it tends to go
 
 It is slower and more situational than the word implies, and it is not a single event.
 
@@ -97,11 +125,26 @@ If you are thinking about ending your life, call or text 988 in the US, call Sam
 - [Hull L, Levy L, Lai MC, et al. Is social camouflaging associated with anxiety and depression in autistic adults? Molecular Autism, 2021](https://doi.org/10.1186/s13229-021-00421-1).
 - [Raymaker DM, Teo AR, Steckler NA, et al. "Having All of Your Internal Resources Exhausted Beyond Measure and Being Left with No Clean-Up Crew": Defining Autistic Burnout. Autism in Adulthood, 2020](https://doi.org/10.1089/aut.2019.0079).
 
+- [Hull L, Petrides KV, Allison C, et al. "Putting on My Best Normal": Social Camouflaging in Adults with Autism Spectrum Conditions. Journal of Autism and Developmental Disorders, 2017](https://doi.org/10.1007/s10803-017-3166-5).
+- [Hull L, Mandy W, Lai MC, et al. Development and Validation of the Camouflaging Autistic Traits Questionnaire (CAT-Q). Journal of Autism and Developmental Disorders, 2019](https://doi.org/10.1007/s10803-018-3792-6).
+- [Lai MC, Lombardo MV, Ruigrok AN, et al. Quantifying and exploring camouflaging in men and women with autism. Autism, 2017](https://doi.org/10.1177/1362361316671012).
+- [Bargiela S, Steward R, Mandy W. The Experiences of Late-diagnosed Women with Autism Spectrum Conditions: An Investigation of the Female Autism Phenotype. Journal of Autism and Developmental Disorders, 2016](https://doi.org/10.1007/s10803-016-2872-8).
+- [Cassidy S, Bradley L, Shaw R, Baron-Cohen S. Risk markers for suicidality in autistic adults. Molecular Autism, 2018](https://doi.org/10.1186/s13229-018-0226-4).
+- [Signs of autism in adults](https://www.nhs.uk/conditions/autism/signs/adults/), NHS.
+
 ## Common questions
 
 ### Do only autistic people mask?
 
 No. People with ADHD describe masking too, often hiding inattention, impulsivity or the effort of keeping up, and anyone whose natural behaviour has been treated as unacceptable may develop something similar. Most of the research is on autistic masking, which the NAS describes as covering facial expressions, eye contact, speech, stimming, reactions to sensory input and interests.
+
+### What does high masking autism mean?
+
+It is a community term for autistic people who hide their autistic traits so thoroughly that others, and sometimes they themselves, do not notice the autism. It is not a diagnosis or a separate type of autism. Researchers study the same behaviour as camouflaging, and heavy camouflaging is linked with later diagnosis, exhaustion and poorer mental health.
+
+### Can masking hide autism from doctors?
+
+Yes, it can. The NAS lists late diagnosis, misdiagnosis and under-diagnosis among the effects of masking, and says diagnosing professionals must be suitably qualified to assess masking. If you think you mask, say so at your assessment and describe what it costs you afterwards, because that cost is often less visible than the mask. The [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes.
 
 ### Is masking the same as being polite?
 
