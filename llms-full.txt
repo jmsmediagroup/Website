@@ -2,7 +2,7 @@
 
 > J.M. Struijk writes practical books for adults with ADHD, autism, or both. J.M. was diagnosed as an adult with Asperger's (now part of the autism spectrum) and ADHD, and has raised a son alone since the boy was about three. The books come from that experience and from published research. J.M. is not a clinician.
 
-The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 50 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
+The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 51 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
 
 ## Author
 
@@ -87,6 +87,7 @@ The burnout guide links the other groups, because burnout often grows out of mon
 
 Long-form writing on ADHD and autism, from lived experience. Not clinical guidance.
 
+- [Proprioceptive input for adults: heavy work, everyday examples and what the evidence says](https://jmstruijk.com/blog/proprioceptive-input/): Proprioceptive input is what your muscles and joints feel when you push, pull, lift or press. Everyday examples for autistic and ADHD adults, and what the evidence says. Published 2026-12-21.
 - [Autistic shutdown in adults: what it is, the signs, how long it lasts and what helps](https://jmstruijk.com/blog/autistic-shutdown/): An autistic shutdown is an involuntary freeze when overload gets too much: speech, movement and thinking go offline. Signs in adults, causes, and what helps. Published 2026-12-19.
 - [Autistic inertia: why starting, stopping and switching are so hard](https://jmstruijk.com/blog/autistic-inertia/): Autistic inertia is trouble starting, stopping or switching activities, even ones you enjoy. What it feels like, how it differs from ADHD paralysis, what helps. Published 2026-12-19.
 - [Monotropism: the attention tunnel theory of autism, explained for adults](https://jmstruijk.com/blog/monotropism/): Monotropism is a theory that autistic attention is pulled into a few interests at a time. Who proposed it, what it explains in daily life and how people use it. Published 2026-12-19.
@@ -117,9 +118,9 @@ Long-form writing on ADHD and autism, from lived experience. Not clinical guidan
 - [Hyperfocus without the crash: using the good days without paying for them twice](https://jmstruijk.com/blog/adhd-hyperfocus-without-burnout/): Hyperfocus gets called an ADHD superpower, usually right before it costs you a week. How it works, and how to use it without the crash. Published 2026-10-21.
 - [Diagnosed with ADHD as an adult: what the first year is actually like](https://jmstruijk.com/blog/adhd-diagnosis-as-an-adult-first-year/): Relief, grief, and rereading your own life. What the first year after a late ADHD diagnosis tends to be like, and what helps. Published 2026-10-21.
 - [Finding out you are autistic in adulthood](https://jmstruijk.com/blog/autistic-in-adulthood-late-diagnosis/): What changes when you find out in your thirties or forties that you are autistic, why so many adults are missed, and what the first months involve. Published 2026-10-21.
-- [AuDHD: what it is like being autistic and ADHD at the same time](https://jmstruijk.com/blog/audhd-autistic-and-adhd/): AuDHD means being both autistic and ADHD. The signs adults commonly describe, why the two sets of needs pull against each other, and where to get help. Published 2026-10-21.
+- [AuDHD signs and symptoms in adults: what being autistic and ADHD looks like](https://jmstruijk.com/blog/audhd-autistic-and-adhd/): The signs of AuDHD in adults: autism and ADHD traits in one person, and the contradictions between them. How each is diagnosed, and what helps. Published 2026-10-21.
 - [Autistic burnout, ADHD burnout and depression: telling them apart](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/): Autistic burnout, ADHD burnout and depression look alike and need different responses. How they differ, why it matters, and when to see a doctor. Published 2026-10-21.
-- [Masking, and what it costs](https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/): Masking is the constant work of appearing normal. What it involves, why it is so exhausting, and how unmasking tends to go for autistic adults. Published 2026-10-21.
+- [Autism masking: what it is, high masking, and what it costs](https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/): Autism masking means hiding autistic traits to fit in. What it involves, what high masking means, why it is so exhausting, and how unmasking tends to go. Published 2026-10-21.
 - [Meal paralysis: why you forget to eat, then cannot decide what to eat](https://jmstruijk.com/blog/adhd-meal-paralysis-forgetting-to-eat/): Standing in front of a full fridge, hungry, unable to pick anything. Why eating is an executive function problem for ADHD adults, and what makes it easier. Published 2026-10-21.
 - [The 2 a.m. spiral: why ADHD overthinking happens at night](https://jmstruijk.com/blog/adhd-overthinking-2am-spiral/): Replaying a conversation from 2014 at two in the morning. Why the ADHD overthinking spiral strikes at night, and what actually interrupts it. Published 2026-10-21.
 - [Decision paralysis: why small choices cost the most](https://jmstruijk.com/blog/adhd-decision-paralysis/): Why an ADHD brain can make a big decision quickly, then lose forty minutes choosing a bin bag. How analysis paralysis works and what gets you unstuck. Published 2026-10-21.
@@ -1450,6 +1451,182 @@ No. Each daily entry is one row that takes about two minutes, and blank days are
 ### How long does the book last?
 
 It has a baseline section and four adjustment cycles of four to six weeks each, enough for several medication changes or reviews. Notes pages at the back give you extra space.
+
+## Article: Proprioceptive input for adults: heavy work, everyday examples and what the evidence says
+
+URL: https://jmstruijk.com/blog/proprioceptive-input/
+Published: 2026-12-21
+Summary: Proprioceptive input is what your muscles and joints feel when you push, pull, lift or press. Everyday examples for autistic and ADHD adults, and what the evidence says.
+
+Proprioceptive input is the information your brain gets from your muscles and joints when you push, pull, lift, carry, squeeze or press against something. Occupational therapists call effortful activities that give a lot of it, such as carrying heavy shopping or a hard workout, "heavy work", and NHS therapy teams describe them as calming. Some autistic and ADHD adults seek this kind of input out, often without having a name for it.
+
+Most of what NHS therapy teams publish on the subject is written for parents and schools. This page is for adults, and it is honest about how little of it has been tested.
+
+### Key takeaways
+
+- Proprioception is your sense of where your body is and how hard your muscles are working. It comes from sensors in your muscles, joints and skin.
+- Proprioceptive input means activity that gives that sense a lot to report: pushing, pulling, lifting, carrying, deep pressure and chewing.
+- "Heavy work" is the occupational therapy name for sustained, effortful muscle activity. NHS therapy teams describe it as calming.
+- Many autistic and ADHD adults have sensory differences, and some actively seek this kind of input, sometimes as a form of stimming.
+- Research on sensory diets and sensory integration therapy is limited and almost entirely about children. Evidence on weighted blankets is mixed.
+- If sensory differences are affecting your daily life, an occupational therapist can do a sensory assessment.
+
+### What is proprioception?
+
+Proprioception is the sense of your own body's position and movement. The [National Autistic Society](https://www.autism.org.uk/advice-and-guidance/about-autism/sensory-processing) lists it among the senses beyond the familiar five and describes it as spatial awareness: "knowing where your body is in relation to other objects".
+
+[Berkshire Healthcare NHS Foundation Trust](https://www.berkshirehealthcare.nhs.uk/advice/sensory-processing/proprioception) explains that it tells you where your body parts are without you having to look, and how much strength to use when you pick up a cup. The sensors sit in your muscles and joints and send messages to the brain when you move, stretch, push or pull. Somerset NHS Foundation Trust gives an adult example: reaching for the gear stick in the car without looking for it.
+
+The physiology is more detailed than the leaflets suggest. A [2012 review by Proske and Gandevia](https://doi.org/10.1152/physrev.00048.2011) describes the proprioceptive senses as covering the position and movement of your limbs and trunk, plus the sense of effort, force and heaviness, with receptors in the skin, muscles and joints.
+
+Two neighbouring senses often come up alongside it. The NAS describes the vestibular sense as balance and movement, "keeping your body balanced and moving how you expect it to", and interoception as awareness of internal states such as hunger, thirst and temperature. Rocking or swinging is mostly movement input. Pushing a heavy door is mostly proprioceptive. A lot of everyday activities give some of both.
+
+### What does proprioceptive input mean?
+
+"Sensory input" is the NAS's term for the information coming in from your senses. Proprioceptive input is the part that comes from your muscles and joints. Berkshire Healthcare's page says activities involving effort, pulling or pushing stimulate the proprioceptive system, and that proprioception helps us stay calm and focused because it helps the brain understand how active the body is.
+
+That is how NHS children's occupational therapy teams explain it. Whether deliberately adding this input makes adults calmer or more focused has been tested far less than the confident tone of most websites implies. The evidence section below covers what has been studied.
+
+### What is heavy work?
+
+Heavy work is the occupational therapy term for activities that give a lot of proprioceptive input. The [Derbyshire Healthcare NHS Foundation Trust](https://derbyshirehealthcareft.nhs.uk/download_file/view/2989/1908) children's occupational therapy team describes it as "any activity that means we use muscle strength in a sustained way", from making a bed, vacuuming or carrying a heavy bag to using weights, a resistance band or a punch bag. The same team says that using muscles in a regular, predictable way "acts to calm our sensory systems".
+
+[Somerset NHS Foundation Trust](https://www.somersetft.nhs.uk/children-and-young-peoples-therapy-service/sensory-system-proprioception/) calls short bursts of it "sensory snacks", and says that spread through the day they can have a calming and organising effect. Both sources are written for parents and schools. Nothing in them is specific to adults, although the activities translate easily.
+
+### Proprioceptive input examples for adults
+
+These come from the NHS occupational therapy pages above, including Somerset's list for teenagers and young adults, rewritten for adult life. Pick the ones that fit where you are and what your body can do. If you have an injury or a health condition, check with a doctor or physiotherapist before taking up anything strenuous.
+
+At home:
+
+- Carrying the shopping in, in as few trips as you can manage.
+- Vacuuming, mopping, changing the bed or moving furniture.
+- Gardening and digging, or raking leaves.
+- Kneading bread dough.
+
+At a desk or at work:
+
+- Pressing your palms together hard for a slow count of five, or pushing down on the top of your head with both hands.
+- Chair push-ups: hands on the seat either side of you, pushing your body up off it.
+- Wall press-ups.
+- Squeezing a stress ball or resistive putty.
+- Carrying a heavier bag, or walking or cycling part of the commute.
+
+Exercise:
+
+- Lifting weights, gym workouts or exercise classes.
+- Swimming, climbing, walking and cycling.
+- Yoga, or stretching with a resistance band.
+- A punch bag.
+
+Pressure and the mouth:
+
+- A weighted blanket, or close-fitting stretchy clothing.
+- Chewing gum or chewy food, or drinking something thick through a straw.
+
+The NHS page on [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/) suggests making time for physical activities you enjoy, as exercise can be a good focus for your energy. The [sensory checklist](https://jmstruijk.com/tools/sensory-checklist/) has a line for "heavy, effortful movement: lifting, pushing, a hard workout" and one for deep pressure, if you want to see where these sit among your other sensory needs.
+
+### Proprioceptive seeking: why some autistic and ADHD adults look for it
+
+Sensory differences are common in autistic adults. In a [2009 study by Crane and colleagues](https://doi.org/10.1177/1362361309103794), 94.4 percent of autistic adults reported extreme levels of sensory processing on at least one area of the Adult/Adolescent Sensory Profile, with very different patterns from person to person. The NAS says estimates range from 53 to 95 percent.
+
+ADHD has a sensory side too, though it has been studied less. A [2017 study of 116 adults with ADHD](https://doi.org/10.1016/j.eurpsy.2017.02.481) by Bijlenga and colleagues found more sensory hypersensitivity and hyposensitivity than in norm groups, especially in activity level and hearing, and this was linked to ADHD symptoms rather than to autistic traits. A [2018 general population study](https://doi.org/10.1016/j.comppsych.2017.10.008) found that people with more ADHD traits reported more sensory processing problems.
+
+The NAS explains that someone who is hypo-sensitive in a sense may not notice input, may become bored or distressed without enough of it, and may seek out more intense experiences to get it. Somerset's children's therapy page lists signs such as pushing their body against things, enjoying stretching out, tapping their legs against something, chewing and biting items, and liking tight clothes or small spaces. The adult versions are easy to picture: a leg that bounces under every table, chewing pens or sleeves, sitting with your feet pressed hard into the floor, or a strong preference for heavy bedding.
+
+Some of this is stimming. In [interviews with 32 autistic adults](https://doi.org/10.1177/1362361319829628), Kapp and colleagues found people described stimming as a way to regulate themselves, to soothe or express intense emotions or thoughts, and they objected to treatment aimed at stopping it. The NAS advises not trying to stop someone stimming to self-regulate unless they are hurting themselves. The article on [stimming and sensory overload](https://jmstruijk.com/blog/stimming-and-sensory-overload/) covers how stims help and how overload builds.
+
+Timing matters. During an [autistic shutdown](https://jmstruijk.com/blog/autistic-shutdown/) the usual rule is less input of every kind, so heavy work is rarely the answer in the middle of one. It may fit better earlier, while overload is building, or afterwards, as part of winding down. The NAS description of sensory circuits puts deep pressure and muscle work among the calming activities. If you are the kind of person who crashes on getting home, [why you shut down after work](https://jmstruijk.com/blog/why-you-shut-down-after-work/) explains the pattern, and the [decompression planner](https://jmstruijk.com/tools/decompression-planner/) lets you try a walk, a heavy chore or a few minutes under a weighted blanket and track over a week whether it helps more than sitting still.
+
+### What the evidence says about sensory diets and sensory integration therapy
+
+Two terms come up often. The NAS describes sensory integration therapy as a clinic-based intervention, delivered by a trained therapist, that uses sensory activities to widen a person's comfort zone. A sensory diet is a set of planned sensory and movement activities scheduled through the day, led by an occupational therapist. Heavy work is often part of one.
+
+The evidence for both is limited.
+
+- The NAS says it "isn't clear how effective current sensory therapies and interventions for autistic people are" and that research shows mixed results. It describes the research on sensory integration therapy as limited, suggesting it may reduce distressed behaviour related to sensory differences in autistic children, with more research needed.
+- NICE's guidelines on [autism in adults (CG142)](https://www.nice.org.uk/guidance/cg142/chapter/Recommendations) and [autism in under 19s (CG170)](https://www.nice.org.uk/guidance/cg170/chapter/Recommendations) make no recommendation either way on sensory integration therapy or sensory diets. What they do say is that services should take sensory sensitivities into account: CG142 asks for adjustments to lighting, noise, colours and personal space, and for advice on diet and exercise that takes hyper- and hypo-sensitivities into account. CG142 also says assessments should ask about sensory sensitivities.
+- A [2015 systematic review by Case-Smith and colleagues](https://doi.org/10.1177/1362361313517762) looked at 19 studies in autistic children. Two small randomised trials found positive effects for sensory integration therapy. Studies of single-sense strategies used in classrooms, such as weighted vests or therapy balls, found few positive effects. The authors wrote that these "may not be effective", while noting that the studies did not follow recommended protocols. They called for larger, more rigorous trials.
+- A [2019 review by Schoen and colleagues](https://doi.org/10.1002/aur.2046) concluded that Ayres Sensory Integration meets the Council for Exceptional Children's criteria for an evidence-based practice in autistic children aged 4 to 12. That conclusion rested on three studies.
+- A [2018 review by Bodison and Parham](https://doi.org/10.5014/ajot.2018.029413) of specific sensory techniques for children found only limited evidence for weighted vests.
+
+None of these reviews included adults. I could not find a trial of sensory diets or heavy work programmes in autistic or ADHD adults. So the fair summary is that heavy work is cheap everyday activity that NHS therapy teams describe as calming, and that nobody has shown a structured programme of it changes much for adults. Judge it by what it does for you, and keep notes if you want to be sure.
+
+### Do weighted blankets help adults?
+
+The research on weighted blankets is mixed, and only one of the trials below was in adults.
+
+- In a [2014 randomised trial](https://doi.org/10.1542/peds.2013-4285), Gringras and colleagues gave autistic children aged 5 to 16 with severe sleep problems a weighted blanket and an otherwise identical normal blanket, two weeks each; 67 completed it. The weighted blanket did not help them sleep longer, fall asleep faster or wake less often. Children and parents still preferred it.
+- A [2020 systematic review by Eron and colleagues](https://doi.org/10.5014/ajot.2020.037358) found only eight studies. It concluded that weighted blankets may be an appropriate tool for reducing anxiety, but that there was not enough evidence that they help with insomnia.
+- A [2020 randomised trial by Ekholm and colleagues](https://doi.org/10.5664/jcsm.8636) gave 120 adults with depression, bipolar disorder, generalised anxiety disorder or ADHD either a weighted chain blanket or a light one for four weeks. Insomnia ratings improved more with the weighted blanket, and the authors concluded it was an effective and safe intervention for insomnia in these groups. The Eron review searched the literature in 2018, before this trial was published.
+
+The NAS notes that the Royal College of Occupational Therapists recommends an occupational therapist assesses the use of weighted blankets and vests, for adults as well as children, to help you make an informed choice. If you have a health condition that affects your breathing, circulation or ability to move, ask a doctor before using one.
+
+### Getting a sensory assessment from an occupational therapist
+
+If sensory differences are constant and are making everyday life harder, the NAS suggests seeking support from an occupational therapist, and recommends that any sensory therapy or intervention is based on an OT's clinical assessment. The NAS also says plainly that this can be hard to get, because of waiting times and the cost of private services.
+
+In the UK, NICE CG142 says specialist community autism teams for adults should include occupational therapists, so if you have an autism diagnosis it is worth asking that team or your GP about a referral. Elsewhere, ask your doctor about an occupational therapist who works with adults.
+
+It helps to arrive with notes. The NAS suggests keeping a sensory diary of your triggers and sensitivities, the times of day your energy is high or low, and what helps. Printing the [sensory checklist](https://jmstruijk.com/tools/sensory-checklist/) gives you a starting summary to take with you.
+
+### When to get help
+
+Enjoying heavy work or deep pressure is not a problem in itself. Talk to a GP or doctor if:
+
+- the input you seek is hurting you, for example biting yourself, hitting your head or pressing hard enough to cause injury;
+- sensory overload, [shutdowns](https://jmstruijk.com/blog/autistic-shutdown/) or exhaustion are happening more often or getting harder to recover from;
+- you notice new clumsiness or changes in your balance or coordination, which need checking in their own right;
+- you think you might be autistic or ADHD and have never been assessed. The [adult assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes.
+
+If you are in immediate danger, contact emergency services. If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](https://jmstruijk.com/resources/#crisis).
+
+### Sources
+
+- [Sensory processing](https://www.autism.org.uk/advice-and-guidance/about-autism/sensory-processing), National Autistic Society.
+- [Proprioception (body awareness and body position)](https://www.berkshirehealthcare.nhs.uk/advice/sensory-processing/proprioception), Berkshire Healthcare NHS Foundation Trust.
+- [Sensory system: proprioception](https://www.somersetft.nhs.uk/children-and-young-peoples-therapy-service/sensory-system-proprioception/), Somerset NHS Foundation Trust Children and Young People's Therapy Service.
+- [Sensory training script, part seven: proprioception](https://derbyshirehealthcareft.nhs.uk/download_file/view/2989/1908), Derbyshire Healthcare NHS Foundation Trust Community Paediatric Occupational Therapy.
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
+- [Autism spectrum disorder in adults: diagnosis and management (CG142)](https://www.nice.org.uk/guidance/cg142/chapter/Recommendations), NICE.
+- [Autism spectrum disorder in under 19s: support and management (CG170)](https://www.nice.org.uk/guidance/cg170/chapter/Recommendations), NICE.
+- [Proske U, Gandevia SC. The Proprioceptive Senses: Their Roles in Signaling Body Shape, Body Position and Movement, and Muscle Force. Physiological Reviews, 2012](https://doi.org/10.1152/physrev.00048.2011).
+- [Crane L, Goddard L, Pring L. Sensory processing in adults with autism spectrum disorders. Autism, 2009](https://doi.org/10.1177/1362361309103794).
+- [Bijlenga D, Tjon-Ka-Jie JYM, Schuijers F, Kooij JJS. Atypical sensory profiles as core features of adult ADHD, irrespective of autistic symptoms. European Psychiatry, 2017](https://doi.org/10.1016/j.eurpsy.2017.02.481).
+- [Panagiotidi M, Overton PG, Stafford T. The relationship between ADHD traits and sensory sensitivity in the general population. Comprehensive Psychiatry, 2018](https://doi.org/10.1016/j.comppsych.2017.10.008).
+- [Kapp SK, Steward R, Crane L, et al. 'People should be allowed to do what they like': Autistic adults' views and experiences of stimming. Autism, 2019](https://doi.org/10.1177/1362361319829628).
+- [Case-Smith J, Weaver LL, Fristad MA. A systematic review of sensory processing interventions for children with autism spectrum disorders. Autism, 2015](https://doi.org/10.1177/1362361313517762).
+- [Schoen SA, Lane SJ, Mailloux Z, et al. A systematic review of Ayres Sensory Integration intervention for children with autism. Autism Research, 2019](https://doi.org/10.1002/aur.2046).
+- [Bodison SC, Parham LD. Specific Sensory Techniques and Sensory Environmental Modifications for Children and Youth With Sensory Integration Difficulties: A Systematic Review. American Journal of Occupational Therapy, 2018](https://doi.org/10.5014/ajot.2018.029413).
+- [Gringras P, Green D, Wright B, et al. Weighted Blankets and Sleep in Autistic Children: A Randomized Controlled Trial. Pediatrics, 2014](https://doi.org/10.1542/peds.2013-4285).
+- [Eron K, Kohnert L, Watters A, et al. Weighted Blanket Use: A Systematic Review. American Journal of Occupational Therapy, 2020](https://doi.org/10.5014/ajot.2020.037358).
+- [Ekholm B, Spulber S, Adler M. A randomized controlled study of weighted chain blankets for insomnia in psychiatric disorders. Journal of Clinical Sleep Medicine, 2020](https://doi.org/10.5664/jcsm.8636).
+
+### Common questions
+
+### What is proprioceptive input?
+
+The information your brain receives from your muscles and joints about where your body is, how it is moving and how hard it is working. You get more of it when you push, pull, lift or carry something heavy, or when something presses firmly on you, such as a heavy blanket or a tight hug.
+
+### What are examples of proprioceptive input for adults?
+
+Carrying shopping, vacuuming, changing the bed, gardening, kneading dough, lifting weights, swimming, climbing, wall press-ups, pressing your palms together hard, squeezing a stress ball, chewing gum, and using a weighted blanket or a heavy coat. Most of them are ordinary chores and exercise.
+
+### What is heavy work?
+
+The occupational therapy name for activities that use muscle strength in a sustained way, such as lifting, carrying, pushing and pulling. NHS children's therapy teams describe it as calming and organising. It has been studied very little in adults.
+
+### What is the difference between proprioceptive and vestibular input?
+
+Proprioceptive input comes from muscles and joints and tells you where your body is and how much effort you are using. Vestibular input is about balance and movement. Pushing a heavy door is mostly proprioceptive, swinging or spinning is mostly vestibular, and many activities involve both.
+
+### Is seeking proprioceptive input a sign of autism or ADHD?
+
+Not on its own. Lots of people enjoy heavy work, deep pressure or a hard workout. Sensory differences are common in autistic adults and are reported in adults with ADHD, but only an assessment can tell you whether you are autistic or ADHD.
+
+### Do weighted blankets work for adults?
+
+The evidence is mixed. A trial in adults with depression, bipolar disorder, anxiety or ADHD found weighted chain blankets improved insomnia, while a trial in autistic children found no improvement in sleep, and a 2020 review found too little evidence on insomnia to be sure. Many people simply find them comfortable. An occupational therapist can help you decide whether one is right for you.
 
 ## Article: Autistic shutdown in adults: what it is, the signs, how long it lasts and what helps
 
@@ -3020,7 +3197,7 @@ For autistic adults [masking](https://jmstruijk.com/blog/autistic-masking-and-wh
 
 The evening tends to go better if the first stretch of it asks nothing of you. A few things that make that more likely:
 
-Build in a gap before anything else is expected. Twenty or thirty minutes with no conversation, no decisions and no screen that demands replies. Sitting in the car, a walk round the block, a shower, lying on the floor. It looks like wasted time, and in my experience it often saves the rest of the evening. The National Autistic Society's advice on autistic fatigue includes building in time to relax and recover.
+Build in a gap before anything else is expected. Twenty or thirty minutes with no conversation, no decisions and no screen that demands replies. Sitting in the car, a walk round the block, a shower, lying on the floor. If something physical settles you better than stillness, [proprioceptive input](https://jmstruijk.com/blog/proprioceptive-input/) has everyday examples of heavy work for adults. It looks like wasted time, and in my experience it often saves the rest of the evening. The National Autistic Society's advice on autistic fatigue includes building in time to relax and recover.
 
 Tell the people you live with what is going on. "I need half an hour before I can talk" lands very differently from silence, and stops the shutdown from being read as coldness.
 
@@ -5146,27 +5323,65 @@ Many people describe this, and I think it usually reflects the end of unconsciou
 
 Sensory changes, because they are immediate and cheap, and reading autistic authors rather than clinical descriptions. My book [The Late-Diagnosed Autistic Workbook](https://www.amazon.com/dp/B0HBNKNWZC) is built around that order, starting with sensory needs and masking before anything else.
 
-## Article: AuDHD: what it is like being autistic and ADHD at the same time
+## Article: AuDHD signs and symptoms in adults: what being autistic and ADHD looks like
 
 URL: https://jmstruijk.com/blog/audhd-autistic-and-adhd/
 Published: 2026-10-21
-Summary: AuDHD means being both autistic and ADHD. The signs adults commonly describe, why the two sets of needs pull against each other, and where to get help.
+Summary: The signs of AuDHD in adults: autism and ADHD traits in one person, and the contradictions between them. How each is diagnosed, and what helps.
 
-For a long time these two were not allowed to coexist. Until 2013 the American diagnostic manual, the DSM-IV, [did not allow ADHD to be diagnosed alongside autism](https://doi.org/10.1186/s13229-016-0072-1), and the World Health Organization's ICD-10 also [treated the two as mutually exclusive](https://doi.org/10.3389/fpsyt.2022.837424). That meant many people were given whichever label was noticed first and sent away with half an explanation.
+The signs of AuDHD are the signs of autism and ADHD showing up in the same person: differences in social communication, sensory sensitivity and a strong need for routine, alongside distractibility, restlessness, impulsiveness and trouble organising time. What often marks out adults who are both is the contradiction between the two, such as needing routine and getting bored of it, or wanting company and needing to be alone.
 
-That changed when the DSM-5 removed the rule in 2013. Plenty of us had already spent decades finding that advice for one condition kept failing in ways that advice for the other would have predicted.
-
-AuDHD is the informal term for being both. It is not two conditions sitting side by side, politely taking turns. The interaction produces something with its own shape.
+AuDHD is not a diagnosis in its own right. It is an informal community term for being both autistic and ADHD, and each condition is assessed and diagnosed separately. It is not two conditions sitting side by side, politely taking turns, either. The interaction produces something with its own shape.
 
 ### Key takeaways
 
-- AuDHD is autism and ADHD together, and the two sets of needs frequently contradict each other.
-- In my experience, advice written for either condition alone tends to fail, because following it worsens the other side.
+- AuDHD means being autistic and ADHD. The signs are those of both conditions, plus the friction between them.
+- AuDHD is not a diagnosis. Autism and ADHD are each diagnosed separately, sometimes by different services.
+- The two sets of needs frequently contradict each other, and in my experience advice written for either condition alone tends to fail, because following it worsens the other side.
 - The contradictions can make people appear less affected than they are, which delays identification.
 - In my experience, and in what other AuDHD adults describe, burnout arrives harder, because both sets of demands are being managed at once.
 - Designing for the conflict directly works better than picking a side.
 
-### The contradiction
+### Signs of AuDHD in adults
+
+There is no AuDHD checklist, and nothing here can tell you whether you are autistic, ADHD or both. Only an assessment can. What you can do is look at the signs of each condition, because AuDHD means meeting the criteria for both.
+
+Signs of autism in adults, from the [NHS](https://www.nhs.uk/conditions/autism/signs/adults/):
+
+- Finding it hard to talk to other people, or to read facial expressions, gestures and tone of voice.
+- Taking things literally.
+- Having fixed ways of doing things, and getting distressed when your routine changes.
+- Repetitive movements (stimming), such as rocking, flapping your hands or flicking your fingers.
+- Being very focused on particular interests.
+- Being very sensitive, or not sensitive at all, to light, sound, smells, tastes or textures.
+- Having learned to mask these signs, which can make everyday life exhausting.
+
+Signs of ADHD in adults, from the [NHS](https://www.nhs.uk/conditions/adhd-adults/):
+
+- Being easily distracted or forgetful.
+- Finding it hard to organise your time, follow instructions or finish tasks.
+- Losing things often, like your wallet, phone or keys.
+- Having a lot of energy or feeling restless.
+- Being very talkative or interrupting conversations.
+- Making quick decisions without thinking through what might happen.
+
+The NHS says ADHD symptoms usually start before the age of 12. It also notes that ADHD may be recognised less often in women, because inattentive symptoms are harder to spot, and that signs of autism can be harder to see in women because of masking.
+
+When both are present, these are the patterns adults who are both describe most often, in my experience and in the AuDHD community:
+
+- Needing routine, then getting bored of it and breaking it.
+- Wanting company and needing to be alone, sometimes in the same evening.
+- Being bothered by noise, light or textures while also needing stimulation, such as background noise to concentrate.
+- Interests that become all-consuming, then drop away completely.
+- Being highly organised about some things and chaotic about others.
+- Hyperfocusing for hours on one task and being unable to start another that matters more.
+- Masking twice over: hiding social differences and hiding disorganisation.
+- Being told you can't be autistic because you are too chaotic, or can't be ADHD because you are too organised.
+- Burning out more than once, with each recovery slower than the last.
+
+Plenty of people with only one of the two will recognise some of these. The sign that points towards both is the contradiction: strategies that help one part of your life keep making another part worse.
+
+### What AuDHD looks like in adults: the contradiction
 
 The central experience is wanting two incompatible things with equal sincerity.
 
@@ -5182,25 +5397,20 @@ Planning is similar. A real need to know what is happening next, and a complete 
 
 > The usual advice fails because it was written for one half. Follow it faithfully and you make the other half worse.
 
-### Signs of AuDHD in adults
+### How AuDHD is diagnosed
 
-There is no AuDHD checklist, because it isn't a diagnosis in its own right, and only an assessment can tell you whether you are autistic, ADHD or both. These are the patterns adults who are both describe most often:
+AuDHD is diagnosed as two things: an autism diagnosis and an ADHD diagnosis. For a long time those two were not allowed to coexist. Until 2013 the American diagnostic manual, the DSM-IV, [did not allow ADHD to be diagnosed alongside autism](https://doi.org/10.1186/s13229-016-0072-1), and the World Health Organization's ICD-10 also [treated the two as mutually exclusive](https://doi.org/10.3389/fpsyt.2022.837424). Many people were given whichever label was noticed first and sent away with half an explanation. The DSM-5 removed that rule in 2013. A [2019 review by Antshel and Russo](https://doi.org/10.1007/s11920-019-1020-5) found the two conditions overlap, including in social and executive functioning, but differ enough to remain separate diagnoses, and said treatment for one needs to take the other into account.
 
-- Needing routine, then getting bored of it and breaking it.
-- Wanting company and needing to be alone, sometimes in the same evening.
-- Being bothered by noise, light or textures while also needing stimulation, such as background noise to concentrate.
-- Interests that become all-consuming, then drop away completely.
-- Being highly organised about some things and chaotic about others.
-- Hyperfocusing for hours on one task and being unable to start another that matters more.
-- Masking twice over: hiding social differences and hiding disorganisation.
-- Being told you can't be autistic because you are too chaotic, or can't be ADHD because you are too organised.
-- Burning out more than once, with each recovery slower than the last.
+In the UK, both routes usually start with a GP. According to the NHS:
 
-Plenty of people with only one of the two will recognise some of these. The sign that points towards both is the contradiction: strategies that help one part of your life keep making another part worse.
+- For [ADHD](https://www.nhs.uk/conditions/adhd-adults/), the GP asks about your symptoms and how they affect your life, considers other conditions that could explain them, including autism, and may refer you to an ADHD specialist such as a psychiatrist. The specialist asks about your symptoms since childhood, your work, education, relationships and medical history, and may want to speak to someone who knows you well. Waits can be several months or years.
+- For [autism](https://www.nhs.uk/conditions/autism/assessments/), the GP can refer you to a local autism team. The assessment may include questionnaires, questions about your early life and your life now, and conversations with someone who knew you as a child and someone who knows you now.
+
+Some services assess for autism and ADHD together and some only do one, so it is worth asking before you are referred. If you already have one diagnosis and suspect the other, go back to whoever assessed you, or to your doctor, and ask about the second. Say specifically what doesn't fit the diagnosis you have. The [adult assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes, and in England the [Right to Choose](https://jmstruijk.com/blog/nhs-right-to-choose-adhd-autism/) article covers choosing a provider.
 
 ### Why it goes unnoticed
 
-A common idea in the AuDHD community is that the two sides partly hide each other, which can make people look more functional than they are. There isn't research on this yet, but it matches my experience.
+A common idea in the AuDHD community is that the two sides partly hide each other, which can make people look more functional than they are. The [NHS](https://www.nhs.uk/conditions/autism/signs/adults/) notes that signs of autism can be harder to see in an adult who also has ADHD. Research on how the two mask each other is thin, but the idea matches my experience.
 
 The ADHD chaos is dampened by autistic systems and rule-following, so you are not as visibly disorganised as ADHD alone would predict. The autistic rigidity is softened by ADHD flexibility and distractibility, so you are not as visibly rigid as autism alone would predict. From outside, neither picture is complete, so neither gets investigated.
 
@@ -5216,7 +5426,7 @@ Build structures with variety inside them. Fixed frame, flexible contents. A set
 
 Keep several systems in rotation rather than searching for the perfect one. Expect to abandon the current method every few weeks, and plan for the abandonment instead of treating it as failure. Two or three systems you cycle between will outlast one system you believe in.
 
-Protect the non-negotiable sensory things absolutely, and let the novelty happen elsewhere. Sensory overload does not become more tolerable because the ADHD side wants excitement. Keep the environment stable and let the stimulation come from ideas, projects or people.
+Protect the non-negotiable sensory things absolutely, and let the novelty happen elsewhere. Sensory overload does not become more tolerable because the ADHD side wants excitement. Keep the environment stable and let the stimulation come from ideas, projects, people or movement. [Proprioceptive input](https://jmstruijk.com/blog/proprioceptive-input/) covers heavy work and deep pressure, which NHS therapy teams describe as calming.
 
 Make rest more specific than the word suggests. For me, autistic recovery means low sensory input and no demands, and ADHD recovery means stimulation and novelty. Doing one when you need the other leaves me unrested, and I had to learn to tell the difference deliberately, because both register vaguely as tiredness.
 
@@ -5234,7 +5444,7 @@ Recovery is often slower than people expect, and it is often interrupted. The AD
 
 ### Getting help with AuDHD
 
-If you suspect you are both and have been assessed for only one, the first step is usually going back to whoever assessed you, or to your doctor, and asking about the other. Say specifically what doesn't fit the diagnosis you have. Some services assess for autism and ADHD together and some only do one, so it is worth asking before you are referred. The [adult assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes, and in England the [Right to Choose](https://jmstruijk.com/blog/nhs-right-to-choose-adhd-autism/) article covers choosing a provider.
+If you suspect you are both and have been assessed for only one, the section on [how AuDHD is diagnosed](#how-audhd-is-diagnosed) above covers asking for the second assessment.
 
 Day to day, the help that tends to work is practical: adjustments at work that cover both sides, such as a quiet place to work and written instructions with deadlines, covered in [ADHD at work](https://jmstruijk.com/blog/adhd-at-work/) and [autistic at work](https://jmstruijk.com/blog/autism-at-work/). Talking to other AuDHD adults helps many people too, because the contradictions are much easier to explain to someone who lives with them. The [resources page](https://jmstruijk.com/resources/) lists autistic-led and ADHD organisations.
 
@@ -5244,7 +5454,11 @@ If you are struggling right now, with low mood or exhaustion that isn't lifting,
 
 - [Grzadzinski R, Dick C, Lord C, Bishop S. Parent-reported and clinician-observed autism spectrum disorder (ASD) symptoms in children with attention deficit/hyperactivity disorder (ADHD): implications for practice under DSM-5. Molecular Autism, 2016](https://doi.org/10.1186/s13229-016-0072-1).
 - [Hours C, Recasens C, Baleyte JM. ASD and ADHD Comorbidity: What Are We Talking About? Frontiers in Psychiatry, 2022](https://doi.org/10.3389/fpsyt.2022.837424).
+- [Antshel KM, Russo N. Autism Spectrum Disorders and ADHD: Overlapping Phenomenology, Diagnostic Issues, and Treatment Considerations. Current Psychiatry Reports, 2019](https://doi.org/10.1007/s11920-019-1020-5).
 - [What is autism?](https://www.nhs.uk/conditions/autism/what-is-autism/), NHS.
+- [Signs of autism in adults](https://www.nhs.uk/conditions/autism/signs/adults/), NHS.
+- [Autism assessments](https://www.nhs.uk/conditions/autism/assessments/), NHS.
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
 
 ### Common questions
 
@@ -5258,23 +5472,23 @@ No. It is a community term for having both autism and ADHD. You would be diagnos
 
 ### What are the signs of AuDHD?
 
-Adults who are both autistic and ADHD often describe contradictions: needing routine and getting bored of it, wanting company and needing to be alone, sensory sensitivity alongside a need for stimulation, and being organised about some things and chaotic about others. Only an assessment can tell you whether you are autistic, ADHD or both.
+The signs of both conditions in one person. On the autistic side, the NHS lists finding social communication hard, needing fixed routines, stimming, intense interests and sensory sensitivity. On the ADHD side, it lists distractibility, forgetfulness, trouble organising time and finishing tasks, restlessness and impulsive decisions. Adults who are both often describe contradictions between the two, such as needing routine and getting bored of it. Only an assessment can tell you whether you are autistic, ADHD or both.
+
+### What does AuDHD look like in adults?
+
+Usually like contradictions. Needing routine and destroying it. Wanting people and needing to disappear. Being organised about some things in a way that looks obsessive and chaotic about others in a way that looks careless. Many adults are diagnosed with one condition first and find a stubborn remainder that doesn't respond to the strategies for it. If strategies for one condition keep making a different part of your life worse, that is the pattern worth looking at.
+
+### How is AuDHD diagnosed?
+
+As two separate diagnoses, autism and ADHD. In the UK a GP can refer you for each. An ADHD assessment is with a specialist such as a psychiatrist, and an autism assessment is usually with a local autism team. Some services assess both together and some only do one, so ask before you are referred. Since the DSM-5 in 2013, the two can be diagnosed together.
 
 ### Where can I get help for AuDHD?
 
-Start with your doctor or the service that assessed you, and ask to be assessed for whichever condition you haven't been. Some services assess both together. Practical help usually means adjustments at work and at home that cover both sets of needs, and many people find it useful to talk to other AuDHD adults.
-
-### How do I know if I am AuDHD rather than just one?
-
-Usually through the contradictions. Needing routine and destroying it. Wanting people and needing to disappear. Being organised about some things in a way that looks obsessive and chaotic about others in a way that looks careless. If strategies for one condition keep making a different part of your life worse, that is the pattern worth looking at.
+Start with your doctor or the service that assessed you, and ask to be assessed for whichever condition you haven't been. Practical help usually means adjustments at work and at home that cover both sets of needs, and many people find it useful to talk to other AuDHD adults. My own books [The Late-Diagnosed ADHD Workbook](https://www.amazon.com/dp/B0HBLVP38R) and [The Late-Diagnosed Autistic Workbook](https://www.amazon.com/dp/B0HBNKNWZC) are written to be used together for this reason.
 
 ### Do the traits cancel each other out?
 
 Many AuDHD adults describe them hiding each other from the outside, which is different from cancelling out internally. The effort of managing both continues regardless of how it appears. I think this is part of why AuDHD people are often identified late and told they seem fine.
-
-### Where should I start?
-
-With the conflict itself rather than with either condition separately. Work out which of your needs are sensory and non-negotiable, and which are about stimulation and can be moved. My books [The Late-Diagnosed ADHD Workbook](https://www.amazon.com/dp/B0HBLVP38R) and [The Late-Diagnosed Autistic Workbook](https://www.amazon.com/dp/B0HBNKNWZC) are written to be used together for exactly this reason.
 
 ## Article: Autistic burnout, ADHD burnout and depression: telling them apart
 
@@ -5387,13 +5601,13 @@ In my experience, because the pressure is not only depletion. Unfinished commitm
 
 If the low mood is persistent, or you cannot tell what you are in, start with a doctor. Alongside that, reduce whatever demand is causing it. My book [The ADHD Burnout Recovery Guide](https://www.amazon.com/dp/B0GDLRFXQ3) covers the triage version of this in more depth.
 
-## Article: Masking, and what it costs
+## Article: Autism masking: what it is, high masking, and what it costs
 
 URL: https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/
 Published: 2026-10-21
-Summary: Masking is the constant work of appearing normal. What it involves, why it is so exhausting, and how unmasking tends to go for autistic adults.
+Summary: Autism masking means hiding autistic traits to fit in. What it involves, what high masking means, why it is so exhausting, and how unmasking tends to go.
 
-Masking is the work of appearing normal, and the people doing most of it are often the least aware of it.
+Autism masking is the work of hiding autistic traits so that you appear non-autistic, and the people doing most of it are often the least aware of it. It is also called camouflaging, and the autistic adults who do it so thoroughly that nobody notices, sometimes including themselves, are often described as "high masking".
 
 It is not always a performance you decide to give. The [National Autistic Society](https://www.autism.org.uk/advice-and-guidance/behaviour/masking) describes masking as something done consciously or unconsciously, to appear non-autistic and be more accepted. For many late-identified adults it was assembled in childhood out of trial and error, kept because it worked, and run so continuously that it stopped being distinguishable from personality. You cannot drop something you do not know you are holding.
 
@@ -5402,12 +5616,13 @@ The usual way people find out is by noticing the cost first, and working backwar
 ### Key takeaways
 
 - Masking is suppressing natural behaviour and performing expected behaviour, often automatically.
+- "High masking" is a community term, not a diagnosis. Heavy masking can hide autism from clinicians and delay diagnosis.
 - It is effortful in a way that does not register as effort, which is why the exhaustion seems unexplained.
 - It works, which is precisely why it is so hard to give up.
 - Research links it with autistic burnout, and with more anxiety and depression in autistic adults.
 - Unmasking is gradual and situational, and safety has to come first.
 
-### What it actually involves
+### What autism masking involves
 
 Masking is made of small, constant adjustments.
 
@@ -5425,7 +5640,7 @@ The cost comes from the fact that it never stops and never becomes free.
 
 Most skills become automatic and cheap with repetition. In my experience masking stays expensive because it requires continuous real-time monitoring, and autistic people quoted by the NAS describe the same hyper-vigilance. You are running the conversation and simultaneously running a process that checks your own output against a model of what is expected. That second process is the load, and it runs for the entire duration of every social interaction.
 
-On top of that, suppressing stimming removes your main regulation tool at exactly the moment you need it. Stimming is how many autistic people manage sensory and emotional load, and the NAS lists it among the coping mechanisms that masking suppresses. Masking means holding that load with the regulator switched off.
+On top of that, suppressing stimming removes your main regulation tool at exactly the moment you need it. Stimming is how many autistic people manage sensory and emotional load, and the NAS lists it among the coping mechanisms that masking suppresses. For some people that regulation includes pressure and muscle work, covered in [proprioceptive input for adults](https://jmstruijk.com/blog/proprioceptive-input/). Masking means holding that load with the regulator switched off.
 
 The bill arrives afterwards, which is why it is hard to connect to its cause. You were fine at the event. You were fine on the way home. Then, for me, there are a couple of flat days, and it looks like nothing happened, because from outside nothing did.
 
@@ -5441,7 +5656,33 @@ It gets you employed. It gets you through interviews, meetings and performance r
 
 So it is not a bad habit. It is a strategy that was correct at the time, that has a running cost, and that most people were never given the chance to opt out of. The question worth asking is not whether to mask, but where it is still buying you something and where you are paying for nothing.
 
-### How unmasking tends to go
+### High masking autism: what people mean by it
+
+"High masking" is a phrase from the autistic community, not a diagnosis or a clinical category. People use it for autistic adults whose masking is so thorough and so constant that colleagues, friends, doctors and sometimes they themselves do not see the autism. The research word for the wider behaviour is camouflaging.
+
+Two studies by Laura Hull and colleagues set out what camouflaging involves. In ["Putting on my best normal"](https://doi.org/10.1007/s10803-017-3166-5), a 2017 study of 92 autistic adults, people described camouflaging as a combination of masking and compensation techniques. Their reasons included fitting in and connecting with other people, and the consequences they described included exhaustion and threats to how they saw themselves.
+
+Hull and colleagues then built the [Camouflaging Autistic Traits Questionnaire](https://doi.org/10.1007/s10803-018-3792-6), or CAT-Q, from autistic adults' own accounts and tested it with 354 autistic and 478 non-autistic adults. It measures three kinds of camouflaging:
+
+- Compensation: strategies used to actively make up for difficulties in social situations.
+- Masking: strategies used to hide autistic characteristics or present a non-autistic persona.
+- Assimilation: strategies for trying to fit in with others in social situations you find uncomfortable.
+
+Autistic participants scored higher than non-autistic participants, and more camouflaging went with more anxiety and depression and lower wellbeing. The CAT-Q is a research questionnaire, not a diagnostic test. Its authors suggest it might one day help identify people missed by current diagnostic criteria because they camouflage, and they say its clinical use still needs more research.
+
+### High masking and late diagnosis
+
+The link with late diagnosis is the main reason the phrase gets used. The NHS page on [signs of autism in adults](https://www.nhs.uk/conditions/autism/signs/adults/) says you may have learned to adapt so that signs of autism are not always noticeable, and that this is called masking. The NAS lists misdiagnosis, late diagnosis and under-diagnosis among the consequences of masking, and says people diagnosed in adulthood may mask more than those diagnosed as children. The CAT-Q authors note that "high-level, successful camouflaging may result in missed clinical diagnoses".
+
+Gender seems to play a part, though not a simple one. In a [2017 study of 60 autistic adults](https://doi.org/10.1177/1362361316671012), Lai and colleagues found that women camouflaged more than men on average, with a lot of variation in both groups. In [interviews with 14 women](https://doi.org/10.1007/s10803-016-2872-8) diagnosed in late adolescence or adulthood, Bargiela, Steward and Mandy heard accounts of "pretending to be normal" and of professionals missing their autism because they were women. The NHS adds that autistic men can mask too.
+
+### High masking, burnout and mental health
+
+Masking that never stops is costly. Autistic adults in the [first study of autistic burnout](https://doi.org/10.1089/aut.2019.0079) linked recovery to unmasking, and the 2021 study above found a small association between camouflaging and anxiety and depression. A [2018 survey of 164 autistic adults](https://doi.org/10.1186/s13229-018-0226-4) by Cassidy and colleagues found that camouflaging, along with self-injury and unmet support needs, predicted suicidal thoughts and behaviour. That is a correlation in one survey, and it does not mean masking causes suicidality, but it is a reason to take the exhaustion seriously and to ask for help early.
+
+The NAS also describes a quieter cost. People who mask unconsciously for many years can find it hard to know what kind of person they would have been, and what they would have let themselves like, without it. That is often the hardest part of finding out late.
+
+### Unmasking autism: how it tends to go
 
 It is slower and more situational than the word implies, and it is not a single event.
 
@@ -5475,11 +5716,26 @@ If you are thinking about ending your life, call or text 988 in the US, call Sam
 - [Hull L, Levy L, Lai MC, et al. Is social camouflaging associated with anxiety and depression in autistic adults? Molecular Autism, 2021](https://doi.org/10.1186/s13229-021-00421-1).
 - [Raymaker DM, Teo AR, Steckler NA, et al. "Having All of Your Internal Resources Exhausted Beyond Measure and Being Left with No Clean-Up Crew": Defining Autistic Burnout. Autism in Adulthood, 2020](https://doi.org/10.1089/aut.2019.0079).
 
+- [Hull L, Petrides KV, Allison C, et al. "Putting on My Best Normal": Social Camouflaging in Adults with Autism Spectrum Conditions. Journal of Autism and Developmental Disorders, 2017](https://doi.org/10.1007/s10803-017-3166-5).
+- [Hull L, Mandy W, Lai MC, et al. Development and Validation of the Camouflaging Autistic Traits Questionnaire (CAT-Q). Journal of Autism and Developmental Disorders, 2019](https://doi.org/10.1007/s10803-018-3792-6).
+- [Lai MC, Lombardo MV, Ruigrok AN, et al. Quantifying and exploring camouflaging in men and women with autism. Autism, 2017](https://doi.org/10.1177/1362361316671012).
+- [Bargiela S, Steward R, Mandy W. The Experiences of Late-diagnosed Women with Autism Spectrum Conditions: An Investigation of the Female Autism Phenotype. Journal of Autism and Developmental Disorders, 2016](https://doi.org/10.1007/s10803-016-2872-8).
+- [Cassidy S, Bradley L, Shaw R, Baron-Cohen S. Risk markers for suicidality in autistic adults. Molecular Autism, 2018](https://doi.org/10.1186/s13229-018-0226-4).
+- [Signs of autism in adults](https://www.nhs.uk/conditions/autism/signs/adults/), NHS.
+
 ### Common questions
 
 ### Do only autistic people mask?
 
 No. People with ADHD describe masking too, often hiding inattention, impulsivity or the effort of keeping up, and anyone whose natural behaviour has been treated as unacceptable may develop something similar. Most of the research is on autistic masking, which the NAS describes as covering facial expressions, eye contact, speech, stimming, reactions to sensory input and interests.
+
+### What does high masking autism mean?
+
+It is a community term for autistic people who hide their autistic traits so thoroughly that others, and sometimes they themselves, do not notice the autism. It is not a diagnosis or a separate type of autism. Researchers study the same behaviour as camouflaging, and heavy camouflaging is linked with later diagnosis, exhaustion and poorer mental health.
+
+### Can masking hide autism from doctors?
+
+Yes, it can. The NAS lists late diagnosis, misdiagnosis and under-diagnosis among the effects of masking, and says diagnosing professionals must be suitably qualified to assess masking. If you think you mask, say so at your assessment and describe what it costs you afterwards, because that cost is often less visible than the mask. The [adult assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes.
 
 ### Is masking the same as being polite?
 
@@ -6330,7 +6586,7 @@ Interoception differences, difficulty sensing your own internal state, can make 
 
 Sensory profiles are not simply "too sensitive". The National Autistic Society describes sensitivity that can be mixed, varying between senses, within one sense and over time. Many people are over-sensitive in some senses and under-sensitive in others, or seek input in one sense to cope with too much in another.
 
-You might find noise unbearable and crave deep pressure. You might hate bright light and love strong flavours. You might need to move constantly while being unable to tolerate light touch. Working out your own profile is far more useful than general advice.
+You might find noise unbearable and crave deep pressure, the kind of [proprioceptive input](https://jmstruijk.com/blog/proprioceptive-input/) you get from a heavy blanket or effortful "heavy work". You might hate bright light and love strong flavours. You might need to move constantly while being unable to tolerate light touch. Working out your own profile is far more useful than general advice.
 
 A simple sensory audit helps. Go through each sense and note what you find hard, what you find soothing, and what you actively look for. Patterns appear quickly, and they point directly at what to change. The [sensory checklist for adults](https://jmstruijk.com/tools/sensory-checklist/) on this site takes you through it sense by sense and prints the result.
 
