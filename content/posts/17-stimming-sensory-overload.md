@@ -105,7 +105,7 @@ Yes. Stimming does not stop in adulthood, although many adults, particularly tho
 
 ### Do people with ADHD stim?
 
-Yes. Stimming is not only an autistic thing. Many people stim, autistic or not. The NHS lists feeling restless among the signs of ADHD in adults, and many people with ADHD describe fidgeting and moving to help them focus. The National Autistic Society notes that autistic people may stim more, and that it may matter more to them.
+Yes. Stimming is not only an autistic thing. Many people stim, autistic or not. The NHS lists feeling restless among the signs of ADHD in adults, and many people with ADHD describe fidgeting and moving to help them focus. The National Autistic Society notes that autistic people may stim more, and that it may matter more to them. ADHD adults get overloaded too, and [ADHD overstimulation](/blog/adhd-overstimulation/) covers how that compares with autistic sensory overload.
 
 ### What are examples of stimming in adults?
 

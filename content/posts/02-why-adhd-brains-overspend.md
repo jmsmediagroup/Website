@@ -30,7 +30,7 @@ If you recognise that, this article is for you. Impulsive spending with ADHD is 
 
 Three things stack up, and they reinforce each other.
 
-The first is stimulation. The way I understand it, buying something gives a small hit of it, and if your brain spends a lot of the day under-stimulated, that hit is doing a job. This is not a proven mechanism, but it fits why my spending clusters around boredom, and why the item itself can feel irrelevant within the hour. The purchase was never the point. The spike was.
+The first is stimulation. The way I understand it, buying something gives a small hit of it, and if your brain spends a lot of the day under-stimulated, that hit is doing a job. This is not a proven mechanism, but it fits why my spending clusters around [boredom](/blog/adhd-boredom/), and why the item itself can feel irrelevant within the hour. The purchase was never the point. The spike was.
 
 The second is how differently a future cost registers. Everyone discounts the future to some degree. A [2016 review of 25 comparisons](https://doi.org/10.1016/j.bpsc.2016.01.007) found people with ADHD discount future money more steeply than people without it, a medium-sized difference. For me that means forty pounds now and forty pounds in three weeks are not really the same number emotionally. The version of you who has to cover the shortfall is an abstraction. The relief is immediate and concrete. That comparison is not a fair fight.
 
