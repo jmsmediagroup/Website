@@ -61,7 +61,7 @@ Cut the list to three. It is often said that too many options cause paralysis, b
 
 Check reversibility explicitly. Many small decisions are easily undone: returns, cancellations, trying again next week. Asking what happens if this is wrong usually produces an answer like I return it, which deflates most of the pressure. Keep the careful deliberation for decisions that are genuinely hard to reverse, which are rarer than they feel.
 
-Automate repeating decisions permanently. Anything you decide more than once a month deserves a default: same lunch, same brand, same supermarket slot. The decision is made once and never again. For me this is where the largest savings are, because recurring decisions are where most of my time went.
+Automate repeating decisions permanently. Anything you decide more than once a month deserves a default: same lunch, same brand, same supermarket slot. The decision is made once and never again. For me this is where the largest savings are, because recurring decisions are where most of my time went. Free time can have a default too: a [dopamine menu](/tools/dopamine-menu/) is a short list of things you enjoy, written in advance, so a free evening starts with a pick from the list.
 
 And accept good enough as a target rather than a compromise. In my experience the pursuit of the best option is what most small decisions founder on, and the gap between the best choice and a decent one at this scale is usually smaller than the cost of finding it.
 

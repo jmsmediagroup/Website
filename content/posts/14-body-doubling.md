@@ -68,7 +68,7 @@ Say the task out loud at the start. Specifically. "I'm going to open the three l
 
 Keep the talking to a minimum during focused tasks. Body doubling turns into socialising very easily, which is pleasant and produces nothing.
 
-Schedule it. The value is partly in the appointment. "We'll do it some time" has the same problem as every other ADHD intention. The [body doubling timer](/tools/body-doubling/) turns the plan into a link you can send, so you both start and stop on the same clock.
+Schedule it. The value is partly in the appointment. "We'll do it some time" has the same problem as every other ADHD intention. The [body doubling timer](/tools/body-doubling/) turns the plan into a link you can send, so you both start and stop on the same clock. If you keep a [dopamine menu](/tools/dopamine-menu/), a body double belongs under sides, the things that make a dull job easier to get through.
 
 Reciprocate if you can. Being someone else's body double costs very little and makes it easier to ask again.
 

@@ -2218,9 +2218,28 @@ DOPAMINE_PATH = "/tools/dopamine-menu/"
 
 DOPAMINE_EXPLAINER = """## What is a dopamine menu?
 
-A dopamine menu is a list of activities that you know lift your mood or your energy, sorted like the courses on a restaurant menu. The name comes from ADHD communities online. It is a planning trick, and the "dopamine" part is shorthand for "things that feel good". It is not a treatment, and it is not meant to change your brain chemistry.
+A dopamine menu is a list of activities that you know lift your mood or your energy, set out like the courses on a restaurant menu: starters, mains, sides, desserts and specials. You write it on a good day, so that on a flat or stuck day you only have to pick from it. It is a planning trick, and the "dopamine" part is shorthand for "things that feel good". It is not a treatment, and it is not meant to change your brain chemistry.
 
-The idea is simple. When you are bored, flat or stuck, you are in the worst state to think of something good to do, so you reach for whatever is nearest, which is usually the phone. A list you wrote on a better day does the thinking for you. You only have to pick.
+The idea is simple. When you are bored, flat or stuck, you are in the worst state to think of something good to do, so you reach for whatever is nearest, which is usually the phone. A list you wrote on a better day does the thinking for you.
+
+## Where the dopamine menu idea comes from
+
+The idea is usually traced to a 2020 video on How to ADHD, Jessica McCabe's YouTube channel. [ADDitude](https://www.additudemag.com/dopamenu-dopamine-menu-adhd-brain/) credits two people with it: Eric Tivers, an ADHD coach, who described it as a way to "separate the planning from the choosing", and McCabe, who suggested laying it out like a restaurant menu with courses. You will also see it written as one word, "dopamenu". By December 2023 a version had gone viral on social media, as two UK professors noted in [The Conversation](https://theconversation.com/dopamine-menus-the-science-behind-the-trend-and-how-it-might-help-people-with-adhd-218970).
+
+Those professors also pointed out that the name rests on a hypothesis, namely that people with ADHD have lower background levels of dopamine. Their own answer to whether there is evidence for dopamine menus was "maybe", and they reasoned from research on the brain's reward system, not from studies of the menu. I could not find a study that has tested a dopamine menu itself. So treat it as a practical list that saves you a decision, and judge it by whether it helps you.
+
+## How to make a dopamine menu, step by step
+
+1. **Pick a good moment.** Write it on a day when you have some energy, because ideas come more easily then than in a slump.
+2. **Brainstorm without sorting.** For ten minutes, write down everything that has made you feel a bit better: alone or with people, indoors or outside, free or paid. Last week is a good place to look. When did you feel most like yourself?
+3. **Cross out the shoulds.** Keep the things that actually work for you, not the ones you think ought to. If something usually leaves you feeling worse afterwards, leave it off.
+4. **Sort what is left into courses.** Quick things are starters and longer ones are mains. Anything that makes a dull job easier is a side, anything easy to overdo is a dessert, and the bigger plans are specials.
+5. **Make each item concrete.** "Music" is vague. "Put on the playlist called Monday" is something you can do without thinking. For desserts, write the limit into the item.
+6. **Keep it short.** Five or six in each course is plenty. A very long menu turns back into a choice you have to make.
+7. **Put it where you will see it.** The fridge, the wall beside your desk, or a photo on your phone's lock screen.
+8. **Use it, then edit it.** Every few weeks, cross out what stopped working and add what you found.
+
+You can do all of this in the builder above, or print the [blank dopamine menu template (PDF)](/assets/downloads/dopamine-menu-template.pdf) and fill it in by hand.
 
 ## The five courses
 
@@ -2234,19 +2253,122 @@ Desserts are the things that are enjoyable but easy to overdo: scrolling, TV, ga
 
 Specials are bigger treats you plan for: a day out, a concert, a meal somewhere new. Having them written down makes them easier to plan.
 
-## How to use it
+## Dopamine menu ideas and examples
 
-Fill it on a good day, when ideas come more easily than they do in a slump. Put down only things that actually work for you, not things you think should. Five or six in each course is plenty.
+These lists are there to borrow from. Take what fits: the ones that belong on your menu are the ones that work for you, so skip anything that doesn't suit your body, your budget or your home.
 
-Then keep it where you will see it at the moment it matters. Print it for the fridge or the desk, or take a photo of it for your phone's lock screen. When you notice you are stuck, press a course in the panel and let it pick, so choosing doesn't become one more decision. Pairing a starter with the [visual timer](/tools/visual-timer/) gives it a natural end.
+### Starter ideas (five minutes or less)
 
-A dopamine menu can help with [ADHD paralysis](/blog/adhd-task-paralysis/) and [choice paralysis](/blog/adhd-decision-paralysis/), because it takes a decision away. If nothing on the list feels good any more, and that has gone on for weeks, that is worth talking to a doctor about. Losing interest in things you used to enjoy can be a sign of depression or [burnout](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/), and a menu won't fix those.
+- Step outside and look at the sky for two minutes
+- One song you love, played loud
+- A glass of cold water
+- Stretch, or do ten star jumps
+- Text a friend something funny
+- Splash your face with cold water
+- Make a hot drink and drink it sitting down
+- Stroke the cat or the dog
+- Open a window and stand by it
+- Doodle on scrap paper
+- Read one poem or one page of a book
+- Look through photos from a good day
+- Water the plants
+- Smell something you like, such as coffee, a candle or fresh herbs
+- Clear one small surface
+
+### Main ideas (longer, and worth it)
+
+- A walk with a podcast or an audiobook
+- Cook a meal you like
+- An hour on a hobby: drawing, knitting, building, music
+- Call or meet a friend
+- Exercise you actually enjoy, like a class, a swim, a bike ride or dancing in the kitchen
+- Go to the library or a bookshop
+- Garden, or repot a plant
+- Play an instrument
+- Bake something
+- A jigsaw or a puzzle book
+- Write in a journal
+- Go somewhere with a view
+- A long bath or shower with music on
+- Take photos on a walk
+- Learn something small: a few chords, words or stitches
+
+### Side ideas (to pair with a boring task)
+
+- A playlist you keep only for chores
+- A podcast or audiobook you only allow yourself during tasks
+- A friend on a call while you both work, or a [body doubling session](/tools/body-doubling/)
+- Something to fidget with
+- Work from a café or a different room
+- A favourite drink beside you
+- A timer, so the task becomes a race
+- Soap that smells good for the washing up
+- Walk around while you are on the phone
+- Comfortable clothes or a blanket
+- A box to tick or a sticker to move at the end
+- A familiar TV series in the background, one you know by heart
+
+### Dessert ideas (with the limit written in)
+
+- One episode, then stop
+- Twenty minutes of a game, timer on
+- Scrolling with a ten-minute timer
+- One video, not the next one
+- A small sweet treat
+- Fifteen minutes on a hobby forum
+- The news headlines, not the comments
+- One round of a phone puzzle game
+
+### Special ideas (bigger treats to plan for)
+
+- A day trip somewhere new
+- A concert, a match or a film at the cinema
+- A meal out
+- A book or a game you have been waiting for
+- A weekend away
+- A class or a workshop
+- A museum or a gallery
+- A picnic with friends
+- A haircut or a massage
+- Tickets for something months away, so there is something to look forward to
+
+## Free printable dopamine menu template (PDF)
+
+If you prefer paper, download the [blank dopamine menu template](/assets/downloads/dopamine-menu-template.pdf). It is a free two-page PDF in US Letter size. Page one has the five courses with lines to write on, and page two has ideas to borrow and a short how-to. Choose "fit to page" in the print dialog to print it on A4. The builder above prints a finished menu as well, laid out on one page.
+
+## How to use your dopamine menu
+
+Keep it where you will see it at the moment it matters. When you notice you are stuck, press a course in the panel and let it pick, so choosing doesn't become one more decision. Pairing a starter with the [visual timer](/tools/visual-timer/) gives it a natural end.
+
+A dopamine menu can help with [ADHD paralysis](/blog/adhd-task-paralysis/) and [choice paralysis](/blog/adhd-decision-paralysis/), because it takes a decision away. When you have spare time and no idea what to do with it, it gives you somewhere to start.
+
+## When a dopamine menu isn't enough
+
+If nothing on the list feels good any more, and that has gone on for weeks, talk to a doctor. The [NHS](https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/) lists losing interest in things you used to enjoy as a symptom of depression, and says to see a GP if symptoms of depression last for most of the day, every day, for more than two weeks. It can also be a sign of [burnout](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/), and a menu won't fix either. If you are having thoughts of ending your life, get help now: call or text 988 in the US, call Samaritans on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](/resources/#crisis).
+
+## Sources
+
+- [Using a Dopamine Menu to Stimulate Your ADHD Brain](https://www.additudemag.com/dopamenu-dopamine-menu-adhd-brain/), Melanie Wolkoff Wachsman, ADDitude. Credits the idea to Eric Tivers and Jessica McCabe.
+- [Dopamine menus: the science behind the trend, and how it might help people with ADHD](https://theconversation.com/dopamine-menus-the-science-behind-the-trend-and-how-it-might-help-people-with-adhd-218970), Colin Davidson and Claire Hutchinson, The Conversation, 11 December 2023.
+- [Symptoms of depression in adults](https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/), NHS.
 
 ## Common questions
 
 ### What should I put on a dopamine menu?
 
-Activities that reliably make you feel a bit better and that you can actually do where you live, with the time and money you have. Movement, music, being outside, making something, talking to someone and small sensory comforts are common choices. Leave off anything that usually leaves you feeling worse afterwards.
+Activities that reliably make you feel a bit better and that you can actually do where you live, with the time and money you have. Movement, music, being outside, making something, talking to someone and small sensory comforts are common choices. Leave off anything that usually leaves you feeling worse afterwards. The idea lists above have more than fifty to borrow from.
+
+### What does a dopamine menu look like?
+
+A single page with five headings and a few short lines under each. A small example: starters, "one song, loud" and "step outside"; mains, "walk with a podcast"; sides, "chore playlist"; desserts, "one episode, then stop"; specials, "cinema on Friday". The [template](/assets/downloads/dopamine-menu-template.pdf) gives you the layout ready to fill in.
+
+### Is there a free dopamine menu template or PDF?
+
+Yes. The [blank dopamine menu template](/assets/downloads/dopamine-menu-template.pdf) on this page is a free printable PDF, with no sign-up. You can also build your menu in the tool above and print that.
+
+### Who came up with the dopamine menu?
+
+It is usually credited to ADHD coach Eric Tivers and Jessica McCabe of How to ADHD, from a 2020 video on her channel. Tivers framed it as separating the planning from the choosing, and McCabe suggested the restaurant menu layout.
 
 ### Is a dopamine menu just for ADHD?
 
@@ -2258,7 +2380,7 @@ Because you will do them anyway, and listing them as desserts with a limit is mo
 
 ### Does a dopamine menu increase dopamine?
 
-The name is a figure of speech. The menu is not designed or tested to change dopamine levels. What it does is remove a decision at a moment when decisions are hard.
+The name is a figure of speech. Nobody has tested whether the menu changes dopamine levels, as far as I could find. What it does is remove a decision at a moment when decisions are hard.
 
 ### Is anything I enter stored or sent anywhere?
 
@@ -2271,7 +2393,8 @@ def render_dopamine_menu(by_book):
     graph = [
         tool_app(url, "Dopamine Menu Builder",
                  "Build a dopamine menu in five courses (starters, mains, sides, desserts, specials), let it "
-                 "pick for you when choosing is hard, and print it as a one-page menu.",
+                 "pick for you when choosing is hard, and print it as a one-page menu, or download a blank "
+                 "printable template.",
                  ["adhd", "executive-dysfunction"]),
         person_node(),
         breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("Dopamine Menu Builder", DOPAMINE_PATH)),
@@ -2280,9 +2403,9 @@ def render_dopamine_menu(by_book):
     return render(
         "dopamine-menu.html",
         nav="/tools/",
-        seo=seo_head("Dopamine Menu Template: Free ADHD Dopamine Menu Builder (Printable)",
-                     "Make an ADHD dopamine menu: starters, mains, sides, desserts and specials, with ideas to "
-                     "start from. It picks for you when you can't choose, and prints for the fridge. Free.",
+        seo=seo_head("Dopamine Menu: Free Template (PDF), Ideas and Examples",
+                     "Make an ADHD dopamine menu: a free printable template, 60 ideas for starters, mains, sides, "
+                     "desserts and specials, and a builder that picks for you when you can't choose.",
                      DOPAMINE_PATH, og_image("tool", "dopamine-menu")),
         schema=schema(graph), explainer=autolink_glossary(body),
         book_cta=book_cta(by_book["adhd-decision-reset"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
@@ -3347,7 +3470,7 @@ TOOLS = [
      "cycles.", "Interactive"),
     (DOPAMINE_PATH, "Dopamine Menu Builder",
      "Write down what lifts you, in five courses, and let it pick for you when choosing is the hard part. "
-     "Prints as a one-page menu.", "Interactive and printable"),
+     "Prints as a one-page menu, with a blank PDF template and 60 ideas.", "Interactive and printable"),
     (SPOON_PATH, "Spoon Theory Planner",
      "Set your spoons for the day, give each activity a cost, count what gives energy back and see whether "
      "the day fits. Prints as a spoon worksheet.", "Interactive and printable"),
