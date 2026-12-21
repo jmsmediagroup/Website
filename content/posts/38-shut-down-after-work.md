@@ -10,7 +10,7 @@ book: adhd-burnout-recovery
 about: [adhd, autism, masking, executive-dysfunction]
 topics: [burnout-and-energy, everyday-adhd]
 related:
-  - autistic-meltdown-vs-shutdown
+  - autistic-shutdown
   - adhd-task-paralysis
   - autistic-burnout-vs-adhd-burnout-vs-depression
 ---
@@ -68,7 +68,7 @@ These overlap and plenty of people get all three, but they are worth telling apa
 | Ordinary tiredness | You want to rest, and resting works | A long or physically hard day | Food, sleep, an early night |
 | Burnout | The flatness does not lift after a weekend or a holiday | Months of demand with too little recovery | Reducing the load itself, which rest alone does not do |
 
-[ADHD task paralysis](/blog/adhd-task-paralysis/), [ADHD shutdown](/blog/adhd-shutdown/) and [autistic shutdown](/blog/autistic-meltdown-vs-shutdown/) each have their own articles if one of these sounds most like you.
+[ADHD task paralysis](/blog/adhd-task-paralysis/), [ADHD shutdown](/blog/adhd-shutdown/) and [autistic shutdown](/blog/autistic-shutdown/) each have their own articles if one of these sounds most like you.
 
 ## Why it happens at home and not at work
 
@@ -144,7 +144,7 @@ A term coined by parenting educator Andrea Loewen Nair for children who hold it 
 
 ### What does restraint collapse look like in autistic adults?
 
-Often a shutdown soon after getting home: speech gets hard, you need quiet and low light, and questions feel impossible to answer. Some people have a meltdown instead. Masking through the day is usually a large part of the cost, which is why it can hit hardest after days that looked easy from outside.
+Often a shutdown soon after getting home: speech gets hard, you need quiet and low light, and questions feel impossible to answer. Some people have a meltdown instead, and the guide to [autistic meltdown vs shutdown](/blog/autistic-meltdown-vs-shutdown/) explains the difference. Masking through the day is usually a large part of the cost, which is why it can hit hardest after days that looked easy from outside.
 
 ### Do ADHD adults get restraint collapse?
 
