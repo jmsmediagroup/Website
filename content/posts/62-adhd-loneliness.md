@@ -50,7 +50,7 @@ The [NHS](https://www.nhs.uk/conditions/adhd-adults/) lists being easily distrac
 
 ### Out of sight, out of mind
 
-ADHD communities often talk about object permanence: the sense that people you don't see regularly drop out of your awareness, even people you love. The phrase is borrowed loosely, and I couldn't find research testing the idea in ADHD adults, but many people say it describes something real for them. In my experience a friend who moves away or changes jobs can slip out of your daily thoughts within weeks, and nothing in your day prompts you to get in touch.
+ADHD communities often talk about [object permanence](/blog/adhd-object-permanence/): the sense that people you don't see regularly drop out of your awareness, even people you love. The phrase is borrowed loosely, and I couldn't find research testing the idea in ADHD adults, but many people say it describes something real for them. In my experience a friend who moves away or changes jobs can slip out of your daily thoughts within weeks, and nothing in your day prompts you to get in touch.
 
 ### Lateness, disorganisation and interrupting
 
