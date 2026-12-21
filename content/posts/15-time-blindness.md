@@ -56,7 +56,7 @@ You have an appointment at three. It is ten in the morning. And the whole day is
 
 It is time blindness turned into anxiety. You know you cannot trust your sense of time, so your brain refuses to let you do anything absorbing. The result is a day spent producing nothing while technically free.
 
-Alarms help here more than anything else, specifically because they let your brain stop guarding the time.
+Alarms help here more than anything else, specifically because they let your brain stop guarding the time. The article on [ADHD waiting mode](/blog/adhd-waiting-mode/) covers why it happens and more ways out of it.
 
 ## What actually helps
 

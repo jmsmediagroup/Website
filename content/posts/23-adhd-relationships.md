@@ -31,7 +31,7 @@ In my experience, ADHD affects relationships less through dramatic events than t
 
 Remembering things is a common way people show love. Remembering a birthday, a favourite food, what someone said last week was worrying them. When an ADHD partner forgets, it is natural to read it as a sign of how much they care.
 
-It usually is not. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) lists being easily distracted or forgetful among the signs of ADHD in adults. Nothing in that list is about affection, and someone can care intensely and still forget.
+It usually is not. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) lists being easily distracted or forgetful among the signs of ADHD in adults. Nothing in that list is about affection, and someone can care intensely and still forget. Many ADHD adults call the version that applies to people [object permanence](/blog/adhd-object-permanence/): a friend you love drops out of mind when they are out of sight.
 
 The same applies to lateness, to tuning out mid-conversation, to unfinished household tasks. Each one looks like a message about priorities. Often it is a message about executive function. Knowing that does not make the behaviour less frustrating, but it does change what the frustration is about.
 

@@ -2,7 +2,7 @@
 
 > J.M. Struijk writes practical books for adults with ADHD, autism, or both. J.M. was diagnosed as an adult with Asperger's (now part of the autism spectrum) and ADHD, and has raised a son alone since the boy was about three. The books come from that experience and from published research. J.M. is not a clinician.
 
-The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 55 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
+The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 57 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
 
 ## Author
 
@@ -92,6 +92,8 @@ Long-form writing on ADHD and autism, from lived experience. Not clinical guidan
 - [ADHD vs OCD: how they differ, where they overlap, and having both](https://jmstruijk.com/blog/adhd-vs-ocd/): ADHD vs OCD in adults: what drives each, why checking, perfectionism and overthinking look alike, how often they occur together, and why both is harder to treat. Published 2026-12-21.
 - [Autistic anxiety in adults: why it is so common, how it looks and what helps](https://jmstruijk.com/blog/autistic-anxiety/): Autistic anxiety in adults: how common it is, why uncertainty, sensory load and masking feed it, how it differs from social anxiety, and adapted therapy. Published 2026-12-21.
 - [Proprioceptive input for adults: heavy work, everyday examples and what the evidence says](https://jmstruijk.com/blog/proprioceptive-input/): Proprioceptive input is what your muscles and joints feel when you push, pull, lift or press. Everyday examples for autistic and ADHD adults, and what the evidence says. Published 2026-12-21.
+- [Object permanence and ADHD: why out of sight is out of mind](https://jmstruijk.com/blog/adhd-object-permanence/): Object permanence ADHD is the popular name for out of sight, out of mind. Adults with ADHD don't lack object permanence. What is going on, and what helps. Published 2026-12-21.
+- [ADHD waiting mode: why one appointment can take your whole day](https://jmstruijk.com/blog/adhd-waiting-mode/): ADHD waiting mode is when a single appointment later in the day stops you doing anything before it. What it is, what research can and can't say, and ways out. Published 2026-12-21.
 - [Autistic shutdown in adults: what it is, the signs, how long it lasts and what helps](https://jmstruijk.com/blog/autistic-shutdown/): An autistic shutdown is an involuntary freeze when overload gets too much: speech, movement and thinking go offline. Signs in adults, causes, and what helps. Published 2026-12-19.
 - [Autistic inertia: why starting, stopping and switching are so hard](https://jmstruijk.com/blog/autistic-inertia/): Autistic inertia is trouble starting, stopping or switching activities, even ones you enjoy. What it feels like, how it differs from ADHD paralysis, what helps. Published 2026-12-19.
 - [Monotropism: the attention tunnel theory of autism, explained for adults](https://jmstruijk.com/blog/monotropism/): Monotropism is a theory that autistic attention is pulled into a few interests at a time. Who proposed it, what it explains in daily life and how people use it. Published 2026-12-19.
@@ -2262,6 +2264,296 @@ Not on its own. Lots of people enjoy heavy work, deep pressure or a hard workout
 
 The evidence is mixed. A trial in adults with depression, bipolar disorder, anxiety or ADHD found weighted chain blankets improved insomnia, while a trial in autistic children found no improvement in sleep, and a 2020 review found too little evidence on insomnia to be sure. Many people simply find them comfortable. An occupational therapist can help you decide whether one is right for you.
 
+## Article: Object permanence and ADHD: why out of sight is out of mind
+
+URL: https://jmstruijk.com/blog/adhd-object-permanence/
+Published: 2026-12-21
+Summary: Object permanence ADHD is the popular name for out of sight, out of mind. Adults with ADHD don't lack object permanence. What is going on, and what helps.
+
+"Object permanence ADHD" is the popular name for the out of sight, out of mind pattern many adults with ADHD know well: if you can't see something, it stops existing in your thoughts, whether it is a bag of spinach, a bill or a friend. The phrase is borrowed from child development, though, and adults with ADHD do not lack object permanence. What people are describing is better explained by differences in working memory and in remembering to do things later, both of which research has found in adults with ADHD.
+
+Knowing which it is changes what helps. Nobody can relearn a stage of infant development, but you can arrange your life so the things that matter stay in view.
+
+### Key takeaways
+
+- Object permanence is a term from developmental psychology for knowing that a thing still exists when it is hidden. Adults with ADHD have it.
+- The everyday phrase describes something real: things you can't see stop coming to mind, so you forget them until something reminds you.
+- Research points to working memory and prospective memory (remembering to act later) rather than to object permanence.
+- It shows up as forgotten food, missed bills, unfinished projects, piles of clothes and friends you haven't messaged in months. None of it means you don't care.
+- The most reliable fix is to keep important things visible and to let reminders do the remembering.
+
+### Do adults with ADHD lack object permanence?
+
+No. Object permanence is a concept from developmental psychology, and it describes a baby coming to understand that an object still exists when it is hidden from view. It goes back to the psychologist Jean Piaget, and researchers still argue about exactly when and how it develops: a [2009 study by Charles and Rivera](https://doi.org/10.1111/j.1467-7687.2009.00844.x) notes that evidence has built up against Piaget's view that its parts develop together. A [2015 review by Bremner, Slater and Johnson](https://doi.org/10.1111/cdep.12098) describes young infants gradually learning to perceive that objects persist behind something that covers them, and argues that these perceptual steps in the first six months likely underpin object permanence later.
+
+An adult with ADHD who forgets the leftovers at the back of the fridge knows perfectly well the leftovers are there if asked. They haven't lost the concept. The leftovers just never come to mind at the moments when they would need to.
+
+A [2017 paper on infant development](https://doi.org/10.1186/s13052-017-0408-2) described object permanence as needing attention to the object and holding it in visual memory, and called it an early stage of working memory development. That gives a useful bridge. In babies the two are linked. In adults with ADHD the part that differs is working memory, which brings us to what the phrase really describes.
+
+I don't think anyone should stop using the phrase. It is quick and widely understood, and it names the experience well. It just helps to know it is a metaphor.
+
+### What people mean by ADHD object permanence
+
+In my experience, when people in ADHD communities talk about object permanence, they mean one of these:
+
+- Things you can't see don't come to mind on their own, so you only think of them when you happen to see them again.
+- Tasks, plans and promises fade from awareness unless something keeps them in front of you.
+- People you aren't currently in contact with drift out of your thoughts, even people you love.
+
+The NHS lists being easily distracted or forgetful, and losing things often, among the [signs of ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/). Out of sight, out of mind is how many of us experience that forgetfulness from the inside. The thing is still stored in memory; what is missing is anything that brings it back into attention.
+
+### How out of sight, out of mind shows up
+
+In my experience the pattern turns up in the same places for most people, and it helps to recognise it rather than treat each case as a separate failing.
+
+Food in the fridge. Whatever is at the front gets eaten. Whatever goes behind it, or into a drawer, or into an opaque tub, gets found three weeks later. Shopping often repeats itself for the same reason: you can't picture what is already in the cupboard, so you buy it again.
+
+Bills and post. A letter in a drawer or an email you've scrolled past has stopped existing as far as your attention goes. Nothing about the bill reminds you it is due. The article on [paying bills on time with ADHD](https://jmstruijk.com/blog/adhd-paying-bills-on-time/) sets out a system that takes remembering out of it.
+
+Projects and hobbies. A half-built model goes back in its box, the box goes on a shelf, and the project ends there. Many of us have a cupboard of abandoned hobbies that ended this way rather than through lost interest.
+
+Clothes and belongings. Clothes in a closed wardrobe get forgotten while the same few on the chair get worn. This is one reason things end up in visible piles: a pile is at least in view. The article on [ADHD doom piles](https://jmstruijk.com/blog/adhd-doom-piles/) covers what happens when those piles take over a room.
+
+Medicines and appointments. A packet in a cupboard is easy to miss for days, and an appointment in a calendar you never open is easy to miss entirely.
+
+People. This is the one that hurts, and it has its own section below.
+
+### Object permanence in relationships and friendships
+
+The relationship version is what many people mean by "ADHD object permanence relationships" or "emotional permanence". A friend moves away, a busy month goes by, and you realise you haven't been in touch for half a year. You didn't stop caring. They simply weren't in front of you, so they didn't come to mind at the moments when you might have reached out.
+
+From the other side it can look very different. A friend who hears nothing for months can reasonably read silence as not caring, and a partner can read forgetting as a sign of priorities. The article on [ADHD in relationships](https://jmstruijk.com/blog/adhd-and-relationships/) goes into how forgetting gets misread as indifference, and what couples can do about it.
+
+"Emotional permanence" usually means something slightly different again: struggling to feel someone's love or connection when they aren't with you. I found no research on it as a concept. It is a community term, and whether it has anything to do with ADHD is an open question.
+
+Some things that help with people, from my own experience:
+
+- Tell close friends about the pattern directly. "If I go quiet, it isn't you. Please nudge me" saves a lot of hurt on both sides.
+- Put people somewhere you will see them. A short list of friends on the fridge or on a phone widget, or a recurring reminder to message one person a week, puts back the cue that silence takes away.
+- Keep reconnecting low-cost. A one-line message after months is better than waiting until you can write the perfect long one, which in my experience is how six months becomes a year.
+
+### Why it happens: working memory and remembering to remember
+
+Two areas of research fit what people describe.
+
+The first is working memory, the system that holds information in mind while you use it. A [2013 meta-analysis of 38 studies](https://doi.org/10.1037/a0032371) found working memory deficits of moderate size in adults with ADHD compared with people without ADHD, in both verbal and visual-spatial working memory, and concluded that these deficits persist into adulthood. The authors also noted that results vary between studies depending on the tasks used. If what is in your head right now is easily displaced, then whatever isn't in front of you is the first thing to go.
+
+The second is prospective memory: remembering to do something at the right moment in the future, such as paying a bill on Friday or calling a friend back. In a [2019 study](https://doi.org/10.1007/s12402-018-0273-x), adults with ADHD showed clear deficits in everyday prospective memory compared with controls, and recalled and carried out fewer of their own real-life intentions. A [2013 study of 45 adults with ADHD](https://doi.org/10.1371/journal.pone.0058338) found the biggest difference was in planning the task, with smaller differences in remembering the plan and carrying it out.
+
+Put together, this fits the out of sight, out of mind experience well. The memory of the thing is stored. What doesn't happen reliably is the thing coming back to mind at the right moment without a cue. A visible object is a cue. A hidden one isn't.
+
+These are lab and diary studies with modest numbers of people, and no study I found looks at "object permanence" in ADHD as such. The link between these findings and the everyday experience is a reasonable reading of them, not a proven mechanism.
+
+### How to work with out of sight, out of mind
+
+The principle is the same everywhere: if you can't rely on things coming to mind, put them where your eyes already go. These are things that work for me and for many people I know. None of them is a treatment.
+
+Visible storage. Open shelves, hooks and labelled baskets keep things in view in a way drawers and cupboards don't. If something matters, it should live somewhere you'll see it daily.
+
+Clear containers. Clear tubs in the fridge and cupboards let you see what you have. Putting the food that needs using up at the front, at eye level, does more than any meal plan for me.
+
+A launch pad by the door. One tray or hook for keys, wallet, medication and anything that needs to leave the house tomorrow. If it isn't on the launch pad, it doesn't come with you.
+
+One visible list. A whiteboard in the kitchen or a note on your phone's home screen beats several lists in apps you never open. Keep it short so you still look at it.
+
+Reminders that interrupt. For anything with a date, set an alarm or calendar alert that makes a noise at the time you need to act, not just at the time it is due. This is the prospective memory job handed to a device.
+
+Bills in one place. The free [Monthly Bill Tracker](https://jmstruijk.com/tools/bill-tracker/) puts every bill and its due date on one sheet you can print and stick up. Autopay for fixed amounts removes the need to remember at all.
+
+Projects left out. If a project matters, leave it visible where possible, even if it looks untidy. A sewing machine left on the table gets used. One put away often doesn't.
+
+A weekly sweep. Once a week, open the places things go to be forgotten: the fridge drawers, the post pile, the bag you carried all week. Ten minutes is enough.
+
+If you aren't sure which parts of everyday organising are hardest for you, the free [executive function checklist](https://jmstruijk.com/tools/executive-function-checklist/) is a way to reflect on it before deciding what to set up first. It isn't a test and doesn't diagnose anything.
+
+When a whole day disappears because you are watching the clock for one appointment, that is a different pattern with its own fixes, covered in [ADHD waiting mode](https://jmstruijk.com/blog/adhd-waiting-mode/).
+
+### When to get help
+
+Out of sight, out of mind is a common part of ADHD and usually responds well to the kind of setup above. The NHS advises seeing a GP if ADHD symptoms are affecting your studies, work or relationships. That includes forgetting that is costing you money, jobs or friendships, or that you have never had assessed. The [adult assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes.
+
+Talk to a doctor sooner if forgetfulness is new or getting worse. The NHS advises seeing a GP if you keep having problems with your memory or they affect your day-to-day life, because [memory loss](https://www.nhs.uk/conditions/memory-loss-amnesia/) can have treatable causes such as stress, anxiety, depression or poor sleep. If you already have a diagnosis and medication, and you notice changes in how well you remember things, raise it with your prescriber rather than adjusting anything yourself.
+
+The NHS also notes that people with ADHD may be more likely to have anxiety and depression. If the guilt about what you've forgotten has turned into persistent low mood, that is worth taking to a GP too. If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](https://jmstruijk.com/resources/#crisis).
+
+### Sources
+
+- [Bremner JG, Slater AM, Johnson SP. Perception of Object Persistence: The Origins of Object Permanence in Infancy. Child Development Perspectives, 2015](https://doi.org/10.1111/cdep.12098).
+- [Charles EP, Rivera SM. Object permanence and method of disappearance: looking measures further contradict reaching measures. Developmental Science, 2009](https://doi.org/10.1111/j.1467-7687.2009.00844.x).
+- [Ryu H, Han G, Choi J, et al. Object permanence and the development of attention capacity in preterm and term infants: an eye-tracking study. Italian Journal of Pediatrics, 2017](https://doi.org/10.1186/s13052-017-0408-2).
+- [Alderson RM, Kasper LJ, Hudec KL, Patros CHG. Attention-deficit/hyperactivity disorder (ADHD) and working memory in adults: a meta-analytic review. Neuropsychology, 2013](https://doi.org/10.1037/a0032371).
+- [Altgassen M, Scheres A, Edel MA. Prospective memory (partially) mediates the link between ADHD symptoms and procrastination. ADHD Attention Deficit and Hyperactivity Disorders, 2019](https://doi.org/10.1007/s12402-018-0273-x).
+- [Fuermaier ABM, Tucha L, Koerts J, et al. Complex Prospective Memory in Adults with Attention Deficit Hyperactivity Disorder. PLoS ONE, 2013](https://doi.org/10.1371/journal.pone.0058338).
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
+- [Memory loss (amnesia)](https://www.nhs.uk/conditions/memory-loss-amnesia/), NHS.
+
+### Common questions
+
+### Is object permanence an ADHD symptom?
+
+Not in the clinical sense. Object permanence is a stage of infant development, and adults with ADHD have it. The everyday phrase describes forgetfulness and out of sight, out of mind, which fit the NHS list of ADHD signs such as being forgetful and losing things often, and research findings on working memory and prospective memory in adults with ADHD.
+
+### Do people with ADHD lack object permanence?
+
+No. They know things still exist when they can't see them. What many find hard is for those things to come to mind at the right moment without a visual reminder. That is a difference in working memory and remembering to act later, not a missing developmental stage.
+
+### Why do I forget about friends when I don't see them?
+
+Because they aren't in front of you to prompt the thought, and many people with ADHD rely on prompts more than others do. It doesn't mean you care less. Telling friends about the pattern and putting regular reminders to get in touch somewhere you'll see them can help a lot.
+
+### What is emotional permanence in ADHD?
+
+It is a community term for difficulty feeling someone's love or connection when they aren't with you. I couldn't find research on it, so it isn't clear whether it is linked to ADHD. If it is causing you real distress in relationships, a therapist can help you look at what is going on.
+
+### How do you deal with out of sight, out of mind?
+
+Keep important things where you will see them: open storage, clear containers, one visible list and a launch pad by the door. Hand time-based remembering to alarms and calendar alerts, and do a short weekly sweep of the places things go to be forgotten.
+
+### Is out of sight, out of mind the same as time blindness?
+
+They are related but different. Out of sight, out of mind is about things and people dropping out of attention. [Time blindness](https://jmstruijk.com/blog/adhd-time-blindness/) is about sensing time passing and estimating how long things take. Many people with ADHD have both.
+
+## Article: ADHD waiting mode: why one appointment can take your whole day
+
+URL: https://jmstruijk.com/blog/adhd-waiting-mode/
+Published: 2026-12-21
+Summary: ADHD waiting mode is when a single appointment later in the day stops you doing anything before it. What it is, what research can and can't say, and ways out.
+
+ADHD waiting mode is when something scheduled later in the day, such as a 3pm appointment, stops you doing anything useful before it. You are free all morning, but you can't settle into anything in case you lose track of time, so the hours go on hovering, checking the clock and small half-tasks until it is time to leave. It is a community term rather than a clinical one, and almost no research has looked at it directly.
+
+What research does exist on time perception, on remembering to act at a set time and on how people with ADHD experience waiting fits the description reasonably well. This page sets out what the term means, what can honestly be said about why it happens, and the things that get many of us out of it.
+
+### Key takeaways
+
+- Waiting mode is a description from ADHD communities, not a diagnosis. The only academic paper I found on PubMed that mentions it is a study of autobiographical ADHD comics.
+- It usually looks like this: one fixed event later in the day, and the hours before it lost to hovering and clock-watching.
+- Research on time perception and on remembering to do things at a set time in ADHD offers a likely explanation, but none of it studies waiting mode as such.
+- What helps most is handing the time-keeping job to something outside your head, so your attention is free to do something else.
+- If waiting mode comes with constant worry that is hard to control, talk to a GP: that can be anxiety, which is treatable.
+
+### What is ADHD waiting mode?
+
+The phrase comes from ADHD communities rather than from clinicians, and in my experience people recognise it as soon as they hear it. You have one thing in the diary: a dentist appointment at three, a call at four, a friend arriving at seven. Until it happens, you feel unable to start anything that matters.
+
+I searched PubMed for the phrase and found a single paper. A [2025 article in Perspectives in Biology and Medicine](https://doi.org/10.1353/pbm.2025.a953457) by Tolani and Venkatesan studies how ADHD artists draw their experience of time in autobiographical comics, and it lists waiting mode alongside time blindness, the now and not now split, and hyperfocus as key parts of that experience. It is a humanities paper reading comics, which is useful for showing the idea is widely shared. It isn't evidence about causes or treatment.
+
+So treat everything below about why it happens as a reasonable reading of related research, not a settled explanation.
+
+### What waiting mode feels like
+
+In my own experience it goes something like this.
+
+You wake up knowing about the 3pm appointment. You think about starting a piece of work, then decide against it, because you might get absorbed and miss the time. You do a few small things instead: emails, the dishwasher, a bit of scrolling. You check the time. It is 10.40. You check again at 10.52. A bigger task seems pointless because you'd only have to stop. By lunch you feel restless and slightly guilty, and by 2pm you are dressed and ready, with an hour to fill. Afterwards you are tired, and the day feels as if it was spent on the appointment, even though the appointment took forty minutes.
+
+Some other things I and people I know have noticed:
+
+- It can be triggered by quite small events: a delivery slot, a phone call, a child's pick-up time.
+- An evening event can spoil the whole day before it, and an early-morning one can spoil the night before.
+- The waiting is tiring, even though nothing much happens.
+- It feels irrational to the person having it, which adds frustration on top.
+
+### Why does waiting mode happen?
+
+Because waiting mode hasn't been studied, nobody can say for certain. Three areas of research seem relevant.
+
+### Sensing time
+
+Many people with ADHD describe trouble sensing time passing and estimating how long things take, usually called [time blindness](https://jmstruijk.com/blog/adhd-time-blindness/). The research is mixed. A [2023 review of time perception in adult ADHD](https://doi.org/10.3390/ijerph20043098) found that some studies show clear problems with time estimation and time management while others find no clear link, and that there are very few studies. A [2021 review by Weissenberger and colleagues](https://doi.org/10.12659/MSM.933766) went further, arguing that differences in time perception are a central symptom in adults with ADHD, including a sense of time moving faster that causes problems with tasks that depend on keeping track of time ahead.
+
+If you have learned from experience that your sense of time can't be trusted, refusing to start anything absorbing before a fixed appointment makes a kind of sense. Your brain is protecting the appointment the only way it can, by staying on guard.
+
+### Remembering to act at the right time
+
+Psychologists call remembering to do something in the future prospective memory, and the version tied to a clock time is time-based prospective memory. A [2025 study](https://doi.org/10.1038/s41598-025-08944-w) describes it as a skill generally weaker in people with ADHD. Its own participants were children aged 9 to 13, tested with a virtual reality task. Children with ADHD did worse at doing things at the right time, and the difference came from how strategically they checked the clock, not from how often they checked it overall. The authors point out that monitoring strategies can be trained.
+
+That study was in children, so it can only hint at what happens in adults. But it fits the waiting-mode pattern: lots of clock-checking that doesn't actually make you feel safe.
+
+### How waiting itself feels
+
+One long-running line of ADHD research looks at "delay aversion": the idea that, for many people with ADHD, waiting carries a negative emotional charge, so they try to escape or avoid it. When the delay can't be avoided, the theory says people look for activity or distraction to make the time feel shorter. In a [2018 Danish study](https://doi.org/10.1093/ijnp/pyy070), adults with ADHD reported far more delay aversion than adults without ADHD. That research is mainly about choosing between smaller rewards now and larger ones later, not about appointments, so it is a partial fit at best. It may help explain why waiting mode feels so unpleasant, rather than restful.
+
+### Anxiety
+
+The NHS notes that people with ADHD [may be more likely to have anxiety](https://www.nhs.uk/conditions/adhd-adults/). For some people, waiting mode is mostly a worry about being late, and for others the worry has spread far beyond appointments. If you feel anxious most of the time and it is affecting your everyday life, the NHS describes that as more likely to be [generalised anxiety disorder](https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder/overview/), which is treatable and worth seeing a GP about.
+
+### Waiting mode, time blindness and task paralysis
+
+These three overlap, and it helps to know which one you are dealing with, because the fixes differ.
+
+- [Time blindness](https://jmstruijk.com/blog/adhd-time-blindness/) is losing track of time: being late because 9:52 arrived without you noticing.
+- Waiting mode is the opposite problem in practice: watching the time so closely that you can't do anything else.
+- [Task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/) is being stuck at the start of a task even when nothing else is scheduled.
+
+Waiting mode often borrows from both of the others. The fear of time blindness is what keeps you on guard, and the difficulty starting is what stops you using the time you have.
+
+The [out of sight, out of mind](https://jmstruijk.com/blog/adhd-object-permanence/) pattern is something different again: things and people dropping out of attention when you can't see them. It is about forgetting, where waiting mode is about being unable to stop remembering.
+
+### How to get out of waiting mode
+
+The common thread is to make the appointment someone else's job: an alarm's, a timer's, a written plan's. Then your attention is free for something else. These come from my experience and that of people I know. Try one or two, not all of them at once.
+
+Set the leaving alarm first thing. Work out when you need to walk out of the door, not when the appointment starts, and set an alarm for then plus a warning alarm fifteen minutes before. Do it in the morning, as the first thing. Once the alarm exists, you can tell yourself the clock is covered.
+
+Say it out loud or write it down. "The alarm will tell me at 2.20. Until then I'm free." It sounds silly. In my experience putting it into words is what lets the brain stand down.
+
+Use a visible countdown. A timer that shows time draining away in colour lets you see how much space you have without calculating. The free [visual timer](https://jmstruijk.com/tools/visual-timer/) runs full screen in a browser. Set it for the block before your leaving alarm and leave it on a second screen or a phone stand.
+
+Plan the before-block in advance. Choose one or two specific things to do before the appointment, ideally the night before. A vague "I'll get some work done" tends to become hovering. If you can't get started, the [task initiation worksheet](https://jmstruijk.com/tools/task-initiation-worksheet/) walks you through a first step small enough to begin.
+
+Pick tasks that are easy to stop. A task you can drop mid-way without losing much, such as sorting post, cooking, a walk or a chapter of a book, is safer in waiting mode than writing a report. Save deep work for days without appointments.
+
+Check the clock on purpose, not constantly. Decide when you will check, for example on the hour until the last hour, then every fifteen minutes. This is a home version of the strategic monitoring the 2025 study described, not a tested method, but it replaces random checking with a plan.
+
+Arrange the diary around it. If you can choose, book appointments early in the day so the waiting is short, and put several on the same day. One afternoon gone is better than three.
+
+Get there early and do the task there. Some people leave much earlier than they need to and bring something to do in the waiting room or a café nearby. Once you are in the right place, the risk of missing it has gone, and so has much of the guarding.
+
+Work alongside someone. Having another person present, in person or online, can make starting easier. The [body doubling timer](https://jmstruijk.com/tools/body-doubling/) runs a focus session with a clear end time.
+
+Go easier on yourself afterwards. If you lose a day to waiting mode, note what triggered it and what you might try next time. In my experience, being angry at yourself does nothing for the next one.
+
+### When to get help
+
+Many adults with ADHD describe waiting mode, and on its own it isn't a sign that something is seriously wrong. Talk to a GP or doctor if:
+
+- it is costing you work, study or relationships, and you have never been assessed for ADHD. The NHS advises seeing a GP when ADHD symptoms affect your studies, work or relationships, and the [adult assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes;
+- the worry is constant, hard to control and not limited to appointments, which can be an anxiety disorder;
+- you already have a diagnosis and waiting mode is getting worse. If you take ADHD medication, talk to your prescriber rather than changing anything yourself.
+
+The NHS also notes that people with ADHD are more likely to have depression and are at higher risk of suicide. If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](https://jmstruijk.com/resources/#crisis).
+
+### Sources
+
+- [Tolani P, Venkatesan S. The Time We See: ADHD, Neuroqueer Temporality, and Graphic Medicine. Perspectives in Biology and Medicine, 2025](https://doi.org/10.1353/pbm.2025.a953457).
+- [Mette C. Time Perception in Adult ADHD: Findings from a Decade, A Review. International Journal of Environmental Research and Public Health, 2023](https://doi.org/10.3390/ijerph20043098).
+- [Weissenberger S, Schonova K, Büttiker P, et al. Time Perception is a Focal Symptom of Attention-Deficit/Hyperactivity Disorder in Adults. Medical Science Monitor, 2021](https://doi.org/10.12659/MSM.933766).
+- [Seesjärvi E, Zuber S, Joly-Burra E, Kliegel M, Salmi J. A naturalistic virtual reality task reveals difficulties in time-based prospective memory and strategic time-monitoring in children with ADHD. Scientific Reports, 2025](https://doi.org/10.1038/s41598-025-08944-w).
+- [Low AM, le Sommer J, Vangkilde S, et al. Delay Aversion and Executive Functioning in Adults With Attention-Deficit/Hyperactivity Disorder: Before and After Stimulant Treatment. International Journal of Neuropsychopharmacology, 2018](https://doi.org/10.1093/ijnp/pyy070).
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
+- [Generalised anxiety disorder (GAD)](https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder/overview/), NHS.
+
+### Common questions
+
+### What is ADHD waiting mode?
+
+It is when an appointment or event later in the day stops you doing anything productive before it, because you can't settle while you are keeping track of the time. The hours before it go on hovering and checking the clock. It is a community term, not a diagnosis.
+
+### Is waiting mode a real thing?
+
+The experience is widely reported, but it hasn't been studied as such. The only academic paper I found that mentions it analyses ADHD comics. Research on time perception, time-based prospective memory and how people with ADHD experience waiting suggests plausible reasons for it, though none of it tests waiting mode directly.
+
+### Why can't I do anything before an appointment?
+
+For many people with ADHD it comes from not trusting their sense of time. Starting something absorbing feels risky because you might lose track and miss the appointment, so you stay on guard all day instead. Waiting can also feel unpleasant in itself, which makes the hours drag.
+
+### How do I get out of waiting mode?
+
+Set a leaving alarm early in the day so the clock is handled, plan one or two easy-to-stop tasks for the time before, and use a visible countdown timer. Booking appointments early in the day or grouping them together also reduces how many days it takes.
+
+### Is ADHD waiting mode anxiety?
+
+It can involve anxiety about being late, but it isn't the same as an anxiety disorder. If you feel anxious most of the time, about many things, and it is affecting your daily life, the NHS suggests seeing a GP, because that may be generalised anxiety disorder, which can be treated.
+
 ## Article: Autistic shutdown in adults: what it is, the signs, how long it lasts and what helps
 
 URL: https://jmstruijk.com/blog/autistic-shutdown/
@@ -3963,7 +4255,7 @@ The way out is to make the next step much smaller than "sort out my finances". L
 
 The goal is not to get better at remembering. It is to have less to remember. In rough order of how much risk each removes:
 
-Get every bill onto one list. Each bill, the amount, the day it is due, and how it is paid. While bills live in your head you only ever see the ones you happen to recall, and the ones you forget are exactly the ones that cost you. The free [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/) has a bills list built for this, with a column for what is already on autopay, and the [Monthly Bill Tracker](https://jmstruijk.com/tools/bill-tracker/) lets you tick each bill off as it is paid and prints a twelve-month sheet.
+Get every bill onto one list. Each bill, the amount, the day it is due, and how it is paid. While bills live in your head you only ever see the ones you happen to recall, and the ones you forget are exactly the ones that cost you. That is the [out of sight, out of mind side of ADHD](https://jmstruijk.com/blog/adhd-object-permanence/) at its most expensive. The free [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/) has a bills list built for this, with a column for what is already on autopay, and the [Monthly Bill Tracker](https://jmstruijk.com/tools/bill-tracker/) lets you tick each bill off as it is paid and prints a twelve-month sheet.
 
 Put fixed amounts on autopay. Rent, phone, insurance, subscriptions you mean to keep: anything that costs the same each month can leave your account without you. Every bill you move is a due date you never have to think about again.
 
@@ -4806,7 +5098,7 @@ Most of the long-term improvement comes from having fewer objects without a fixe
 
 Give the recurring offenders a home that requires no thought: a hook by the door for keys, a dish for the things that come out of pockets, one drawer for cables. The objects that generate piles are usually the same twenty things over and over.
 
-Keep a tray or bowl as a deliberate landing spot and empty it on a fixed day. A sanctioned pile with a scheduled end is a very different thing from an unsanctioned one that grows. If you want that fixed day written down, the [ADHD cleaning checklist](https://jmstruijk.com/tools/adhd-cleaning-checklist/) puts a weekly basket sort into a cleaning schedule, with every job split into small steps.
+Keep a tray or bowl as a deliberate landing spot and empty it on a fixed day. A sanctioned pile with a scheduled end is a very different thing from an unsanctioned one that grows. An open tray also keeps things in view, which matters if [out of sight means out of mind](https://jmstruijk.com/blog/adhd-object-permanence/) for you. If you want that fixed day written down, the [ADHD cleaning checklist](https://jmstruijk.com/tools/adhd-cleaning-checklist/) puts a weekly basket sort into a cleaning schedule, with every job split into small steps.
 
 Lower the bar for what counts as putting something away. A clothes rail or a single basket for worn-but-not-dirty clothes solves the chair for a lot of people, because the chair exists precisely because those clothes have no category.
 
@@ -6952,7 +7244,7 @@ You have an appointment at three. It is ten in the morning. And the whole day is
 
 It is time blindness turned into anxiety. You know you cannot trust your sense of time, so your brain refuses to let you do anything absorbing. The result is a day spent producing nothing while technically free.
 
-Alarms help here more than anything else, specifically because they let your brain stop guarding the time.
+Alarms help here more than anything else, specifically because they let your brain stop guarding the time. The article on [ADHD waiting mode](https://jmstruijk.com/blog/adhd-waiting-mode/) covers why it happens and more ways out of it.
 
 ### What actually helps
 
@@ -7092,7 +7384,7 @@ The quick fixes get you through an afternoon. These make the afternoons less fre
 
 - Fewer decisions per day. Repeat meals, keep a default outfit, pay bills on autopay, keep a short list of go-to activities for when you have spare time. The [dopamine menu builder](https://jmstruijk.com/tools/dopamine-menu/) is one way to make that list in advance, so a free hour does not start with a decision.
 - Break tasks down while you are not stuck. Splitting a job into steps is much easier on a good day than in the middle of a freeze. Keep the broken-down version where you will see it.
-- Outside structure. Deadlines, appointments, a regular body-doubling session, a friend who checks in. External pressure supplies the push an ADHD brain often does not generate on its own.
+- Outside structure. Deadlines, appointments, a regular body-doubling session, a friend who checks in. External pressure supplies the push an ADHD brain often does not generate on its own. An appointment can also work against you, when [waiting mode](https://jmstruijk.com/blog/adhd-waiting-mode/) stops you starting anything in the hours before it.
 - Less shame. Believing you are lazy leads to more pressure and self-criticism, which puts more emotional weight on the task and makes the paralysis worse. Treating it as a known feature of how your brain starts things is more accurate, and it takes some of the weight off.
 - Treatment for ADHD itself. If you have ADHD, or think you might, treatment can help with the underlying difficulty. NIMH lists medication and psychosocial interventions such as cognitive behavioural therapy among the standard ADHD treatments. Whether medication helps with starting tasks varies from person to person, and is a question for the clinician who prescribes it.
 
@@ -7814,7 +8106,7 @@ In my experience, ADHD affects relationships less through dramatic events than t
 
 Remembering things is a common way people show love. Remembering a birthday, a favourite food, what someone said last week was worrying them. When an ADHD partner forgets, it is natural to read it as a sign of how much they care.
 
-It usually is not. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) lists being easily distracted or forgetful among the signs of ADHD in adults. Nothing in that list is about affection, and someone can care intensely and still forget.
+It usually is not. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) lists being easily distracted or forgetful among the signs of ADHD in adults. Nothing in that list is about affection, and someone can care intensely and still forget. Many ADHD adults call the version that applies to people [object permanence](https://jmstruijk.com/blog/adhd-object-permanence/): a friend you love drops out of mind when they are out of sight.
 
 The same applies to lateness, to tuning out mid-conversation, to unfinished household tasks. Each one looks like a message about priorities. Often it is a message about executive function. Knowing that does not make the behaviour less frustrating, but it does change what the frustration is about.
 
