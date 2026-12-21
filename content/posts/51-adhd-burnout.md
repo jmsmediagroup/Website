@@ -59,7 +59,7 @@ Emotional:
 Thinking:
 
 - Starting anything feels impossible, including small tasks, a step beyond ordinary [task paralysis](/blog/adhd-task-paralysis/).
-- Brain fog: reading the same paragraph three times, losing words, losing track mid-sentence.
+- Brain fog: reading the same paragraph three times, losing words, losing track mid-sentence. [ADHD brain fog](/blog/adhd-brain-fog/) has other causes too, some of which need a doctor.
 - The tricks that used to work, like deadlines, novelty, lists and coffee, stop working.
 - Interests that used to pull you in feel flat.
 - More [shutdowns](/blog/adhd-shutdown/), set off by less.

@@ -44,7 +44,7 @@ And the racing mind. Lying down in a dark, quiet room removes the input that was
 
 ## Why it matters so much
 
-The [NHS](https://www.nhs.uk/conditions/insomnia/) lists feeling tired and irritable, and finding it hard to concentrate, among the effects of insomnia. Those land on top of the attention problems ADHD already brings. In my experience a bad night can make the next day feel like a much more severe version of ADHD.
+The [NHS](https://www.nhs.uk/conditions/insomnia/) lists feeling tired and irritable, and finding it hard to concentrate, among the effects of insomnia. Those land on top of the attention problems ADHD already brings. In my experience a bad night can make the next day feel like a much more severe version of ADHD, and it is one of the first things to rule out with [ADHD brain fog](/blog/adhd-brain-fog/).
 
 It also compounds. A tired day produces less, which creates more pressure, which leaves less unclaimed time, which makes the evening feel more precious, which pushes bedtime later.
 
