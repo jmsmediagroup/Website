@@ -768,9 +768,9 @@ def signup_box(heading="The free toolkit", form_id="signup"):
         <p class="fine">We'll email you the toolkit, then occasional emails about ADHD, autism and new books. Every email has a one-click unsubscribe link. <a href="/toolkit/" style="color:#fff;text-decoration:underline">What is in the toolkit</a> · <a href="/privacy/" style="color:#fff;text-decoration:underline">Privacy</a></p>
       </div>
       <div>
-        <form class="signup-form" action="/api/subscribe" method="post" novalidate>
+        <form class="signup-form" action="https://assets.mailerlite.com/jsonp/2355039/forms/187741124946823019/subscribe" method="post" novalidate>
           <label for="{id}-email">Email address</label>
-          <input type="email" id="{id}-email" name="email" autocomplete="email" placeholder="you@example.com" required>
+          <input type="email" id="{id}-email" name="fields[email]" autocomplete="email" placeholder="you@example.com" required>
           <button type="submit">Send me the toolkit</button>
         </form>
         <p class="form-status" role="status" aria-live="polite"></p>

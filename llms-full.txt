@@ -246,7 +246,7 @@ If you are only starting to wonder, read [what online tests can tell you](https:
 
 URL: https://jmstruijk.com/topics/autism/
 
-Most writing about autism describes it from the outside, in terms of what other people can observe. This collection tries to describe it from the inside: what masking costs, why a noisy office can be harder than the work itself, what a [shutdown](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/) feels like, and why a day that looked easy can take three days to recover from.
+Most writing about autism describes it from the outside, in terms of what other people can observe. This collection tries to describe it from the inside: what masking costs, why a noisy office can be harder than the work itself, what a [shutdown](https://jmstruijk.com/blog/autistic-shutdown/) feels like, and why a day that looked easy can take three days to recover from.
 
 Many of the adults these articles are written for were identified late, often after decades of camouflaging so effectively that even they did not see it. For them, the useful questions are rarely about deficits. They are about cost and fit: where the effort is going, which environments drain it fastest, and what changes make daily life less expensive to run.
 
@@ -2211,7 +2211,7 @@ The signs people describe most often:
 - Exhaustion that a night's sleep or a weekend doesn't touch.
 - Losing skills you had. Speech can get harder, and so can cooking, washing, paperwork or remembering things.
 - Lower tolerance for noise, light, touch, smells and crowds, including ones you used to manage.
-- More meltdowns and [shutdowns](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/), set off by less than before.
+- More [meltdowns and shutdowns](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/), set off by less than before.
 - Masking stops working. Small talk, eye contact and keeping your face right become impossible to keep up.
 - Withdrawing from people, plans and messages.
 - Needing more stimming, more routine and more time alone just to get through the day.
@@ -6350,7 +6350,7 @@ And plan around big days honestly. A wedding, a conference, an office party will
 
 ### When to get help
 
-Stimming, and some overload, are an ordinary part of autistic life. It is worth talking to a GP if overload is stopping you working, going out or looking after yourself, or if you are having meltdowns or [shutdowns](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/) much more often than you used to, which can be a sign of [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/). If a stim is hurting you, such as skin picking or head banging, the National Autistic Society suggests looking for the cause of the distress and a safer stim that does the same job, and a doctor can help with that. If you think you might be autistic and have never been assessed, the [adult assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes.
+Stimming, and some overload, are an ordinary part of autistic life. It is worth talking to a GP if overload is stopping you working, going out or looking after yourself, or if you are having meltdowns or [shutdowns](https://jmstruijk.com/blog/autistic-shutdown/) much more often than you used to, which can be a sign of [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/). If a stim is hurting you, such as skin picking or head banging, the National Autistic Society suggests looking for the cause of the distress and a safer stim that does the same job, and a doctor can help with that. If you think you might be autistic and have never been assessed, the [adult assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes.
 
 ### Sources
 

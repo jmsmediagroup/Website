@@ -1,5 +1,7 @@
-// Email sign-up for the free toolkit. Posts to /api/subscribe (worker.js), which adds the address
-// to MailerLite; MailerLite then sends the toolkit email. On the toolkit page a successful sign-up
+// Email sign-up for the free toolkit. Posts straight from the browser to the public endpoint of
+// MailerLite's embedded form "Lead Magnet" (the form's action), as MailerLite's own embed code does.
+// That form adds the address to the JMStruijk Readers group with double opt-in; once confirmed,
+// MailerLite's automation sends the toolkit email. (A Worker cannot do this: MailerLite answers 403.) On the toolkit page a successful sign-up
 // also shows the download links that are marked data-after-signup.
 document.querySelectorAll('form.signup-form').forEach((form) => {
   const button = form.querySelector('button');
@@ -31,13 +33,13 @@ document.querySelectorAll('form.signup-form').forEach((form) => {
     button.textContent = 'Sending…';
     say('', true);
     try {
-      const res = await fetch('/api/subscribe', {
+      const res = await fetch(form.action, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email }),
+        headers: { Accept: 'application/json' },
+        body: new URLSearchParams({ 'fields[email]': email, 'ml-submit': '1', anticsrf: 'true' }),
       });
       const data = await res.json().catch(() => ({}));
-      if (res.ok) {
+      if (res.ok && data.success) {
         form.reset();
         say('Thank you. Check your inbox for an email asking you to confirm your address; the toolkit arrives once you click it. Look in your spam folder if it does not show up.', true);
         document.querySelectorAll('[data-after-signup]').forEach((el) => {
@@ -45,7 +47,7 @@ document.querySelectorAll('form.signup-form').forEach((form) => {
           if (!el.dataset.shown) { el.dataset.shown = '1'; el.focus({ preventScroll: false }); }
         });
       } else {
-        say(data.error || 'Something went wrong. Please try again.', false);
+        say('That did not work. Please check the address and try again.', false);
       }
     } catch (err) {
       say('The connection failed. Please try again.', false);

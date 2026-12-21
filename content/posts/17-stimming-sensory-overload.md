@@ -88,7 +88,7 @@ And plan around big days honestly. A wedding, a conference, an office party will
 
 ## When to get help
 
-Stimming, and some overload, are an ordinary part of autistic life. It is worth talking to a GP if overload is stopping you working, going out or looking after yourself, or if you are having meltdowns or [shutdowns](/blog/autistic-meltdown-vs-shutdown/) much more often than you used to, which can be a sign of [autistic burnout](/blog/autistic-burnout/). If a stim is hurting you, such as skin picking or head banging, the National Autistic Society suggests looking for the cause of the distress and a safer stim that does the same job, and a doctor can help with that. If you think you might be autistic and have never been assessed, the [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes.
+Stimming, and some overload, are an ordinary part of autistic life. It is worth talking to a GP if overload is stopping you working, going out or looking after yourself, or if you are having meltdowns or [shutdowns](/blog/autistic-shutdown/) much more often than you used to, which can be a sign of [autistic burnout](/blog/autistic-burnout/). If a stim is hurting you, such as skin picking or head banging, the National Autistic Society suggests looking for the cause of the distress and a safer stim that does the same job, and a doctor can help with that. If you think you might be autistic and have never been assessed, the [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes.
 
 ## Sources
 

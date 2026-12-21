@@ -41,7 +41,7 @@ The signs people describe most often:
 - Exhaustion that a night's sleep or a weekend doesn't touch.
 - Losing skills you had. Speech can get harder, and so can cooking, washing, paperwork or remembering things.
 - Lower tolerance for noise, light, touch, smells and crowds, including ones you used to manage.
-- More meltdowns and [shutdowns](/blog/autistic-meltdown-vs-shutdown/), set off by less than before.
+- More [meltdowns and shutdowns](/blog/autistic-meltdown-vs-shutdown/), set off by less than before.
 - Masking stops working. Small talk, eye contact and keeping your face right become impossible to keep up.
 - Withdrawing from people, plans and messages.
 - Needing more stimming, more routine and more time alone just to get through the day.
