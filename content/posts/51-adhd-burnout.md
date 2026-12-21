@@ -98,8 +98,6 @@ There is no research figure. No study has measured how long ADHD burnout lasts, 
 
 In my own book I give rough ranges from my experience, not from research: a few weeks if you catch it early and the load really comes down, one to three months for a full burnout, and several months or longer after a complete crash, with concentration and stress tolerance sometimes lagging after that. Yours may be shorter or longer.
 
-What made the biggest difference for me was whether the cause changed. Going back to the same workload and the same pace as soon as I felt slightly better restarted the clock every time.
-
 ## ADHD burnout recovery: what helps
 
 None of this has been tested as a treatment for ADHD burnout. These are the steps that follow from the research above and from my own recoveries.
