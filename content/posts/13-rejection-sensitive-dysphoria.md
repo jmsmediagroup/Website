@@ -47,7 +47,7 @@ People-pleasing is a disguise many people describe. If disapproval hurts that mu
 
 Perfectionism is another. Work gets polished far past the point of usefulness because handing it in means exposing it to judgement. Or it never gets handed in at all.
 
-Avoidance is the quietest one. Not applying for the job. Not sending the message. Not starting the project, the relationship, the hobby, because trying means the possibility of failing, and failing means the burn. From outside this reads as a lack of ambition. From inside it is a reasonable calculation by someone who knows exactly how much it will hurt.
+Avoidance is the quietest one. Not applying for the job. Not sending the message. Not starting the project, the relationship, the hobby, because trying means the possibility of failing, and failing means the burn. From outside this reads as a lack of ambition. From inside it is a reasonable calculation by someone who knows exactly how much it will hurt, and when the avoided task is your own slip, it can feed an [ADHD shame spiral](/blog/adhd-shame-spiral/).
 
 And sometimes it looks like anger. The pain turns outward, fast, at whoever triggered it. That tends to damage the relationships the sensitivity was trying to protect, which then feeds more fear of rejection. If anger is the main way it shows up for you, the article on [ADHD rage](/blog/adhd-rage/) goes into it.
 

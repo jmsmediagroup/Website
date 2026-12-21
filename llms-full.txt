@@ -2,7 +2,7 @@
 
 > J.M. Struijk writes practical books for adults with ADHD, autism, or both. J.M. was diagnosed as an adult with Asperger's (now part of the autism spectrum) and ADHD, and has raised a son alone since the boy was about three. The books come from that experience and from published research. J.M. is not a clinician.
 
-The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 55 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
+The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 57 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
 
 ## Author
 
@@ -92,6 +92,8 @@ Long-form writing on ADHD and autism, from lived experience. Not clinical guidan
 - [ADHD vs OCD: how they differ, where they overlap, and having both](https://jmstruijk.com/blog/adhd-vs-ocd/): ADHD vs OCD in adults: what drives each, why checking, perfectionism and overthinking look alike, how often they occur together, and why both is harder to treat. Published 2026-12-21.
 - [Autistic anxiety in adults: why it is so common, how it looks and what helps](https://jmstruijk.com/blog/autistic-anxiety/): Autistic anxiety in adults: how common it is, why uncertainty, sensory load and masking feed it, how it differs from social anxiety, and adapted therapy. Published 2026-12-21.
 - [Proprioceptive input for adults: heavy work, everyday examples and what the evidence says](https://jmstruijk.com/blog/proprioceptive-input/): Proprioceptive input is what your muscles and joints feel when you push, pull, lift or press. Everyday examples for autistic and ADHD adults, and what the evidence says. Published 2026-12-21.
+- [ADHD shame spiral: why ADHD and shame go together, and how to interrupt it](https://jmstruijk.com/blog/adhd-shame-spiral/): An ADHD shame spiral is when one slip becomes a verdict on who you are, and hiding from it causes the next slip. Why ADHD adults are prone, shame vs guilt, and what helps. Published 2026-12-21.
+- [ADHD loneliness: why adults with ADHD feel isolated, and how to stay connected](https://jmstruijk.com/blog/adhd-loneliness/): Adults with more ADHD symptoms are more likely to feel lonely. What the research says, why friendships drift, needing time alone vs being lonely, and ways to keep in touch. Published 2026-12-21.
 - [Autistic shutdown in adults: what it is, the signs, how long it lasts and what helps](https://jmstruijk.com/blog/autistic-shutdown/): An autistic shutdown is an involuntary freeze when overload gets too much: speech, movement and thinking go offline. Signs in adults, causes, and what helps. Published 2026-12-19.
 - [Autistic inertia: why starting, stopping and switching are so hard](https://jmstruijk.com/blog/autistic-inertia/): Autistic inertia is trouble starting, stopping or switching activities, even ones you enjoy. What it feels like, how it differs from ADHD paralysis, what helps. Published 2026-12-19.
 - [Monotropism: the attention tunnel theory of autism, explained for adults](https://jmstruijk.com/blog/monotropism/): Monotropism is a theory that autistic attention is pulled into a few interests at a time. Who proposed it, what it explains in daily life and how people use it. Published 2026-12-19.
@@ -2262,6 +2264,315 @@ Not on its own. Lots of people enjoy heavy work, deep pressure or a hard workout
 
 The evidence is mixed. A trial in adults with depression, bipolar disorder, anxiety or ADHD found weighted chain blankets improved insomnia, while a trial in autistic children found no improvement in sleep, and a 2020 review found too little evidence on insomnia to be sure. Many people simply find them comfortable. An occupational therapist can help you decide whether one is right for you.
 
+## Article: ADHD shame spiral: why ADHD and shame go together, and how to interrupt it
+
+URL: https://jmstruijk.com/blog/adhd-shame-spiral/
+Published: 2026-12-21
+Summary: An ADHD shame spiral is when one slip becomes a verdict on who you are, and hiding from it causes the next slip. Why ADHD adults are prone, shame vs guilt, and what helps.
+
+An ADHD shame spiral is what happens when one ordinary ADHD slip, a missed deadline, a forgotten birthday, an email left for three weeks, turns into a verdict on who you are. "I forgot" becomes "I am useless", the feeling makes you hide from the thing you forgot, and the hiding causes the next slip. It is an informal name, not a diagnosis, but research does show that adults with ADHD tend to have lower self-esteem, report a lot of criticism, and often absorb the stereotypes about ADHD, which is the ground shame grows in.
+
+### Key takeaways
+
+- A shame spiral starts with a small, specific mistake and turns it into a global judgement about yourself. Shame then pushes you to hide or avoid, which tends to produce more of the same mistakes.
+- Research links adult ADHD with lower self-esteem, frequent criticism from others, and internalised stigma. Studies that measure shame itself in ADHD adults are still few.
+- Guilt is about something you did ("I missed the call"). Shame is about who you are ("I'm hopeless"). Guilt tends to lead to repair, while shame tends to lead to hiding.
+- Shame overlaps with rejection sensitivity, emotional dysregulation, task paralysis and night-time overthinking, and each can feed the others.
+- If shame comes with persistent low mood, or thoughts of harming yourself, that needs help from a doctor or a crisis line.
+
+### What an ADHD shame spiral is
+
+The pattern usually goes something like this. You notice a slip: the parking fine you forgot to pay is now double, or a friend mentions the message you never answered. A jolt of heat, then a sentence in your head that is about you rather than the fine: "Why am I like this?", "Everyone else manages", "I ruin everything". Looking at the problem now means looking at that sentence, so you put it off. The fine grows, the friend goes quiet, and the next reminder lands on a bigger bruise.
+
+Psychologists have studied shame for decades, mostly outside ADHD. In a 2007 review, June Tangney and colleagues describe shame as a negative judgement of the whole self, and note that it usually comes with a sense of shrinking, of feeling worthless and powerless, and of feeling exposed, even when nobody else is watching. They also describe what shame makes people want to do: deny, hide or escape the situation that set it off.
+
+That last part is what turns a feeling into a spiral. With ADHD, the thing you want to escape is very often a task: the form, the bill, the reply, the pile. Escaping it is exactly what lets it grow.
+
+### Why ADHD and shame go together
+
+There isn't one cause, and research on shame in ADHD adults specifically is thin. A few lines of evidence point the same way, though.
+
+### A lifetime of criticism
+
+In a 2022 study, Danielle Beaton and colleagues asked 162 adults with ADHD or high ADHD traits to write about their experiences of criticism. Inattention-related things such as disorganisation and lateness were the most criticised, and impulsive behaviour drew criticism mostly in social settings. Some described criticism from parents for not being the same as everyone else, or feeling that family and acquaintances saw them as stupid or lazy. Participants said the criticism hurt their self-worth and wellbeing. Some coped by avoiding situations where they might be criticised.
+
+If you were diagnosed late, you may have spent years hearing "you're not trying" about things you could not control, and in my experience that kind of message becomes the voice in your own head.
+
+### Lower self-esteem
+
+A 2024 systematic review of self-esteem in adults with ADHD found that five of the six studies with a comparison group reported lower self-esteem in the ADHD group, and that more ADHD symptoms went with lower self-esteem. The authors called the link robust but cautioned that the studies rarely controlled for other factors, so the causes are not settled. An earlier review of long-term outcomes from childhood to adulthood, by Harpin and colleagues in 2016, found poorer self-esteem in people with untreated ADHD than in people without ADHD in just over half of the outcomes it looked at, and improvement with treatment in most of the treated ones.
+
+### Internalised stigma
+
+Stigma can also come from inside. In a 2019 study of 104 adults with ADHD, Masuch and colleagues found that 23% reported high internalised stigma, meaning they had come to apply the negative stereotypes to themselves, and 88% expected to be discriminated against in daily life. The most common stereotype people perceived was doubt that ADHD is a real condition at all. Internalised stigma went along with lower self-esteem, more distress and poorer quality of life. A 2026 systematic review of 17 studies on stigma in adults with ADHD linked internalised stigma with worse self-esteem and quality of life, and described self-stigma showing up as self-deprecating labels.
+
+### Big feelings, slow to settle
+
+Emotional dysregulation, feelings that arrive fast, hit hard and take a long time to settle, is common in ADHD throughout life. A 2014 review in the American Journal of Psychiatry called it a major source of difficulty. Shame is one of those feelings. When it floods in at full strength over a small thing, it is harder to step back and see the small thing for what it is. The article on [ADHD emotional dysregulation](https://jmstruijk.com/blog/adhd-emotional-dysregulation/) covers the research in more detail.
+
+### ADHD shame vs guilt
+
+People often use the two words for the same thing, but researchers separate them, and the difference is useful.
+
+Tangney's review explains it with a change of stress. Shame is "*I* did that horrible thing", with the weight on the self. Guilt is "I *did that horrible thing*", with the weight on the act. Guilt is about a specific behaviour, so it points at something you can fix. Research summarised in the review links guilt with confessing, apologising and repairing the damage, and links shame with defensiveness, withdrawal and distance from other people.
+
+A 2011 meta-analysis of 108 studies found that shame was more strongly associated with depressive symptoms than guilt was. It also found that two unhelpful kinds of guilt were about as strongly linked with depression as shame: guilt about things you could not control, and "free-floating" guilt that is not attached to anything in particular. The studies were correlational, so they don't show which came first.
+
+That matters for ADHD and guilt. A lot of ADHD guilt is the free-floating kind: a constant low hum about the unanswered messages, the half-finished projects and the things you said you would do. That hum is closer to shame than it looks, and it tends to behave like it.
+
+A rough test I use: does this feeling point at one thing I could do something about? If it does, it is probably guilt, and it is information. If it points at me as a whole person, it is shame, and arguing with it on its own terms rarely gets anywhere.
+
+### How shame links to RSD, avoidance and the 2 a.m. spiral
+
+The same review describes a way of measuring how people cope with shame, based on what is called the Compass of Shame. It has four directions: attacking yourself, withdrawing from others, avoidance in the sense of minimising and distancing yourself from the problem, and attacking others. The research behind it isn't about ADHD, but I recognise all four, and they map onto other ADHD patterns.
+
+- Attacking yourself is the internal monologue of blame and self-disgust. At night it can become the [2 a.m. overthinking spiral](https://jmstruijk.com/blog/adhd-overthinking-2am-spiral/), replaying the day's mistakes until they feel like the most important thing that has ever happened.
+- Withdrawing means hiding from the people you feel you have let down. Over months that can turn into isolation, which the article on [ADHD loneliness](https://jmstruijk.com/blog/adhd-loneliness/) looks at.
+- Minimising sounds like "it doesn't matter, I'll do it later". With ADHD, later is where tasks get heavier. Anything with shame attached weighs more each time you put it off, which is one route into [task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/), and the [doom pile](https://jmstruijk.com/blog/adhd-doom-piles/) in the corner is often a pile of exactly those things.
+- Attacking others is the flash of defensiveness when someone points out the slip. For some ADHD adults that becomes [ADHD rage](https://jmstruijk.com/blog/adhd-rage/), usually followed by more shame.
+
+[Rejection sensitive dysphoria](https://jmstruijk.com/blog/rejection-sensitive-dysphoria/) is the closely related reaction to criticism or rejection coming from outside. A shame spiral can start without anyone else involved. In practice they often run together: someone's flat reply triggers the rejection pain, and the shame spiral takes it from there.
+
+### How to stop an ADHD shame spiral
+
+None of this is a treatment, and the research on what works for shame in ADHD specifically is limited. These are the things that help me and that fit what the studies describe.
+
+### Name it while it is happening
+
+"This is the shame spiral" is a more useful sentence than "I'm useless", because it labels a pattern instead of agreeing with it. It won't make the feeling go away, but it stops you treating the feeling as an accurate report about yourself.
+
+### Turn the shame sentence back into a guilt sentence
+
+Write the sentence your head is saying, then rewrite it about the specific behaviour. "I'm a terrible friend" becomes "I didn't reply to Sam's message about the weekend." The second sentence has an obvious next step. The first one doesn't, and that is part of why shame leads to hiding.
+
+### Do the smallest possible repair
+
+Guilt points towards repair, so give it one. Not the whole backlog: one thing. Send the two-line reply. Open the letter without dealing with it yet. Pay the fine. In my experience the spiral loosens fast once one concrete thing has moved, and the shame about the rest is easier to look at.
+
+If the backlog is too big to face, the [task initiation worksheet](https://jmstruijk.com/tools/task-initiation-worksheet/) breaks one job into a first step small enough to start.
+
+### Talk to yourself the way you would talk to a friend
+
+Self-compassion has a small but growing research base in ADHD. A 2022 study of 543 adults with ADHD and 313 without found that lower self-compassion partly explained the poorer mental health of the ADHD group, and the authors suggested it may be worth targeting. That study measured associations, so it doesn't yet show that building self-compassion changes anything. In Beaton's criticism study, some adults coped by trying to accept themselves as they are.
+
+In practice it can be as simple as asking what you would say to a friend who forgot a bill, then saying that to yourself.
+
+### Tell one person
+
+Shame thrives on hiding, and the criticism study found that understanding from other people affected whether criticism even landed as criticism. One person who knows about your ADHD, and to whom you can say "I'm in a shame spiral about the tax return", takes some of the charge out of it.
+
+### Using the emotional regulation worksheet
+
+The free [emotional regulation worksheet](https://jmstruijk.com/tools/emotional-regulation-worksheet/) has room to log what happened, what you felt in your body, which feelings were there (ashamed is one of the options), how strong it got and what helped. It stays in your browser and doesn't score anything.
+
+Used after a few shame spirals, it tends to show patterns you can't see from inside one. You might find, for example, that most of yours start with post and paperwork rather than with people. Seeing that a spiral peaked and passed is also evidence for next time that it will pass.
+
+My own book, [The ADHD Overthinking Reset](https://jmstruijk.com/books/adhd-overthinking-reset/), has short tools for spirals that start with rejection or work guilt, and the "Big Feelings" section of my [Late-Diagnosed ADHD Workbook](https://jmstruijk.com/books/late-diagnosed-adhd-workbook/) works through old shame.
+
+### When to get help
+
+Shame on its own is a normal human emotion. It is worth talking to a GP or doctor if:
+
+- it is there most days, or you feel hopeless or worthless for weeks at a time. The 2011 meta-analysis linked shame with depressive symptoms, and the [NHS](https://www.nhs.uk/conditions/adhd-adults/) notes that people with ADHD often have other conditions such as depression and anxiety;
+- shame is stopping you from opening post, going to work or seeing people, and the backlog is causing real harm;
+- you think you might have ADHD and have never been assessed. The [adult assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes. Harpin's review found that ADHD treatment was linked to better self-esteem in most of the outcomes studied, so it is worth discussing what treatment could do with a prescriber.
+
+If shame and self-criticism have been with you for years, ask your GP about talking therapies available locally.
+
+Shame can become dangerous. A 2024 systematic review of research in adolescents and young adults found that in about half of the studies, shame was still linked with suicidal thoughts and self-harm after adjusting for other factors. If shame has turned into thoughts of ending your life or hurting yourself, please tell someone now. Call or text 988 in the US, or call Samaritans free on 116 123 in the UK and Ireland, any time of day. For other countries, see the [crisis lines page](https://jmstruijk.com/resources/#crisis). If you are in immediate danger, call your local emergency number. The NHS [help for suicidal thoughts](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/) page also suggests making a safety plan to use when things get bad.
+
+### Sources
+
+- [Tangney JP, Stuewig J, Mashek DJ. Moral emotions and moral behavior. Annual Review of Psychology, 2007](https://doi.org/10.1146/annurev.psych.56.091103.070145).
+- [Beaton DM, Sirois F, Milne E. Experiences of criticism in adults with ADHD: a qualitative study. PLOS ONE, 2022](https://doi.org/10.1371/journal.pone.0263366).
+- [Pedersen AB, Edvardsen BV, Messina SM, et al. Self-esteem in adults with ADHD using the Rosenberg Self-Esteem Scale: a systematic review. Journal of Attention Disorders, 2024](https://doi.org/10.1177/10870547241237245).
+- [Harpin V, Mazzone L, Raynaud JP, Kahle J, Hodgkins P. Long-term outcomes of ADHD: a systematic review of self-esteem and social function. Journal of Attention Disorders, 2016](https://doi.org/10.1177/1087054713486516).
+- [Masuch TV, Bea M, Alm B, Deibler P, Sobanski E. Internalized stigma, anticipated discrimination and perceived public stigma in adults with ADHD. ADHD Attention Deficit and Hyperactivity Disorders, 2019](https://doi.org/10.1007/s12402-018-0274-9).
+- [Krishnamoorthy T, Das S, Thomas N. Stigma in adults with ADHD: a systematic review of types, experiences, and potential implications for quality of life. Frontiers in Psychiatry, 2026](https://doi.org/10.3389/fpsyt.2026.1783271).
+- [Shaw P, Stringaris A, Nigg J, Leibenluft E. Emotion dysregulation in attention deficit hyperactivity disorder. American Journal of Psychiatry, 2014](https://doi.org/10.1176/appi.ajp.2013.13070966).
+- [Kim S, Thibodeau R, Jorgensen RS. Shame, guilt, and depressive symptoms: a meta-analytic review. Psychological Bulletin, 2011](https://doi.org/10.1037/a0021466).
+- [Beaton DM, Sirois F, Milne E. The role of self-compassion in the mental health of adults with ADHD. Journal of Clinical Psychology, 2022](https://doi.org/10.1002/jclp.23354).
+- [Sadath A, Kavalidou K, McMahon E, Malone K, McLoughlin A. Associations between humiliation, shame, self-harm and suicidality among adolescents and young adults: a systematic review. PLOS ONE, 2024](https://doi.org/10.1371/journal.pone.0292691).
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
+- [Help for suicidal thoughts](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/), NHS.
+
+### Common questions
+
+### What is an ADHD shame spiral?
+
+An informal name for a loop in which a small ADHD-related slip, such as a missed deadline or forgotten message, turns into a harsh judgement about yourself. The shame makes you avoid the problem, and the avoidance makes the problem and the shame bigger. It is not a diagnosis.
+
+### Why do people with ADHD feel so much shame?
+
+Research doesn't give one answer. Adults with ADHD tend to have lower self-esteem, report frequent criticism from others, and often absorb the stereotypes about ADHD. Emotional dysregulation, which is common in ADHD, can make the feeling arrive harder and settle more slowly.
+
+### What is the difference between ADHD shame and guilt?
+
+Guilt is about something you did and tends to point you towards fixing it. Shame is about who you think you are and tends to make you hide. Turning a shame sentence ("I'm hopeless") back into a guilt sentence ("I missed the payment") often makes the next step visible.
+
+### Is ADHD guilt normal?
+
+Feeling guilty after letting someone down is normal and useful. A constant, free-floating guilt about everything you haven't done is different. Research links that kind of guilt with depressive symptoms about as strongly as shame, so if it is there most of the time, it is worth mentioning to a doctor.
+
+### Is a shame spiral the same as rejection sensitive dysphoria?
+
+They overlap, but they are not the same. RSD is an intense reaction to rejection or criticism from someone else. A shame spiral can start with no one else involved, from a bill or a forgotten task. One often sets off the other.
+
+### How do I stop a shame spiral?
+
+Name it, rewrite the thought about the specific thing you did, and do one small repair. Talk to yourself as you would to a friend, and tell someone you trust what is going on. If shame is constant or comes with thoughts of harming yourself, get help from a doctor or a crisis line.
+
+## Article: ADHD loneliness: why adults with ADHD feel isolated, and how to stay connected
+
+URL: https://jmstruijk.com/blog/adhd-loneliness/
+Published: 2026-12-21
+Summary: Adults with more ADHD symptoms are more likely to feel lonely. What the research says, why friendships drift, needing time alone vs being lonely, and ways to keep in touch.
+
+ADHD loneliness is common: in a large population survey of 7,403 adults, people who screened positive for ADHD symptoms were much more likely to say they felt lonely, and the more symptoms they had, the more likely they were to say so. Part of the link runs through anxiety and depression, which often come with ADHD. The rest is less well studied, but everyday ADHD difficulties with keeping in touch, such as forgetting to reply, running late and losing track of people you don't see often, are likely to play a part.
+
+Wanting a lot of time alone is a different thing, and many ADHD adults need it. Loneliness is the gap between the contact you have and the contact you want.
+
+### Key takeaways
+
+- Research links ADHD symptoms in adults with loneliness, and the link grows with symptom severity. Studies on adults are still few.
+- Friendships often drift because of everyday ADHD difficulties with memory, time and follow-through, which say little about how much you care.
+- Shame about an overdue reply can stop you sending any reply at all, and the gap grows.
+- Needing time alone to recharge is normal. Feeling cut off when you would like to be close to someone is loneliness, and the two can happen together.
+- Long-lasting loneliness is linked with depression. If you feel low most days, or isolation has become the default, talk to a doctor.
+
+### What research says about ADHD and loneliness
+
+The largest adult study I found is by Stickley and colleagues, who analysed the 2007 Adult Psychiatric Morbidity Survey, a general-population survey of 7,403 people aged 16 and over. People who scored above the cut-off on a short ADHD screening questionnaire had about two and a half times the odds of reporting loneliness, after accounting for other factors. The link rose step by step with symptom severity. More than a third of it was explained by common mental health problems such as anxiety and depression. The survey measured symptoms, not diagnoses, and the authors note that research on adult ADHD and loneliness is scarce.
+
+Other studies point the same way:
+
+- A 2024 meta-analysis pooled 15 studies of people under 25 and found that those with ADHD reported more loneliness than their peers, a small to medium difference. Loneliness was also associated with mental health difficulties in the ADHD group.
+- A Dutch study of adults aged 60 to 94 found that an ADHD diagnosis went with being divorced or never married, having fewer family members in their network, and emotional loneliness.
+- A 2026 study of 4,756 university students aged 18 to 29 in the US looked at ADHD symptoms and the quality of their friendships, and found that symptoms such as anxiety and low mood accounted for a significant part of the link.
+- A 2016 review of long-term outcomes found poorer social functioning in people with untreated ADHD than in people without ADHD in most of the outcomes studied, and improvement with treatment in most of the treated ones.
+
+So the pattern holds across ages, but nearly all of it is correlation. It doesn't show exactly why ADHD and loneliness go together, and the studies can't separate ADHD itself from the depression, anxiety and life events that often come with it.
+
+### Why friendships drift with ADHD
+
+This is the part I recognise most. In my experience very few friendships end with an argument. They thin out.
+
+### Forgetting to reply
+
+The [NHS](https://www.nhs.uk/conditions/adhd-adults/) lists being easily distracted or forgetful among the signs of ADHD in adults. A message you read on the bus, meant to answer later and then never thought of again is that symptom in action. Do it a few times and the other person may reasonably assume you have lost interest.
+
+### Out of sight, out of mind
+
+ADHD communities often talk about object permanence: the sense that people you don't see regularly drop out of your awareness, even people you love. The phrase is borrowed loosely, and I couldn't find research testing the idea in ADHD adults, but many people say it describes something real for them. In my experience a friend who moves away or changes jobs can slip out of your daily thoughts within weeks, and nothing in your day prompts you to get in touch.
+
+### Lateness, disorganisation and interrupting
+
+In a 2022 study in which adults with ADHD or high ADHD traits described the criticism they get, lateness and disorganisation were among the most criticised behaviours, and impulsive behaviour was criticised mostly in social settings. One participant said friends expected them to be more organised and on time than they were. The NHS also lists talking a lot and interrupting among ADHD signs in adults. None of these say anything about how much you value someone, but over time they can wear a friendship down.
+
+### The overdue reply becomes a shame problem
+
+A message left for two days is easy to answer. Left for two months, it needs an apology, an explanation and a plan, and the longer it waits the more each of those weighs. It is easy to end up avoiding the friend rather than face the gap. That avoidance loop is the subject of the article on the [ADHD shame spiral](https://jmstruijk.com/blog/adhd-shame-spiral/), and it applies to people as much as to paperwork.
+
+[Rejection sensitivity](https://jmstruijk.com/blog/rejection-sensitive-dysphoria/) adds another layer. If a slow reply from a friend feels like proof they have gone off you, it is tempting to pull back first.
+
+The [ADHD and relationships](https://jmstruijk.com/blog/adhd-and-relationships/) article covers the same patterns inside a couple, where forgetting can be read as not caring.
+
+### ADHD and isolation: when pulling away becomes a habit
+
+Isolation tends to build slowly. A missed meet-up, an invite you didn't answer, a group chat you muted because it felt like too much. Each step is small and makes sense on the day.
+
+The NHS Every Mind Matters page on loneliness lists some of the signs that it is affecting you: getting nervous about or avoiding social events, letting daily routines slip, such as cooking for yourself or caring about your appearance, and trouble sleeping. The Mental Health Foundation describes how long-lasting loneliness can become a spiral of its own, where loneliness makes it harder to connect, which makes social situations more frightening.
+
+If you have been through [ADHD burnout](https://jmstruijk.com/blog/adhd-burnout/), you may know a version of this: you withdraw to cope, and the withdrawal outlasts the burnout.
+
+### Do people with ADHD like to be alone?
+
+Some do, and wanting time alone is a different thing from being lonely. The Mental Health Foundation puts it simply: some people can be alone and not feel lonely, while others can be surrounded by people and still feel lonely.
+
+Time alone can be how you recover from noise, effort and conversation. The article on the [social battery](https://jmstruijk.com/blog/social-battery/) explains why ADHD and autistic adults often drain faster in company and need quiet afterwards to recharge. If you are both autistic and ADHD, the pull between wanting people and needing space can be sharper, and the [AuDHD](https://jmstruijk.com/blog/audhd-autistic-and-adhd/) article goes into that contradiction.
+
+The NHS describes three kinds of loneliness:
+
+- emotional loneliness, missing a close attachment such as a close friend or partner;
+- social loneliness, lacking friends to go out with or who share your interests;
+- existential loneliness, feeling alone in a room full of people you know.
+
+That helps sort out what is going on. You can enjoy whole weekends alone and still have emotional loneliness if there is nobody you can call when something goes wrong. A rough check I use: after time alone, do I feel restored, or do I feel more cut off? Restored is a social battery doing its job. Cut off is loneliness, even if I chose the solitude.
+
+### How to stay connected with ADHD
+
+None of these are fixes for loneliness, and what suits one person won't suit another. They are ways of working with how ADHD affects keeping in touch, rather than relying on remembering.
+
+### Make contact smaller
+
+A short reply now beats a perfect reply never. "Saw this, thinking of you, will answer properly at the weekend" keeps the thread alive. A voice note can be easier than writing. If a message has been sitting for months, a short "Sorry I went quiet, I'd love to catch up" is usually enough. Most people are more relieved to hear from you than bothered by the gap, in my experience.
+
+### Put people where you will see them
+
+If people drop out of mind when they drop out of sight, put them back in sight. A recurring reminder to message two friends every Sunday, a short list of people on your fridge or home screen, or birthdays in a calendar with an alert a week ahead all stand in for the remembering that doesn't happen on its own.
+
+### Let the plan do the remembering
+
+In my experience standing arrangements are far easier to keep than one-off plans. The same walk on the first Saturday of the month, a weekly call, or a class you go to together means nobody has to organise anything each time. The NHS suggests joining a group built around something you like; a regular group comes with that structure already built in.
+
+### Spend time side by side
+
+I find long catch-up calls harder work than time spent side by side. [Body doubling](https://jmstruijk.com/blog/adhd-body-doubling/), working on your own tasks while someone else does theirs, can double as time with a friend, in person or on a video call. The free [body doubling timer](https://jmstruijk.com/tools/body-doubling/) helps you set up a session with someone.
+
+### Tell people what is going on
+
+The NHS suggests talking to friends and family about your ADHD. A sentence such as "I'm terrible at replying, it isn't you, please nudge me" changes how your silence reads and gives your friend permission to chase. In the 2022 criticism study, understanding from other people played a big part in whether behaviour was felt as criticism at all.
+
+### Count what you have
+
+Loneliness can make you discount the contact you do have. Online friends, a colleague you get on with, a neighbour you chat to: these count. The NHS also suggests trying not to compare yourself with others on social media, where people tend to show only the good parts.
+
+### When to get help
+
+Loneliness is something most people feel at times, and it can pass. Talk to a GP or doctor if:
+
+- you feel low, hopeless or flat most days for weeks. A 2018 meta-analysis of 88 studies found that loneliness had a moderate effect on depression, and the NHS notes that long-lasting loneliness may raise the risk of depression and anxiety;
+- you have stopped seeing anyone and can't find a way back on your own;
+- social situations bring on fear or panic rather than tiredness, which is worth talking to a professional about;
+- you think you might have ADHD and have never been assessed. The [adult assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes.
+
+If loneliness has turned into thoughts of ending your life or harming yourself, please tell someone now. Call or text 988 in the US, or call Samaritans free on 116 123 in the UK and Ireland, at any hour. For other countries, see the [crisis lines page](https://jmstruijk.com/resources/#crisis). If you are in immediate danger, call your local emergency number.
+
+### Sources
+
+- [Stickley A, Koyanagi A, Takahashi H, Ruchkin V, Kamio Y. Attention-deficit/hyperactivity disorder symptoms and loneliness among adults in the general population. Research in Developmental Disabilities, 2017](https://doi.org/10.1016/j.ridd.2017.01.007).
+- [Jong A, Odoi CM, Lau J, Hollocks MJ. Loneliness in young people with ADHD: a systematic review and meta-analysis. Journal of Attention Disorders, 2024](https://doi.org/10.1177/10870547241229096).
+- [Michielsen M, Comijs HC, Aartsen MJ, et al. The relationships between ADHD and social functioning and participation in older adults in a population-based study. Journal of Attention Disorders, 2015](https://doi.org/10.1177/1087054713515748).
+- [Greenberg NF, Becker SP, Luebbe AM, et al. ADHD symptoms, internalizing symptoms, and friendship features in emerging adults: the moderating effect of cognitive disengagement syndrome symptoms. Journal of Attention Disorders, 2026](https://doi.org/10.1177/10870547261437613).
+- [Harpin V, Mazzone L, Raynaud JP, Kahle J, Hodgkins P. Long-term outcomes of ADHD: a systematic review of self-esteem and social function. Journal of Attention Disorders, 2016](https://doi.org/10.1177/1087054713486516).
+- [Beaton DM, Sirois F, Milne E. Experiences of criticism in adults with ADHD: a qualitative study. PLOS ONE, 2022](https://doi.org/10.1371/journal.pone.0263366).
+- [Erzen E, Çikrikci Ö. The effect of loneliness on depression: a meta-analysis. International Journal of Social Psychiatry, 2018](https://doi.org/10.1177/0020764018776349).
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
+- [Loneliness](https://www.nhs.uk/every-mind-matters/lifes-challenges/loneliness/), NHS Every Mind Matters.
+- [Loneliness](https://www.mentalhealth.org.uk/explore-mental-health/a-z-topics/loneliness), Mental Health Foundation.
+
+### Common questions
+
+### Is loneliness common with ADHD?
+
+Research suggests so. In a large population survey of adults, people with more ADHD symptoms were more likely to feel lonely, and young people with ADHD report more loneliness than their peers. Part of the link runs through anxiety and depression, which often come with ADHD.
+
+### Do people with ADHD like to be alone?
+
+Many need time alone to recover after socialising, and some enjoy a lot of it. That is different from loneliness, which is wanting more connection than you have. You can value solitude and still feel lonely.
+
+### Why do I lose friends with ADHD?
+
+Often through drift rather than conflict: forgotten replies, losing touch with people you don't see often, lateness or cancelled plans, and then avoiding people because the gap feels too awkward to close. Telling friends about your ADHD and setting up regular plans can help.
+
+### Why do I isolate myself with ADHD?
+
+Common reasons include shame about overdue replies, fear of rejection, exhaustion after socialising, and burnout or low mood. If isolating has become your default for weeks, or you feel low most days, it is worth talking to a doctor.
+
+### Can ADHD cause loneliness and depression?
+
+Research shows they are linked but can't say ADHD causes either. Loneliness is associated with depression in general, and in one adult study more than a third of the link between ADHD symptoms and loneliness was explained by conditions such as anxiety and depression. Persistent low mood needs a doctor's help.
+
 ## Article: Autistic shutdown in adults: what it is, the signs, how long it lasts and what helps
 
 URL: https://jmstruijk.com/blog/autistic-shutdown/
@@ -3323,7 +3634,7 @@ The [spoon theory planner](https://jmstruijk.com/tools/spoon-planner/) can help 
 
 ### When it is more than a low battery
 
-A drained social battery recovers with time alone. It is worth paying attention if it stops recovering, if you are avoiding everyone for weeks, or if things you used to enjoy no longer appeal at all. That pattern can point to [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/) or to depression, and a doctor can help work out which.
+A drained social battery recovers with time alone, while loneliness doesn't, and the article on [ADHD loneliness](https://jmstruijk.com/blog/adhd-loneliness/) covers the difference. It is worth paying attention if it stops recovering, if you are avoiding everyone for weeks, or if things you used to enjoy no longer appeal at all. That pattern can point to [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/) or to depression, and a doctor can help work out which.
 
 The same goes if social contact has started to bring on fear or panic, rather than tiredness. That is worth talking to a professional about too.
 
@@ -3386,7 +3697,7 @@ Many ADHD adults describe the same pattern. The anger arrives before any thought
 
 People describe it as going from zero to furious with nothing in between. A heat in the face or chest, a narrowing of attention, and words coming out before there is any chance to check them. Some people shout or slam doors. Others go cold and say something cutting.
 
-Then it is over, often quickly. The person who was angry may feel calm within minutes, while everyone around them is still shaken. What follows is usually shame, and a replay of what was said.
+Then it is over, often quickly. The person who was angry may feel calm within minutes, while everyone around them is still shaken. What follows is usually shame, and a replay of what was said, which can set off an [ADHD shame spiral](https://jmstruijk.com/blog/adhd-shame-spiral/).
 
 Many ADHD adults also describe a lower-level irritability that runs through the day: snapping at interruptions, losing patience with slow queues or slow people, getting wound up by noise.
 
@@ -6741,7 +7052,7 @@ People-pleasing is a disguise many people describe. If disapproval hurts that mu
 
 Perfectionism is another. Work gets polished far past the point of usefulness because handing it in means exposing it to judgement. Or it never gets handed in at all.
 
-Avoidance is the quietest one. Not applying for the job. Not sending the message. Not starting the project, the relationship, the hobby, because trying means the possibility of failing, and failing means the burn. From outside this reads as a lack of ambition. From inside it is a reasonable calculation by someone who knows exactly how much it will hurt.
+Avoidance is the quietest one. Not applying for the job. Not sending the message. Not starting the project, the relationship, the hobby, because trying means the possibility of failing, and failing means the burn. From outside this reads as a lack of ambition. From inside it is a reasonable calculation by someone who knows exactly how much it will hurt, and when the avoided task is your own slip, it can feed an [ADHD shame spiral](https://jmstruijk.com/blog/adhd-shame-spiral/).
 
 And sometimes it looks like anger. The pain turns outward, fast, at whoever triggered it. That tends to damage the relationships the sensitivity was trying to protect, which then feeds more fear of rejection. If anger is the main way it shows up for you, the article on [ADHD rage](https://jmstruijk.com/blog/adhd-rage/) goes into it.
 
@@ -6848,7 +7159,7 @@ And it breaks the starting problem. The hardest moment in most ADHD tasks is the
 
 In person is the strongest version for me and for many people I have talked to. Agree a time, sit in the same space, each work on your own thing. A few words at the start about what you are each doing helps. Then stop talking.
 
-Virtual body doubling works surprisingly well. A video call with a friend, both muted, both working. Cameras on seems to matter for many people, even though nobody is watching.
+Virtual body doubling works surprisingly well. A video call with a friend, both muted, both working, which also doubles as a way of [keeping in touch when ADHD makes friendships drift](https://jmstruijk.com/blog/adhd-loneliness/). Cameras on seems to matter for many people, even though nobody is watching.
 
 Structured co-working sessions are useful when you do not have a willing friend. There are services and community sessions built around this, where strangers join timed blocks, state a goal at the start, and report back at the end. The structure adds an extra layer of commitment.
 
@@ -7093,7 +7404,7 @@ The quick fixes get you through an afternoon. These make the afternoons less fre
 - Fewer decisions per day. Repeat meals, keep a default outfit, pay bills on autopay, keep a short list of go-to activities for when you have spare time. The [dopamine menu builder](https://jmstruijk.com/tools/dopamine-menu/) is one way to make that list in advance, so a free hour does not start with a decision.
 - Break tasks down while you are not stuck. Splitting a job into steps is much easier on a good day than in the middle of a freeze. Keep the broken-down version where you will see it.
 - Outside structure. Deadlines, appointments, a regular body-doubling session, a friend who checks in. External pressure supplies the push an ADHD brain often does not generate on its own.
-- Less shame. Believing you are lazy leads to more pressure and self-criticism, which puts more emotional weight on the task and makes the paralysis worse. Treating it as a known feature of how your brain starts things is more accurate, and it takes some of the weight off.
+- Less shame. Believing you are lazy leads to more pressure and self-criticism, which puts more emotional weight on the task and makes the paralysis worse. Treating it as a known feature of how your brain starts things is more accurate, and it takes some of the weight off; the article on the [ADHD shame spiral](https://jmstruijk.com/blog/adhd-shame-spiral/) covers how that self-criticism turns into a loop.
 - Treatment for ADHD itself. If you have ADHD, or think you might, treatment can help with the underlying difficulty. NIMH lists medication and psychosocial interventions such as cognitive behavioural therapy among the standard ADHD treatments. Whether medication helps with starting tasks varies from person to person, and is a question for the clinician who prescribes it.
 
 ### It is not laziness
@@ -7816,7 +8127,7 @@ Remembering things is a common way people show love. Remembering a birthday, a f
 
 It usually is not. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) lists being easily distracted or forgetful among the signs of ADHD in adults. Nothing in that list is about affection, and someone can care intensely and still forget.
 
-The same applies to lateness, to tuning out mid-conversation, to unfinished household tasks. Each one looks like a message about priorities. Often it is a message about executive function. Knowing that does not make the behaviour less frustrating, but it does change what the frustration is about.
+The same applies to lateness, to tuning out mid-conversation, to unfinished household tasks, and outside a couple it is how friendships drift, as the article on [ADHD loneliness](https://jmstruijk.com/blog/adhd-loneliness/) describes. Each one looks like a message about priorities. Often it is a message about executive function. Knowing that does not make the behaviour less frustrating, but it does change what the frustration is about.
 
 ### The honeymoon and what comes after
 

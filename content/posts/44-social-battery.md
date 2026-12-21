@@ -87,7 +87,7 @@ The [spoon theory planner](/tools/spoon-planner/) can help you see what a week o
 
 ## When it is more than a low battery
 
-A drained social battery recovers with time alone. It is worth paying attention if it stops recovering, if you are avoiding everyone for weeks, or if things you used to enjoy no longer appeal at all. That pattern can point to [autistic burnout](/blog/autistic-burnout/) or to depression, and a doctor can help work out which.
+A drained social battery recovers with time alone, while loneliness doesn't, and the article on [ADHD loneliness](/blog/adhd-loneliness/) covers the difference. It is worth paying attention if it stops recovering, if you are avoiding everyone for weeks, or if things you used to enjoy no longer appeal at all. That pattern can point to [autistic burnout](/blog/autistic-burnout/) or to depression, and a doctor can help work out which.
 
 The same goes if social contact has started to bring on fear or panic, rather than tiredness. That is worth talking to a professional about too.
 

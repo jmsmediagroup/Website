@@ -30,7 +30,7 @@ Many ADHD adults describe the same pattern. The anger arrives before any thought
 
 People describe it as going from zero to furious with nothing in between. A heat in the face or chest, a narrowing of attention, and words coming out before there is any chance to check them. Some people shout or slam doors. Others go cold and say something cutting.
 
-Then it is over, often quickly. The person who was angry may feel calm within minutes, while everyone around them is still shaken. What follows is usually shame, and a replay of what was said.
+Then it is over, often quickly. The person who was angry may feel calm within minutes, while everyone around them is still shaken. What follows is usually shame, and a replay of what was said, which can set off an [ADHD shame spiral](/blog/adhd-shame-spiral/).
 
 Many ADHD adults also describe a lower-level irritability that runs through the day: snapping at interruptions, losing patience with slow queues or slow people, getting wound up by noise.
 
