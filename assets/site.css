@@ -1121,6 +1121,7 @@ body.cc-open { overflow: hidden; }
   .ti-sheet-ticks { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 20px; font-size: 10.5pt; }
   .ti-sheet-ticks li { display: grid; grid-template-columns: 14px 1fr; gap: 8px; align-items: start; margin-bottom: 4px; break-inside: avoid; }
   .ti-sheet-inline { columns: 3; }
+}
 /* emotional regulation worksheet, executive function checklist */
 .er-field { display: grid; gap: 6px; margin-top: 12px; font-size: 15.5px; font-weight: 600; color: var(--ink-2); }
 .er-field textarea, .er-field input { font: inherit; font-size: 16px; font-weight: 400; padding: 9px 10px; border: 1px solid var(--line-2); border-radius: 6px; background: #fff; color: var(--ink); width: 100%; }
@@ -1157,6 +1158,7 @@ body.cc-open { overflow: hidden; }
   .er-sheet-scale { font-size: 10.5pt; font-weight: 700; margin: 4px 0 0; white-space: pre; }
   .er-sheet-card { break-inside: avoid; margin-top: 10px; }
   .ef-sheet-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; align-items: start; }
+}
 /* decompression planner and burnout recovery planner */
 .rp-fields { display: grid; gap: 12px; }
 .rp-field { display: grid; grid-template-columns: 1fr 220px; gap: 12px; align-items: center; font-size: 16.5px; font-weight: 600; color: var(--ink-2); }
@@ -1212,3 +1214,28 @@ body.cc-open { overflow: hidden; }
   .rp-sheet-list { margin: 0; padding-left: 18px; font-size: 10.5pt; }
   .rp-sheet-list li { margin-bottom: 2px; }
 }
+
+/* Share panel (build.py share_panel): plain links, copy buttons, link/citation and embed codes. */
+.share { margin: 40px 0 24px; padding: 22px 22px 18px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+.share h2 { font-family: var(--display); font-size: 20px; line-height: 1.25; margin-bottom: 12px; }
+.share-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.share-row a, .share-row button, .share-copy { font: 600 15px/1 var(--sans); padding: 10px 14px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--paper); color: var(--ink); text-decoration: none; cursor: pointer; }
+.share-row a:hover, .share-row button:hover, .share-copy:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
+.share-row .share-native, .share-row .share-copy-link { background: var(--navy); border-color: var(--navy); color: #fff; }
+.share-status { min-height: 1.3em; margin-top: 8px; font-size: 15px; color: var(--sage); }
+.share-note { font-size: 16px; line-height: 1.5; color: var(--ink-2); margin-bottom: 14px; }
+.share-more { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 10px; }
+.share-more summary { cursor: pointer; font-weight: 600; color: var(--link); font-size: 16px; }
+.share-more > p { font-size: 15.5px; line-height: 1.5; color: var(--ink-2); margin: 10px 0 4px; }
+.share-field { display: grid; grid-template-columns: 1fr auto; gap: 6px 8px; margin-top: 12px; align-items: end; }
+.share-field label { grid-column: 1 / -1; font-size: 14.5px; color: var(--muted); }
+.share-field textarea { width: 100%; font: 13.5px/1.45 ui-monospace, SFMono-Regular, Menlo, monospace; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 8px; background: var(--paper); color: var(--ink); resize: vertical; }
+@media print { .share { display: none; } }
+
+/* A tool inside an iframe on another site (build.py embed_page). */
+.embed-bar { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 10px 16px; background: var(--navy); font-size: 14.5px; }
+.embed-bar a { color: #fff; text-decoration: none; }
+.embed-bar a:last-child { text-decoration: underline; text-underline-offset: 3px; }
+.is-embed main { padding-top: 8px; }
+.is-embed .crumbs, .is-embed .calc-explainer, .is-embed .book-cta, .is-embed .author-box, .is-embed .share,
+.is-embed .signup-box, .is-embed .related, .is-embed .skip, .is-embed .page-lede, .is-embed .eyebrow { display: none; }

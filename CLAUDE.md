@@ -29,6 +29,17 @@ committed HTML at the repo root, and the repo root is what gets served.
   `netlify.toml`: HTML always revalidates, fingerprinted fonts are immutable for a year, pictures
   and downloads are cached hard.
 
+## Sharing and embeds (since 2026-12-21)
+
+- `add_share_panels` in build.py puts a share panel above the `<p class="disclaimer">` of every page that has one: plain share
+  links (no third-party scripts), copy link, the phone's share sheet, a ready-made HTML link and an APA citation. Tools also get
+  an embed code, printable tools and worksheet pages a free-to-print-and-share note. The point is to earn links over time.
+- `embed_page` writes `/embed/<tool>/` for every `/tools/<tool>/` page: same page minus site header, footer, GA, explainer and
+  book ads, `noindex`. `worker.js` lets only `/embed/` be framed (`frame-ancestors *`); everything else stays SAMEORIGIN.
+  The privacy page describes both; change it with them.
+- `site.css` is inlined into every page. Check its braces balance after editing: an unclosed `@media print {` once hid the
+  screen styles of every tool added after it.
+
 ## Adding or changing content
 
 - Articles are `content/posts/NN-name.md`; the number prefix sets the running order, the `slug`

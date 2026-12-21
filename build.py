@@ -3907,6 +3907,132 @@ def check_external(resources):
     return not broken
 
 
+# ---------------------------------------------------------------- sharing, linking and embedding
+#
+# Every page with a disclaimer gets a share panel just above it: plain share links (no third-party
+# scripts, so nothing loads from the networks until a reader clicks), a copy-link button, the phone's
+# own share sheet, a ready-made HTML link and a citation. Tools also offer an embed code: an iframe of
+# /embed/<tool>/ with a credit link underneath, which is the link that counts for the site.
+
+from urllib.parse import quote
+
+SHARE_NETWORKS = [
+    ("Facebook", "https://www.facebook.com/sharer/sharer.php?u={u}"),
+    ("Pinterest", "https://www.pinterest.com/pin/create/button/?url={u}&media={img}&description={t}"),
+    ("Reddit", "https://www.reddit.com/submit?url={u}&title={t}"),
+    ("WhatsApp", "https://wa.me/?text={t}%20{u}"),
+    ("Bluesky", "https://bsky.app/intent/compose?text={t}%20{u}"),
+    ("X", "https://twitter.com/intent/tweet?url={u}&text={t}"),
+    ("LinkedIn", "https://www.linkedin.com/sharing/share-offsite/?url={u}"),
+    ("Email", "mailto:?subject={t}&body={t}%0A%0A{u}"),
+]
+SHARE_NOUN = {"article": "article", "tool": "tool", "book": "book", "worksheets": "page", "page": "page"}
+EMBED_HEIGHT = 760
+
+
+def share_kind(path):
+    if path.startswith("/blog/") and path != "/blog/":
+        return "article"
+    if path.startswith("/tools/") and path != "/tools/":
+        return "tool"
+    if path.startswith("/books/") and path != "/books/":
+        return "book"
+    if path in ("/adhd-tax-worksheets/", TOOLKIT_PATH):
+        return "worksheets"
+    return "page"
+
+
+def copy_field(fid, label, value, rows=3):
+    return ('<div class="share-field"><label for="%s">%s</label>'
+            '<textarea id="%s" readonly rows="%d" spellcheck="false">%s</textarea>'
+            '<button type="button" class="share-copy" data-copy="#%s">Copy</button></div>'
+            % (fid, label, fid, rows, esc(value), fid))
+
+
+def share_panel(path, title, image, kind, date=None, printable=False):
+    url = SITE + path
+    noun = SHARE_NOUN[kind]
+    q = lambda v: quote(v, safe="")
+    links = "".join(
+        '<a class="share-net" href="%s" target="_blank" rel="noopener" data-net="%s">%s</a>'
+        % (esc(tpl.format(u=q(url), t=q(title), img=q(image))), name.lower(), name)
+        for name, tpl in SHARE_NETWORKS)
+    when = "n.d."
+    if date:
+        d = datetime.strptime(str(date)[:10], "%Y-%m-%d")
+        when = "%d, %s %d" % (d.year, d.strftime("%B"), d.day)
+    citation = "Struijk, J. M. (%s). %s. J.M. Struijk. %s" % (when, title, url)
+    fields = copy_field("share-url", "The address", url, 1)
+    fields += copy_field("share-html", "An HTML link for a website or blog",
+                         '<a href="%s">%s</a> by J.M. Struijk' % (url, title), 2)
+    fields += copy_field("share-cite", "A citation (APA style)", citation, 2)
+    embed = ""
+    if kind == "tool":
+        slug = path.strip("/").split("/")[-1]
+        code = ('<iframe src="%s/embed/%s/" title="%s" width="100%%" height="%d" loading="lazy" '
+                'allow="fullscreen; clipboard-write" style="border:1px solid #dcd5c6;border-radius:10px;max-width:860px">'
+                '</iframe>\n<p style="font-size:14px">Free <a href="%s">%s</a> by J.M. Struijk</p>'
+                % (SITE, slug, title, EMBED_HEIGHT, url, title))
+        embed = ('<details class="share-more"><summary>Embed this tool on your website</summary>'
+                 '<p>Free for schools, clinics, coaches, support groups and bloggers. Paste this code into your page; '
+                 'the tool runs inside it and keeps what people type on their own device. Please keep the credit line.</p>%s</details>'
+                 % copy_field("share-embed", "Embed code", code, 5))
+    note = ""
+    if printable or kind == "worksheets":
+        note = ('<p class="share-note">Free to print, copy and hand out: to clients, students, a class or a support group. '
+                'Sharing it online? Please link to this page rather than to a file, so people always get the newest version.</p>')
+    return ('<section class="share" aria-labelledby="share-h">'
+            '<h2 id="share-h">Share this %s</h2>%s'
+            '<div class="share-row"><button type="button" class="share-native" hidden>Share</button>'
+            '<button type="button" class="share-copy share-copy-link" data-copy-text="%s">Copy link</button>%s</div>'
+            '<p class="share-status" role="status" aria-live="polite"></p>'
+            '<details class="share-more"><summary>Link to this %s or cite it</summary>%s</details>%s'
+            '</section>'
+            % (noun, note, esc(url), links, noun, fields, embed))
+
+
+def add_share_panels(pages, by_post, printable_tools):
+    for path, page in pages.items():
+        anchor = '<p class="disclaimer">'
+        if anchor not in page:
+            continue
+        kind = share_kind(path)
+        m = re.search(r'<meta property="og:image" content="([^"]+)"', page)
+        title = TITLES.get(path) or re.search(r"<title>(.*?)</title>", page).group(1)
+        date = None
+        if kind == "article":
+            date = by_post[path.strip("/").split("/")[1]].get("updated") or by_post[path.strip("/").split("/")[1]]["date"]
+        panel = share_panel(path, html.unescape(title), m.group(1) if m else DEFAULT_OG, kind, date,
+                            path in printable_tools)
+        pages[path] = page.replace(anchor, panel + "\n" + anchor, 1)
+
+
+def embed_page(page, path):
+    """The tool page cut down for an iframe on someone else's site: no site header, footer, ads for
+    the books or Google Analytics, noindex, and a bar that links to the full page."""
+    title = TITLES[path]
+    page = page.replace('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">',
+                        '<meta name="robots" content="noindex, follow">', 1)
+    start = page.find("<!-- Google tag (gtag.js)")
+    if start < 0:
+        fail("embed %s: Google tag not found in the head partial." % path)
+    end = page.find("</script>", page.find("</script>", start) + 9) + len("</script>")
+    page = page[:start] + page[end:]
+    bar = ('<div class="embed-bar"><a href="%s%s" target="_blank" rel="noopener"><strong>%s</strong> · a free tool by '
+           'J.M. Struijk</a><a href="%s%s" target="_blank" rel="noopener">Open full page</a></div>'
+           % (SITE, path, esc(title), SITE, path))
+    # The header partial carries aria-current for the page's section, so cut by its fixed ends.
+    script = '<script src="/assets/site.js" defer></script>'
+    for first, last, repl in (('<a class="skip"', "</header>", bar),
+                              ('<footer class="site-footer">', script, script)):
+        a = page.find(first)
+        b = page.find(last, a)
+        if a < 0 or b < 0:
+            fail("embed %s: could not find %s ... %s." % (path, first, last))
+        page = page[:a] + repl + page[b + len(last):]
+    return page.replace("<body>", '<body class="is-embed">', 1)
+
+
 # ---------------------------------------------------------------- share images
 
 def find_chrome():
@@ -4123,6 +4249,10 @@ def main():
     home = render_home(posts, books, by_book, situations)
     not_found = render_404(posts, books)
 
+    printable_tools = {t[0] for t in TOOLS if "printable" in t[3].lower()}
+    add_share_panels(pages, by_post, printable_tools)
+    embeds = {p: embed_page(pages[p], p) for p in pages if share_kind(p) == "tool"}
+
     known = set(pages) | {"/", "/blog/feed.xml", "/llms.txt", "/llms-full.txt"}
     anchors = {"/glossary/": set(terms_by_slug) | {"letter-" + c for c in "abcdefghijklmnopqrstuvwxyz"},
                "/resources/": set(resources_by_id),
@@ -4132,6 +4262,8 @@ def main():
 
     for path, page in pages.items():
         write(path.lstrip("/") + "index.html", page)
+    for path, page in embeds.items():
+        write("embed/%s/index.html" % path.strip("/").split("/")[-1], page)
     write("index.html", home)
     write("404.html", not_found)
     write("blog/feed.xml", render_feed(posts))

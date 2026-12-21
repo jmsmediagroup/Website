@@ -57,3 +57,42 @@ document.querySelectorAll('form.signup-form').forEach((form) => {
     }
   });
 });
+
+// Share panel: copy buttons, the phone's own share sheet, and a GA event per share (no new data:
+// the network name and the page path, which GA already records).
+(() => {
+  const panel = document.querySelector('.share');
+  const track = (method) => { if (window.gtag) gtag('event', 'share', { method, content_type: 'page', item_id: location.pathname }); };
+  if (panel) {
+    const status = panel.querySelector('.share-status');
+    const say = (msg) => { status.textContent = msg; setTimeout(() => { if (status.textContent === msg) status.textContent = ''; }, 4000); };
+    const copy = async (text, field) => {
+      try { await navigator.clipboard.writeText(text); return true; } catch (e) {}
+      if (field) { field.select(); try { return document.execCommand('copy'); } catch (e) {} }
+      return false;
+    };
+    panel.querySelectorAll('.share-copy').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const field = btn.dataset.copy ? panel.querySelector(btn.dataset.copy) : null;
+        const text = field ? field.value : btn.dataset.copyText;
+        const ok = await copy(text, field);
+        say(ok ? 'Copied.' : 'Select the text and copy it by hand.');
+        if (ok) track(field ? field.id.replace('share-', 'copy-') : 'copy-link');
+      });
+    });
+    panel.querySelectorAll('.share-net').forEach((a) => a.addEventListener('click', () => track(a.dataset.net)));
+    const native = panel.querySelector('.share-native');
+    if (navigator.share) {
+      native.hidden = false;
+      native.addEventListener('click', async () => {
+        try { await navigator.share({ title: document.title, url: location.origin + location.pathname }); track('native'); } catch (e) {}
+      });
+    }
+  }
+  // Inside someone else's page, every link leaves the iframe instead of loading the site inside it.
+  if (document.body.classList.contains('is-embed')) {
+    document.querySelectorAll('a[href]').forEach((a) => {
+      if (!a.getAttribute('href').startsWith('#')) { a.target = '_blank'; a.rel = 'noopener'; }
+    });
+  }
+})();

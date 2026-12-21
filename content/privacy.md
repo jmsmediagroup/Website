@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy
 description: What jmstruijk.com collects, why, who processes it, how long it is kept and how to ask for it to be deleted.
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 This site is run by JMS Media Group LLC, a Wyoming limited liability company, which publishes J.M. Struijk's books. For anything about your data, email [hello@jmstruijk.com](mailto:hello@jmstruijk.com).
@@ -11,6 +11,10 @@ This site is run by JMS Media Group LLC, a Wyoming limited liability company, wh
 **Google Analytics.** Every page loads Google Analytics 4. It sets cookies and sends Google the page you are on, the page you came from, your approximate location and details about your device and browser. It shows which articles are read and where readers come from. User-level data is kept for the period set in the site's Analytics account, at most 14 months. You can block it with [Google's opt-out add-on](https://tools.google.com/dlpage/gaoptout), a content blocker, or your browser's tracking protection, and the site works the same without it.
 
 **A visit beacon.** Each page also sends a short note to the site's own server when you arrive and when you leave: the page path (without anything after a question mark), the page you came from (also without its query), your country, your browser's user agent and languages, screen and window size, time zone, connection type, whether the device has a touch screen and whether the browser says it is automated, plus how long you stayed and how far you scrolled. It sets no cookies and does not record your IP address or city. Logging on the server is switched off, so these notes are not stored.
+
+**Share buttons.** The share buttons are plain links. Nothing from Facebook, Pinterest or the other networks loads on this site; a network only learns about the page if you click its button and go there. When you click a share or copy button, Google Analytics records which one, along with the page.
+
+**Tools embedded on other websites.** Other sites may show one of the free tools in a frame. The framed version does not load Google Analytics. It does send the visit beacon described above, so the page you came from is then the address of the site showing the tool, without its query.
 
 **Your email address, if you sign up.** The sign-up forms send your address to MailerLite, the email service. MailerLite first emails you a link to confirm the address; once you click it, it sends the free toolkit and then occasional emails about ADHD, autism and new books. Your address is kept until you unsubscribe (every email has a one-click link) or ask for it to be deleted. It is not sold or shared with anyone else.
 

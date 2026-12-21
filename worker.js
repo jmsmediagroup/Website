@@ -109,6 +109,11 @@ export default {
     const res = await env.ASSETS.fetch(request);
     const out = new Response(res.body, res);
     for (const [k, v] of Object.entries(SECURITY)) out.headers.set(k, v);
+    // Tools at /embed/<tool>/ are made to be put in an iframe on other sites (build.py embed_page).
+    if (path.startsWith('/embed/')) {
+      out.headers.delete('X-Frame-Options');
+      out.headers.set('Content-Security-Policy', 'frame-ancestors *');
+    }
     out.headers.set('Cache-Control', res.status >= 400 ? 'no-cache' : cacheControl(path));
     const ct = contentType(path);
     if (ct) out.headers.set('Content-Type', ct);
