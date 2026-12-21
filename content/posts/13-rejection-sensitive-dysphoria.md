@@ -55,7 +55,7 @@ And sometimes it looks like anger. The pain turns outward, fast, at whoever trig
 
 ## Why ADHD and RSD go together
 
-The honest answer is that the mechanism is not fully understood, and I am not going to pretend otherwise. What research does describe is emotional dysregulation, difficulty managing the intensity of emotions. A [2014 review in the American Journal of Psychiatry](https://doi.org/10.1176/appi.ajp.2013.13070966) found it common in ADHD throughout life and a major source of difficulty, even though it is not part of the formal diagnostic criteria. RSD reads like a specific, sharp form of that, though RSD itself has barely been studied.
+The honest answer is that the mechanism is not fully understood, and I am not going to pretend otherwise. What research does describe is emotional dysregulation, difficulty managing the intensity of emotions. A [2014 review in the American Journal of Psychiatry](https://doi.org/10.1176/appi.ajp.2013.13070966) found it common in ADHD throughout life and a major source of difficulty, even though it is not part of the formal diagnostic criteria. RSD reads like a specific, sharp form of that, though RSD itself has barely been studied. The article on [ADHD emotional dysregulation](/blog/adhd-emotional-dysregulation/) goes through what the research does say.
 
 There is also a history argument that many people find persuasive from their own lives. If you grew up with undiagnosed ADHD, you probably received a great deal of correction. Forgotten homework, lost belongings, "you're not applying yourself", "why can't you just". Years of that can build a very sensitive alarm around criticism, because criticism was frequent and often aimed at things you could not control.
 

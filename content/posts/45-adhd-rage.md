@@ -36,7 +36,7 @@ Many ADHD adults also describe a lower-level irritability that runs through the 
 
 ## Why ADHD and anger go together
 
-ADHD affects self-regulation, which includes regulating emotions as well as attention. A 2014 review in the American Journal of Psychiatry found emotional dysregulation widespread in ADHD. A 2019 practitioner review found emotional symptoms common and persistent in both young people and adults with ADHD, and noted the debate over whether emotional impulsivity should be treated as a core feature. It is not currently in the formal diagnostic criteria.
+ADHD affects self-regulation, which includes regulating emotions as well as attention. A 2014 review in the American Journal of Psychiatry found emotional dysregulation widespread in ADHD. A 2019 practitioner review found emotional symptoms common and persistent in both young people and adults with ADHD, and noted the debate over whether emotional impulsivity should be treated as a core feature. It is not currently in the formal diagnostic criteria. The article on [ADHD emotional dysregulation](/blog/adhd-emotional-dysregulation/) covers the wider picture, including mood swings and what helps.
 
 Emotional impulsivity is a useful phrase. The same quickness that makes you blurt out an answer or buy something on a whim also applies to feelings. The emotion arrives at full strength, and the pause in which most people would weigh it up is shorter or missing.
 

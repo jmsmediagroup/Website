@@ -50,7 +50,7 @@ It usually comes with a heavy load of guilt and a backlog. Unfinished projects, 
 
 Many people describe interest-based attention stopping working, and find it alarming. The things that normally engage you, that you could always rely on to pull you out, do not.
 
-What has helped me is reducing the number of open loops, finishing or formally abandoning things, and rebuilding smaller commitments that I can actually meet. Rest alone did not fix it for me, because the backlog was still generating pressure.
+What has helped me is reducing the number of open loops, finishing or formally abandoning things, and rebuilding smaller commitments that I can actually meet. Rest alone did not fix it for me, because the backlog was still generating pressure. The full guide to [ADHD burnout](/blog/adhd-burnout/) covers the signs, ADHD exhaustion, how long it lasts and recovery.
 
 ## Depression
 

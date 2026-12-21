@@ -85,7 +85,7 @@ Adjustments help, but fit helps more. In my experience, roles with variety, visi
 
 ## When to get help
 
-If work is leaving you exhausted most days, your mood is low, or you are dreading every morning, talk to a doctor. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) advises seeing a GP if ADHD symptoms are affecting your work, studies or relationships, and if you have never been assessed, the [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes. Long stretches of pushing through can end in [burnout](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/), which needs more than a weekend off. If you are thinking about harming yourself, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](/resources/#crisis).
+If work is leaving you exhausted most days, your mood is low, or you are dreading every morning, talk to a doctor. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) advises seeing a GP if ADHD symptoms are affecting your work, studies or relationships, and if you have never been assessed, the [adult assessment guide](/blog/adult-adhd-autism-assessment/) explains the routes. Long stretches of pushing through can end in [ADHD burnout](/blog/adhd-burnout/), which needs more than a weekend off. If you are thinking about harming yourself, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](/resources/#crisis).
 
 ## Sources
 

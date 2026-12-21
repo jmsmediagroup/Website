@@ -105,7 +105,7 @@ These three overlap, and plenty of people get all of them.
 
 [Task paralysis](/blog/adhd-task-paralysis/) is narrower. You want to start a particular thing and can't, but you can still talk, decide what to have for lunch and answer a text. A shutdown is broader: talking, deciding and replying can all go quiet at once.
 
-Burnout is longer. A shutdown lasts minutes to hours, perhaps a day. Burnout lasts weeks or months, and the sign is that rest no longer restores you. Frequent shutdowns can be an early warning of burnout, because a brain running near empty all the time crosses its limit more easily. The article on [ADHD burnout, autistic burnout and depression](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) explains how to tell them apart.
+Burnout is longer. A shutdown lasts minutes to hours, perhaps a day. Burnout lasts weeks or months, and the sign is that rest no longer restores you. Frequent shutdowns can be an early warning of burnout, because a brain running near empty all the time crosses its limit more easily. The guide to [ADHD burnout](/blog/adhd-burnout/) covers the signs, how long it lasts and recovery, and the article on [ADHD burnout, autistic burnout and depression](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) explains how to tell them apart.
 
 ## What helps in the moment
 
