@@ -68,7 +68,7 @@ I would treat the often repeated claim that meltdowns last longer than panic att
 
 Plenty of autistic people experience both, sometimes close together. Sensory overload is frightening, and fear is an entirely reasonable response to feeling your control slipping in public. An episode can begin as overload and become panic, or the reverse.
 
-Anxiety disorders are also common in autistic people: a 2019 review of 96 studies found a [pooled rate of 20%](https://doi.org/10.1016/S2215-0366(19)30289-5), which is worth knowing if you are trying to make sense of recurring episodes. The fact that you are autistic does not mean every episode is a meltdown.
+Anxiety disorders are also common in autistic people: a 2019 review of 96 studies found a [pooled rate of 20%](https://doi.org/10.1016/S2215-0366(19)30289-5), which is worth knowing if you are trying to make sense of recurring episodes. [Autistic anxiety in adults](/blog/autistic-anxiety/) covers why it is so common and what adapted help exists. The fact that you are autistic does not mean every episode is a meltdown.
 
 ## What to do during each
 

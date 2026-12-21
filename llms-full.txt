@@ -2,7 +2,7 @@
 
 > J.M. Struijk writes practical books for adults with ADHD, autism, or both. J.M. was diagnosed as an adult with Asperger's (now part of the autism spectrum) and ADHD, and has raised a son alone since the boy was about three. The books come from that experience and from published research. J.M. is not a clinician.
 
-The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 50 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
+The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 52 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
 
 ## Author
 
@@ -87,6 +87,8 @@ The burnout guide links the other groups, because burnout often grows out of mon
 
 Long-form writing on ADHD and autism, from lived experience. Not clinical guidance.
 
+- [ADHD vs OCD: how they differ, where they overlap, and having both](https://jmstruijk.com/blog/adhd-vs-ocd/): ADHD vs OCD in adults: what drives each, why checking, perfectionism and overthinking look alike, how often they occur together, and why both is harder to treat. Published 2026-12-21.
+- [Autistic anxiety in adults: why it is so common, how it looks and what helps](https://jmstruijk.com/blog/autistic-anxiety/): Autistic anxiety in adults: how common it is, why uncertainty, sensory load and masking feed it, how it differs from social anxiety, and adapted therapy. Published 2026-12-21.
 - [Autistic shutdown in adults: what it is, the signs, how long it lasts and what helps](https://jmstruijk.com/blog/autistic-shutdown/): An autistic shutdown is an involuntary freeze when overload gets too much: speech, movement and thinking go offline. Signs in adults, causes, and what helps. Published 2026-12-19.
 - [Autistic inertia: why starting, stopping and switching are so hard](https://jmstruijk.com/blog/autistic-inertia/): Autistic inertia is trouble starting, stopping or switching activities, even ones you enjoy. What it feels like, how it differs from ADHD paralysis, what helps. Published 2026-12-19.
 - [Monotropism: the attention tunnel theory of autism, explained for adults](https://jmstruijk.com/blog/monotropism/): Monotropism is a theory that autistic attention is pulled into a few interests at a time. Who proposed it, what it explains in daily life and how people use it. Published 2026-12-19.
@@ -1450,6 +1452,344 @@ No. Each daily entry is one row that takes about two minutes, and blank days are
 ### How long does the book last?
 
 It has a baseline section and four adjustment cycles of four to six weeks each, enough for several medication changes or reviews. Notes pages at the back give you extra space.
+
+## Article: ADHD vs OCD: how they differ, where they overlap, and having both
+
+URL: https://jmstruijk.com/blog/adhd-vs-ocd/
+Published: 2026-12-21
+Summary: ADHD vs OCD in adults: what drives each, why checking, perfectionism and overthinking look alike, how often they occur together, and why both is harder to treat.
+
+The difference between ADHD and OCD is in what drives the behaviour. In OCD, unwanted intrusive thoughts cause anxiety or distress, and compulsions such as checking, cleaning or mental rituals are done to relieve it. In ADHD, the problem is regulating attention, activity and impulses, so things get missed, started late or done on impulse, with no intrusive fear behind them. The two can look alike on the surface, especially around checking, perfectionism and overthinking, and some people have both, although research on how often that happens is inconsistent.
+
+This page leans on the NHS, NICE, OCD-UK and the research. Where I add something from my own experience of ADHD, I say so.
+
+### Key takeaways
+
+- OCD is a cycle of obsessions (unwanted thoughts, images or urges) and compulsions that briefly relieve the distress they cause. ADHD is a lifelong difference in attention, activity and impulse control that starts in childhood.
+- They can look alike, because both can involve checking, getting stuck on details and a busy mind, and OCD itself can make it hard to concentrate.
+- Research disagrees on how often they occur together. Studies report anywhere from 0% to 60%, with higher rates in specialist clinics than in the general population.
+- Having both appears to make OCD harder to treat, and the usual treatments for each condition are different, so an accurate picture of both matters.
+- Only a qualified clinician can tell them apart. Bring examples of what the thoughts are and what you do about them.
+
+### What drives OCD and what drives ADHD
+
+The NHS describes OCD as three linked parts. An obsession is an unwanted, intrusive and often distressing thought, image or urge that keeps entering your mind. It causes intense anxiety or distress. A compulsion is a repetitive behaviour or mental act you feel driven to do because of that distress. The compulsion brings brief relief, then the obsession and the anxiety return and the cycle starts again.
+
+Compulsions are not always visible. The NHS list includes repeating words in your head, thinking "neutralising" thoughts, asking for reassurance and avoiding places that set off the thoughts.
+
+[ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/) is described by the NHS in terms of inattention (being easily distracted or forgetful, finding it hard to organise your time or finish tasks, losing things) and hyperactivity and impulsivity (restlessness, interrupting, making quick decisions without thinking about the consequences). The symptoms usually start before the age of 12, and NICE guidance on ADHD (NG87) says that in adults they should have begun in childhood and persisted throughout life.
+
+A 2015 review of the overlap by Abramovitch and colleagues describes the two as close to opposites in temperament. ADHD is linked with impulsiveness and risk-taking. OCD is linked with harm avoidance, caution and holding back, and the review notes that studies have found people with OCD are no more impulsive than people without it, with several finding them less so. Brain imaging points the same way, with more activity in certain frontal and striatal circuits in OCD and less in ADHD.
+
+Timing differs too. ADHD is present from childhood. The NHS says OCD often begins around puberty and early adulthood, and the same review reports that only 25% to 50% of adults with OCD had symptoms before the age of 18.
+
+### Where ADHD and OCD look alike
+
+The surface overlap is real, and it is why so many people ask this question.
+
+### Checking
+
+Checking is one of the most common compulsions the NHS lists, such as going back again and again to make sure the door is locked or the gas is off. The checking is driven by doubt and anxiety, and it continues even though you know you have already checked.
+
+People with ADHD also go back to check things, because forgetfulness is part of ADHD. In my experience, the ADHD version comes from genuinely not having registered whether I locked the door, because my mind was elsewhere when I did it. One look settles it. If no amount of checking settles it, and not checking brings on intense distress, that fits the OCD pattern better.
+
+### Perfectionism and getting stuck on details
+
+OCD can involve a need for symmetry or order, and the NHS gives the example of needing every label on the tins in a cupboard to face the same way. OCD-UK says that over time some compulsions are done until things feel "just right", even when the original fear has faded.
+
+ADHD perfectionism, in my experience, looks different. It tends to come after years of small mistakes, when you start over-checking your work because you no longer trust yourself to have got it right. It is tiring, but it is about avoiding the next mistake, and there is no sense that something terrible will happen if the order is wrong.
+
+### Overthinking and intrusive thoughts
+
+Almost everyone has unwanted thoughts sometimes. The NHS gives the examples of wondering whether you locked the door and sudden unwelcome violent or offensive images. It describes a thought as an obsession when it is persistent and unpleasant, dominates your thinking to the point of interrupting other thoughts, and causes distress or affects your quality of life. The thoughts in OCD feel unwanted and at odds with who you are, which is why people try to neutralise them.
+
+ADHD overthinking is usually a different texture. In my experience it is volume rather than dread: replays of conversations, tangents, plans and ideas that will not switch off, at their worst at night. That is what [the 2 a.m. ADHD spiral](https://jmstruijk.com/blog/adhd-overthinking-2am-spiral/) is about. Rumination about a specific fear is more typical of anxiety, which [ADHD vs anxiety](https://jmstruijk.com/blog/adhd-vs-anxiety/) compares.
+
+### Trouble concentrating
+
+Here the research mostly points one way: OCD can produce ADHD-like problems with attention. Abramovitch and colleagues proposed what they call an executive overload model: the flood of obsessive thoughts uses up the brain's capacity for planning and attention, which could explain why people with OCD often have trouble concentrating, feel restless, avoid tasks that take mental effort and get distracted. In their research, those problems in OCD were linked to how severe the OCD symptoms were, and childhood and adult ADHD symptoms were not linked in the OCD group the way they were in the ADHD group.
+
+That matters for diagnosis. If your concentration problems began when the obsessions did, and come and go with them, that is a different picture from attention problems that go back to primary school.
+
+### ADHD vs OCD symptoms at a glance
+
+| | More typical of ADHD | More typical of OCD |
+| --- | --- | --- |
+| What drives it | Difficulty regulating attention and impulses | Intrusive thoughts and the distress they cause |
+| When it started | Childhood, usually before 12 | Often around puberty or early adulthood |
+| Checking | Because you didn't register it the first time | Because of doubt that checking doesn't settle |
+| Repetitive behaviour | Repeating what feels rewarding | Rituals that relieve distress, often unwanted |
+| Attitude to risk | Impulsive, risk-taking | Cautious, harm-avoiding |
+| Concentration | Unreliable most of the time | Worse when obsessions are active |
+| The thoughts | Busy, many directions | Unwanted, repetitive, feel wrong to you |
+
+These are patterns from the sources above and my own experience, not a test, and having both is possible, so recognising yourself in both columns is not unusual.
+
+### Can you have ADHD and OCD at the same time?
+
+Yes, and the NHS says people with ADHD often have other conditions too. How often the two occur together is far less clear than many websites suggest.
+
+The 2015 review gathered every study it could find and reported rates ranging from 0% to 60%. Studies in specialist clinics mostly found rates of 20% to 59%, while studies of the general population mostly found 0% to 10%. The authors put much of this gap down to referral bias: people with more than one condition are usually more impaired, more likely to seek help, and so over-represented in clinics. The rates were also higher in children and teenagers (an unweighted average of 19% across studies) than in adults (9%).
+
+Two figures from a large US survey of adults, quoted in the same review, show that direction matters. Among 154 adults with ADHD, 2.7% had OCD, close to the 2.3% rate in the general population. Among 73 adults with OCD, 19% had ADHD. Two smaller studies land in a similar range: a 2023 study of 93 adults with OCD in Japan found 16.1% had ADHD at some point in their lives, and a 2010 study of 155 people with OCD that began in childhood found 20.4% had definite or probable ADHD.
+
+Tic disorders complicate the picture. Tics are common alongside both conditions, and the review suggests that some of the reported overlap between ADHD and OCD may run through tics rather than between the two directly.
+
+In short, OCD and ADHD do occur together, the overlap is probably more common in people with OCD than in people with ADHD, and nobody has a reliable figure for adults.
+
+### Why having both is hard to diagnose
+
+The symptoms overlap. OCD can cause concentration problems, restlessness and avoidance that look like ADHD, and the 2015 review warns this can lead to ADHD being diagnosed when the attention problems actually come from OCD. The reverse has been studied less.
+
+People hide OCD. NICE guidance on OCD (CG31) says people with OCD are often ashamed and embarrassed and may find it very difficult to talk about their symptoms, and it asks clinicians to sensitively explore the hidden distress. OCD-UK says people used to wait years before seeking help, partly because they went to great lengths to hide their symptoms. If you are being assessed for ADHD and keep the intrusive thoughts to yourself, the assessor sees only the half you showed them.
+
+The kind of thoughts in OCD can also be frightening to say out loud. NICE notes that intrusive sexual, aggressive or death-related thoughts are common in OCD and are often misinterpreted as a sign of risk. The NHS and OCD-UK both stress that they are thoughts, not wishes, and having them does not mean you will act on them.
+
+NICE NG87 says an ADHD assessment should include coexisting conditions, and NICE CG31 asks clinicians to consider OCD in people with depression or anxiety, with direct questions such as whether you check things a lot.
+
+### Why having both is harder to treat
+
+The usual treatments are different. For OCD, the NHS and NICE CG31 recommend cognitive behavioural therapy (CBT) with exposure and response prevention (ERP), which means gradually facing the fears and thoughts without doing the compulsion, and a type of antidepressant called an SSRI, alone or together depending on how severe it is. ADHD is managed with the support and medication options set out in NICE NG87.
+
+The evidence that ADHD makes OCD harder to treat comes from small studies. In the 2023 Japanese study, adults with OCD and ADHD had an earlier start of OCD, more hoarding, more depression and anxiety, lower quality of life and more addiction problems than those with OCD alone. After six months of standard OCD treatment, their OCD symptoms improved by an average of 16.1%, against 44.6% in the group without ADHD. The 2010 study also found hoarding was much more common in people with OCD and ADHD. A 2019 review by Cabarkapa and colleagues concluded that clinicians should consider undiagnosed ADHD when OCD is not responding to treatment, and the other way round.
+
+A practical point of my own: the NHS says OCD therapy usually involves exercises done at home between sessions. Keeping up homework is exactly the kind of thing ADHD makes hard, so if you have ADHD, tell the therapist at the start.
+
+### Medication when you have both
+
+This is a question for your prescriber, and nothing here is a reason to start, stop or change a medicine. What the sources say is this. The 2015 review notes that stimulant medication is thought to be able to make obsessive-compulsive symptoms worse in some people, which is one reason the authors stress getting the diagnosis right. NICE NG87 says that when someone with ADHD also has an anxiety disorder, including OCD, the dose of ADHD medication should be adjusted more slowly and monitored more often. If you have both, or think you might, make sure everyone prescribing for you knows about both.
+
+### What to tell the person assessing you
+
+Describe what happens rather than labels. "I check the hob five times and still feel sick leaving the house" says more than "I'm a bit OCD".
+
+It helps to note:
+
+- what the thoughts are about, whether they feel unwanted, and what you do to make them stop;
+- how much time rituals, checking or reassurance-seeking take in a day;
+- when the concentration problems started, and whether they get better or worse along with the thoughts;
+- school reports or memories from someone who knew you as a child, which matter for an ADHD assessment.
+
+If you might also be autistic, [ADHD vs autism in adults](https://jmstruijk.com/blog/adhd-vs-autism-adults/) covers that overlap, and [how to get an adult ADHD or autism assessment](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes.
+
+My own book, The ADHD Overthinking Reset, is about everyday ADHD overthinking. It does not cover OCD, and it is not the right tool if your thoughts fit the OCD pattern above. For OCD, the treatment NICE recommends is therapy with ERP, which needs a trained therapist.
+
+### When to get help
+
+See a GP if intrusive thoughts, rituals, checking or concentration problems are taking up a lot of your time or affecting your work, relationships or daily life. The NHS says OCD is unlikely to get better without proper treatment, and in England you can refer yourself to NHS talking therapies for OCD without seeing a GP first. If you think you have ADHD, the GP can refer you for a specialist assessment. If you are already being treated for one condition and a stubborn part never shifts, say so.
+
+The NHS notes that people with OCD and severe depression may have suicidal feelings. If you are in immediate danger, contact emergency services. If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](https://jmstruijk.com/resources/#crisis).
+
+### Sources
+
+- [Abramovitch A, Dar R, Mittelman A, Wilhelm S. Comorbidity between attention deficit/hyperactivity disorder and obsessive-compulsive disorder across the lifespan: a systematic and critical review. Harvard Review of Psychiatry, 2015](https://doi.org/10.1097/HRP.0000000000000050).
+- [Cabarkapa S, King JA, Dowling N, Ng CH. Co-morbid obsessive-compulsive disorder and attention deficit hyperactivity disorder: neurobiological commonalities and treatment implications. Frontiers in Psychiatry, 2019](https://doi.org/10.3389/fpsyt.2019.00557).
+- [Miyauchi M, Matsuura N, Mukai K, et al. A prospective investigation of impacts of comorbid ADHD on clinical features and long-term treatment response in adult patients with OCD. Comprehensive Psychiatry, 2023](https://doi.org/10.1016/j.comppsych.2023.152401).
+- [Sheppard B, Chavira D, Azzam A, et al. ADHD prevalence and association with hoarding behaviors in childhood-onset OCD. Depression and Anxiety, 2010](https://doi.org/10.1002/da.20691).
+- [Obsessive compulsive disorder (OCD): overview](https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/overview/), [symptoms](https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/symptoms/) and [treatment](https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/treatment/), NHS.
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
+- [Obsessive-compulsive disorder and body dysmorphic disorder: treatment (CG31), recommendations](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations), NICE.
+- [Attention deficit hyperactivity disorder: diagnosis and management (NG87), recommendations](https://www.nice.org.uk/guidance/ng87/chapter/Recommendations), NICE.
+- [Introduction to obsessive compulsive disorder](https://www.ocduk.org/ocd/introduction-to-ocd/), OCD-UK.
+
+### Common questions
+
+### Can you have ADHD and OCD at the same time?
+
+Yes. Studies report very different rates, from 0% to 60%, with much higher figures in specialist clinics than in the general population. In one large US survey, 19% of adults with OCD had ADHD, while only 2.7% of adults with ADHD had OCD. Having both appears to make OCD harder to treat, so it is worth raising both with a clinician.
+
+### What is the difference between ADHD and OCD?
+
+OCD is driven by unwanted intrusive thoughts that cause distress, and compulsions done to relieve it. ADHD is a lifelong difference in regulating attention, activity and impulses that starts in childhood. OCD is linked with caution and avoiding harm, ADHD with impulsiveness and risk-taking.
+
+### Can ADHD be mistaken for OCD, or OCD for ADHD?
+
+The research mainly describes OCD being mistaken for ADHD: OCD can cause concentration problems, restlessness and avoidance of effortful tasks that look like ADHD, and researchers have warned this can lead to an ADHD diagnosis when the attention problems come from OCD. The reverse has been studied less, although in my experience ADHD forgetfulness can lead to repeated checking that looks compulsive from outside. A full assessment that looks at your history and what drives the behaviour is the way to tell.
+
+### Is perfectionism a sign of ADHD or OCD?
+
+It can come with either, or neither. In OCD it often shows up as a need for order or symmetry, or doing things until they feel "just right", with distress if you cannot. In my experience, ADHD perfectionism is more often over-checking after years of small mistakes. Perfectionism on its own does not point to either condition.
+
+### Is OCD a type of anxiety?
+
+OCD-UK describes OCD as a serious anxiety-related condition, and NICE's ADHD guideline lists it among anxiety disorders. Anxiety or distress is the middle part of the OCD cycle, between the obsession and the compulsion. For how ADHD compares with anxiety more generally, see [ADHD vs anxiety](https://jmstruijk.com/blog/adhd-vs-anxiety/).
+
+### What medication helps ADHD and OCD together?
+
+That is a decision for your prescriber. The main medicines for OCD are SSRIs, while ADHD has its own options, and NICE says ADHD medication doses should be adjusted more slowly and monitored more often when someone also has OCD. Make sure everyone prescribing for you knows about both conditions.
+
+## Article: Autistic anxiety in adults: why it is so common, how it looks and what helps
+
+URL: https://jmstruijk.com/blog/autistic-anxiety/
+Published: 2026-12-21
+Summary: Autistic anxiety in adults: how common it is, why uncertainty, sensory load and masking feed it, how it differs from social anxiety, and adapted therapy.
+
+Autistic anxiety is the high, often constant anxiety that many autistic adults live with. It is not part of autism itself, but it is far more common than in the general population: a 2019 review of studies of autistic adults put the rate of a current anxiety disorder at 27% and the lifetime rate at 42%. It is often fed by uncertainty, sensory overload, social demands and the effort of masking, and it can look different from the anxiety most people picture, which is one reason it gets missed. Adapted therapy and changes to your environment can help, and the research on what works is still thin.
+
+This page sets out what the research, NICE and the National Autistic Society say. Where I speak from my own experience as an autistic adult, I say so.
+
+### Key takeaways
+
+- Anxiety is one of the most common mental health problems in autistic adults. Estimates vary with how it is measured, but they are well above the general population.
+- Research points to intolerance of uncertainty as a key driver, alongside sensory overload, difficulty recognising emotions, social demands and masking.
+- Autistic anxiety can show up as more rigid routines, shutdowns, meltdowns or exhaustion, and questionnaires built for non-autistic people may miss it.
+- Autism and social anxiety are different things that can occur together. Social anxiety is a fear of being judged; autistic social difficulty is a difference in how you communicate and connect.
+- NICE recommends the usual talking therapies for anxiety, adapted for autistic adults. Evidence that they work is low certainty, but some forms of CBT may help.
+
+### How common is anxiety in autistic adults?
+
+Very common, although the exact figure depends on who was studied and how.
+
+The most useful figures for adults come from Hollocks and colleagues' 2019 meta-analysis, which pooled 30 studies measuring anxiety in autistic adults. They estimated that 27% had an anxiety disorder at the time of the study and 42% had had one at some point in their lives. The authors cautioned that the studies varied a great deal and leaned heavily on clinical samples, and that using questionnaires instead of interviews changed the estimates.
+
+A wider 2019 review by Lai and colleagues, covering autistic people of all ages and counting only confirmed clinical diagnoses, found a pooled rate of 20% for anxiety disorders. A 2016 study of autistic adults aged 19 to 79 found that 79% had met the criteria for a psychiatric condition at least once in their lives, with depression and anxiety the most common.
+
+The [National Autistic Society](https://www.autism.org.uk/advice-and-guidance/topics/mental-health/anxiety) says research varies but the consensus suggests around 40% to 50% of autistic people may receive a clinical diagnosis of anxiety, and that in its own survey 47% of autistic people fell into the severe anxiety range.
+
+The differences between these numbers come mostly from method. They all point the same way: anxiety is a common part of autistic adult life, and it should be looked for rather than assumed to be "just autism".
+
+### Why autistic people are more prone to anxiety
+
+The NAS says anxiety is not part of the autism diagnostic criteria, and points to difficult social situations and sensory environments, unexpected changes to routine, difficulty identifying emotions, and the sense of being misunderstood or not accepted. Research adds detail to each of these.
+
+### Uncertainty
+
+Intolerance of uncertainty means finding it especially hard to cope with the unexpected or unknown. A 2020 meta-analysis by Jenkinson and colleagues found that nine of the ten studies that tested it found a significant link between intolerance of uncertainty and anxiety in autistic people. The strength of the link was about the same as in non-autistic people. South and Rodgers, in a 2017 review, proposed that intolerance of uncertainty may be a central route by which other autistic traits turn into anxiety, while noting the evidence for that model was still incomplete.
+
+In my experience, uncertainty is the hardest of these. A plan that changes at short notice costs me more than the plan itself would have.
+
+### Sensory load
+
+Sensory differences are part of autism, and South and Rodgers describe atypical sensory function as likely to be an important contributor to anxiety. A world that is too loud, too bright or too unpredictable keeps the body on alert. The NAS suggests noise-cancelling headphones, softer lighting and sensory tools partly for this reason. For how overload builds and how stimming helps regulate it, see [stimming and sensory overload](https://jmstruijk.com/blog/stimming-and-sensory-overload/).
+
+### Not recognising the feeling
+
+Alexithymia means difficulty identifying and describing your own emotions, and the NAS lists it among the reasons autistic people experience anxiety. South and Rodgers suggest it can add to confusion and uncertainty about how to respond in social and emotional situations. In my experience it can mean noticing a churning stomach or a racing heart long before noticing that you are anxious.
+
+### Masking and social demands
+
+Masking, or camouflaging, means hiding autistic traits to fit in. A 2021 study of autistic adults by Hull and colleagues found that more camouflaging was associated with more generalised anxiety, social anxiety and depression, although only to a small extent once autistic traits and age were taken into account. The NAS links masking to increased anxiety and poorer mental health. [Autistic masking and what it costs](https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/) goes into this in detail.
+
+### How autistic anxiety can look different
+
+The NAS lists the familiar signs: feeling restless or worried, a churning stomach, a fast or thumping heartbeat, faster breathing, sweating, nausea, sleep problems and panic attacks. Many autistic adults have exactly these. Some of the ways it shows up are less obvious.
+
+- It can show up in the body first. With alexithymia, the physical signs may be the only signal you get.
+- It can look like rigidity. The NAS names unexpected changes to routine as a common cause of anxiety, so a stronger need for sameness may be anxiety rising rather than stubbornness.
+- It can build into meltdowns, shutdowns and exhaustion. The NAS says high levels of anxiety can lead to exhaustion and meltdowns, and to autistic fatigue and [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/).
+- It can be about things other people don't fear. In a 2020 study where caregivers of autistic young people described fears their children had, nearly half of the fears they added were autism-related, mostly about sensory experiences, change and unpredictability, or unusual specific fears. Comparable research in adults is scarcer.
+
+Standard anxiety questionnaires were written for non-autistic people. When Rodgers and colleagues built the first self-report anxiety measure designed for autistic adults in 2020, working with autistic adults, it came out with three specific areas: social anxiety, uncertainty and anxious arousal (the physical side). If a questionnaire has ever told you that you are fine while you feel anything but, this may be part of the reason.
+
+An episode of overwhelming fear and an autistic meltdown can look alike from outside and feel alike from inside. [Autistic meltdown vs panic attack](https://jmstruijk.com/blog/autistic-meltdown-vs-panic-attack/) compares them.
+
+### Autism vs social anxiety
+
+They are often confused, and they can occur together.
+
+The NHS describes [social anxiety](https://www.nhs.uk/mental-health/conditions/social-anxiety/) as a long-term, overwhelming fear of social situations that usually starts in the teenage years. People with it worry about doing something embarrassing, feel watched and judged, and fear criticism. The NHS describes the [signs of autism in adults](https://www.nhs.uk/conditions/autism/signs/adults/) differently: finding it hard to talk to people or read facial expressions and tone of voice, taking things literally, fixed routines, sensory differences and intense interests, with signs similar to those in autistic children.
+
+So the core of social anxiety is fear of being judged, while the core of autistic social difficulty is a different way of communicating, present since childhood. In practice they blur. Years of social situations going wrong, of being misunderstood or excluded, could reasonably make anyone afraid of the next one, and a 2018 systematic review by Spain and colleagues found social anxiety in autistic people was linked with poorer social functioning and lower social motivation. A 2014 study found autistic adults had more social anxiety than a comparison group but less than people diagnosed with social anxiety disorder.
+
+NICE guidance on autism in adults (CG142) asks clinicians to assess for social anxiety disorder and OCD in particular as possible alternative or coexisting diagnoses. That is a job for an assessment, not a checklist. Questions I have found useful to think about before one:
+
+- Do I avoid social situations because I fear what people will think of me, or because they are tiring, loud or confusing?
+- Did the social difficulty start in my teens, or can I find it in my earliest school memories?
+- If I knew for certain nobody was judging me, would the situation still be hard?
+
+None of these gives an answer. They help you describe the difference to someone qualified. If you are wondering whether you are autistic at all, [ADHD vs autism in adults](https://jmstruijk.com/blog/adhd-vs-autism-adults/) and [how to get an adult autism assessment](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) cover the next steps.
+
+### What helps with autistic anxiety
+
+### Changes you can make yourself
+
+The NAS collects tips from autistic people and professionals:
+
+- keep a diary of when you feel anxious and what makes it worse;
+- watch your energy levels after social events and recharge with time for yourself;
+- adapt your environment where you can, for example softer lighting or noise-cancelling headphones;
+- use sensory tools and stimming if they help;
+- try relaxation methods such as meditation, mindfulness, yoga or exercise;
+- use visual schedules to give the day structure and reduce uncertainty;
+- leave enough rest time between social events.
+
+The free [sensory checklist](https://jmstruijk.com/tools/sensory-checklist/) helps you work out which inputs cost you most, which is a practical start on the environment side. Because uncertainty matters so much, asking for plans and changes in advance is a reasonable adjustment. The NAS suggests employers minimise uncertainty by planning for change, for example with a step-by-step plan when tasks are changing.
+
+### Adapted talking therapy
+
+NICE CG142 says autistic adults with a coexisting mental health condition such as an anxiety disorder should be offered the same psychological treatments NICE recommends for that condition, with changes to how they are delivered. The adaptations it lists are:
+
+- a more concrete and structured approach, with more written and visual information such as worksheets and images;
+- more focus on changing behaviour than on changing thoughts, starting from the behaviour;
+- making rules explicit and explaining their context;
+- plain English, avoiding heavy use of metaphor, ambiguity and hypothetical situations;
+- involving a family member, partner, carer or professional to help, if you agree;
+- regular breaks, and using your special interests in therapy where possible.
+
+NICE also says the people delivering therapy should understand autism and may seek advice from a specialist autism team. The NAS says CBT can be effective for some autistic people if it is adapted appropriately, and ideally delivered by someone with a good understanding of autism.
+
+### What the evidence says
+
+The research on treating anxiety in autistic adults is limited, and it is worth knowing that before you start.
+
+A 2023 network meta-analysis by Linden and colleagues pooled randomised trials of mental health treatments for autistic people. For anxiety in autistic adults, it found some indication that some forms of CBT may give some benefit compared with no intervention, but rated the evidence as low certainty, and could not rank treatments against each other. The authors concluded that, until there is more evidence, treatment should follow the evidence for non-autistic people. An earlier 2016 meta-analysis by Weston and colleagues found CBT for anxiety and depression in autistic people produced clearer improvement when clinicians or family members rated it than when the autistic people rated themselves, and called for definitive trials.
+
+On medication, the NAS says there is very little research on whether antidepressants help anxiety specifically in autistic people, and that what research there is suggests autistic people may be more likely to have side effects. Any medication decision belongs with your prescriber.
+
+My own Late-Diagnosed Autistic Workbook has pages on sensory needs and masking, the everyday side of this. It is not a treatment for an anxiety disorder.
+
+### When to get help
+
+The NAS says that if your anxiety is constant, hard to control and affecting your everyday life, you may have generalised anxiety disorder, and suggests speaking to your GP if you need more support. A GP can talk through therapy and medication, and in England you can refer yourself to NHS talking therapies without seeing a GP first. Tell them you are autistic, or think you might be, and ask whether the therapy can be adapted. NICE CG142 says it should be.
+
+Get help sooner if anxiety is pushing you into meltdowns or shutdowns more often, if you are avoiding more and more of your life, or if you are heading towards burnout.
+
+If you are in immediate danger, contact emergency services. If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](https://jmstruijk.com/resources/#crisis).
+
+### Sources
+
+- [Hollocks MJ, Lerh JW, Magiati I, Meiser-Stedman R, Brugha TS. Anxiety and depression in adults with autism spectrum disorder: a systematic review and meta-analysis. Psychological Medicine, 2019](https://doi.org/10.1017/S0033291718002283).
+- [Lai MC, Kassee C, Besney R, et al. Prevalence of co-occurring mental health diagnoses in the autism population: a systematic review and meta-analysis. The Lancet Psychiatry, 2019](https://doi.org/10.1016/S2215-0366(19)30289-5).
+- [Lever AG, Geurts HM. Psychiatric co-occurring symptoms and disorders in young, middle-aged, and older adults with autism spectrum disorder. Journal of Autism and Developmental Disorders, 2016](https://doi.org/10.1007/s10803-016-2722-8).
+- [Jenkinson R, Milne E, Thompson A. The relationship between intolerance of uncertainty and anxiety in autism: a systematic literature review and meta-analysis. Autism, 2020](https://doi.org/10.1177/1362361320932437).
+- [South M, Rodgers J. Sensory, emotional and cognitive contributions to anxiety in autism spectrum disorders. Frontiers in Human Neuroscience, 2017](https://doi.org/10.3389/fnhum.2017.00020).
+- [Hull L, Levy L, Lai MC, et al. Is social camouflaging associated with anxiety and depression in autistic adults? Molecular Autism, 2021](https://doi.org/10.1186/s13229-021-00421-1).
+- [Lau BY, Leong R, Uljarevic M, et al. Anxiety in young people with autism spectrum disorder: common and autism-related anxiety experiences and their associations with individual characteristics. Autism, 2020](https://doi.org/10.1177/1362361319886246).
+- [Rodgers J, Farquhar K, Mason D, et al. Development and initial evaluation of the Anxiety Scale for Autism-Adults. Autism in Adulthood, 2020](https://doi.org/10.1089/aut.2019.0044).
+- [Spain D, Sin J, Linder KB, McMahon J, Happé F. Social anxiety in autism spectrum disorder: a systematic review. Research in Autism Spectrum Disorders, 2018](https://doi.org/10.1016/j.rasd.2018.04.007).
+- [Bejerot S, Eriksson JM, Mörtberg E. Social anxiety in adult autism spectrum disorder. Psychiatry Research, 2014](https://doi.org/10.1016/j.psychres.2014.08.030).
+- [Linden A, Best L, Elise F, et al. Benefits and harms of interventions to improve anxiety, depression, and other mental health outcomes for autistic people: a systematic review and network meta-analysis of randomised controlled trials. Autism, 2023](https://doi.org/10.1177/13623613221117931).
+- [Weston L, Hodgekins J, Langdon PE. Effectiveness of cognitive behavioural therapy with people who have autistic spectrum disorders: a systematic review and meta-analysis. Clinical Psychology Review, 2016](https://doi.org/10.1016/j.cpr.2016.08.001).
+- [Autism spectrum disorder in adults: diagnosis and management (CG142), recommendations](https://www.nice.org.uk/guidance/cg142/chapter/Recommendations), NICE.
+- [Anxiety](https://www.autism.org.uk/advice-and-guidance/topics/mental-health/anxiety), National Autistic Society.
+- [Social anxiety (social phobia)](https://www.nhs.uk/mental-health/conditions/social-anxiety/), NHS.
+- [Signs of autism in adults](https://www.nhs.uk/conditions/autism/signs/adults/), NHS.
+
+### Common questions
+
+### Is anxiety part of autism?
+
+No. The National Autistic Society says anxiety is not part of the autism diagnostic criteria, but many autistic people live with high levels of it. A 2019 meta-analysis estimated that 27% of autistic adults currently have an anxiety disorder and 42% have had one at some point. It is a separate condition that can be treated.
+
+### Why do autistic adults have so much anxiety?
+
+Research points to intolerance of uncertainty as a major factor, along with sensory overload, difficulty recognising emotions, social demands and masking. The NAS also names the sense of being misunderstood or not accepted by non-autistic people.
+
+### Is it autism or social anxiety?
+
+It can be either, or both. Social anxiety is a fear of social situations and of being judged that usually starts in the teenage years. Autism involves lifelong differences in social communication, along with sensory differences and routines. NICE asks clinicians assessing autistic adults to consider social anxiety disorder specifically, so an assessment can tell them apart.
+
+### What does autistic anxiety feel like?
+
+Often the same as anyone's anxiety: worry, a churning stomach, a racing heart, poor sleep. It can also show up mainly as physical signs, a stronger need for routine, or a build-up that ends in a meltdown, shutdown or exhaustion. Some autistic adults find it hard to recognise the feeling as anxiety at all.
+
+### Does CBT work for autistic adults with anxiety?
+
+Some forms of CBT may help, but the evidence is low certainty. NICE recommends adapting it for autistic adults, with a more concrete and structured approach, plain language, written and visual material, and regular breaks. NICE and the NAS both say it should be delivered by someone who understands autism.
+
+### How can I calm autistic anxiety?
+
+The NAS suggests reducing sensory input, planning for change, using visual schedules, stimming or sensory tools, and leaving rest time between social events. These help with day-to-day load. If anxiety is constant or affecting your life, speak to a GP about adapted therapy.
 
 ## Article: Autistic shutdown in adults: what it is, the signs, how long it lasts and what helps
 
@@ -3591,7 +3931,7 @@ Social awkwardness on its own does not point to autism. Autism is wider than soc
 
 ### Is it autism or social anxiety?
 
-They can look alike from outside and they can occur together. The NHS describes [social anxiety](https://www.nhs.uk/mental-health/conditions/social-anxiety/) as a long-term, overwhelming fear of social situations, often with a sense of being watched and judged. Autistic social difficulty is more about understanding people and being understood differently, and autistic people are also more likely to have anxiety, so it can be both. Telling them apart is a job for an assessment rather than a checklist.
+They can look alike from outside and they can occur together. The NHS describes [social anxiety](https://www.nhs.uk/mental-health/conditions/social-anxiety/) as a long-term, overwhelming fear of social situations, often with a sense of being watched and judged. Autistic social difficulty is more about understanding people and being understood differently, and autistic people are also more likely to have anxiety, so it can be both. Telling them apart is a job for an assessment rather than a checklist. The section on [autism vs social anxiety](https://jmstruijk.com/blog/autistic-anxiety/#autism-vs-social-anxiety) in the autistic anxiety guide goes further.
 
 ### Which should I get assessed for first?
 
@@ -3653,7 +3993,7 @@ None of these is a test. They are the questions I have found most useful for des
 
 **Does it happen everywhere?** NICE guidance says that for an ADHD diagnosis the symptoms should be [happening often, in two or more important settings](https://www.nice.org.uk/guidance/ng87/chapter/Recommendations), such as home, work and social life. Anxiety is more often tied to particular situations, even if those situations are broad.
 
-**What is the thought doing?** Anxious rumination usually has content: a specific fear, a scenario, a consequence. The ADHD version is often less about dread and more about volume, with the mind generating ideas, tangents and replays of social moments without a central fear.
+**What is the thought doing?** Anxious rumination usually has content: a specific fear, a scenario, a consequence. The ADHD version is often less about dread and more about volume, with the mind generating ideas, tangents and replays of social moments without a central fear. Unwanted thoughts that you feel driven to cancel out with checking or rituals are a different pattern again, covered in [ADHD vs OCD](https://jmstruijk.com/blog/adhd-vs-ocd/).
 
 **What happened when anxiety was treated?** If therapy or medication reduced the worry but left the lateness, the unfinished projects, the lost keys and the inability to start, that remainder is worth investigating rather than accepting.
 
@@ -3775,7 +4115,7 @@ I would treat the often repeated claim that meltdowns last longer than panic att
 
 Plenty of autistic people experience both, sometimes close together. Sensory overload is frightening, and fear is an entirely reasonable response to feeling your control slipping in public. An episode can begin as overload and become panic, or the reverse.
 
-Anxiety disorders are also common in autistic people: a 2019 review of 96 studies found a [pooled rate of 20%](https://doi.org/10.1016/S2215-0366(19)30289-5), which is worth knowing if you are trying to make sense of recurring episodes. The fact that you are autistic does not mean every episode is a meltdown.
+Anxiety disorders are also common in autistic people: a 2019 review of 96 studies found a [pooled rate of 20%](https://doi.org/10.1016/S2215-0366(19)30289-5), which is worth knowing if you are trying to make sense of recurring episodes. [Autistic anxiety in adults](https://jmstruijk.com/blog/autistic-anxiety/) covers why it is so common and what adapted help exists. The fact that you are autistic does not mean every episode is a meltdown.
 
 ### What to do during each
 
@@ -5429,7 +5769,7 @@ On top of that, suppressing stimming removes your main regulation tool at exactl
 
 The bill arrives afterwards, which is why it is hard to connect to its cause. You were fine at the event. You were fine on the way home. Then, for me, there are a couple of flat days, and it looks like nothing happened, because from outside nothing did.
 
-Sustained over years, it can lead to [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/). Autistic adults in the [first study of burnout](https://doi.org/10.1089/aut.2019.0079) linked recovery to unmasking, and the authors warned of the potential dangers of teaching autistic people to mask. Day to day, it is a large part of why a [social battery](https://jmstruijk.com/blog/social-battery/) runs down so fast. A [2021 study of autistic adults](https://doi.org/10.1186/s13229-021-00421-1) found camouflaging was associated with more anxiety and depression, though only to a small extent once autistic traits and age were taken into account. The NAS also lists isolation and feeling disconnected from other people, and I would add a particular kind of loneliness: being surrounded by people who like a version of you that you built and maintain at considerable expense.
+Sustained over years, it can lead to [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/). Autistic adults in the [first study of burnout](https://doi.org/10.1089/aut.2019.0079) linked recovery to unmasking, and the authors warned of the potential dangers of teaching autistic people to mask. Day to day, it is a large part of why a [social battery](https://jmstruijk.com/blog/social-battery/) runs down so fast. A [2021 study of autistic adults](https://doi.org/10.1186/s13229-021-00421-1) found camouflaging was associated with more anxiety and depression, though only to a small extent once autistic traits and age were taken into account. The other drivers of [anxiety in autistic adults](https://jmstruijk.com/blog/autistic-anxiety/) include uncertainty and sensory load. The NAS also lists isolation and feeling disconnected from other people, and I would add a particular kind of loneliness: being surrounded by people who like a version of you that you built and maintain at considerable expense.
 
 > People liking the mask is not the same as being known, and the gap between those two is where the loneliness lives.
 
@@ -5696,7 +6036,7 @@ There is little research on this specific question. My understanding is that the
 
 ### Is this anxiety or ADHD?
 
-It can be both. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) says people with ADHD often have other conditions too, including anxiety. The main symptom of [generalised anxiety disorder](https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder-gad/) is stress or worry that affects your daily life and is hard to control, and trouble sleeping is one of its symptoms. If the worry is persistent, covers most areas of your life, or is affecting your day, see a GP rather than putting it down to ADHD and managing alone. In England you can also refer yourself to NHS talking therapies.
+It can be both. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) says people with ADHD often have other conditions too, including anxiety. The main symptom of [generalised anxiety disorder](https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder-gad/) is stress or worry that affects your daily life and is hard to control, and trouble sleeping is one of its symptoms. If the worry is persistent, covers most areas of your life, or is affecting your day, see a GP rather than putting it down to ADHD and managing alone. In England you can also refer yourself to NHS talking therapies. If the night-time thoughts are unwanted ones you feel you must neutralise or check, [ADHD vs OCD](https://jmstruijk.com/blog/adhd-vs-ocd/) explains how that pattern differs.
 
 ### Does melatonin or medication help?
 

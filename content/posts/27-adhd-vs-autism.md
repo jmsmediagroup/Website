@@ -127,7 +127,7 @@ Social awkwardness on its own does not point to autism. Autism is wider than soc
 
 ### Is it autism or social anxiety?
 
-They can look alike from outside and they can occur together. The NHS describes [social anxiety](https://www.nhs.uk/mental-health/conditions/social-anxiety/) as a long-term, overwhelming fear of social situations, often with a sense of being watched and judged. Autistic social difficulty is more about understanding people and being understood differently, and autistic people are also more likely to have anxiety, so it can be both. Telling them apart is a job for an assessment rather than a checklist.
+They can look alike from outside and they can occur together. The NHS describes [social anxiety](https://www.nhs.uk/mental-health/conditions/social-anxiety/) as a long-term, overwhelming fear of social situations, often with a sense of being watched and judged. Autistic social difficulty is more about understanding people and being understood differently, and autistic people are also more likely to have anxiety, so it can be both. Telling them apart is a job for an assessment rather than a checklist. The section on [autism vs social anxiety](/blog/autistic-anxiety/#autism-vs-social-anxiety) in the autistic anxiety guide goes further.
 
 ### Which should I get assessed for first?
 
