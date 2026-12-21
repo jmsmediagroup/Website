@@ -33,7 +33,7 @@ Inattentive ADHD, formally called ADHD predominantly inattentive presentation, i
 
 Forget the window-staring image for a moment. In adult life it tends to show up as a cluster of things that do not obviously belong together until you have the frame.
 
-Reading a page four times and retaining none of it. Hearing someone say your name and realising you have no idea what the last two sentences were about, even though you were trying.
+Reading a page four times and retaining none of it, the kind of [ADHD brain fog](/blog/adhd-brain-fog/) that has more than one possible cause. Hearing someone say your name and realising you have no idea what the last two sentences were about, even though you were trying.
 
 Losing things constantly, and the specific exhaustion of knowing you will lose the next thing too.
 
