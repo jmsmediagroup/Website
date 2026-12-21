@@ -150,18 +150,35 @@
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://jmstruijk.com/assets/og/post-adhd-burnout.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/adhd-emotional-dysregulation/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://jmstruijk.com/assets/og/post-adhd-emotional-dysregulation.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmstruijk.com/blog/adhd-vs-ocd/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://jmstruijk.com/assets/og/post-adhd-vs-ocd.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmstruijk.com/blog/autistic-anxiety/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://jmstruijk.com/assets/og/post-autistic-anxiety.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/proprioceptive-input/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://jmstruijk.com/assets/og/post-proprioceptive-input.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/autistic-shutdown/</loc>
