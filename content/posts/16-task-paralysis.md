@@ -46,7 +46,7 @@ Getting started is one of the executive functions, the mental skills that plan, 
 Some tasks widen the gap:
 
 - Ambiguous tasks. "Sort out the car insurance" has no obvious first move. Which website? Which document? What exactly counts as sorted? Every unclear step is a small decision, and a pile of small decisions is enough to freeze the whole thing.
-- Boring tasks. Many people with ADHD find they run on interest, novelty and urgency. A dull task with no deadline offers none of them, so nothing pushes you over the threshold.
+- Boring tasks. Many people with ADHD find they run on interest, novelty and urgency. A dull task with no deadline offers none of them, so nothing pushes you over the threshold. Why dullness hits so hard is covered in [ADHD and boredom](/blog/adhd-boredom/).
 - Large tasks. When you cannot see the end of a task, starting it feels like committing to all of it.
 - Emotionally loaded tasks. The tax return you have failed at before, or the email to someone you have let down. Anything with shame attached gets heavier every time you avoid it.
 

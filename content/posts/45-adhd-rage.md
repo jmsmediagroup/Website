@@ -45,7 +45,7 @@ Several other things feed it:
 - Frustration from executive dysfunction. Losing things, forgetting things and being interrupted mid-task are maddening, especially when they happen every day.
 - Overload. Too many demands at once can tip into anger as easily as into an [ADHD shutdown](/blog/adhd-shutdown/).
 - [Rejection sensitivity](/blog/rejection-sensitive-dysphoria/). Criticism, real or imagined, can turn into anger as fast as it turns into hurt.
-- Sensory input. Noise, mess and being touched when you are already stretched.
+- Sensory input. Noise, mess and being touched when you are already stretched. [ADHD overstimulation](/blog/adhd-overstimulation/) covers why that input hits so hard and what helps.
 - Hunger, poor sleep and the end of a long day. All of them shorten the fuse.
 - Shame. Years of being told off can leave a person primed to hear blame, and to react to it.
 

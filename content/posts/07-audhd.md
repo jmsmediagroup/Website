@@ -72,7 +72,7 @@ Plenty of people with only one of the two will recognise some of these. The sign
 
 The central experience is wanting two incompatible things with equal sincerity.
 
-One part of you needs routine, predictability, and sameness. The same meal, the same route, the same sequence, because deviation is genuinely costly. The other part is bored to the point of pain by exactly that sameness and will sabotage it for novelty.
+One part of you needs routine, predictability, and sameness. The same meal, the same route, the same sequence, because deviation is genuinely costly. The other part is bored to the point of pain by exactly that sameness and will sabotage it for novelty. Why [ADHD boredom](/blog/adhd-boredom/) can feel that strong has its own article.
 
 So you build a beautiful system. It works. The autistic part relaxes into the structure, which is a real relief. Then around week three the ADHD part has had enough, the system becomes intolerable, and you abandon something that was working perfectly well for reasons you cannot defend.
 

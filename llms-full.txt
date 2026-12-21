@@ -2,7 +2,7 @@
 
 > J.M. Struijk writes practical books for adults with ADHD, autism, or both. J.M. was diagnosed as an adult with Asperger's (now part of the autism spectrum) and ADHD, and has raised a son alone since the boy was about three. The books come from that experience and from published research. J.M. is not a clinician.
 
-The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 55 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
+The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 57 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
 
 ## Author
 
@@ -92,6 +92,8 @@ Long-form writing on ADHD and autism, from lived experience. Not clinical guidan
 - [ADHD vs OCD: how they differ, where they overlap, and having both](https://jmstruijk.com/blog/adhd-vs-ocd/): ADHD vs OCD in adults: what drives each, why checking, perfectionism and overthinking look alike, how often they occur together, and why both is harder to treat. Published 2026-12-21.
 - [Autistic anxiety in adults: why it is so common, how it looks and what helps](https://jmstruijk.com/blog/autistic-anxiety/): Autistic anxiety in adults: how common it is, why uncertainty, sensory load and masking feed it, how it differs from social anxiety, and adapted therapy. Published 2026-12-21.
 - [Proprioceptive input for adults: heavy work, everyday examples and what the evidence says](https://jmstruijk.com/blog/proprioceptive-input/): Proprioceptive input is what your muscles and joints feel when you push, pull, lift or press. Everyday examples for autistic and ADHD adults, and what the evidence says. Published 2026-12-21.
+- [ADHD overstimulation in adults: what it feels like, why it happens and what helps](https://jmstruijk.com/blog/adhd-overstimulation/): ADHD overstimulation is when noise, people, demands and your own thoughts arrive faster than you can filter them. What it feels like, what research says and what helps. Published 2026-12-21.
+- [ADHD and boredom: why boredom hurts so much, and what to do instead of scrolling](https://jmstruijk.com/blog/adhd-boredom/): ADHD boredom can feel urgent, physical and close to painful. What research says about ADHD and boredom, why it drives impulsive choices, and when it might be depression. Published 2026-12-21.
 - [Autistic shutdown in adults: what it is, the signs, how long it lasts and what helps](https://jmstruijk.com/blog/autistic-shutdown/): An autistic shutdown is an involuntary freeze when overload gets too much: speech, movement and thinking go offline. Signs in adults, causes, and what helps. Published 2026-12-19.
 - [Autistic inertia: why starting, stopping and switching are so hard](https://jmstruijk.com/blog/autistic-inertia/): Autistic inertia is trouble starting, stopping or switching activities, even ones you enjoy. What it feels like, how it differs from ADHD paralysis, what helps. Published 2026-12-19.
 - [Monotropism: the attention tunnel theory of autism, explained for adults](https://jmstruijk.com/blog/monotropism/): Monotropism is a theory that autistic attention is pulled into a few interests at a time. Who proposed it, what it explains in daily life and how people use it. Published 2026-12-19.
@@ -2262,6 +2264,330 @@ Not on its own. Lots of people enjoy heavy work, deep pressure or a hard workout
 
 The evidence is mixed. A trial in adults with depression, bipolar disorder, anxiety or ADHD found weighted chain blankets improved insomnia, while a trial in autistic children found no improvement in sleep, and a 2020 review found too little evidence on insomnia to be sure. Many people simply find them comfortable. An occupational therapist can help you decide whether one is right for you.
 
+## Article: ADHD overstimulation in adults: what it feels like, why it happens and what helps
+
+URL: https://jmstruijk.com/blog/adhd-overstimulation/
+Published: 2026-12-21
+Summary: ADHD overstimulation is when noise, people, demands and your own thoughts arrive faster than you can filter them. What it feels like, what research says and what helps.
+
+ADHD overstimulation is the state of having more coming in than your brain can sort: noise, light, people talking, messages, demands and your own thoughts all arriving at once, until you can't think straight and want everything to stop. In adults it often shows up as sudden irritability, a scattered or foggy head, a strong urge to leave, and sometimes a snap of anger or a freeze. It is not a diagnosis or a clinical term, but research does find sensory processing differences in adults with ADHD, and the evidence is real, if still young.
+
+Overstimulation gets talked about mostly in relation to autism. Many ADHD adults recognise it too, in a busy kitchen, an open-plan office or a crowded shop.
+
+### Key takeaways
+
+- Overstimulation in ADHD is input arriving faster than you can filter it. The input can be sensory, but demands, interruptions and emotions add to the same load.
+- Studies find more sensory sensitivity and more sensory seeking in people with ADHD than in people without it. Most of that research is in children, uses questionnaires, and can't yet say why.
+- You can be overstimulated and understimulated in the same day, sometimes within the same hour.
+- In the moment, cut input and stop asking yourself for decisions. Over time, find out which inputs cost you most and plan recovery around them.
+- Overstimulation that tips regularly into rage, shutdown, panic or avoiding places is worth raising with a doctor.
+
+### What ADHD overstimulation feels like
+
+In my experience it starts as a low buzz of irritation before I've noticed anything is wrong. The radio and a conversation in the next room become impossible to tune out. Then thinking gets harder. I lose the thread of what someone is saying, I can't hold the next step of a task in my head, and every new question feels like an intrusion. By the end I want to walk out, put headphones on, or snap at whoever speaks next.
+
+Other ADHD adults describe much the same. The Attention Deficit Disorder Association (ADDA) lists headaches, anxiety, irritability, sleep problems and difficulty controlling emotions or actions among the signs of sensory overload in ADHD, and describes it as a stress response that can feel like "fight or flight".
+
+Researchers studying sensory gating, the brain's filtering of irrelevant input, put the problem in one line in a 2015 paper. They suggested that the attention of adults with ADHD "may be involuntarily drowned by many irrelevant environmental stimuli". That matches how it feels: nothing in the room is unbearable in itself, but you can't stop taking all of it in.
+
+### Why ADHD brains get overstimulated: what the research says
+
+Several studies have found sensory differences in ADHD. None has explained them yet.
+
+- A [2025 meta-analysis in the Journal of the American Academy of Child and Adolescent Psychiatry](https://doi.org/10.1016/j.jaac.2025.02.019) pooled 30 studies with 5,374 participants. People with ADHD reported more sensory sensitivity, more sensory avoiding, more sensory seeking and more "low registration" (missing input other people notice) than people without ADHD. Only 7 of the 30 studies were in adults, results varied a lot between studies, and only 9 studies were judged at low risk of bias. The authors also noted that ADHD guidelines don't mention assessing sensory processing.
+- In a [2017 Dutch study](https://doi.org/10.1016/j.eurpsy.2017.02.481) of 116 adults diagnosed with ADHD, both over- and under-sensitivity were more common than in the general population, especially for hearing and activity level. The more ADHD symptoms people had, the stronger their sensory differences, and this did not depend on autistic traits. 43% of the women reported sensory over- or under-sensitivity, compared with 22% of the men.
+- A [2018 study](https://doi.org/10.1016/j.comppsych.2017.10.008) of 234 adults in the general population found that the more ADHD traits people had, the more sensory problems they reported, across every sense.
+- The [2015 sensory gating study](https://doi.org/10.1016/j.psychres.2015.09.016) of 70 adults with ADHD found they reported more perceptual problems linked to filtering input than both healthy adults and adults with schizophrenia, and the scores tracked inattention.
+- A [2020 study](https://doi.org/10.1016/j.ridd.2020.103696) of 45 adults found the differences held after accounting for anxiety and similar problems, and also found that those problems change how sensory input is experienced.
+
+In everyday terms, stress and worry can make the same room feel louder.
+
+The research is thin in some obvious ways. Almost all of it asks people to fill in questionnaires about their own senses, adult samples are small, and the studies can't show what causes the difference. Sensory problems are not part of the diagnostic criteria for ADHD. So it is fair to say many ADHD adults have real sensory differences, and not yet fair to say why.
+
+Senses are also only part of the load. Overstimulation in ADHD often includes too many demands, too many open tasks and too many feelings at once. Difficulty regulating emotion is common in ADHD at every age, according to a [2014 review in the American Journal of Psychiatry](https://doi.org/10.1176/appi.ajp.2013.13070966), and a strong feeling takes up the same limited room as the noise does.
+
+### Overstimulated and understimulated at the same time
+
+The meta-analysis above found more sensory seeking and more sensory sensitivity in ADHD, and the Dutch adult study found both over- and under-sensitivity. Those can sit in one person.
+
+In my experience it goes like this. A quiet afternoon feels unbearable, so I put on music, open three tabs, message a friend and start cooking. An hour later the same stack of input that rescued me from boredom has become too much, and I am snapping at the extractor fan. The fix for one makes the other worse if I overshoot.
+
+The low end of that swing has its own article: [ADHD and boredom](https://jmstruijk.com/blog/adhd-boredom/) covers why under-stimulation hurts so much and what to do with it.
+
+### Signs of overstimulation in ADHD adults
+
+Signs people describe, drawn from ADDA and from my own experience:
+
+- Irritability that seems to come from nowhere, or snapping at small things.
+- Sounds feeling sharper or more intrusive than usual, often one sound in particular.
+- Losing the thread of conversations, or being unable to follow even simple instructions.
+- A cluttered, buzzing or blank head, and decisions suddenly feeling impossible.
+- Restlessness, fidgeting more, or wanting to leave without knowing exactly why.
+- Wanting headphones, a hood, sunglasses or a closed door.
+- Headaches, tension in the jaw or shoulders, or feeling hot.
+- Later in the day, crying, rage or going completely flat.
+
+Not everyone gets all of these, and some people only notice once they are far along. Checking in with yourself at set points in a busy day can help when the early signs slip past.
+
+### What helps in the moment
+
+The rule is less: less input, fewer decisions, fewer people asking things of you.
+
+- Remove what you can. Turn off the music or the television, close the tabs, put the phone face down, dim the lights. The [National Autistic Society](https://www.autism.org.uk/advice-and-guidance/about-autism/sensory-processing) gives the same first steps for sensory overload, and nothing in them is specific to autism.
+- If you can't remove it, move. A quieter room, the bathroom, the car or a walk outside all count.
+- Use what blocks input: noise-cancelling headphones, earplugs, tinted glasses. The National Autistic Society notes that using headphones a lot may increase sensitivity over time, so they are worth using for the worst moments rather than all day.
+- Stop deciding. Say "I'll get back to you" and do one thing at a time until it settles.
+- Move or push against something. NHS children's therapy teams describe this kind of "heavy work" as calming. The article on [proprioceptive input](https://jmstruijk.com/blog/proprioceptive-input/) covers what it is and how little it has been studied in adults.
+- Let yourself fidget or stim. The [stimming article](https://jmstruijk.com/blog/stimming-and-sensory-overload/) explains what it does for regulation.
+- If talking is getting hard, show a card or a saved message instead. The free [communication cards](https://jmstruijk.com/tools/communication-cards/) let you write these in advance.
+
+### What helps over time
+
+Find out which inputs cost you most. The National Autistic Society suggests a sensory diary: triggers, what helps during overload and what helps you recover. The free [sensory checklist](https://jmstruijk.com/tools/sensory-checklist/) on this site goes through each sense in turn and prints what you find. In my experience the list is shorter than I expected, and two or three inputs do most of the damage.
+
+Plan recovery before you need it. If the crash usually comes when you get home, decide in advance what the first half hour looks like. The [after-work decompression planner](https://jmstruijk.com/tools/decompression-planner/) is built for that.
+
+Change the environment where you spend the most hours. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) gives a personalised workspace in a quiet area as one example of a reasonable adjustment for ADHD at work. In my experience, noise and interruptions at work are the biggest single source of load.
+
+Look after the basics. The NHS recommends regular exercise and enough sleep for adults with ADHD, and notes that anxiety and depression can make ADHD symptoms worse. The National Autistic Society lists tiredness, not eating properly and stress among the things that make sensory overload more likely for autistic people, and in my experience the same holds with ADHD.
+
+Don't avoid everything. The National Autistic Society warns that avoidance can be a double-edged sword: if you get used to very low input, you can become even more sensitive. The aim is to control the dose.
+
+If you take ADHD medication and notice your sensitivity to noise or crowds changing after starting or adjusting it, tell your prescriber.
+
+### ADHD overstimulation vs autistic sensory overload
+
+The two overlap and they can feel the same from inside, but a few things set them apart.
+
+In autism, sensory differences are one of the features considered in a diagnosis. The National Autistic Society describes sensory overload as what happens when sensory hypersensitivity meets triggers and a person has taken in more information than they can process. Its listed signs include not speaking, appearing closed off, stimming, and strong reactions such as crying or running away. The site's article on [stimming and sensory overload](https://jmstruijk.com/blog/stimming-and-sensory-overload/) covers that in detail.
+
+In ADHD, sensory differences show up in research but are not part of the diagnosis, and the Dutch study found them whether or not people had autistic traits. ADHD overstimulation also tends to carry more of the non-sensory load: interruptions, unfinished tasks, a phone full of messages, feelings. Most of the studies compare people with ADHD to people with neither condition, so they say little about how the two experiences differ.
+
+A practical clue is what brings you back. If quiet and darkness are what you need, the senses were probably the main load. If clearing the to-do list or getting one thing done helps most, demands probably were. Many people are both autistic and ADHD and get both; the [AuDHD article](https://jmstruijk.com/blog/audhd-autistic-and-adhd/) is about living with the two together.
+
+### Overstimulation, ADHD rage and shutdown
+
+When overstimulation isn't caught, it tends to go one of two ways.
+
+One is anger. Noise, mess and being touched when you are already stretched are common triggers for [ADHD rage](https://jmstruijk.com/blog/adhd-rage/), the fast, outsized anger that fades as quickly as it came. Many people searching "ADHD overstimulation meltdown" mean this. Meltdown is also the usual word for the autistic response to overload, which the [meltdown vs shutdown article](https://jmstruijk.com/blog/autistic-meltdown-vs-shutdown/) covers.
+
+The other is freezing. Replies don't get written and nothing gets started, which is what many people call an [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/). An autistic [shutdown](https://jmstruijk.com/blog/autistic-shutdown/) looks similar from outside but is usually driven more by sensory and social overload.
+
+Both are easier to head off than to stop. If you can spot your early signs, the hour before the anger or the freeze is when cutting input does the most good. The [emotional regulation worksheet](https://jmstruijk.com/tools/emotional-regulation-worksheet/) helps you look back at one episode and find where it could have been caught.
+
+### When to get help
+
+Overstimulation is common in ADHD and is not, by itself, a sign that anything is wrong. Talk to a GP or doctor if:
+
+- it is stopping you working, going out or looking after yourself, or you are avoiding more and more places;
+- it often tips into rage that frightens you or others, or into shutdowns you can't get out of;
+- it comes with panic attacks, constant anxiety or low mood, which may need their own help;
+- you have never been assessed and think ADHD, autism or both might explain it. The [adult assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes.
+
+The NHS says to see a GP if ADHD symptoms are affecting your work, studies or relationships. If sensory differences are constant and affecting everyday life, the National Autistic Society suggests an assessment by an occupational therapist, though waiting lists and private costs can make that hard to get.
+
+If you are in immediate danger, contact emergency services. If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](https://jmstruijk.com/resources/#crisis).
+
+### Sources
+
+- [Jurek L, Duchier A, Gauld C, et al. Sensory Processing in Individuals With Attention-Deficit/Hyperactivity Disorder Compared With Control Populations: A Systematic Review and Meta-Analysis. Journal of the American Academy of Child and Adolescent Psychiatry, 2025](https://doi.org/10.1016/j.jaac.2025.02.019).
+- [Bijlenga D, Tjon-Ka-Jie JYM, Schuijers F, Kooij JJS. Atypical sensory profiles as core features of adult ADHD, irrespective of autistic symptoms. European Psychiatry, 2017](https://doi.org/10.1016/j.eurpsy.2017.02.481).
+- [Panagiotidi M, Overton PG, Stafford T. The relationship between ADHD traits and sensory sensitivity in the general population. Comprehensive Psychiatry, 2018](https://doi.org/10.1016/j.comppsych.2017.10.008).
+- [Micoulaud-Franchi JA, Lopez R, Vaillant F, et al. Perceptual abnormalities related to sensory gating deficit are core symptoms in adults with ADHD. Psychiatry Research, 2015](https://doi.org/10.1016/j.psychres.2015.09.016).
+- [Kamath MS, Dahm CR, Tucker JR, Huang-Pollock CL, Etter NM, Neely KA. Sensory profiles in adults with and without ADHD. Research in Developmental Disabilities, 2020](https://doi.org/10.1016/j.ridd.2020.103696).
+- [Shaw P, Stringaris A, Nigg J, Leibenluft E. Emotion Dysregulation in Attention Deficit Hyperactivity Disorder. American Journal of Psychiatry, 2014](https://doi.org/10.1176/appi.ajp.2013.13070966).
+- [Sensory overload ADHD](https://add.org/sensory-overload-adhd/), Attention Deficit Disorder Association (ADDA).
+- [Autism and sensory processing](https://www.autism.org.uk/advice-and-guidance/about-autism/sensory-processing), National Autistic Society.
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
+
+### Common questions
+
+### What does ADHD overstimulation feel like?
+
+Usually a rising irritation first, then a scattered or foggy head, trouble following what people say, and a strong urge to get away from the noise or the questions. Some people get headaches or feel hot. If it keeps building it can end in anger, tears or a freeze where nothing gets done.
+
+### Is overstimulation a symptom of ADHD?
+
+It is not one of the formal diagnostic criteria. Research does find more sensory sensitivity and more sensory seeking in people with ADHD than in people without it, including in adults, and the Attention Deficit Disorder Association describes sensory overload as something many people with ADHD experience. Why it happens is not yet known.
+
+### Can you be overstimulated and understimulated at the same time with ADHD?
+
+Yes, or close to it. Studies find both sensory seeking and sensory sensitivity in ADHD. Many adults describe adding stimulation to escape boredom, overshooting, and ending up overloaded an hour later.
+
+### How do I calm down when I'm overstimulated?
+
+Cut whatever input you can, move somewhere quieter if you can't, block sound or light with headphones or glasses, and put off decisions until it passes. Firm pressure, movement or fidgeting helps many people. Then give it time.
+
+### Is it ADHD or autism if I get overstimulated easily?
+
+It can be either, or both. Sensory differences count towards an autism diagnosis but not an ADHD one, though research finds them in ADHD adults regardless of autistic traits. Only an assessment can tell you which applies to you.
+
+### Can overstimulation cause anger in ADHD?
+
+It often does. Noise, clutter and being touched when you are already stretched are common triggers for the fast, intense anger many ADHD adults describe. Catching the early signs and cutting input before the peak is usually easier than calming down after.
+
+## Article: ADHD and boredom: why boredom hurts so much, and what to do instead of scrolling
+
+URL: https://jmstruijk.com/blog/adhd-boredom/
+Published: 2026-12-21
+Summary: ADHD boredom can feel urgent, physical and close to painful. What research says about ADHD and boredom, why it drives impulsive choices, and when it might be depression.
+
+ADHD boredom is boredom that arrives faster, hits harder and feels more urgent than most people's: for many ADHD adults a dull meeting or an empty afternoon is physically uncomfortable, sometimes close to painful, and the need to escape it drives a lot of impulsive choices. The link is well supported. A 2026 meta-analysis of 18 studies found a clear, moderately strong association between ADHD and boredom, and its authors argue that boredom deserves attention as a central part of ADHD.
+
+Boredom sounds trivial, which is part of the problem. Telling someone you can't sit through a training video or a long drive without something close to distress sounds like a complaint about a mild inconvenience. For a lot of ADHD adults it isn't mild.
+
+### Key takeaways
+
+- People with ADHD, or with more ADHD traits, report much more boredom than other people. That finding is consistent across studies.
+- Researchers have several explanations, including low arousal, difficulty holding attention and a reward system that responds best to quick payoffs. None is proven on its own.
+- Boredom is unpleasant enough that people in experiments have chosen mild electric shocks over sitting with nothing to do.
+- Boredom pushes people towards whatever is quick: phones, snacks, purchases. The evidence on boredom and risk-taking is mixed.
+- Boredom that comes with no interest in anything, including things you used to enjoy, may be depression and is worth taking to a doctor.
+
+### How strong is the link between ADHD and boredom?
+
+Strong, and consistent, though the research has gaps.
+
+The [2026 meta-analysis](https://doi.org/10.1007/s10567-026-00563-9) by Muris, Otgaar and Donkers pooled 18 studies with 22,365 participants and found a correlation of 0.40 between ADHD and boredom. The authors translated that into everyday terms: roughly 70 out of 100 people with ADHD or high ADHD traits would fall in the high-boredom range, compared with about 30 out of 100 without. Results varied a lot from study to study, but every study pointed the same way.
+
+The research has weaknesses. Most of the studies were of people without a diagnosis, many of them students, almost all relied on people rating themselves, and clinically diagnosed adults were barely studied at all. The authors also note that the topic has been neglected, possibly because the link seemed too obvious to test.
+
+A few individual studies fill in the picture:
+
+- A [2003 study](https://doi.org/10.1177/108705470300700202) of 148 college students found boredom proneness was among the best predictors of their scores for both inattention and hyperactivity, alongside daytime sleepiness.
+- A [2025 study](https://doi.org/10.1177/10870547251356723) of 88 young adults found a large gap in boredom proneness between those with and without ADHD traits. Difficulty controlling attention and weaker working memory explained a small part of it.
+- A [2025 study in Communications Psychology](https://doi.org/10.1038/s44271-025-00233-6) found that people who took in less information from short texts reported more boredom, and that adults with ADHD took in less information than a comparison group. The ADHD group was small, 19 people.
+
+### Why boredom hits ADHD adults so hard
+
+The 2026 review sets out several explanations. They are theories, they overlap, and none has been shown to be the whole answer.
+
+- Low arousal. One long-standing idea is that the ADHD brain runs below its comfortable level of alertness. A dull task fails to lift it, and the restlessness and urge to seek something more stimulating are the result.
+- Wandering attention. The brain network most active when you aren't focused on a task, which supports mind-wandering, seems harder to switch off in ADHD. A boring task leaves more room for it.
+- Effort to stay engaged. Making a dull situation interesting takes attention and planning, the executive skills ADHD makes harder.
+- Reward timing. The review describes ADHD motivation as driven more strongly by rewards that are immediate, frequent and obvious, while delayed rewards quickly lose their pull. A task whose payoff is weeks away barely registers.
+- Meaning. Repeated failure at tasks that are hard with ADHD can wear down a sense of purpose, and a lower sense of meaning in life has been linked to more boredom over time.
+
+The reward point connects to an older idea called delay aversion. Edmund Sonuga-Barke's [2002 dual pathway model](https://doi.org/10.1016/S0166-4328(01)00432-6) proposed that in one route to ADHD, delay aversion, a strong dislike of waiting, is the main feature, linked to the brain's reward circuits. The model was built on research with children. A [2016 meta-analysis](https://doi.org/10.1016/j.bpsc.2016.01.007) of 25 comparisons found that people with ADHD discount delayed money more steeply than people without it, preferring a smaller amount now over a larger amount later. In a [2025 study of children and teenagers](https://doi.org/10.3389/fpsyt.2025.1526089), delay aversion partly explained the link between boredom and inattention. That study was in young people aged 9 to 16.
+
+Boredom also comes in more than one form. The review describes a low-energy, apathetic boredom and an agitated, restless one. In the 2003 student study, inattention was more closely tied to difficulty generating interest from inside, and hyperactivity to needing a stimulating environment. If you recognise one type more than the other, that may be why.
+
+### Why ADHD boredom feels physical, even painful
+
+The 2026 review describes boredom as having a body as well as a mood: fidgeting, shifting position, yawning, time seeming to slow down, irritation and dissatisfaction. It is a state of wanting more engagement without knowing where to find it.
+
+How unpleasant that state is shows up in experiments, none of them specific to ADHD:
+
+- In [11 studies published in Science in 2014](https://doi.org/10.1126/science.1250830), most people did not enjoy spending 6 to 15 minutes alone with nothing to do but think, and many chose to give themselves electric shocks rather than sit with their thoughts.
+- In a [2015 experiment](https://doi.org/10.1016/j.appet.2014.11.007), people watching a monotonous repeated clip for an hour ate more sweets and gave themselves more electric shocks than when watching a normal documentary. The researchers concluded the drive was to escape monotony rather than to seek pleasure.
+- A [2016 follow-up](https://doi.org/10.1016/j.psychres.2016.01.063) found boredom, but not sadness, increased self-administered shocks, and the effect was stronger in people with a history of self-harm.
+
+If people in general will choose a shock over a few minutes of nothing, it is not surprising that boredom feels intense for people who get bored far more often. In my experience it starts as a restless pressure in my chest and legs and turns into a kind of mental itch I can't reach. Sitting still with it feels like holding my breath.
+
+Some people also get sleepy when bored, which can seem like the opposite of restlessness. The low-arousal idea above is one possible explanation, and the 2003 study found daytime sleepiness and boredom proneness were both linked to ADHD scores, but that study didn't test why boredom brings on sleepiness.
+
+### Boredom and impulsive choices: spending, eating, phones and risk
+
+Boredom pushes people to do something, and the quickest something usually wins.
+
+- Phones and games. Studies in the 2026 review link higher ADHD symptoms to more use of devices for entertainment and for putting off work.
+- Food. The 2015 experiment above found people ate more when bored, and concluded the eating was a way to escape monotony.
+- Risk. In [four experiments published in 2021](https://doi.org/10.1080/02699931.2020.1858760), people who had been made bored saw risks more optimistically and took more risks on a computer task. A [different 2021 study](https://doi.org/10.1007/s00221-021-06098-5), though, found that people who are often bored were no more drawn to risk. They switched choices more and seemed less sensitive to feedback. The evidence is mixed.
+- Gambling. A [1990 study](https://doi.org/10.2466/pr0.1990.67.1.35) found people with a gambling problem scored higher on boredom proneness than a comparison group. It was small, and it is more than thirty years old.
+
+Spending is the one most ADHD adults ask about, and it has barely been studied in this context. The 2026 review covers boredom at work, in study, in gaming, with phones and in sex, but none of its studies were on spending. What does exist is the delay discounting finding above, which fits the pull of buying something now. I have written about my own pattern in [why ADHD brains overspend](https://jmstruijk.com/blog/why-adhd-brains-overspend/), and the free [impulse spending checklist](https://jmstruijk.com/tools/impulse-spending-checklist/) puts a short wait between the urge and the purchase.
+
+### How to handle ADHD boredom without just scrolling
+
+There is very little research testing ways to reduce boredom in ADHD. The 2026 review suggests some directions: change the task, add rewards that arrive sooner, pace the effort, and find work and settings that suit how you function. It also suggests acceptance and commitment therapy (ACT), which focuses on carrying on with what matters while an unpleasant feeling is present. The authors note that direct tests of these against boredom are largely lacking.
+
+What has helped me, as personal experience rather than evidence:
+
+- Decide the escape in advance. When boredom hits, choosing is the hard part, so the phone wins by default. A written list of better options removes the choice. The [dopamine menu builder](https://jmstruijk.com/tools/dopamine-menu/) is made for this: quick lifts, longer ones, and things to pair with dull tasks.
+- Make boring tasks shorter and visible. A [visual timer](https://jmstruijk.com/tools/visual-timer/) set for fifteen minutes turns an endless task into one with an end in sight.
+- Add stimulation to the dull task. Music, a podcast during chores, standing up, changing location, or working alongside someone. [Body doubling](https://jmstruijk.com/blog/adhd-body-doubling/) works on the same idea.
+- Bring the reward closer. Put something you want straight after the boring thing, not at the end of the week.
+- Put friction on the phone. Leave it in another room, log out of the worst apps, or move them off the home screen. Then the better option on your list is the easier one.
+- Vary what you do inside a fixed frame. The same time slot every day, with a different task in it, keeps routine without the sameness.
+
+At work, the review mentions that many people with ADHD report focusing better in stimulating, varied and interesting work. If your job is mostly monotonous, that may explain part of the struggle.
+
+### Boredom, hyperfixation and task paralysis
+
+Boredom sits next to two other ADHD experiences that have their own articles.
+
+One is the end of an interest. A [hyperfixation](https://jmstruijk.com/blog/hyperfixation/) often fades on its own, and in my experience the gap after one ends can feel like boredom with everything at once.
+
+The other is a boring task that won't start. In my experience, the duller the task, the harder it is to begin. The guide to [ADHD task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/) covers how to get moving. The opposite problem, too much input, has its own article on [ADHD overstimulation](https://jmstruijk.com/blog/adhd-overstimulation/).
+
+### Is it boredom or depression?
+
+They overlap, and they can be hard to tell apart. A [2024 study](https://doi.org/10.1038/s41598-024-52495-5) of 2,484 students found that people prone to boredom also tended to have more depressive symptoms, but the two could still be told apart, for example in the kind of memories that kept coming back to them.
+
+A useful question is whether anything still pulls at you. Boredom, as researchers describe it, is wanting more engagement and not finding it. The [NHS](https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/) describes depression as feeling sad and hopeless and losing interest in things you used to enjoy, along with symptoms such as low energy, disturbed sleep, changes in appetite and avoiding friends. It says to see a GP if you have symptoms of depression for most of the day, every day, for more than two weeks.
+
+The NHS also notes that ADHD often comes with other conditions, including depression and anxiety. Having ADHD doesn't mean every flat stretch is boredom.
+
+The NHS also describes spells of very high mood in bipolar disorder that can include gambling, spending sprees and unsafe sex. If bursts of risky spending come with spells of unusually high mood, mention it to a doctor.
+
+### When to get help
+
+Boredom is a normal feeling, and getting bored easily is not a reason to see a doctor on its own. Talk to a GP or doctor if:
+
+- your boredom has turned into low mood or loss of interest that lasts most of the day, most days, for two weeks or more;
+- escaping boredom is leading to debt, gambling, drinking, drugs or other risks you regret;
+- you hurt yourself when bored or overwhelmed;
+- boredom at work or in study is putting your job or course at risk, or ADHD symptoms are affecting your relationships. The NHS suggests seeing a GP when ADHD symptoms affect your work, studies or relationships, and the [adult assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes if you have never been assessed.
+
+If you take ADHD medication and boredom has changed since starting or stopping it, tell your prescriber.
+
+If you are in immediate danger, contact emergency services. If you are thinking about ending your life or about harming yourself, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](https://jmstruijk.com/resources/#crisis).
+
+### Sources
+
+- [Muris P, Otgaar H, Donkers F. The Boredom-ADHD Nexus: A Narrative and Meta-Analytic Review of the Evidence. Clinical Child and Family Psychology Review, 2026](https://doi.org/10.1007/s10567-026-00563-9).
+- [Kass SJ, Wallace JC, Vodanovich SJ. Boredom proneness and sleep disorders as predictors of adult attention deficit scores. Journal of Attention Disorders, 2003](https://doi.org/10.1177/108705470300700202).
+- [Orban SA, Blessing JS, Sandone MK, et al. Why Are Individuals With ADHD More Prone to Boredom? Examining Attention Control and Working Memory as Mediators of Boredom in Young Adults With ADHD Traits. Journal of Attention Disorders, 2025](https://doi.org/10.1177/10870547251356723).
+- [Seiler JPH, Elpelt J, Mashkov V, et al. A reduced perception of sensory information is linked with elevated boredom in people with and without attention-deficit hyperactivity disorder. Communications Psychology, 2025](https://doi.org/10.1038/s44271-025-00233-6).
+- [Sonuga-Barke EJS. Psychological heterogeneity in AD/HD: a dual pathway model of behaviour and cognition. Behavioural Brain Research, 2002](https://doi.org/10.1016/S0166-4328(01)00432-6).
+- [Jackson JNS, MacKillop J. Attention-Deficit/Hyperactivity Disorder and Monetary Delay Discounting: A Meta-Analysis of Case-Control Studies. Biological Psychiatry: Cognitive Neuroscience and Neuroimaging, 2016](https://doi.org/10.1016/j.bpsc.2016.01.007).
+- [Hsu CF, Chen VCH, Ni HC, Chueh N, Eastwood JD. Boredom proneness and inattention in children with and without ADHD: the mediating role of delay aversion. Frontiers in Psychiatry, 2025](https://doi.org/10.3389/fpsyt.2025.1526089).
+- [Wilson TD, Reinhard DA, Westgate EC, et al. Just think: The challenges of the disengaged mind. Science, 2014](https://doi.org/10.1126/science.1250830).
+- [Havermans RC, Vancleef L, Kalamatianos A, Nederkoorn C. Eating and inflicting pain out of boredom. Appetite, 2015](https://doi.org/10.1016/j.appet.2014.11.007).
+- [Nederkoorn C, Vancleef L, Wilkenhöner A, Claes L, Havermans RC. Self-inflicted pain out of boredom. Psychiatry Research, 2016](https://doi.org/10.1016/j.psychres.2016.01.063).
+- [Bench SW, Bera J, Cox J. State boredom results in optimistic perception of risk and increased risk-taking. Cognition and Emotion, 2021](https://doi.org/10.1080/02699931.2020.1858760).
+- [Yakobi O, Danckert J. Boredom proneness is associated with noisy decision-making, not risk-taking. Experimental Brain Research, 2021](https://doi.org/10.1007/s00221-021-06098-5).
+- [Blaszczynski A, McConaghy N, Frankova A. Boredom Proneness in Pathological Gambling. Psychological Reports, 1990](https://doi.org/10.2466/pr0.1990.67.1.35).
+- [Yeung RC, Danckert J, van Tilburg WAP, Fernandes MA. Disentangling boredom from depression using the phenomenology and content of involuntary autobiographical memories. Scientific Reports, 2024](https://doi.org/10.1038/s41598-024-52495-5).
+- [Depression in adults: symptoms](https://www.nhs.uk/mental-health/conditions/depression-in-adults/symptoms/), NHS.
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
+
+### Common questions
+
+### Why do people with ADHD get bored so easily?
+
+Nobody knows for certain. Researchers point to several likely contributors: the brain running below a comfortable level of alertness, difficulty keeping attention on a task, a mind that wanders more readily, and motivation that responds best to rewards that come quickly. Studies consistently find more boredom in people with more ADHD traits.
+
+### Why does boredom hurt so much with ADHD?
+
+Boredom is an unpleasant state for everyone, with restlessness, irritation and time seeming to drag. In experiments, many people chose mild electric shocks over a few minutes of doing nothing. People with ADHD tend to get bored more often and more intensely, so that discomfort comes up far more of the time.
+
+### Why do I get sleepy when I'm bored?
+
+One explanation researchers offer for ADHD is low baseline arousal, where a dull task fails to keep the brain alert. A 2003 study linked both boredom proneness and daytime sleepiness to ADHD scores. That idea hasn't been tested directly, and persistent daytime sleepiness is still worth mentioning to a doctor.
+
+### Can ADHD boredom cause impulsive spending?
+
+Many ADHD adults say their spending clusters around boredom, and research links ADHD to preferring smaller rewards now over bigger ones later. Boredom and spending in ADHD have not been studied directly. Putting a short wait between the urge and the purchase helps many people.
+
+### Is chronic boredom a sign of depression or ADHD?
+
+It can go with either, and the two often occur together. Boredom is wanting engagement and not finding it. Depression usually involves losing interest in things you used to enjoy, low mood and other symptoms. The NHS says to see a GP if depression symptoms last most of the day, every day, for more than two weeks.
+
+### What should I do when I have ADHD and I'm bored?
+
+Have a list of better options ready before boredom hits, so you don't have to choose in the moment. Make dull tasks shorter with a timer, add music or movement, and put the reward straight after the task. Make your phone harder to reach than the things on your list.
+
 ## Article: Autistic shutdown in adults: what it is, the signs, how long it lasts and what helps
 
 URL: https://jmstruijk.com/blog/autistic-shutdown/
@@ -3401,7 +3727,7 @@ Several other things feed it:
 - Frustration from executive dysfunction. Losing things, forgetting things and being interrupted mid-task are maddening, especially when they happen every day.
 - Overload. Too many demands at once can tip into anger as easily as into an [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/).
 - [Rejection sensitivity](https://jmstruijk.com/blog/rejection-sensitive-dysphoria/). Criticism, real or imagined, can turn into anger as fast as it turns into hurt.
-- Sensory input. Noise, mess and being touched when you are already stretched.
+- Sensory input. Noise, mess and being touched when you are already stretched. [ADHD overstimulation](https://jmstruijk.com/blog/adhd-overstimulation/) covers why that input hits so hard and what helps.
 - Hunger, poor sleep and the end of a long day. All of them shorten the fuse.
 - Shame. Years of being told off can leave a person primed to hear blame, and to react to it.
 
@@ -3521,7 +3847,7 @@ Usually several things adding up. Common ingredients include:
 - A run of decisions, large or small, with no break between them.
 - A sudden change of plan, or an interruption in the middle of something absorbing.
 - Conflict, criticism or a perceived rejection.
-- Noise, mess or clutter on top of everything else. A room full of [doom piles](https://jmstruijk.com/blog/adhd-doom-piles/) is a lot of unfinished decisions in one place.
+- Noise, mess or clutter on top of everything else, the kind of load described in [ADHD overstimulation](https://jmstruijk.com/blog/adhd-overstimulation/). A room full of [doom piles](https://jmstruijk.com/blog/adhd-doom-piles/) is a lot of unfinished decisions in one place.
 - Hunger, poor sleep, or the end of a demanding day. Many people notice it most when they [get home from work](https://jmstruijk.com/blog/why-you-shut-down-after-work/).
 
 As with autistic meltdowns and shutdowns, the last straw is rarely the cause. It is just the moment the total crossed your limit.
@@ -5439,7 +5765,7 @@ If you recognise that, this article is for you. Impulsive spending with ADHD is 
 
 Three things stack up, and they reinforce each other.
 
-The first is stimulation. The way I understand it, buying something gives a small hit of it, and if your brain spends a lot of the day under-stimulated, that hit is doing a job. This is not a proven mechanism, but it fits why my spending clusters around boredom, and why the item itself can feel irrelevant within the hour. The purchase was never the point. The spike was.
+The first is stimulation. The way I understand it, buying something gives a small hit of it, and if your brain spends a lot of the day under-stimulated, that hit is doing a job. This is not a proven mechanism, but it fits why my spending clusters around [boredom](https://jmstruijk.com/blog/adhd-boredom/), and why the item itself can feel irrelevant within the hour. The purchase was never the point. The spike was.
 
 The second is how differently a future cost registers. Everyone discounts the future to some degree. A [2016 review of 25 comparisons](https://doi.org/10.1016/j.bpsc.2016.01.007) found people with ADHD discount future money more steeply than people without it, a medium-sized difference. For me that means forty pounds now and forty pounds in three weeks are not really the same number emotionally. The version of you who has to cover the shortfall is an abstraction. The relief is immediate and concrete. That comparison is not a fair fight.
 
@@ -6019,7 +6345,7 @@ Plenty of people with only one of the two will recognise some of these. The sign
 
 The central experience is wanting two incompatible things with equal sincerity.
 
-One part of you needs routine, predictability, and sameness. The same meal, the same route, the same sequence, because deviation is genuinely costly. The other part is bored to the point of pain by exactly that sameness and will sabotage it for novelty.
+One part of you needs routine, predictability, and sameness. The same meal, the same route, the same sequence, because deviation is genuinely costly. The other part is bored to the point of pain by exactly that sameness and will sabotage it for novelty. Why [ADHD boredom](https://jmstruijk.com/blog/adhd-boredom/) can feel that strong has its own article.
 
 So you build a beautiful system. It works. The autistic part relaxes into the structure, which is a real relief. Then around week three the ADHD part has had enough, the system becomes intolerable, and you abandon something that was working perfectly well for reasons you cannot defend.
 
@@ -7043,7 +7369,7 @@ Getting started is one of the executive functions, the mental skills that plan, 
 Some tasks widen the gap:
 
 - Ambiguous tasks. "Sort out the car insurance" has no obvious first move. Which website? Which document? What exactly counts as sorted? Every unclear step is a small decision, and a pile of small decisions is enough to freeze the whole thing.
-- Boring tasks. Many people with ADHD find they run on interest, novelty and urgency. A dull task with no deadline offers none of them, so nothing pushes you over the threshold.
+- Boring tasks. Many people with ADHD find they run on interest, novelty and urgency. A dull task with no deadline offers none of them, so nothing pushes you over the threshold. Why dullness hits so hard is covered in [ADHD and boredom](https://jmstruijk.com/blog/adhd-boredom/).
 - Large tasks. When you cannot see the end of a task, starting it feels like committing to all of it.
 - Emotionally loaded tasks. The tax return you have failed at before, or the email to someone you have let down. Anything with shame attached gets heavier every time you avoid it.
 
@@ -7257,7 +7583,7 @@ Yes. Stimming does not stop in adulthood, although many adults, particularly tho
 
 ### Do people with ADHD stim?
 
-Yes. Stimming is not only an autistic thing. Many people stim, autistic or not. The NHS lists feeling restless among the signs of ADHD in adults, and many people with ADHD describe fidgeting and moving to help them focus. The National Autistic Society notes that autistic people may stim more, and that it may matter more to them.
+Yes. Stimming is not only an autistic thing. Many people stim, autistic or not. The NHS lists feeling restless among the signs of ADHD in adults, and many people with ADHD describe fidgeting and moving to help them focus. The National Autistic Society notes that autistic people may stim more, and that it may matter more to them. ADHD adults get overloaded too, and [ADHD overstimulation](https://jmstruijk.com/blog/adhd-overstimulation/) covers how that compares with autistic sensory overload.
 
 ### What are examples of stimming in adults?
 

@@ -56,7 +56,7 @@ Usually several things adding up. Common ingredients include:
 - A run of decisions, large or small, with no break between them.
 - A sudden change of plan, or an interruption in the middle of something absorbing.
 - Conflict, criticism or a perceived rejection.
-- Noise, mess or clutter on top of everything else. A room full of [doom piles](/blog/adhd-doom-piles/) is a lot of unfinished decisions in one place.
+- Noise, mess or clutter on top of everything else, the kind of load described in [ADHD overstimulation](/blog/adhd-overstimulation/). A room full of [doom piles](/blog/adhd-doom-piles/) is a lot of unfinished decisions in one place.
 - Hunger, poor sleep, or the end of a demanding day. Many people notice it most when they [get home from work](/blog/why-you-shut-down-after-work/).
 
 As with autistic meltdowns and shutdowns, the last straw is rarely the cause. It is just the moment the total crossed your limit.
