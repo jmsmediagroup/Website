@@ -55,7 +55,7 @@ The way out is rarely more reminding. It is moving the managing work out of the 
 
 ## Emotional intensity
 
-Emotional dysregulation, difficulty managing the intensity of feelings, is common in ADHD throughout life, according to a [2014 review in the American Journal of Psychiatry](https://doi.org/10.1176/appi.ajp.2013.13070966). Rejection sensitivity can make ordinary relationship friction feel catastrophic. A partner's mild irritation lands as rejection. A request to change something sounds like a judgement of your whole person. The response can be withdrawal, defensiveness, or anger that is out of proportion to what was said. The article on [ADHD rage](/blog/adhd-rage/) covers that fast, outsized anger and how to handle it between partners.
+[Emotional dysregulation](/blog/adhd-emotional-dysregulation/), difficulty managing the intensity of feelings, is common in ADHD throughout life, according to a [2014 review in the American Journal of Psychiatry](https://doi.org/10.1176/appi.ajp.2013.13070966). Rejection sensitivity can make ordinary relationship friction feel catastrophic. A partner's mild irritation lands as rejection. A request to change something sounds like a judgement of your whole person. The response can be withdrawal, defensiveness, or anger that is out of proportion to what was said. The article on [ADHD rage](/blog/adhd-rage/) covers that fast, outsized anger and how to handle it between partners.
 
 Emotional intensity runs the other way too. Many partners describe warmth, enthusiasm, spontaneity and generosity as the qualities they fell for in the first place.
 
