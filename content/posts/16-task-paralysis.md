@@ -95,7 +95,7 @@ The quick fixes get you through an afternoon. These make the afternoons less fre
 
 - Fewer decisions per day. Repeat meals, keep a default outfit, pay bills on autopay, keep a short list of go-to activities for when you have spare time. The [dopamine menu builder](/tools/dopamine-menu/) is one way to make that list in advance, so a free hour does not start with a decision.
 - Break tasks down while you are not stuck. Splitting a job into steps is much easier on a good day than in the middle of a freeze. Keep the broken-down version where you will see it.
-- Outside structure. Deadlines, appointments, a regular body-doubling session, a friend who checks in. External pressure supplies the push an ADHD brain often does not generate on its own.
+- Outside structure. Deadlines, appointments, a regular body-doubling session, a friend who checks in. External pressure supplies the push an ADHD brain often does not generate on its own. An appointment can also work against you, when [waiting mode](/blog/adhd-waiting-mode/) stops you starting anything in the hours before it.
 - Less shame. Believing you are lazy leads to more pressure and self-criticism, which puts more emotional weight on the task and makes the paralysis worse. Treating it as a known feature of how your brain starts things is more accurate, and it takes some of the weight off.
 - Treatment for ADHD itself. If you have ADHD, or think you might, treatment can help with the underlying difficulty. NIMH lists medication and psychosocial interventions such as cognitive behavioural therapy among the standard ADHD treatments. Whether medication helps with starting tasks varies from person to person, and is a question for the clinician who prescribes it.
 
