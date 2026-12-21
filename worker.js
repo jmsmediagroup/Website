@@ -73,15 +73,18 @@ async function visit(request) {
   return new Response(null, { status: 204 });
 }
 
-/** Subscribe an email to MailerLite. The key is a Worker secret and never reaches the browser. */
+/**
+ * Subscribe an email to MailerLite through the account's public embedded-form endpoint ("Lead Magnet",
+ * form 187741124946823019, account 2355039). That form adds people to the JMStruijk Readers group with
+ * double opt-in, and joining the group starts the "JMStruijk.com ADHD Survival Kit" welcome automation.
+ * No API key is needed: the endpoint is the same one MailerLite's own embed code posts to.
+ */
+const ML_FORM = 'https://assets.mailerlite.com/jsonp/2355039/forms/187741124946823019/subscribe';
+
 async function subscribe(request, env) {
   const headers = { 'Content-Type': 'application/json' };
   if (request.method !== 'POST') {
     return new Response(JSON.stringify({ error: 'Method not allowed' }), { status: 405, headers });
-  }
-  const apiKey = env.MAILERLITE_API_KEY;
-  if (!apiKey) {
-    return new Response(JSON.stringify({ error: 'Email service not configured.' }), { status: 500, headers });
   }
   // A plain form post (no JavaScript) arrives form-encoded; answer it with a redirect instead of JSON.
   // The address is never put in a URL.
@@ -96,24 +99,19 @@ async function subscribe(request, env) {
   if (!(typeof email === 'string' && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))) {
     return new Response(JSON.stringify({ error: 'Please enter a valid email address.' }), { status: 400, headers });
   }
-  const groupId = env.MAILERLITE_GROUP_ID || '188108700315027037'; // JMStruijk Readers
   try {
-    const res = await fetch('https://connect.mailerlite.com/api/subscribers', {
+    const body = new URLSearchParams({ 'fields[email]': email, 'ml-submit': '1', anticsrf: 'true' });
+    const res = await fetch(ML_FORM, {
       method: 'POST',
-      headers: {
-        Authorization: `Bearer ${apiKey}`,
-        'Content-Type': 'application/json',
-        Accept: 'application/json',
-      },
-      // Do NOT send status:'active'. A pre-set status makes MailerLite treat the subscriber as an
-      // import, which does not fire "subscriber joins group" automations such as the welcome email.
-      body: JSON.stringify({ email, fields: { source: 'jmstruijk.com' }, groups: [groupId] }),
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded', Accept: 'application/json' },
+      body,
     });
-    if (res.ok) {
+    const data = await res.json().catch(() => ({}));
+    if (res.ok && data.success) {
       if (isForm) return Response.redirect(new URL('/toolkit/#signed-up', request.url).toString(), 303);
       return new Response(JSON.stringify({ ok: true }), { status: 200, headers });
     }
-    console.error('MailerLite error', res.status, await res.text());
+    console.error('MailerLite form error', res.status, JSON.stringify(data));
   } catch (err) {
     console.error('MailerLite request failed', err);
   }

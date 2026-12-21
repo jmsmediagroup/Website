@@ -39,7 +39,7 @@ document.querySelectorAll('form.signup-form').forEach((form) => {
       const data = await res.json().catch(() => ({}));
       if (res.ok) {
         form.reset();
-        say('Thank you. The toolkit email is on its way; check your inbox, and your spam folder if it does not arrive.', true);
+        say('Thank you. Check your inbox for an email asking you to confirm your address; the toolkit arrives once you click it. Look in your spam folder if it does not show up.', true);
         document.querySelectorAll('[data-after-signup]').forEach((el) => {
           el.hidden = false;
           if (!el.dataset.shown) { el.dataset.shown = '1'; el.focus({ preventScroll: false }); }

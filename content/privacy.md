@@ -12,7 +12,7 @@ This site is run by JMS Media Group LLC, a Wyoming limited liability company, wh
 
 **A visit beacon.** Each page also sends a short note to the site's own server when you arrive and when you leave: the page path (without anything after a question mark), the page you came from (also without its query), your country, your browser's user agent and languages, screen and window size, time zone, connection type, whether the device has a touch screen and whether the browser says it is automated, plus how long you stayed and how far you scrolled. It sets no cookies and does not record your IP address or city. Logging on the server is switched off, so these notes are not stored.
 
-**Your email address, if you sign up.** The sign-up forms send your address to MailerLite, the email service, which sends the free toolkit and then occasional emails about ADHD, autism and new books. Your address is kept until you unsubscribe (every email has a one-click link) or ask for it to be deleted. It is not sold or shared with anyone else.
+**Your email address, if you sign up.** The sign-up forms send your address to MailerLite, the email service. MailerLite first emails you a link to confirm the address; once you click it, it sends the free toolkit and then occasional emails about ADHD, autism and new books. Your address is kept until you unsubscribe (every email has a one-click link) or ask for it to be deleted. It is not sold or shared with anyone else.
 
 **Emails you send.** If you write to hello@jmstruijk.com, the message is kept in an ordinary mailbox so it can be answered.
 

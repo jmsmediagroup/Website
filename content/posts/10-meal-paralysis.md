@@ -1,6 +1,6 @@
 ---
 title: "Meal paralysis: why you forget to eat, then cannot decide what to eat"
-seo_title: "ADHD meal paralysis: why you forget to eat"
+seo_title: "ADHD and forgetting to eat: meal paralysis and what helps"
 slug: adhd-meal-paralysis-forgetting-to-eat
 description: "Standing in front of a full fridge, hungry, unable to pick anything. Why eating is an executive function problem for ADHD adults, and what makes it easier."
 date: 2026-10-21
