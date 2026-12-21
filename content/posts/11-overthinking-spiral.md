@@ -105,7 +105,7 @@ There is little research on this specific question. My understanding is that the
 
 ### Is this anxiety or ADHD?
 
-It can be both. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) says people with ADHD often have other conditions too, including anxiety. The main symptom of [generalised anxiety disorder](https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder-gad/) is stress or worry that affects your daily life and is hard to control, and trouble sleeping is one of its symptoms. If the worry is persistent, covers most areas of your life, or is affecting your day, see a GP rather than putting it down to ADHD and managing alone. In England you can also refer yourself to NHS talking therapies.
+It can be both. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) says people with ADHD often have other conditions too, including anxiety. The main symptom of [generalised anxiety disorder](https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder-gad/) is stress or worry that affects your daily life and is hard to control, and trouble sleeping is one of its symptoms. If the worry is persistent, covers most areas of your life, or is affecting your day, see a GP rather than putting it down to ADHD and managing alone. In England you can also refer yourself to NHS talking therapies. If the night-time thoughts are unwanted ones you feel you must neutralise or check, [ADHD vs OCD](/blog/adhd-vs-ocd/) explains how that pattern differs.
 
 ### Does melatonin or medication help?
 

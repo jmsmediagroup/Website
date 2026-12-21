@@ -60,7 +60,7 @@ None of these is a test. They are the questions I have found most useful for des
 
 **Does it happen everywhere?** NICE guidance says that for an ADHD diagnosis the symptoms should be [happening often, in two or more important settings](https://www.nice.org.uk/guidance/ng87/chapter/Recommendations), such as home, work and social life. Anxiety is more often tied to particular situations, even if those situations are broad.
 
-**What is the thought doing?** Anxious rumination usually has content: a specific fear, a scenario, a consequence. The ADHD version is often less about dread and more about volume, with the mind generating ideas, tangents and replays of social moments without a central fear.
+**What is the thought doing?** Anxious rumination usually has content: a specific fear, a scenario, a consequence. The ADHD version is often less about dread and more about volume, with the mind generating ideas, tangents and replays of social moments without a central fear. Unwanted thoughts that you feel driven to cancel out with checking or rituals are a different pattern again, covered in [ADHD vs OCD](/blog/adhd-vs-ocd/).
 
 **What happened when anxiety was treated?** If therapy or medication reduced the worry but left the lateness, the unfinished projects, the lost keys and the inability to start, that remainder is worth investigating rather than accepting.
 
