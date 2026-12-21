@@ -15,16 +15,16 @@ related:
   - audhd-burnout
 ---
 
-ADHD burnout is what adults with ADHD call a long stretch of physical, mental and emotional exhaustion that rest doesn't fix, usually after months of pushing hard to keep up. It is not a diagnosis, and I could not find a single study that defines it. What research does show is that adults with ADHD report more stress and more fatigue than other adults, and higher scores on measures of job burnout, a link that ran through difficulties with managing time and organisation. Recovery comes mostly from taking load off, closing the open loops that keep the pressure on, sleeping properly and getting support for the ADHD itself.
+ADHD burnout is what adults with ADHD call a long stretch of physical, mental and emotional exhaustion that rest doesn't fix, usually after months of pushing hard to keep up. It is not a diagnosis, and there is no research definition of it. What research does show is that adults with ADHD report more stress and more fatigue than other adults, and higher scores on measures of job burnout, a link that ran through difficulties with managing time and organisation. Recovery comes mostly from taking load off, closing the open loops that keep the pressure on, sleeping properly and getting support for the ADHD itself.
 
-Standard burnout advice is rest, boundaries and self-care. It assumes steady energy and reliable executive function, and in my experience that is why it keeps failing ADHD adults.
+Standard burnout advice is rest, boundaries and self-care. It assumes steady energy and reliable executive function, which may be why it often fails ADHD adults.
 
 ## Key takeaways
 
 - ADHD burnout is a community term for long-lasting exhaustion in ADHD adults. It is not a diagnosis, and there is no research definition of it.
 - Studies find adults with ADHD report more stress and fatigue than other adults, and screening positive for ADHD goes with higher job burnout scores.
 - Common signs are exhaustion that sleep doesn't touch, thinking that slows to a crawl, a short fuse, and a growing backlog with shame attached.
-- There is no research figure for how long ADHD burnout lasts. In my experience it ranges from weeks to many months, depending on whether the load comes down.
+- There is no research figure for how long ADHD burnout lasts. It seems to depend on whether the load comes down.
 - Recovery means fewer commitments, better sleep, a realistic energy budget and support for the ADHD, along with a doctor if your mood is low.
 
 ## What ADHD burnout is, and what the research covers
@@ -41,7 +41,7 @@ All of these are small or self-reported, and none of them followed people throug
 
 ## ADHD burnout symptoms
 
-There is no agreed list, so I have grouped the signs under the three kinds of exhaustion the job burnout study measured: physical fatigue, emotional exhaustion and what it called cognitive weariness. The specific signs are the ones I have learned to watch for in myself.
+There is no agreed list, so the signs below are grouped under the three kinds of exhaustion the job burnout study measured: physical fatigue, emotional exhaustion and what it called cognitive weariness. The specific signs under each heading are examples, not an official list.
 
 Physical:
 
@@ -64,7 +64,7 @@ Thinking:
 - Interests that used to pull you in feel flat.
 - More [shutdowns](/blog/adhd-shutdown/), set off by less.
 
-From outside it can look like someone has stopped caring. In my case I was trying harder than ever, and getting nothing out of it.
+From outside it can look like someone has stopped caring.
 
 ## ADHD exhaustion: why ADHD adults get so tired
 
@@ -74,15 +74,15 @@ Sleep problems are common in adults with ADHD. A small Dutch trial of 70 adults 
 
 Stress is a second cause. The studies above found more daily stress in ADHD adults, and the Swedish team suggested support with stress management and coping skills as part of ADHD care.
 
-Compensating is a third. Many ADHD adults keep up by working harder than the people around them: double-checking, rewriting lists, setting five alarms, staying late to make up for a lost morning. In a Dutch study, adults with ADHD scored higher on a questionnaire about camouflaging in social situations than adults without a diagnosis, though lower than autistic adults (van der Putten and colleagues, 2024). As with autistic [masking](/blog/autistic-masking-and-what-it-costs/), in my experience none of it feels like work while I am doing it.
+Compensating is a third. Many ADHD adults keep up by working harder than the people around them: double-checking, rewriting lists, setting five alarms, staying late to make up for a lost morning. In a Dutch study, adults with ADHD scored higher on a questionnaire about camouflaging in social situations than adults without a diagnosis, though lower than autistic adults (van der Putten and colleagues, 2024). As with autistic [masking](/blog/autistic-masking-and-what-it-costs/), it may not feel like work while you are doing it.
 
 Then there are causes that have nothing to do with ADHD. The NHS lists anaemia, an overactive thyroid, diabetes, sleep apnoea and depression among the conditions that cause tiredness, and advises seeing a GP if you have felt tired for a few weeks without knowing why. Being ADHD doesn't rule any of them out.
 
 ## The ADHD burnout cycle
 
-The pattern I know best runs like this. A good stretch arrives and I say yes to too much. I keep up by working in bursts, often [hyperfocus](/blog/adhd-hyperfocus-without-burnout/) sessions that skip meals and sleep. The backlog grows behind me anyway. Then I hit a wall, recover partly, feel guilty about everything that slid, and start the next round to make up for it, a little more tired than before.
+One pattern runs like this. A good stretch arrives and you say yes to too much. You keep up by working in bursts, often [hyperfocus](/blog/adhd-hyperfocus-without-burnout/) sessions that skip meals and sleep. The backlog grows anyway. Then you hit a wall, recover partly, feel guilty about everything that slid, and start the next round to make up for it, a little more tired than before.
 
-The research doesn't describe this cycle, so read it as my experience rather than a finding. It does fit the job burnout study, where the link between ADHD and burnout ran through trouble with time and organisation. Those are the skills the cycle leans on hardest. The comparison of [ADHD burnout, autistic burnout and depression](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) has more on how the backlog keeps the pressure on even when you rest.
+The research doesn't describe this cycle, so read it as a description rather than a finding. It does fit the job burnout study, where the link between ADHD and burnout ran through trouble with time and organisation. Those are the skills the cycle leans on hardest. The comparison of [ADHD burnout, autistic burnout and depression](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) has more on how the backlog keeps the pressure on even when you rest.
 
 ## ADHD burnout, depression and autistic burnout
 
@@ -96,11 +96,11 @@ If you are autistic as well as ADHD, the burnout may have features of both. [AuD
 
 There is no research figure. No study has measured how long ADHD burnout lasts, because no study has defined it. The working definition of autistic burnout says it typically lasts three months or more (Raymaker and colleagues, 2020), but that comes from autistic adults and may not carry over.
 
-In my own book I give rough ranges from my experience, not from research: a few weeks if you catch it early and the load really comes down, one to three months for a full burnout, and several months or longer after a complete crash, with concentration and stress tolerance sometimes lagging after that. Yours may be shorter or longer.
+How long it takes seems to depend on whether the load really comes down. It tends to last longer, or come back, when the load that caused it stays the same.
 
 ## ADHD burnout recovery: what helps
 
-None of this has been tested as a treatment for ADHD burnout. These are the steps that follow from the research above and from my own recoveries.
+None of this has been tested as a treatment for ADHD burnout. These are the steps that follow from the research above.
 
 Take load off first. Cancel, postpone and hand back what you can. Plan in weeks and months rather than days, and say no to anything new for a while.
 
@@ -151,7 +151,7 @@ Exhaustion that sleep doesn't touch, brain fog, finding it impossible to start e
 
 ### How long does ADHD burnout last?
 
-There is no research figure, because no study has defined or measured ADHD burnout. In my experience it ranges from a few weeks, if caught early and the load really comes down, to several months or more after a full crash. It tends to last longer, or come back, when the load that caused it stays the same.
+There is no research figure, because no study has defined or measured ADHD burnout. It tends to last longer, or come back, when the load that caused it stays the same.
 
 ### How do you recover from ADHD burnout?
 

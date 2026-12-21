@@ -63,7 +63,7 @@ At home:
 
 At a desk or at work:
 
-- Pressing your palms together hard for a slow count of five, or pushing down on the top of your head with both hands.
+- Pressing your palms together hard for a slow count of five, or pressing gently down on the top of your head with both hands (skip this one if you have neck problems).
 - Chair push-ups: hands on the seat either side of you, pushing your body up off it.
 - Wall press-ups.
 - Squeezing a stress ball or resistive putty.
@@ -107,7 +107,7 @@ The evidence for both is limited.
 - A [2019 review by Schoen and colleagues](https://doi.org/10.1002/aur.2046) concluded that Ayres Sensory Integration meets the Council for Exceptional Children's criteria for an evidence-based practice in autistic children aged 4 to 12. That conclusion rested on three studies.
 - A [2018 review by Bodison and Parham](https://doi.org/10.5014/ajot.2018.029413) of specific sensory techniques for children found only limited evidence for weighted vests.
 
-None of these reviews included adults. I could not find a trial of sensory diets or heavy work programmes in autistic or ADHD adults. So the fair summary is that heavy work is cheap everyday activity that NHS therapy teams describe as calming, and that nobody has shown a structured programme of it changes much for adults. Judge it by what it does for you, and keep notes if you want to be sure.
+None of these reviews included adults, and there appears to be no trial of sensory diets or heavy work programmes in autistic or ADHD adults. So the fair summary is that heavy work is cheap everyday activity that NHS therapy teams describe as calming, and that nobody has shown a structured programme of it changes much for adults. Judge it by what it does for you, and keep notes if you want to be sure.
 
 ## Do weighted blankets help adults?
 

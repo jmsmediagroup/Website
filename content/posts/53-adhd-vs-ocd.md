@@ -17,7 +17,7 @@ related:
 
 The difference between ADHD and OCD is in what drives the behaviour. In OCD, unwanted intrusive thoughts cause anxiety or distress, and compulsions such as checking, cleaning or mental rituals are done to relieve it. In ADHD, the problem is regulating attention, activity and impulses, so things get missed, started late or done on impulse, with no intrusive fear behind them. The two can look alike on the surface, especially around checking, perfectionism and overthinking, and some people have both, although research on how often that happens is inconsistent.
 
-This page leans on the NHS, NICE, OCD-UK and the research. Where I add something from my own experience of ADHD, I say so.
+This page leans on the NHS, NICE, OCD-UK and the research.
 
 ## Key takeaways
 
@@ -47,19 +47,19 @@ The surface overlap is real, and it is why so many people ask this question.
 
 Checking is one of the most common compulsions the NHS lists, such as going back again and again to make sure the door is locked or the gas is off. The checking is driven by doubt and anxiety, and it continues even though you know you have already checked.
 
-People with ADHD also go back to check things, because forgetfulness is part of ADHD. In my experience, the ADHD version comes from genuinely not having registered whether I locked the door, because my mind was elsewhere when I did it. One look settles it. If no amount of checking settles it, and not checking brings on intense distress, that fits the OCD pattern better.
+People with ADHD also go back to check things, because forgetfulness is part of ADHD. The ADHD version can come from genuinely not having registered whether you locked the door, because your mind was elsewhere at the time. One look settles it. If no amount of checking settles it, and not checking brings on intense distress, that fits the OCD pattern better.
 
 ### Perfectionism and getting stuck on details
 
 OCD can involve a need for symmetry or order, and the NHS gives the example of needing every label on the tins in a cupboard to face the same way. OCD-UK says that over time some compulsions are done until things feel "just right", even when the original fear has faded.
 
-ADHD perfectionism, in my experience, looks different. It tends to come after years of small mistakes, when you start over-checking your work because you no longer trust yourself to have got it right. It is tiring, but it is about avoiding the next mistake, and there is no sense that something terrible will happen if the order is wrong.
+ADHD perfectionism can look different. It tends to come after years of small mistakes, when you start over-checking your work because you no longer trust yourself to have got it right. It is tiring, but it is about avoiding the next mistake, and there is no sense that something terrible will happen if the order is wrong.
 
 ### Overthinking and intrusive thoughts
 
 Almost everyone has unwanted thoughts sometimes. The NHS gives the examples of wondering whether you locked the door and sudden unwelcome violent or offensive images. It describes a thought as an obsession when it is persistent and unpleasant, dominates your thinking to the point of interrupting other thoughts, and causes distress or affects your quality of life. The thoughts in OCD feel unwanted and at odds with who you are, which is why people try to neutralise them.
 
-ADHD overthinking is usually a different texture. In my experience it is volume rather than dread: replays of conversations, tangents, plans and ideas that will not switch off, at their worst at night. That is what [the 2 a.m. ADHD spiral](/blog/adhd-overthinking-2am-spiral/) is about. Rumination about a specific fear is more typical of anxiety, which [ADHD vs anxiety](/blog/adhd-vs-anxiety/) compares.
+ADHD overthinking is usually a different texture. It can be volume rather than dread: replays of conversations, tangents, plans and ideas that will not switch off, at their worst at night. That is what [the 2 a.m. ADHD spiral](/blog/adhd-overthinking-2am-spiral/) is about. Rumination about a specific fear is more typical of anxiety, which [ADHD vs anxiety](/blog/adhd-vs-anxiety/) compares.
 
 ### Trouble concentrating
 
@@ -79,7 +79,7 @@ That matters for diagnosis. If your concentration problems began when the obsess
 | Concentration | Unreliable most of the time | Worse when obsessions are active |
 | The thoughts | Busy, many directions | Unwanted, repetitive, feel wrong to you |
 
-These are patterns from the sources above and my own experience, not a test, and having both is possible, so recognising yourself in both columns is not unusual.
+These are patterns from the sources above, not a test, and having both is possible, so recognising yourself in both columns is not unusual.
 
 ## Can you have ADHD and OCD at the same time?
 
@@ -109,7 +109,7 @@ The usual treatments are different. For OCD, the NHS and NICE CG31 recommend cog
 
 The evidence that ADHD makes OCD harder to treat comes from small studies. In the 2023 Japanese study, adults with OCD and ADHD had an earlier start of OCD, more hoarding, more depression and anxiety, lower quality of life and more addiction problems than those with OCD alone. After six months of standard OCD treatment, their OCD symptoms improved by an average of 16.1%, against 44.6% in the group without ADHD. The 2010 study also found hoarding was much more common in people with OCD and ADHD. A 2019 review by Cabarkapa and colleagues concluded that clinicians should consider undiagnosed ADHD when OCD is not responding to treatment, and the other way round.
 
-A practical point of my own: the NHS says OCD therapy usually involves exercises done at home between sessions. Keeping up homework is exactly the kind of thing ADHD makes hard, so if you have ADHD, tell the therapist at the start.
+A practical point: the NHS says OCD therapy usually involves exercises done at home between sessions. Keeping up homework is exactly the kind of thing ADHD makes hard, so if you have ADHD, tell the therapist at the start.
 
 ### Medication when you have both
 
@@ -160,11 +160,11 @@ OCD is driven by unwanted intrusive thoughts that cause distress, and compulsion
 
 ### Can ADHD be mistaken for OCD, or OCD for ADHD?
 
-The research mainly describes OCD being mistaken for ADHD: OCD can cause concentration problems, restlessness and avoidance of effortful tasks that look like ADHD, and researchers have warned this can lead to an ADHD diagnosis when the attention problems come from OCD. The reverse has been studied less, although in my experience ADHD forgetfulness can lead to repeated checking that looks compulsive from outside. A full assessment that looks at your history and what drives the behaviour is the way to tell.
+The research mainly describes OCD being mistaken for ADHD: OCD can cause concentration problems, restlessness and avoidance of effortful tasks that look like ADHD, and researchers have warned this can lead to an ADHD diagnosis when the attention problems come from OCD. The reverse has been studied less, although ADHD forgetfulness can lead to repeated checking that looks compulsive from outside. A full assessment that looks at your history and what drives the behaviour is the way to tell.
 
 ### Is perfectionism a sign of ADHD or OCD?
 
-It can come with either, or neither. In OCD it often shows up as a need for order or symmetry, or doing things until they feel "just right", with distress if you cannot. In my experience, ADHD perfectionism is more often over-checking after years of small mistakes. Perfectionism on its own does not point to either condition.
+It can come with either, or neither. In OCD it often shows up as a need for order or symmetry, or doing things until they feel "just right", with distress if you cannot. ADHD perfectionism can instead be over-checking after years of small mistakes. Perfectionism on its own does not point to either condition.
 
 ### Is OCD a type of anxiety?
 

@@ -65,7 +65,7 @@ How unpleasant that state is shows up in experiments, none of them specific to A
 - In a [2015 experiment](https://doi.org/10.1016/j.appet.2014.11.007), people watching a monotonous repeated clip for an hour ate more sweets and gave themselves more electric shocks than when watching a normal documentary. The researchers concluded the drive was to escape monotony rather than to seek pleasure.
 - A [2016 follow-up](https://doi.org/10.1016/j.psychres.2016.01.063) found boredom, but not sadness, increased self-administered shocks, and the effect was stronger in people with a history of self-harm.
 
-If people in general will choose a shock over a few minutes of nothing, it is not surprising that boredom feels intense for people who get bored far more often. In my experience it starts as a restless pressure in my chest and legs and turns into a kind of mental itch I can't reach. Sitting still with it feels like holding my breath.
+If people in general will choose a shock over a few minutes of nothing, it is not surprising that boredom feels intense for people who get bored far more often.
 
 Some people also get sleepy when bored, which can seem like the opposite of restlessness. The low-arousal idea above is one possible explanation, and the 2003 study found daytime sleepiness and boredom proneness were both linked to ADHD scores, but that study didn't test why boredom brings on sleepiness.
 
@@ -78,13 +78,13 @@ Boredom pushes people to do something, and the quickest something usually wins.
 - Risk. In [four experiments published in 2021](https://doi.org/10.1080/02699931.2020.1858760), people who had been made bored saw risks more optimistically and took more risks on a computer task. A [different 2021 study](https://doi.org/10.1007/s00221-021-06098-5), though, found that people who are often bored were no more drawn to risk. They switched choices more and seemed less sensitive to feedback. The evidence is mixed.
 - Gambling. A [1990 study](https://doi.org/10.2466/pr0.1990.67.1.35) found people with a gambling problem scored higher on boredom proneness than a comparison group. It was small, and it is more than thirty years old.
 
-Spending is the one most ADHD adults ask about, and it has barely been studied in this context. The 2026 review covers boredom at work, in study, in gaming, with phones and in sex, but none of its studies were on spending. What does exist is the delay discounting finding above, which fits the pull of buying something now. I have written about my own pattern in [why ADHD brains overspend](/blog/why-adhd-brains-overspend/), and the free [impulse spending checklist](/tools/impulse-spending-checklist/) puts a short wait between the urge and the purchase.
+Spending is the one most ADHD adults ask about, and it has barely been studied in this context. The 2026 review covers boredom at work, in study, in gaming, with phones and in sex, but none of its studies were on spending. What does exist is the delay discounting finding above, which fits the pull of buying something now. The article on [why ADHD brains overspend](/blog/why-adhd-brains-overspend/) goes into it, and the free [impulse spending checklist](/tools/impulse-spending-checklist/) puts a short wait between the urge and the purchase.
 
 ## How to handle ADHD boredom without just scrolling
 
 There is very little research testing ways to reduce boredom in ADHD. The 2026 review suggests some directions: change the task, add rewards that arrive sooner, pace the effort, and find work and settings that suit how you function. It also suggests acceptance and commitment therapy (ACT), which focuses on carrying on with what matters while an unpleasant feeling is present. The authors note that direct tests of these against boredom are largely lacking.
 
-What has helped me, as personal experience rather than evidence:
+Practical ideas, not tested against boredom:
 
 - Decide the escape in advance. When boredom hits, choosing is the hard part, so the phone wins by default. A written list of better options removes the choice. The [dopamine menu builder](/tools/dopamine-menu/) is made for this: quick lifts, longer ones, and things to pair with dull tasks.
 - Make boring tasks shorter and visible. A [visual timer](/tools/visual-timer/) set for fifteen minutes turns an endless task into one with an end in sight.
@@ -99,9 +99,9 @@ At work, the review mentions that many people with ADHD report focusing better i
 
 Boredom sits next to two other ADHD experiences that have their own articles.
 
-One is the end of an interest. A [hyperfixation](/blog/hyperfixation/) often fades on its own, and in my experience the gap after one ends can feel like boredom with everything at once.
+One is the end of an interest. A [hyperfixation](/blog/hyperfixation/) often fades on its own, and the gap after one ends can feel like boredom with everything at once.
 
-The other is a boring task that won't start. In my experience, the duller the task, the harder it is to begin. The guide to [ADHD task paralysis](/blog/adhd-task-paralysis/) covers how to get moving. The opposite problem, too much input, has its own article on [ADHD overstimulation](/blog/adhd-overstimulation/).
+The other is a boring task that won't start. The duller the task, the harder it can be to begin. The guide to [ADHD task paralysis](/blog/adhd-task-paralysis/) covers how to get moving. The opposite problem, too much input, has its own article on [ADHD overstimulation](/blog/adhd-overstimulation/).
 
 ## Is it boredom or depression?
 

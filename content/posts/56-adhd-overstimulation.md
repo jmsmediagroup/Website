@@ -29,9 +29,9 @@ Overstimulation gets talked about mostly in relation to autism. Many ADHD adults
 
 ## What ADHD overstimulation feels like
 
-In my experience it starts as a low buzz of irritation before I've noticed anything is wrong. The radio and a conversation in the next room become impossible to tune out. Then thinking gets harder. I lose the thread of what someone is saying, I can't hold the next step of a task in my head, and every new question feels like an intrusion. By the end I want to walk out, put headphones on, or snap at whoever speaks next.
+It often starts as a low buzz of irritation before you've noticed anything is wrong. The radio and a conversation in the next room become impossible to tune out. Then thinking gets harder. You lose the thread of what someone is saying, you can't hold the next step of a task in your head, and every new question feels like an intrusion. By the end you want to walk out, put headphones on, or snap at whoever speaks next.
 
-Other ADHD adults describe much the same. The Attention Deficit Disorder Association (ADDA) lists headaches, anxiety, irritability, sleep problems and difficulty controlling emotions or actions among the signs of sensory overload in ADHD, and describes it as a stress response that can feel like "fight or flight".
+The Attention Deficit Disorder Association (ADDA) lists headaches, anxiety, irritability, sleep problems and difficulty controlling emotions or actions among the signs of sensory overload in ADHD, and describes it as a stress response that can feel like "fight or flight".
 
 Researchers studying sensory gating, the brain's filtering of irrelevant input, put the problem in one line in a 2015 paper. They suggested that the attention of adults with ADHD "may be involuntarily drowned by many irrelevant environmental stimuli". That matches how it feels: nothing in the room is unbearable in itself, but you can't stop taking all of it in.
 
@@ -55,13 +55,13 @@ Senses are also only part of the load. Overstimulation in ADHD often includes to
 
 The meta-analysis above found more sensory seeking and more sensory sensitivity in ADHD, and the Dutch adult study found both over- and under-sensitivity. Those can sit in one person.
 
-In my experience it goes like this. A quiet afternoon feels unbearable, so I put on music, open three tabs, message a friend and start cooking. An hour later the same stack of input that rescued me from boredom has become too much, and I am snapping at the extractor fan. The fix for one makes the other worse if I overshoot.
+It can go like this. A quiet afternoon feels unbearable, so you put on music, open three tabs, message a friend and start cooking. An hour later the same stack of input that rescued you from boredom has become too much, and you are snapping at the extractor fan. The fix for one makes the other worse if you overshoot.
 
 The low end of that swing has its own article: [ADHD and boredom](/blog/adhd-boredom/) covers why under-stimulation hurts so much and what to do with it.
 
 ## Signs of overstimulation in ADHD adults
 
-Signs people describe, drawn from ADDA and from my own experience:
+Signs people describe, some of them from ADDA's list:
 
 - Irritability that seems to come from nowhere, or snapping at small things.
 - Sounds feeling sharper or more intrusive than usual, often one sound in particular.
@@ -88,13 +88,13 @@ The rule is less: less input, fewer decisions, fewer people asking things of you
 
 ## What helps over time
 
-Find out which inputs cost you most. The National Autistic Society suggests a sensory diary: triggers, what helps during overload and what helps you recover. The free [sensory checklist](/tools/sensory-checklist/) on this site goes through each sense in turn and prints what you find. In my experience the list is shorter than I expected, and two or three inputs do most of the damage.
+Find out which inputs cost you most. The National Autistic Society suggests a sensory diary: triggers, what helps during overload and what helps you recover. The free [sensory checklist](/tools/sensory-checklist/) on this site goes through each sense in turn and prints what you find.
 
 Plan recovery before you need it. If the crash usually comes when you get home, decide in advance what the first half hour looks like. The [after-work decompression planner](/tools/decompression-planner/) is built for that.
 
-Change the environment where you spend the most hours. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) gives a personalised workspace in a quiet area as one example of a reasonable adjustment for ADHD at work. In my experience, noise and interruptions at work are the biggest single source of load.
+Change the environment where you spend the most hours. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) gives a personalised workspace in a quiet area as one example of a reasonable adjustment for ADHD at work.
 
-Look after the basics. The NHS recommends regular exercise and enough sleep for adults with ADHD, and notes that anxiety and depression can make ADHD symptoms worse. The National Autistic Society lists tiredness, not eating properly and stress among the things that make sensory overload more likely for autistic people, and in my experience the same holds with ADHD.
+Look after the basics. The NHS recommends regular exercise and enough sleep for adults with ADHD, and notes that anxiety and depression can make ADHD symptoms worse. The National Autistic Society lists tiredness, not eating properly and stress among the things that make sensory overload more likely for autistic people, and the same may hold with ADHD.
 
 Don't avoid everything. The National Autistic Society warns that avoidance can be a double-edged sword: if you get used to very low input, you can become even more sensitive. The aim is to control the dose.
 

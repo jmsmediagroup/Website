@@ -4,7 +4,7 @@ seo_title: "Autistic shutdown in adults: signs, causes and recovery"
 slug: autistic-shutdown
 description: "An autistic shutdown is an involuntary freeze when overload gets too much: speech, movement and thinking go offline. Signs in adults, causes, and what helps."
 date: 2026-12-19
-updated: 2026-12-20
+updated: 2026-12-21
 keywords: autistic shutdown, autism shutdown in adults, what is an autistic shutdown, autistic shutdown symptoms, signs of autistic shutdown, how long does an autistic shutdown last, autistic shutdown recovery, autistic shutdown vs dissociation, autistic shutdown adults
 book: late-diagnosed-autistic-workbook
 about: [autism, sensory-overload, masking]
@@ -82,7 +82,7 @@ Stress usually builds over time, and one particular event becomes the final trig
 
 There is no fixed length, and research hasn't pinned it down. In the 2026 study, autistic adults described shutdowns often lasting a matter of minutes to hours and occasionally lasting days. The authors also noted that some of the longer accounts might have been burnout, because the vocabulary is still new and people use the words differently.
 
-In my experience a shutdown is shorter when you can get somewhere quiet quickly and nobody is asking you anything, and longer when the input and the questions keep coming.
+A shutdown may be shorter when you can get somewhere quiet quickly and nobody is asking you anything, and longer when the input and the questions keep coming.
 
 Recovery is a separate stretch after the shutdown itself, and it can take a while. Participants in the study talked about needing time alone afterwards to recover and replenish their energy, and the [National Autistic Society](https://www.autism.org.uk/advice-and-guidance/behaviour/meltdowns/all-audiences) notes that it can take a while to recover from information or sensory overload.
 

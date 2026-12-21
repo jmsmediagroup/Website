@@ -2226,7 +2226,7 @@ The idea is simple. When you are bored, flat or stuck, you are in the worst stat
 
 The idea is usually traced to a 2020 video on How to ADHD, Jessica McCabe's YouTube channel. [ADDitude](https://www.additudemag.com/dopamenu-dopamine-menu-adhd-brain/) credits two people with it: Eric Tivers, an ADHD coach, who described it as a way to "separate the planning from the choosing", and McCabe, who suggested laying it out like a restaurant menu with courses. You will also see it written as one word, "dopamenu". By December 2023 a version had gone viral on social media, as two UK professors noted in [The Conversation](https://theconversation.com/dopamine-menus-the-science-behind-the-trend-and-how-it-might-help-people-with-adhd-218970).
 
-Those professors also pointed out that the name rests on a hypothesis, namely that people with ADHD have lower background levels of dopamine. Their own answer to whether there is evidence for dopamine menus was "maybe", and they reasoned from research on the brain's reward system, not from studies of the menu. I could not find a study that has tested a dopamine menu itself. So treat it as a practical list that saves you a decision, and judge it by whether it helps you.
+Those professors also pointed out that the name rests on a hypothesis, namely that people with ADHD have lower background levels of dopamine. Their own answer to whether there is evidence for dopamine menus was "maybe", and they reasoned from research on the brain's reward system, not from studies of the menu. There appears to be no study that has tested a dopamine menu itself. So treat it as a practical list that saves you a decision, and judge it by whether it helps you.
 
 ## How to make a dopamine menu, step by step
 
@@ -2380,7 +2380,7 @@ Because you will do them anyway, and listing them as desserts with a limit is mo
 
 ### Does a dopamine menu increase dopamine?
 
-The name is a figure of speech. Nobody has tested whether the menu changes dopamine levels, as far as I could find. What it does is remove a decision at a moment when decisions are hard.
+The name is a figure of speech. There appears to be no test of whether the menu changes dopamine levels. What it does is remove a decision at a moment when decisions are hard.
 
 ### Is anything I enter stored or sent anywhere?
 
@@ -3975,7 +3975,9 @@ def share_panel(path, title, image, kind, date=None, printable=False):
                 % (SITE, slug, title, EMBED_HEIGHT, url, title))
         embed = ('<details class="share-more"><summary>Embed this tool on your website</summary>'
                  '<p>Free for schools, clinics, coaches, support groups and bloggers. Paste this code into your page; '
-                 'the tool runs inside it and keeps what people type on their own device. Please keep the credit line.</p>%s</details>'
+                 'the tool runs inside it and keeps what people type on their own device. '
+                 'The frame sends jmstruijk.com a short visit note with no cookies (the page, the address of your page, and device details), '
+                 'as described at <a href="/privacy/">jmstruijk.com/privacy/</a>. Please keep the credit line.</p>%s</details>'
                  % copy_field("share-embed", "Embed code", code, 5))
     note = ""
     if printable or kind == "worksheets":

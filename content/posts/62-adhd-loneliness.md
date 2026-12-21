@@ -29,7 +29,7 @@ Wanting a lot of time alone is a different thing, and many ADHD adults need it. 
 
 ## What research says about ADHD and loneliness
 
-The largest adult study I found is by Stickley and colleagues, who analysed the 2007 Adult Psychiatric Morbidity Survey, a general-population survey of 7,403 people aged 16 and over. People who scored above the cut-off on a short ADHD screening questionnaire had about two and a half times the odds of reporting loneliness, after accounting for other factors. The link rose step by step with symptom severity. More than a third of it was explained by common mental health problems such as anxiety and depression. The survey measured symptoms, not diagnoses, and the authors note that research on adult ADHD and loneliness is scarce.
+The largest adult study so far appears to be by Stickley and colleagues, who analysed the 2007 Adult Psychiatric Morbidity Survey, a general-population survey of 7,403 people aged 16 and over. People who scored above the cut-off on a short ADHD screening questionnaire had about two and a half times the odds of reporting loneliness, after accounting for other factors. The link rose step by step with symptom severity. More than a third of it was explained by common mental health problems such as anxiety and depression. The survey measured symptoms, not diagnoses, and the authors note that research on adult ADHD and loneliness is scarce.
 
 Other studies point the same way:
 
@@ -42,7 +42,7 @@ So the pattern holds across ages, but nearly all of it is correlation. It doesn'
 
 ## Why friendships drift with ADHD
 
-This is the part I recognise most. In my experience very few friendships end with an argument. They thin out.
+Friendships often end without an argument. They thin out.
 
 ### Forgetting to reply
 
@@ -50,7 +50,7 @@ The [NHS](https://www.nhs.uk/conditions/adhd-adults/) lists being easily distrac
 
 ### Out of sight, out of mind
 
-ADHD communities often talk about [object permanence](/blog/adhd-object-permanence/): the sense that people you don't see regularly drop out of your awareness, even people you love. The phrase is borrowed loosely, and I couldn't find research testing the idea in ADHD adults, but many people say it describes something real for them. In my experience a friend who moves away or changes jobs can slip out of your daily thoughts within weeks, and nothing in your day prompts you to get in touch.
+ADHD communities often talk about [object permanence](/blog/adhd-object-permanence/): the sense that people you don't see regularly drop out of your awareness, even people you love. The phrase is borrowed loosely, and there appears to be no research testing the idea in ADHD adults, but many people say it describes something real for them. A friend who moves away or changes jobs can slip out of your daily thoughts, and nothing in your day prompts you to get in touch.
 
 ### Lateness, disorganisation and interrupting
 
@@ -84,7 +84,7 @@ The NHS describes three kinds of loneliness:
 - social loneliness, lacking friends to go out with or who share your interests;
 - existential loneliness, feeling alone in a room full of people you know.
 
-That helps sort out what is going on. You can enjoy whole weekends alone and still have emotional loneliness if there is nobody you can call when something goes wrong. A rough check I use: after time alone, do I feel restored, or do I feel more cut off? Restored is a social battery doing its job. Cut off is loneliness, even if I chose the solitude.
+That helps sort out what is going on. You can enjoy whole weekends alone and still have emotional loneliness if there is nobody you can call when something goes wrong. A rough check: after time alone, do you feel restored, or more cut off? Restored is a social battery doing its job. Cut off is loneliness, even if you chose the solitude.
 
 ## How to stay connected with ADHD
 
@@ -92,7 +92,7 @@ None of these are fixes for loneliness, and what suits one person won't suit ano
 
 ### Make contact smaller
 
-A short reply now beats a perfect reply never. "Saw this, thinking of you, will answer properly at the weekend" keeps the thread alive. A voice note can be easier than writing. If a message has been sitting for months, a short "Sorry I went quiet, I'd love to catch up" is usually enough. Most people are more relieved to hear from you than bothered by the gap, in my experience.
+A short reply now beats a perfect reply never. "Saw this, thinking of you, will answer properly at the weekend" keeps the thread alive. A voice note can be easier than writing. If a message has been sitting for months, a short "Sorry I went quiet, I'd love to catch up" is usually enough.
 
 ### Put people where you will see them
 
@@ -100,11 +100,11 @@ If people drop out of mind when they drop out of sight, put them back in sight. 
 
 ### Let the plan do the remembering
 
-In my experience standing arrangements are far easier to keep than one-off plans. The same walk on the first Saturday of the month, a weekly call, or a class you go to together means nobody has to organise anything each time. The NHS suggests joining a group built around something you like; a regular group comes with that structure already built in.
+Standing arrangements can be easier to keep than one-off plans. The same walk on the first Saturday of the month, a weekly call, or a class you go to together means nobody has to organise anything each time. The NHS suggests joining a group built around something you like; a regular group comes with that structure already built in.
 
 ### Spend time side by side
 
-I find long catch-up calls harder work than time spent side by side. [Body doubling](/blog/adhd-body-doubling/), working on your own tasks while someone else does theirs, can double as time with a friend, in person or on a video call. The free [body doubling timer](/tools/body-doubling/) helps you set up a session with someone.
+Time side by side can be easier than a long catch-up call. [Body doubling](/blog/adhd-body-doubling/), working on your own tasks while someone else does theirs, can double as time with a friend, in person or on a video call. The free [body doubling timer](/tools/body-doubling/) helps you set up a session with someone.
 
 ### Tell people what is going on
 

@@ -17,7 +17,7 @@ related:
 
 ADHD brain fog is the slow, cloudy feeling many adults with ADHD describe, where words go missing, you read the same line three times and your thoughts won't come into focus. Brain fog is not a medical term or a diagnosis, and the NHS does not list it among the symptoms of ADHD. In ADHD adults, research links foggy thinking to a mind that wanders more than most, a related pattern called cognitive disengagement syndrome, poor sleep, and depression or anxiety. Brain fog also has causes that have nothing to do with ADHD, such as an underactive thyroid, anaemia, long COVID and the menopause, so fog that is new or getting worse needs a doctor.
 
-In my experience it is easy to call every foggy day ADHD and stop there. Sometimes that is right. But poor sleep and low mood can feel much the same from inside, and they need different help.
+It is easy to call every foggy day ADHD and stop there. Sometimes that is right. But poor sleep and low mood can feel much the same from inside, and they need different help.
 
 ## Key takeaways
 
@@ -31,10 +31,10 @@ In my experience it is easy to call every foggy day ADHD and stop there. Sometim
 
 Brain fog means different things to different people. A 2022 study read 717 Reddit posts that used the phrase (McWhirter and colleagues). People described forgetfulness, difficulty concentrating, feeling detached or unreal, slow thinking that took excessive effort, difficulty communicating, a fuzzy or pressured feeling in the head, and fatigue. The posts came from forums on long COVID, neurodevelopmental conditions, drug use and more, and the authors concluded that the phrase covers quite different experiences.
 
-When I say brain fog, I usually mean one of these:
+Brain fog can mean any of these:
 
 - Reading a paragraph and keeping nothing of it.
-- Losing the word I want halfway through a sentence.
+- Losing the word you want halfway through a sentence.
 - Thinking that feels like wading, so a short email takes an hour.
 - Being half present in a conversation, nodding while the meaning slides past.
 
@@ -65,7 +65,7 @@ CDS is not a diagnosis you can be given. The 2016 review found too little eviden
 
 Sleep problems are common in adults with ADHD. A 2018 analysis of 13 studies found that adults with ADHD reported more sleep problems than other adults on most measures, and movement trackers showed they took longer to fall asleep and spent less of their time in bed asleep (Díaz-Román and colleagues, 2018). Overnight sleep lab studies didn't show the same differences.
 
-The NHS lists difficulty concentrating during the day among the symptoms of insomnia, and finding it hard to concentrate among the symptoms of sleep apnoea, where your breathing stops and starts while you sleep. So the fog on a given morning may come from the night before. In my experience the two feed each other: a foggy day gets less done, the evening becomes the only time that feels free, and bedtime slides later. The article on [ADHD and sleep](/blog/adhd-and-sleep/) covers why ADHD brains come alive at night and what helps.
+The NHS lists difficulty concentrating during the day among the symptoms of insomnia, and finding it hard to concentrate among the symptoms of sleep apnoea, where your breathing stops and starts while you sleep. So the fog on a given morning may come from the night before. The two can feed each other: a foggy day gets less done, the evening becomes the only time that feels free, and bedtime slides later. The article on [ADHD and sleep](/blog/adhd-and-sleep/) covers why ADHD brains come alive at night and what helps.
 
 ## Brain fog, depression and anxiety
 
@@ -77,7 +77,7 @@ Depression is an illness with its own treatment, and putting the fog down to ADH
 
 ## ADHD brain fog vs burnout vs depression
 
-These overlap, and you can have more than one at once. The depression column comes from the NHS. The other two are patterns from my own experience and the [ADHD burnout](/blog/adhd-burnout/) article, not research findings.
+These overlap, and you can have more than one at once. The depression column comes from the NHS. The other two are patterns from the [ADHD burnout](/blog/adhd-burnout/) article, not research findings.
 
 | | Everyday ADHD fog | ADHD burnout | Depression |
 | --- | --- | --- | --- |
@@ -107,21 +107,21 @@ A 2020 expert consensus statement on girls and women with ADHD says symptoms may
 
 ## What helps ADHD brain fog day to day
 
-Nobody has tested treatments for ADHD brain fog itself. This is the NHS's general advice plus what helps me.
+Nobody has tested treatments for ADHD brain fog itself. This is the NHS's general advice plus practical ideas.
 
 Look after sleep first. The NHS advice for ADHD includes a regular bedtime, a quiet, dark bedroom, and avoiding screens, caffeine, sugar and alcohol close to bedtime. If you snore, gasp at night or are very sleepy in the day, see a GP about sleep apnoea.
 
-Eat regular meals and move. The NHS suggests regular mealtimes for ADHD, and says exercise helps reduce anxiety and depression. Fog and [forgetting to eat](/blog/adhd-meal-paralysis-forgetting-to-eat/) often arrive together for me, and a short walk is the quickest way I know to clear my head a little.
+Eat regular meals and move. The NHS suggests regular mealtimes for ADHD, and says exercise helps reduce anxiety and depression. Fog and [forgetting to eat](/blog/adhd-meal-paralysis-forgetting-to-eat/) can arrive together.
 
 Get thoughts out of your head and onto paper. The brain dump in the [ADHD planner](/tools/adhd-planner/) is there for that.
 
-Match the task to the fog. My fog has a daily rhythm, so I put work that needs real thinking in my clearest hours and keep routine jobs for the foggy ones.
+Match the task to the fog. If your fog has a daily rhythm, put work that needs real thinking in your clearest hours and keep routine jobs for the foggy ones.
 
 Make the next step tiny. On a foggy day "write the report" is impossible and "open the document and type the heading" is not. The [task initiation worksheet](/tools/task-initiation-worksheet/) walks through this, and a [visual timer](/tools/visual-timer/) or [body doubling](/tools/body-doubling/) helps some people keep going.
 
 Budget your energy. If the fog is part of a wider exhaustion, the [spoon theory planner](/tools/spoon-planner/) shows whether a day fits what you have.
 
-Keep a short diary of when the fog is worse, how you slept and what you ate, and where you are in your cycle if you have one. In my experience a week of notes helps a doctor far more than "I feel foggy".
+Keep a short diary of when the fog is worse, how you slept and what you ate, and where you are in your cycle if you have one. A week of notes gives a doctor more to go on than "I feel foggy".
 
 Get support for the ADHD. The NHS says ADHD can be managed with lifestyle changes, changes at work and medicines, and that talking therapies such as CBT may be recommended for adults. If you take ADHD medication and the fog has changed, talk to your prescriber rather than adjusting anything yourself.
 
@@ -167,7 +167,7 @@ Not officially. Brain fog isn't a medical term, and the NHS doesn't list it amon
 
 ### What does ADHD brain fog feel like?
 
-People describe forgetfulness, trouble concentrating, losing words, slow and effortful thinking, feeling detached or half present, and tiredness. For me it is reading a page and keeping nothing.
+People describe forgetfulness, trouble concentrating, losing words, slow and effortful thinking, feeling detached or half present, and tiredness.
 
 ### How do you get rid of ADHD brain fog?
 

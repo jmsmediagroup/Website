@@ -24,7 +24,7 @@ AuDHD is not a diagnosis in its own right. It is an informal community term for 
 
 - AuDHD means being autistic and ADHD. The signs are those of both conditions, plus the friction between them.
 - AuDHD is not a diagnosis. Autism and ADHD are each diagnosed separately, sometimes by different services.
-- The two sets of needs frequently contradict each other, and in my experience advice written for either condition alone tends to fail, because following it worsens the other side.
+- The two sets of needs frequently contradict each other, so advice written for either condition alone can fail when following it worsens the other side.
 - The contradictions can make people appear less affected than they are, which delays identification.
 - In my experience, and in what other AuDHD adults describe, burnout arrives harder, because both sets of demands are being managed at once.
 - Designing for the conflict directly works better than picking a side.
@@ -54,7 +54,7 @@ Signs of ADHD in adults, from the [NHS](https://www.nhs.uk/conditions/adhd-adult
 
 The NHS says ADHD symptoms usually start before the age of 12. It also notes that ADHD may be recognised less often in women, because inattentive symptoms are harder to spot, and that signs of autism can be harder to see in women because of masking.
 
-When both are present, these are the patterns adults who are both describe most often, in my experience and in the AuDHD community:
+When both are present, these are patterns adults who are both often describe in the AuDHD community:
 
 - Needing routine, then getting bored of it and breaking it.
 - Wanting company and needing to be alone, sometimes in the same evening.
@@ -76,7 +76,7 @@ One part of you needs routine, predictability, and sameness. The same meal, the 
 
 So you build a beautiful system. It works. The autistic part relaxes into the structure, which is a real relief. Then around week three the ADHD part has had enough, the system becomes intolerable, and you abandon something that was working perfectly well for reasons you cannot defend.
 
-This happens with food, with work, with sleep, with hobbies, with the layout of a room. For me it is the defining pattern.
+This happens with food, with work, with sleep, with hobbies, with the layout of a room.
 
 Social life runs on the same fault line. You want contact and you want to be left alone, often within the same hour. Socialising is draining in the autistic way and sought out in the ADHD way, which produces a cycle of overcommitting, enjoying it, and then needing to vanish for a fortnight.
 
@@ -97,7 +97,7 @@ Some services assess for autism and ADHD together and some only do one, so it is
 
 ## Why it goes unnoticed
 
-A common idea in the AuDHD community is that the two sides partly hide each other, which can make people look more functional than they are. The [NHS](https://www.nhs.uk/conditions/autism/signs/adults/) notes that signs of autism can be harder to see in an adult who also has ADHD. Research on how the two mask each other is thin, but the idea matches my experience.
+A common idea in the AuDHD community is that the two sides partly hide each other, which can make people look more functional than they are. The [NHS](https://www.nhs.uk/conditions/autism/signs/adults/) notes that signs of autism can be harder to see in an adult who also has ADHD. Research on how the two mask each other is thin.
 
 The ADHD chaos is dampened by autistic systems and rule-following, so you are not as visibly disorganised as ADHD alone would predict. The autistic rigidity is softened by ADHD flexibility and distractibility, so you are not as visibly rigid as autism alone would predict. From outside, neither picture is complete, so neither gets investigated.
 
@@ -175,4 +175,4 @@ Start with your doctor or the service that assessed you, and ask to be assessed 
 
 ### Do the traits cancel each other out?
 
-Many AuDHD adults describe them hiding each other from the outside, which is different from cancelling out internally. The effort of managing both continues regardless of how it appears. I think this is part of why AuDHD people are often identified late and told they seem fine.
+Many AuDHD adults describe them hiding each other from the outside, which is different from cancelling out internally. The effort of managing both continues regardless of how it appears. This may be part of why AuDHD people are often identified late and told they seem fine.

@@ -21,7 +21,7 @@ What research does exist on time perception, on remembering to act at a set time
 
 ## Key takeaways
 
-- Waiting mode is a description from ADHD communities, not a diagnosis. The only academic paper I found on PubMed that mentions it is a study of autobiographical ADHD comics.
+- Waiting mode is a description from ADHD communities, not a diagnosis. The only academic paper on PubMed that appears to mention it is a study of autobiographical ADHD comics.
 - It usually looks like this: one fixed event later in the day, and the hours before it lost to hovering and clock-watching.
 - Research on time perception and on remembering to do things at a set time in ADHD offers a likely explanation, but none of it studies waiting mode as such.
 - What helps most is handing the time-keeping job to something outside your head, so your attention is free to do something else.
@@ -29,19 +29,19 @@ What research does exist on time perception, on remembering to act at a set time
 
 ## What is ADHD waiting mode?
 
-The phrase comes from ADHD communities rather than from clinicians, and in my experience people recognise it as soon as they hear it. You have one thing in the diary: a dentist appointment at three, a call at four, a friend arriving at seven. Until it happens, you feel unable to start anything that matters.
+The phrase comes from ADHD communities rather than from clinicians. You have one thing in the diary: a dentist appointment at three, a call at four, a friend arriving at seven. Until it happens, you feel unable to start anything that matters.
 
-I searched PubMed for the phrase and found a single paper. A [2025 article in Perspectives in Biology and Medicine](https://doi.org/10.1353/pbm.2025.a953457) by Tolani and Venkatesan studies how ADHD artists draw their experience of time in autobiographical comics, and it lists waiting mode alongside time blindness, the now and not now split, and hyperfocus as key parts of that experience. It is a humanities paper reading comics, which is useful for showing the idea is widely shared. It isn't evidence about causes or treatment.
+A PubMed search for the phrase finds a single paper. A [2025 article in Perspectives in Biology and Medicine](https://doi.org/10.1353/pbm.2025.a953457) by Tolani and Venkatesan studies how ADHD artists draw their experience of time in autobiographical comics, and it lists waiting mode alongside time blindness, the now and not now split, and hyperfocus as key parts of that experience. It is a humanities paper reading comics, which is useful for showing the idea is widely shared. It isn't evidence about causes or treatment.
 
 So treat everything below about why it happens as a reasonable reading of related research, not a settled explanation.
 
 ## What waiting mode feels like
 
-In my own experience it goes something like this.
+A typical day might go like this.
 
 You wake up knowing about the 3pm appointment. You think about starting a piece of work, then decide against it, because you might get absorbed and miss the time. You do a few small things instead: emails, the dishwasher, a bit of scrolling. You check the time. It is 10.40. You check again at 10.52. A bigger task seems pointless because you'd only have to stop. By lunch you feel restless and slightly guilty, and by 2pm you are dressed and ready, with an hour to fill. Afterwards you are tired, and the day feels as if it was spent on the appointment, even though the appointment took forty minutes.
 
-Some other things I and people I know have noticed:
+Other things people describe:
 
 - It can be triggered by quite small events: a delivery slot, a phone call, a child's pick-up time.
 - An evening event can spoil the whole day before it, and an early-morning one can spoil the night before.
@@ -86,11 +86,11 @@ The [out of sight, out of mind](/blog/adhd-object-permanence/) pattern is someth
 
 ## How to get out of waiting mode
 
-The common thread is to make the appointment someone else's job: an alarm's, a timer's, a written plan's. Then your attention is free for something else. These come from my experience and that of people I know. Try one or two, not all of them at once.
+The common thread is to make the appointment someone else's job: an alarm's, a timer's, a written plan's. Then your attention is free for something else. None has been tested for waiting mode. Try one or two, not all of them at once.
 
 Set the leaving alarm first thing. Work out when you need to walk out of the door, not when the appointment starts, and set an alarm for then plus a warning alarm fifteen minutes before. Do it in the morning, as the first thing. Once the alarm exists, you can tell yourself the clock is covered.
 
-Say it out loud or write it down. "The alarm will tell me at 2.20. Until then I'm free." It sounds silly. In my experience putting it into words is what lets the brain stand down.
+Say it out loud or write it down. "The alarm will tell me at 2.20. Until then I'm free." It sounds silly. Putting it into words can help the brain stand down.
 
 Use a visible countdown. A timer that shows time draining away in colour lets you see how much space you have without calculating. The free [visual timer](/tools/visual-timer/) runs full screen in a browser. Set it for the block before your leaving alarm and leave it on a second screen or a phone stand.
 
@@ -106,7 +106,7 @@ Get there early and do the task there. Some people leave much earlier than they 
 
 Work alongside someone. Having another person present, in person or online, can make starting easier. The [body doubling timer](/tools/body-doubling/) runs a focus session with a clear end time.
 
-Go easier on yourself afterwards. If you lose a day to waiting mode, note what triggered it and what you might try next time. In my experience, being angry at yourself does nothing for the next one.
+Go easier on yourself afterwards. If you lose a day to waiting mode, note what triggered it and what you might try next time. Being angry at yourself does little for the next one.
 
 ## When to get help
 
@@ -136,7 +136,7 @@ It is when an appointment or event later in the day stops you doing anything pro
 
 ### Is waiting mode a real thing?
 
-The experience is widely reported, but it hasn't been studied as such. The only academic paper I found that mentions it analyses ADHD comics. Research on time perception, time-based prospective memory and how people with ADHD experience waiting suggests plausible reasons for it, though none of it tests waiting mode directly.
+The experience is widely reported, but it hasn't been studied as such. The only academic paper that appears to mention it analyses ADHD comics. Research on time perception, time-based prospective memory and how people with ADHD experience waiting suggests plausible reasons for it, though none of it tests waiting mode directly.
 
 ### Why can't I do anything before an appointment?
 

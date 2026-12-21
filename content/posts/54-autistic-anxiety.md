@@ -17,7 +17,7 @@ related:
 
 Autistic anxiety is the high, often constant anxiety that many autistic adults live with. It is not part of autism itself, but it is far more common than in the general population: a 2019 review of studies of autistic adults put the rate of a current anxiety disorder at 27% and the lifetime rate at 42%. It is often fed by uncertainty, sensory overload, social demands and the effort of masking, and it can look different from the anxiety most people picture, which is one reason it gets missed. Adapted therapy and changes to your environment can help, and the research on what works is still thin.
 
-This page sets out what the research, NICE and the National Autistic Society say. Where I speak from my own experience as an autistic adult, I say so.
+This page sets out what the research, NICE and the National Autistic Society say.
 
 ## Key takeaways
 
@@ -47,15 +47,13 @@ The NAS says anxiety is not part of the autism diagnostic criteria, and points t
 
 Intolerance of uncertainty means finding it especially hard to cope with the unexpected or unknown. A 2020 meta-analysis by Jenkinson and colleagues found that nine of the ten studies that tested it found a significant link between intolerance of uncertainty and anxiety in autistic people. The strength of the link was about the same as in non-autistic people. South and Rodgers, in a 2017 review, proposed that intolerance of uncertainty may be a central route by which other autistic traits turn into anxiety, while noting the evidence for that model was still incomplete.
 
-In my experience, uncertainty is the hardest of these. A plan that changes at short notice costs me more than the plan itself would have.
-
 ### Sensory load
 
 Sensory differences are part of autism, and South and Rodgers describe atypical sensory function as likely to be an important contributor to anxiety. A world that is too loud, too bright or too unpredictable keeps the body on alert. The NAS suggests noise-cancelling headphones, softer lighting and sensory tools partly for this reason. For how overload builds and how stimming helps regulate it, see [stimming and sensory overload](/blog/stimming-and-sensory-overload/).
 
 ### Not recognising the feeling
 
-Alexithymia means difficulty identifying and describing your own emotions, and the NAS lists it among the reasons autistic people experience anxiety. South and Rodgers suggest it can add to confusion and uncertainty about how to respond in social and emotional situations. In my experience it can mean noticing a churning stomach or a racing heart long before noticing that you are anxious.
+Alexithymia means difficulty identifying and describing your own emotions, and the NAS lists it among the reasons autistic people experience anxiety. South and Rodgers suggest it can add to confusion and uncertainty about how to respond in social and emotional situations. It can mean noticing a churning stomach or a racing heart long before noticing that you are anxious.
 
 ### Masking and social demands
 
@@ -82,7 +80,7 @@ The NHS describes [social anxiety](https://www.nhs.uk/mental-health/conditions/s
 
 So the core of social anxiety is fear of being judged, while the core of autistic social difficulty is a different way of communicating, present since childhood. In practice they blur. Years of social situations going wrong, of being misunderstood or excluded, could reasonably make anyone afraid of the next one, and a 2018 systematic review by Spain and colleagues found social anxiety in autistic people was linked with poorer social functioning and lower social motivation. A 2014 study found autistic adults had more social anxiety than a comparison group but less than people diagnosed with social anxiety disorder.
 
-NICE guidance on autism in adults (CG142) asks clinicians to assess for social anxiety disorder and OCD in particular as possible alternative or coexisting diagnoses. That is a job for an assessment, not a checklist. Questions I have found useful to think about before one:
+NICE guidance on autism in adults (CG142) asks clinicians to assess for social anxiety disorder and OCD in particular as possible alternative or coexisting diagnoses. That is a job for an assessment, not a checklist. Questions worth thinking about before one:
 
 - Do I avoid social situations because I fear what people will think of me, or because they are tiring, loud or confusing?
 - Did the social difficulty start in my teens, or can I find it in my earliest school memories?

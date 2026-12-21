@@ -41,7 +41,7 @@ There isn't one cause, and research on shame in ADHD adults specifically is thin
 
 In a 2022 study, Danielle Beaton and colleagues asked 162 adults with ADHD or high ADHD traits to write about their experiences of criticism. Inattention-related things such as disorganisation and lateness were the most criticised, and impulsive behaviour drew criticism mostly in social settings. Some described criticism from parents for not being the same as everyone else, or feeling that family and acquaintances saw them as stupid or lazy. Participants said the criticism hurt their self-worth and wellbeing. Some coped by avoiding situations where they might be criticised.
 
-If you were diagnosed late, you may have spent years hearing "you're not trying" about things you could not control, and in my experience that kind of message becomes the voice in your own head.
+If you were diagnosed late, you may have spent years hearing "you're not trying" about things you could not control, and that kind of message can become the voice in your own head.
 
 ### Lower self-esteem
 
@@ -65,11 +65,11 @@ A 2011 meta-analysis of 108 studies found that shame was more strongly associate
 
 That matters for ADHD and guilt. A lot of ADHD guilt is the free-floating kind: a constant low hum about the unanswered messages, the half-finished projects and the things you said you would do. That hum is closer to shame than it looks, and it tends to behave like it.
 
-A rough test I use: does this feeling point at one thing I could do something about? If it does, it is probably guilt, and it is information. If it points at me as a whole person, it is shame, and arguing with it on its own terms rarely gets anywhere.
+A rough test: does this feeling point at one thing you could do something about? If it does, it is probably guilt, and it is information. If it points at you as a whole person, it is shame, and arguing with it on its own terms rarely gets anywhere.
 
 ## How shame links to RSD, avoidance and the 2 a.m. spiral
 
-The same review describes a way of measuring how people cope with shame, based on what is called the Compass of Shame. It has four directions: attacking yourself, withdrawing from others, avoidance in the sense of minimising and distancing yourself from the problem, and attacking others. The research behind it isn't about ADHD, but I recognise all four, and they map onto other ADHD patterns.
+The same review describes a way of measuring how people cope with shame, based on what is called the Compass of Shame. It has four directions: attacking yourself, withdrawing from others, avoidance in the sense of minimising and distancing yourself from the problem, and attacking others. The research behind it isn't about ADHD, but all four map onto other ADHD patterns.
 
 - Attacking yourself is the internal monologue of blame and self-disgust. At night it can become the [2 a.m. overthinking spiral](/blog/adhd-overthinking-2am-spiral/), replaying the day's mistakes until they feel like the most important thing that has ever happened.
 - Withdrawing means hiding from the people you feel you have let down. Over months that can turn into isolation, which the article on [ADHD loneliness](/blog/adhd-loneliness/) looks at.
@@ -80,7 +80,7 @@ The same review describes a way of measuring how people cope with shame, based o
 
 ## How to stop an ADHD shame spiral
 
-None of this is a treatment, and the research on what works for shame in ADHD specifically is limited. These are the things that help me and that fit what the studies describe.
+None of this is a treatment, and the research on what works for shame in ADHD specifically is limited. These are practical steps that fit what the studies describe.
 
 ### Name it while it is happening
 
@@ -92,7 +92,7 @@ Write the sentence your head is saying, then rewrite it about the specific behav
 
 ### Do the smallest possible repair
 
-Guilt points towards repair, so give it one. Not the whole backlog: one thing. Send the two-line reply. Open the letter without dealing with it yet. Pay the fine. In my experience the spiral loosens fast once one concrete thing has moved, and the shame about the rest is easier to look at.
+Guilt points towards repair, so give it one. Not the whole backlog: one thing. Send the two-line reply. Open the letter without dealing with it yet. Pay the fine. The spiral can loosen once one concrete thing has moved, and the shame about the rest is easier to look at.
 
 If the backlog is too big to face, the [task initiation worksheet](/tools/task-initiation-worksheet/) breaks one job into a first step small enough to start.
 

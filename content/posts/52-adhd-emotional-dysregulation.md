@@ -49,7 +49,7 @@ The research measures it with questionnaires, so there is no checklist. These ar
 - Strong negative reactions. Frustration that goes from zero to full in seconds, often followed by shame. Anger is common enough to have its own name, [ADHD rage](/blog/adhd-rage/).
 - Sensitivity to criticism and rejection. A neutral message read as disapproval, and the hurt that follows. Many ADHD adults call this [rejection sensitive dysphoria](/blog/rejection-sensitive-dysphoria/), a term that has barely been studied.
 - Being slow to come back down. The feeling peaks fast and then hangs around, so one bad email can cost an afternoon.
-- Excitement that runs ahead. In my experience good feelings can run just as high, and that is how I end up agreeing to things on a good day that I regret later.
+- Excitement that runs ahead. Good feelings can run just as high, which can mean agreeing to things on a good day and regretting them later.
 
 How people cope matters too. A 2023 systematic review of 22 studies found adults with ADHD used unhelpful coping strategies more often than adults without ADHD. Studies it included found more self-blame, catastrophising, blaming others and [rumination](/blog/adhd-overthinking-2am-spiral/), more pushing feelings down (suppression) and less reframing (reappraisal).
 
@@ -85,17 +85,17 @@ Therapy. The NHS says talking therapies such as CBT or mindfulness may be recomm
 
 Let the feeling be there. One experiment in the 2023 review asked adults with ADHD to either accept or suppress the sadness a video brought on. Those who suppressed it took longer to return to baseline, and those who accepted it did not. Trying to force a feeling down may make it last longer.
 
-Practical habits that help me:
+Practical habits that may help:
 
 Name it. "This is the frustration thing again" puts a little distance between you and the feeling, and it is a skill the therapy approaches above build on.
 
-Delay the response. No replies, decisions or sent messages while the feeling is at its peak. In my experience the peak passes faster than it seems it will, and most of what I regret was said inside it.
+Delay the response. No replies, decisions or sent messages while the feeling is at its peak.
 
 Learn your early signs. A hot face, a clenched jaw or a racing heart often come before you can name the emotion. Catching them gives you a moment to step away.
 
 Look for the pattern. The free [emotional regulation worksheet](/tools/emotional-regulation-worksheet/) records one moment at a time: what happened, how it felt in your body, how strong it got and what helped. After a few weeks the entries tend to show when and where it happens most.
 
-Lower the baseline load. In my experience the fuse is shortest when I am tired, hungry or overloaded. Sleep, food and gaps between demands are dull fixes, and they work for me. When exhaustion has built up over months it may be [ADHD burnout](/blog/adhd-burnout/), which needs more than a good night's sleep.
+Lower the baseline load. Tiredness, hunger and overload can all shorten the fuse. Sleep, food and gaps between demands are dull fixes, and they are worth trying first. When exhaustion has built up over months it may be [ADHD burnout](/blog/adhd-burnout/), which needs more than a good night's sleep.
 
 My own book, [The Late-Diagnosed ADHD Workbook](/books/late-diagnosed-adhd-workbook/), has a section called The Big Feelings, on rejection sensitivity, emotional flooding and making sense of old shame.
 

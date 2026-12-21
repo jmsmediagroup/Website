@@ -35,27 +35,27 @@ An adult with ADHD who forgets the leftovers at the back of the fridge knows per
 
 A [2017 paper on infant development](https://doi.org/10.1186/s13052-017-0408-2) described object permanence as needing attention to the object and holding it in visual memory, and called it an early stage of working memory development. That gives a useful bridge. In babies the two are linked. In adults with ADHD the part that differs is working memory, which brings us to what the phrase really describes.
 
-I don't think anyone should stop using the phrase. It is quick and widely understood, and it names the experience well. It just helps to know it is a metaphor.
+There is no need to stop using the phrase. It is quick and widely understood, and it names the experience well. It just helps to know it is a metaphor.
 
 ## What people mean by ADHD object permanence
 
-In my experience, when people in ADHD communities talk about object permanence, they mean one of these:
+When people in ADHD communities talk about object permanence, they usually mean one of these:
 
 - Things you can't see don't come to mind on their own, so you only think of them when you happen to see them again.
 - Tasks, plans and promises fade from awareness unless something keeps them in front of you.
 - People you aren't currently in contact with drift out of your thoughts, even people you love.
 
-The NHS lists being easily distracted or forgetful, and losing things often, among the [signs of ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/). Out of sight, out of mind is how many of us experience that forgetfulness from the inside. The thing is still stored in memory; what is missing is anything that brings it back into attention.
+The NHS lists being easily distracted or forgetful, and losing things often, among the [signs of ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/). Out of sight, out of mind is how many people with ADHD describe that forgetfulness from the inside. The thing is still stored in memory; what is missing is anything that brings it back into attention.
 
 ## How out of sight, out of mind shows up
 
-In my experience the pattern turns up in the same places for most people, and it helps to recognise it rather than treat each case as a separate failing.
+The pattern tends to turn up in the same places, and it helps to recognise it rather than treat each case as a separate failing.
 
 Food in the fridge. Whatever is at the front gets eaten. Whatever goes behind it, or into a drawer, or into an opaque tub, gets found three weeks later. Shopping often repeats itself for the same reason: you can't picture what is already in the cupboard, so you buy it again.
 
 Bills and post. A letter in a drawer or an email you've scrolled past has stopped existing as far as your attention goes. Nothing about the bill reminds you it is due. The article on [paying bills on time with ADHD](/blog/adhd-paying-bills-on-time/) sets out a system that takes remembering out of it.
 
-Projects and hobbies. A half-built model goes back in its box, the box goes on a shelf, and the project ends there. Many of us have a cupboard of abandoned hobbies that ended this way rather than through lost interest.
+Projects and hobbies. A half-built model goes back in its box, the box goes on a shelf, and the project ends there. A cupboard of abandoned hobbies can fill up this way rather than through lost interest.
 
 Clothes and belongings. Clothes in a closed wardrobe get forgotten while the same few on the chair get worn. This is one reason things end up in visible piles: a pile is at least in view. The article on [ADHD doom piles](/blog/adhd-doom-piles/) covers what happens when those piles take over a room.
 
@@ -69,13 +69,13 @@ The relationship version is what many people mean by "ADHD object permanence rel
 
 From the other side it can look very different. A friend who hears nothing for months can reasonably read silence as not caring, and a partner can read forgetting as a sign of priorities. The article on [ADHD in relationships](/blog/adhd-and-relationships/) goes into how forgetting gets misread as indifference, and what couples can do about it.
 
-"Emotional permanence" usually means something slightly different again: struggling to feel someone's love or connection when they aren't with you. I found no research on it as a concept. It is a community term, and whether it has anything to do with ADHD is an open question.
+"Emotional permanence" usually means something slightly different again: struggling to feel someone's love or connection when they aren't with you. There appears to be no research on it as a concept. It is a community term, and whether it has anything to do with ADHD is an open question.
 
-Some things that help with people, from my own experience:
+Some things that can help with people:
 
 - Tell close friends about the pattern directly. "If I go quiet, it isn't you. Please nudge me" saves a lot of hurt on both sides.
 - Put people somewhere you will see them. A short list of friends on the fridge or on a phone widget, or a recurring reminder to message one person a week, puts back the cue that silence takes away.
-- Keep reconnecting low-cost. A one-line message after months is better than waiting until you can write the perfect long one, which in my experience is how six months becomes a year.
+- Keep reconnecting low-cost. A one-line message after months is better than waiting until you can write the perfect long one, which is how six months can become a year.
 
 ## Why it happens: working memory and remembering to remember
 
@@ -87,15 +87,15 @@ The second is prospective memory: remembering to do something at the right momen
 
 Put together, this fits the out of sight, out of mind experience well. The memory of the thing is stored. What doesn't happen reliably is the thing coming back to mind at the right moment without a cue. A visible object is a cue. A hidden one isn't.
 
-These are lab and diary studies with modest numbers of people, and no study I found looks at "object permanence" in ADHD as such. The link between these findings and the everyday experience is a reasonable reading of them, not a proven mechanism.
+These are lab and diary studies with modest numbers of people, and no published study appears to look at "object permanence" in ADHD as such. The link between these findings and the everyday experience is a reasonable reading of them, not a proven mechanism.
 
 ## How to work with out of sight, out of mind
 
-The principle is the same everywhere: if you can't rely on things coming to mind, put them where your eyes already go. These are things that work for me and for many people I know. None of them is a treatment.
+The principle is the same everywhere: if you can't rely on things coming to mind, put them where your eyes already go. None of them is a treatment.
 
 Visible storage. Open shelves, hooks and labelled baskets keep things in view in a way drawers and cupboards don't. If something matters, it should live somewhere you'll see it daily.
 
-Clear containers. Clear tubs in the fridge and cupboards let you see what you have. Putting the food that needs using up at the front, at eye level, does more than any meal plan for me.
+Clear containers. Clear tubs in the fridge and cupboards let you see what you have. Putting the food that needs using up at the front, at eye level, can do more than a meal plan.
 
 A launch pad by the door. One tray or hook for keys, wallet, medication and anything that needs to leave the house tomorrow. If it isn't on the launch pad, it doesn't come with you.
 
@@ -148,7 +148,7 @@ Because they aren't in front of you to prompt the thought, and many people with 
 
 ### What is emotional permanence in ADHD?
 
-It is a community term for difficulty feeling someone's love or connection when they aren't with you. I couldn't find research on it, so it isn't clear whether it is linked to ADHD. If it is causing you real distress in relationships, a therapist can help you look at what is going on.
+It is a community term for difficulty feeling someone's love or connection when they aren't with you. There appears to be no research on it, so it isn't clear whether it is linked to ADHD. If it is causing you real distress in relationships, a therapist can help you look at what is going on.
 
 ### How do you deal with out of sight, out of mind?
 

@@ -1469,16 +1469,16 @@ URL: https://jmstruijk.com/blog/adhd-burnout/
 Published: 2026-12-21
 Summary: ADHD burnout is long-lasting exhaustion after months of pushing to keep up with ADHD. The symptoms, why ADHD adults get so tired, how long it lasts and what helps recovery.
 
-ADHD burnout is what adults with ADHD call a long stretch of physical, mental and emotional exhaustion that rest doesn't fix, usually after months of pushing hard to keep up. It is not a diagnosis, and I could not find a single study that defines it. What research does show is that adults with ADHD report more stress and more fatigue than other adults, and higher scores on measures of job burnout, a link that ran through difficulties with managing time and organisation. Recovery comes mostly from taking load off, closing the open loops that keep the pressure on, sleeping properly and getting support for the ADHD itself.
+ADHD burnout is what adults with ADHD call a long stretch of physical, mental and emotional exhaustion that rest doesn't fix, usually after months of pushing hard to keep up. It is not a diagnosis, and there is no research definition of it. What research does show is that adults with ADHD report more stress and more fatigue than other adults, and higher scores on measures of job burnout, a link that ran through difficulties with managing time and organisation. Recovery comes mostly from taking load off, closing the open loops that keep the pressure on, sleeping properly and getting support for the ADHD itself.
 
-Standard burnout advice is rest, boundaries and self-care. It assumes steady energy and reliable executive function, and in my experience that is why it keeps failing ADHD adults.
+Standard burnout advice is rest, boundaries and self-care. It assumes steady energy and reliable executive function, which may be why it often fails ADHD adults.
 
 ### Key takeaways
 
 - ADHD burnout is a community term for long-lasting exhaustion in ADHD adults. It is not a diagnosis, and there is no research definition of it.
 - Studies find adults with ADHD report more stress and fatigue than other adults, and screening positive for ADHD goes with higher job burnout scores.
 - Common signs are exhaustion that sleep doesn't touch, thinking that slows to a crawl, a short fuse, and a growing backlog with shame attached.
-- There is no research figure for how long ADHD burnout lasts. In my experience it ranges from weeks to many months, depending on whether the load comes down.
+- There is no research figure for how long ADHD burnout lasts. It seems to depend on whether the load comes down.
 - Recovery means fewer commitments, better sleep, a realistic energy budget and support for the ADHD, along with a doctor if your mood is low.
 
 ### What ADHD burnout is, and what the research covers
@@ -1495,7 +1495,7 @@ All of these are small or self-reported, and none of them followed people throug
 
 ### ADHD burnout symptoms
 
-There is no agreed list, so I have grouped the signs under the three kinds of exhaustion the job burnout study measured: physical fatigue, emotional exhaustion and what it called cognitive weariness. The specific signs are the ones I have learned to watch for in myself.
+There is no agreed list, so the signs below are grouped under the three kinds of exhaustion the job burnout study measured: physical fatigue, emotional exhaustion and what it called cognitive weariness. The specific signs under each heading are examples, not an official list.
 
 Physical:
 
@@ -1518,7 +1518,7 @@ Thinking:
 - Interests that used to pull you in feel flat.
 - More [shutdowns](https://jmstruijk.com/blog/adhd-shutdown/), set off by less.
 
-From outside it can look like someone has stopped caring. In my case I was trying harder than ever, and getting nothing out of it.
+From outside it can look like someone has stopped caring.
 
 ### ADHD exhaustion: why ADHD adults get so tired
 
@@ -1528,15 +1528,15 @@ Sleep problems are common in adults with ADHD. A small Dutch trial of 70 adults 
 
 Stress is a second cause. The studies above found more daily stress in ADHD adults, and the Swedish team suggested support with stress management and coping skills as part of ADHD care.
 
-Compensating is a third. Many ADHD adults keep up by working harder than the people around them: double-checking, rewriting lists, setting five alarms, staying late to make up for a lost morning. In a Dutch study, adults with ADHD scored higher on a questionnaire about camouflaging in social situations than adults without a diagnosis, though lower than autistic adults (van der Putten and colleagues, 2024). As with autistic [masking](https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/), in my experience none of it feels like work while I am doing it.
+Compensating is a third. Many ADHD adults keep up by working harder than the people around them: double-checking, rewriting lists, setting five alarms, staying late to make up for a lost morning. In a Dutch study, adults with ADHD scored higher on a questionnaire about camouflaging in social situations than adults without a diagnosis, though lower than autistic adults (van der Putten and colleagues, 2024). As with autistic [masking](https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/), it may not feel like work while you are doing it.
 
 Then there are causes that have nothing to do with ADHD. The NHS lists anaemia, an overactive thyroid, diabetes, sleep apnoea and depression among the conditions that cause tiredness, and advises seeing a GP if you have felt tired for a few weeks without knowing why. Being ADHD doesn't rule any of them out.
 
 ### The ADHD burnout cycle
 
-The pattern I know best runs like this. A good stretch arrives and I say yes to too much. I keep up by working in bursts, often [hyperfocus](https://jmstruijk.com/blog/adhd-hyperfocus-without-burnout/) sessions that skip meals and sleep. The backlog grows behind me anyway. Then I hit a wall, recover partly, feel guilty about everything that slid, and start the next round to make up for it, a little more tired than before.
+One pattern runs like this. A good stretch arrives and you say yes to too much. You keep up by working in bursts, often [hyperfocus](https://jmstruijk.com/blog/adhd-hyperfocus-without-burnout/) sessions that skip meals and sleep. The backlog grows anyway. Then you hit a wall, recover partly, feel guilty about everything that slid, and start the next round to make up for it, a little more tired than before.
 
-The research doesn't describe this cycle, so read it as my experience rather than a finding. It does fit the job burnout study, where the link between ADHD and burnout ran through trouble with time and organisation. Those are the skills the cycle leans on hardest. The comparison of [ADHD burnout, autistic burnout and depression](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) has more on how the backlog keeps the pressure on even when you rest.
+The research doesn't describe this cycle, so read it as a description rather than a finding. It does fit the job burnout study, where the link between ADHD and burnout ran through trouble with time and organisation. Those are the skills the cycle leans on hardest. The comparison of [ADHD burnout, autistic burnout and depression](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) has more on how the backlog keeps the pressure on even when you rest.
 
 ### ADHD burnout, depression and autistic burnout
 
@@ -1550,11 +1550,11 @@ If you are autistic as well as ADHD, the burnout may have features of both. [AuD
 
 There is no research figure. No study has measured how long ADHD burnout lasts, because no study has defined it. The working definition of autistic burnout says it typically lasts three months or more (Raymaker and colleagues, 2020), but that comes from autistic adults and may not carry over.
 
-In my own book I give rough ranges from my experience, not from research: a few weeks if you catch it early and the load really comes down, one to three months for a full burnout, and several months or longer after a complete crash, with concentration and stress tolerance sometimes lagging after that. Yours may be shorter or longer.
+How long it takes seems to depend on whether the load really comes down. It tends to last longer, or come back, when the load that caused it stays the same.
 
 ### ADHD burnout recovery: what helps
 
-None of this has been tested as a treatment for ADHD burnout. These are the steps that follow from the research above and from my own recoveries.
+None of this has been tested as a treatment for ADHD burnout. These are the steps that follow from the research above.
 
 Take load off first. Cancel, postpone and hand back what you can. Plan in weeks and months rather than days, and say no to anything new for a while.
 
@@ -1605,7 +1605,7 @@ Exhaustion that sleep doesn't touch, brain fog, finding it impossible to start e
 
 ### How long does ADHD burnout last?
 
-There is no research figure, because no study has defined or measured ADHD burnout. In my experience it ranges from a few weeks, if caught early and the load really comes down, to several months or more after a full crash. It tends to last longer, or come back, when the load that caused it stays the same.
+There is no research figure, because no study has defined or measured ADHD burnout. It tends to last longer, or come back, when the load that caused it stays the same.
 
 ### How do you recover from ADHD burnout?
 
@@ -1659,7 +1659,7 @@ The research measures it with questionnaires, so there is no checklist. These ar
 - Strong negative reactions. Frustration that goes from zero to full in seconds, often followed by shame. Anger is common enough to have its own name, [ADHD rage](https://jmstruijk.com/blog/adhd-rage/).
 - Sensitivity to criticism and rejection. A neutral message read as disapproval, and the hurt that follows. Many ADHD adults call this [rejection sensitive dysphoria](https://jmstruijk.com/blog/rejection-sensitive-dysphoria/), a term that has barely been studied.
 - Being slow to come back down. The feeling peaks fast and then hangs around, so one bad email can cost an afternoon.
-- Excitement that runs ahead. In my experience good feelings can run just as high, and that is how I end up agreeing to things on a good day that I regret later.
+- Excitement that runs ahead. Good feelings can run just as high, which can mean agreeing to things on a good day and regretting them later.
 
 How people cope matters too. A 2023 systematic review of 22 studies found adults with ADHD used unhelpful coping strategies more often than adults without ADHD. Studies it included found more self-blame, catastrophising, blaming others and [rumination](https://jmstruijk.com/blog/adhd-overthinking-2am-spiral/), more pushing feelings down (suppression) and less reframing (reappraisal).
 
@@ -1695,17 +1695,17 @@ Therapy. The NHS says talking therapies such as CBT or mindfulness may be recomm
 
 Let the feeling be there. One experiment in the 2023 review asked adults with ADHD to either accept or suppress the sadness a video brought on. Those who suppressed it took longer to return to baseline, and those who accepted it did not. Trying to force a feeling down may make it last longer.
 
-Practical habits that help me:
+Practical habits that may help:
 
 Name it. "This is the frustration thing again" puts a little distance between you and the feeling, and it is a skill the therapy approaches above build on.
 
-Delay the response. No replies, decisions or sent messages while the feeling is at its peak. In my experience the peak passes faster than it seems it will, and most of what I regret was said inside it.
+Delay the response. No replies, decisions or sent messages while the feeling is at its peak.
 
 Learn your early signs. A hot face, a clenched jaw or a racing heart often come before you can name the emotion. Catching them gives you a moment to step away.
 
 Look for the pattern. The free [emotional regulation worksheet](https://jmstruijk.com/tools/emotional-regulation-worksheet/) records one moment at a time: what happened, how it felt in your body, how strong it got and what helped. After a few weeks the entries tend to show when and where it happens most.
 
-Lower the baseline load. In my experience the fuse is shortest when I am tired, hungry or overloaded. Sleep, food and gaps between demands are dull fixes, and they work for me. When exhaustion has built up over months it may be [ADHD burnout](https://jmstruijk.com/blog/adhd-burnout/), which needs more than a good night's sleep.
+Lower the baseline load. Tiredness, hunger and overload can all shorten the fuse. Sleep, food and gaps between demands are dull fixes, and they are worth trying first. When exhaustion has built up over months it may be [ADHD burnout](https://jmstruijk.com/blog/adhd-burnout/), which needs more than a good night's sleep.
 
 My own book, [The Late-Diagnosed ADHD Workbook](https://jmstruijk.com/books/late-diagnosed-adhd-workbook/), has a section called The Big Feelings, on rejection sensitivity, emotional flooding and making sense of old shame.
 
@@ -1763,7 +1763,7 @@ Summary: ADHD vs OCD in adults: what drives each, why checking, perfectionism an
 
 The difference between ADHD and OCD is in what drives the behaviour. In OCD, unwanted intrusive thoughts cause anxiety or distress, and compulsions such as checking, cleaning or mental rituals are done to relieve it. In ADHD, the problem is regulating attention, activity and impulses, so things get missed, started late or done on impulse, with no intrusive fear behind them. The two can look alike on the surface, especially around checking, perfectionism and overthinking, and some people have both, although research on how often that happens is inconsistent.
 
-This page leans on the NHS, NICE, OCD-UK and the research. Where I add something from my own experience of ADHD, I say so.
+This page leans on the NHS, NICE, OCD-UK and the research.
 
 ### Key takeaways
 
@@ -1793,19 +1793,19 @@ The surface overlap is real, and it is why so many people ask this question.
 
 Checking is one of the most common compulsions the NHS lists, such as going back again and again to make sure the door is locked or the gas is off. The checking is driven by doubt and anxiety, and it continues even though you know you have already checked.
 
-People with ADHD also go back to check things, because forgetfulness is part of ADHD. In my experience, the ADHD version comes from genuinely not having registered whether I locked the door, because my mind was elsewhere when I did it. One look settles it. If no amount of checking settles it, and not checking brings on intense distress, that fits the OCD pattern better.
+People with ADHD also go back to check things, because forgetfulness is part of ADHD. The ADHD version can come from genuinely not having registered whether you locked the door, because your mind was elsewhere at the time. One look settles it. If no amount of checking settles it, and not checking brings on intense distress, that fits the OCD pattern better.
 
 ### Perfectionism and getting stuck on details
 
 OCD can involve a need for symmetry or order, and the NHS gives the example of needing every label on the tins in a cupboard to face the same way. OCD-UK says that over time some compulsions are done until things feel "just right", even when the original fear has faded.
 
-ADHD perfectionism, in my experience, looks different. It tends to come after years of small mistakes, when you start over-checking your work because you no longer trust yourself to have got it right. It is tiring, but it is about avoiding the next mistake, and there is no sense that something terrible will happen if the order is wrong.
+ADHD perfectionism can look different. It tends to come after years of small mistakes, when you start over-checking your work because you no longer trust yourself to have got it right. It is tiring, but it is about avoiding the next mistake, and there is no sense that something terrible will happen if the order is wrong.
 
 ### Overthinking and intrusive thoughts
 
 Almost everyone has unwanted thoughts sometimes. The NHS gives the examples of wondering whether you locked the door and sudden unwelcome violent or offensive images. It describes a thought as an obsession when it is persistent and unpleasant, dominates your thinking to the point of interrupting other thoughts, and causes distress or affects your quality of life. The thoughts in OCD feel unwanted and at odds with who you are, which is why people try to neutralise them.
 
-ADHD overthinking is usually a different texture. In my experience it is volume rather than dread: replays of conversations, tangents, plans and ideas that will not switch off, at their worst at night. That is what [the 2 a.m. ADHD spiral](https://jmstruijk.com/blog/adhd-overthinking-2am-spiral/) is about. Rumination about a specific fear is more typical of anxiety, which [ADHD vs anxiety](https://jmstruijk.com/blog/adhd-vs-anxiety/) compares.
+ADHD overthinking is usually a different texture. It can be volume rather than dread: replays of conversations, tangents, plans and ideas that will not switch off, at their worst at night. That is what [the 2 a.m. ADHD spiral](https://jmstruijk.com/blog/adhd-overthinking-2am-spiral/) is about. Rumination about a specific fear is more typical of anxiety, which [ADHD vs anxiety](https://jmstruijk.com/blog/adhd-vs-anxiety/) compares.
 
 ### Trouble concentrating
 
@@ -1825,7 +1825,7 @@ That matters for diagnosis. If your concentration problems began when the obsess
 | Concentration | Unreliable most of the time | Worse when obsessions are active |
 | The thoughts | Busy, many directions | Unwanted, repetitive, feel wrong to you |
 
-These are patterns from the sources above and my own experience, not a test, and having both is possible, so recognising yourself in both columns is not unusual.
+These are patterns from the sources above, not a test, and having both is possible, so recognising yourself in both columns is not unusual.
 
 ### Can you have ADHD and OCD at the same time?
 
@@ -1855,7 +1855,7 @@ The usual treatments are different. For OCD, the NHS and NICE CG31 recommend cog
 
 The evidence that ADHD makes OCD harder to treat comes from small studies. In the 2023 Japanese study, adults with OCD and ADHD had an earlier start of OCD, more hoarding, more depression and anxiety, lower quality of life and more addiction problems than those with OCD alone. After six months of standard OCD treatment, their OCD symptoms improved by an average of 16.1%, against 44.6% in the group without ADHD. The 2010 study also found hoarding was much more common in people with OCD and ADHD. A 2019 review by Cabarkapa and colleagues concluded that clinicians should consider undiagnosed ADHD when OCD is not responding to treatment, and the other way round.
 
-A practical point of my own: the NHS says OCD therapy usually involves exercises done at home between sessions. Keeping up homework is exactly the kind of thing ADHD makes hard, so if you have ADHD, tell the therapist at the start.
+A practical point: the NHS says OCD therapy usually involves exercises done at home between sessions. Keeping up homework is exactly the kind of thing ADHD makes hard, so if you have ADHD, tell the therapist at the start.
 
 ### Medication when you have both
 
@@ -1906,11 +1906,11 @@ OCD is driven by unwanted intrusive thoughts that cause distress, and compulsion
 
 ### Can ADHD be mistaken for OCD, or OCD for ADHD?
 
-The research mainly describes OCD being mistaken for ADHD: OCD can cause concentration problems, restlessness and avoidance of effortful tasks that look like ADHD, and researchers have warned this can lead to an ADHD diagnosis when the attention problems come from OCD. The reverse has been studied less, although in my experience ADHD forgetfulness can lead to repeated checking that looks compulsive from outside. A full assessment that looks at your history and what drives the behaviour is the way to tell.
+The research mainly describes OCD being mistaken for ADHD: OCD can cause concentration problems, restlessness and avoidance of effortful tasks that look like ADHD, and researchers have warned this can lead to an ADHD diagnosis when the attention problems come from OCD. The reverse has been studied less, although ADHD forgetfulness can lead to repeated checking that looks compulsive from outside. A full assessment that looks at your history and what drives the behaviour is the way to tell.
 
 ### Is perfectionism a sign of ADHD or OCD?
 
-It can come with either, or neither. In OCD it often shows up as a need for order or symmetry, or doing things until they feel "just right", with distress if you cannot. In my experience, ADHD perfectionism is more often over-checking after years of small mistakes. Perfectionism on its own does not point to either condition.
+It can come with either, or neither. In OCD it often shows up as a need for order or symmetry, or doing things until they feel "just right", with distress if you cannot. ADHD perfectionism can instead be over-checking after years of small mistakes. Perfectionism on its own does not point to either condition.
 
 ### Is OCD a type of anxiety?
 
@@ -1928,7 +1928,7 @@ Summary: Autistic anxiety in adults: how common it is, why uncertainty, sensory 
 
 Autistic anxiety is the high, often constant anxiety that many autistic adults live with. It is not part of autism itself, but it is far more common than in the general population: a 2019 review of studies of autistic adults put the rate of a current anxiety disorder at 27% and the lifetime rate at 42%. It is often fed by uncertainty, sensory overload, social demands and the effort of masking, and it can look different from the anxiety most people picture, which is one reason it gets missed. Adapted therapy and changes to your environment can help, and the research on what works is still thin.
 
-This page sets out what the research, NICE and the National Autistic Society say. Where I speak from my own experience as an autistic adult, I say so.
+This page sets out what the research, NICE and the National Autistic Society say.
 
 ### Key takeaways
 
@@ -1958,15 +1958,13 @@ The NAS says anxiety is not part of the autism diagnostic criteria, and points t
 
 Intolerance of uncertainty means finding it especially hard to cope with the unexpected or unknown. A 2020 meta-analysis by Jenkinson and colleagues found that nine of the ten studies that tested it found a significant link between intolerance of uncertainty and anxiety in autistic people. The strength of the link was about the same as in non-autistic people. South and Rodgers, in a 2017 review, proposed that intolerance of uncertainty may be a central route by which other autistic traits turn into anxiety, while noting the evidence for that model was still incomplete.
 
-In my experience, uncertainty is the hardest of these. A plan that changes at short notice costs me more than the plan itself would have.
-
 ### Sensory load
 
 Sensory differences are part of autism, and South and Rodgers describe atypical sensory function as likely to be an important contributor to anxiety. A world that is too loud, too bright or too unpredictable keeps the body on alert. The NAS suggests noise-cancelling headphones, softer lighting and sensory tools partly for this reason. For how overload builds and how stimming helps regulate it, see [stimming and sensory overload](https://jmstruijk.com/blog/stimming-and-sensory-overload/).
 
 ### Not recognising the feeling
 
-Alexithymia means difficulty identifying and describing your own emotions, and the NAS lists it among the reasons autistic people experience anxiety. South and Rodgers suggest it can add to confusion and uncertainty about how to respond in social and emotional situations. In my experience it can mean noticing a churning stomach or a racing heart long before noticing that you are anxious.
+Alexithymia means difficulty identifying and describing your own emotions, and the NAS lists it among the reasons autistic people experience anxiety. South and Rodgers suggest it can add to confusion and uncertainty about how to respond in social and emotional situations. It can mean noticing a churning stomach or a racing heart long before noticing that you are anxious.
 
 ### Masking and social demands
 
@@ -1993,7 +1991,7 @@ The NHS describes [social anxiety](https://www.nhs.uk/mental-health/conditions/s
 
 So the core of social anxiety is fear of being judged, while the core of autistic social difficulty is a different way of communicating, present since childhood. In practice they blur. Years of social situations going wrong, of being misunderstood or excluded, could reasonably make anyone afraid of the next one, and a 2018 systematic review by Spain and colleagues found social anxiety in autistic people was linked with poorer social functioning and lower social motivation. A 2014 study found autistic adults had more social anxiety than a comparison group but less than people diagnosed with social anxiety disorder.
 
-NICE guidance on autism in adults (CG142) asks clinicians to assess for social anxiety disorder and OCD in particular as possible alternative or coexisting diagnoses. That is a job for an assessment, not a checklist. Questions I have found useful to think about before one:
+NICE guidance on autism in adults (CG142) asks clinicians to assess for social anxiety disorder and OCD in particular as possible alternative or coexisting diagnoses. That is a job for an assessment, not a checklist. Questions worth thinking about before one:
 
 - Do I avoid social situations because I fear what people will think of me, or because they are tiring, loud or confusing?
 - Did the social difficulty start in my teens, or can I find it in my earliest school memories?
@@ -2147,7 +2145,7 @@ At home:
 
 At a desk or at work:
 
-- Pressing your palms together hard for a slow count of five, or pushing down on the top of your head with both hands.
+- Pressing your palms together hard for a slow count of five, or pressing gently down on the top of your head with both hands (skip this one if you have neck problems).
 - Chair push-ups: hands on the seat either side of you, pushing your body up off it.
 - Wall press-ups.
 - Squeezing a stress ball or resistive putty.
@@ -2191,7 +2189,7 @@ The evidence for both is limited.
 - A [2019 review by Schoen and colleagues](https://doi.org/10.1002/aur.2046) concluded that Ayres Sensory Integration meets the Council for Exceptional Children's criteria for an evidence-based practice in autistic children aged 4 to 12. That conclusion rested on three studies.
 - A [2018 review by Bodison and Parham](https://doi.org/10.5014/ajot.2018.029413) of specific sensory techniques for children found only limited evidence for weighted vests.
 
-None of these reviews included adults. I could not find a trial of sensory diets or heavy work programmes in autistic or ADHD adults. So the fair summary is that heavy work is cheap everyday activity that NHS therapy teams describe as calming, and that nobody has shown a structured programme of it changes much for adults. Judge it by what it does for you, and keep notes if you want to be sure.
+None of these reviews included adults, and there appears to be no trial of sensory diets or heavy work programmes in autistic or ADHD adults. So the fair summary is that heavy work is cheap everyday activity that NHS therapy teams describe as calming, and that nobody has shown a structured programme of it changes much for adults. Judge it by what it does for you, and keep notes if you want to be sure.
 
 ### Do weighted blankets help adults?
 
@@ -2289,9 +2287,9 @@ Overstimulation gets talked about mostly in relation to autism. Many ADHD adults
 
 ### What ADHD overstimulation feels like
 
-In my experience it starts as a low buzz of irritation before I've noticed anything is wrong. The radio and a conversation in the next room become impossible to tune out. Then thinking gets harder. I lose the thread of what someone is saying, I can't hold the next step of a task in my head, and every new question feels like an intrusion. By the end I want to walk out, put headphones on, or snap at whoever speaks next.
+It often starts as a low buzz of irritation before you've noticed anything is wrong. The radio and a conversation in the next room become impossible to tune out. Then thinking gets harder. You lose the thread of what someone is saying, you can't hold the next step of a task in your head, and every new question feels like an intrusion. By the end you want to walk out, put headphones on, or snap at whoever speaks next.
 
-Other ADHD adults describe much the same. The Attention Deficit Disorder Association (ADDA) lists headaches, anxiety, irritability, sleep problems and difficulty controlling emotions or actions among the signs of sensory overload in ADHD, and describes it as a stress response that can feel like "fight or flight".
+The Attention Deficit Disorder Association (ADDA) lists headaches, anxiety, irritability, sleep problems and difficulty controlling emotions or actions among the signs of sensory overload in ADHD, and describes it as a stress response that can feel like "fight or flight".
 
 Researchers studying sensory gating, the brain's filtering of irrelevant input, put the problem in one line in a 2015 paper. They suggested that the attention of adults with ADHD "may be involuntarily drowned by many irrelevant environmental stimuli". That matches how it feels: nothing in the room is unbearable in itself, but you can't stop taking all of it in.
 
@@ -2315,13 +2313,13 @@ Senses are also only part of the load. Overstimulation in ADHD often includes to
 
 The meta-analysis above found more sensory seeking and more sensory sensitivity in ADHD, and the Dutch adult study found both over- and under-sensitivity. Those can sit in one person.
 
-In my experience it goes like this. A quiet afternoon feels unbearable, so I put on music, open three tabs, message a friend and start cooking. An hour later the same stack of input that rescued me from boredom has become too much, and I am snapping at the extractor fan. The fix for one makes the other worse if I overshoot.
+It can go like this. A quiet afternoon feels unbearable, so you put on music, open three tabs, message a friend and start cooking. An hour later the same stack of input that rescued you from boredom has become too much, and you are snapping at the extractor fan. The fix for one makes the other worse if you overshoot.
 
 The low end of that swing has its own article: [ADHD and boredom](https://jmstruijk.com/blog/adhd-boredom/) covers why under-stimulation hurts so much and what to do with it.
 
 ### Signs of overstimulation in ADHD adults
 
-Signs people describe, drawn from ADDA and from my own experience:
+Signs people describe, some of them from ADDA's list:
 
 - Irritability that seems to come from nowhere, or snapping at small things.
 - Sounds feeling sharper or more intrusive than usual, often one sound in particular.
@@ -2348,13 +2346,13 @@ The rule is less: less input, fewer decisions, fewer people asking things of you
 
 ### What helps over time
 
-Find out which inputs cost you most. The National Autistic Society suggests a sensory diary: triggers, what helps during overload and what helps you recover. The free [sensory checklist](https://jmstruijk.com/tools/sensory-checklist/) on this site goes through each sense in turn and prints what you find. In my experience the list is shorter than I expected, and two or three inputs do most of the damage.
+Find out which inputs cost you most. The National Autistic Society suggests a sensory diary: triggers, what helps during overload and what helps you recover. The free [sensory checklist](https://jmstruijk.com/tools/sensory-checklist/) on this site goes through each sense in turn and prints what you find.
 
 Plan recovery before you need it. If the crash usually comes when you get home, decide in advance what the first half hour looks like. The [after-work decompression planner](https://jmstruijk.com/tools/decompression-planner/) is built for that.
 
-Change the environment where you spend the most hours. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) gives a personalised workspace in a quiet area as one example of a reasonable adjustment for ADHD at work. In my experience, noise and interruptions at work are the biggest single source of load.
+Change the environment where you spend the most hours. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) gives a personalised workspace in a quiet area as one example of a reasonable adjustment for ADHD at work.
 
-Look after the basics. The NHS recommends regular exercise and enough sleep for adults with ADHD, and notes that anxiety and depression can make ADHD symptoms worse. The National Autistic Society lists tiredness, not eating properly and stress among the things that make sensory overload more likely for autistic people, and in my experience the same holds with ADHD.
+Look after the basics. The NHS recommends regular exercise and enough sleep for adults with ADHD, and notes that anxiety and depression can make ADHD symptoms worse. The National Autistic Society lists tiredness, not eating properly and stress among the things that make sensory overload more likely for autistic people, and the same may hold with ADHD.
 
 Don't avoid everything. The National Autistic Society warns that avoidance can be a double-edged sword: if you get used to very low input, you can become even more sensitive. The aim is to control the dose.
 
@@ -2487,7 +2485,7 @@ How unpleasant that state is shows up in experiments, none of them specific to A
 - In a [2015 experiment](https://doi.org/10.1016/j.appet.2014.11.007), people watching a monotonous repeated clip for an hour ate more sweets and gave themselves more electric shocks than when watching a normal documentary. The researchers concluded the drive was to escape monotony rather than to seek pleasure.
 - A [2016 follow-up](https://doi.org/10.1016/j.psychres.2016.01.063) found boredom, but not sadness, increased self-administered shocks, and the effect was stronger in people with a history of self-harm.
 
-If people in general will choose a shock over a few minutes of nothing, it is not surprising that boredom feels intense for people who get bored far more often. In my experience it starts as a restless pressure in my chest and legs and turns into a kind of mental itch I can't reach. Sitting still with it feels like holding my breath.
+If people in general will choose a shock over a few minutes of nothing, it is not surprising that boredom feels intense for people who get bored far more often.
 
 Some people also get sleepy when bored, which can seem like the opposite of restlessness. The low-arousal idea above is one possible explanation, and the 2003 study found daytime sleepiness and boredom proneness were both linked to ADHD scores, but that study didn't test why boredom brings on sleepiness.
 
@@ -2500,13 +2498,13 @@ Boredom pushes people to do something, and the quickest something usually wins.
 - Risk. In [four experiments published in 2021](https://doi.org/10.1080/02699931.2020.1858760), people who had been made bored saw risks more optimistically and took more risks on a computer task. A [different 2021 study](https://doi.org/10.1007/s00221-021-06098-5), though, found that people who are often bored were no more drawn to risk. They switched choices more and seemed less sensitive to feedback. The evidence is mixed.
 - Gambling. A [1990 study](https://doi.org/10.2466/pr0.1990.67.1.35) found people with a gambling problem scored higher on boredom proneness than a comparison group. It was small, and it is more than thirty years old.
 
-Spending is the one most ADHD adults ask about, and it has barely been studied in this context. The 2026 review covers boredom at work, in study, in gaming, with phones and in sex, but none of its studies were on spending. What does exist is the delay discounting finding above, which fits the pull of buying something now. I have written about my own pattern in [why ADHD brains overspend](https://jmstruijk.com/blog/why-adhd-brains-overspend/), and the free [impulse spending checklist](https://jmstruijk.com/tools/impulse-spending-checklist/) puts a short wait between the urge and the purchase.
+Spending is the one most ADHD adults ask about, and it has barely been studied in this context. The 2026 review covers boredom at work, in study, in gaming, with phones and in sex, but none of its studies were on spending. What does exist is the delay discounting finding above, which fits the pull of buying something now. The article on [why ADHD brains overspend](https://jmstruijk.com/blog/why-adhd-brains-overspend/) goes into it, and the free [impulse spending checklist](https://jmstruijk.com/tools/impulse-spending-checklist/) puts a short wait between the urge and the purchase.
 
 ### How to handle ADHD boredom without just scrolling
 
 There is very little research testing ways to reduce boredom in ADHD. The 2026 review suggests some directions: change the task, add rewards that arrive sooner, pace the effort, and find work and settings that suit how you function. It also suggests acceptance and commitment therapy (ACT), which focuses on carrying on with what matters while an unpleasant feeling is present. The authors note that direct tests of these against boredom are largely lacking.
 
-What has helped me, as personal experience rather than evidence:
+Practical ideas, not tested against boredom:
 
 - Decide the escape in advance. When boredom hits, choosing is the hard part, so the phone wins by default. A written list of better options removes the choice. The [dopamine menu builder](https://jmstruijk.com/tools/dopamine-menu/) is made for this: quick lifts, longer ones, and things to pair with dull tasks.
 - Make boring tasks shorter and visible. A [visual timer](https://jmstruijk.com/tools/visual-timer/) set for fifteen minutes turns an endless task into one with an end in sight.
@@ -2521,9 +2519,9 @@ At work, the review mentions that many people with ADHD report focusing better i
 
 Boredom sits next to two other ADHD experiences that have their own articles.
 
-One is the end of an interest. A [hyperfixation](https://jmstruijk.com/blog/hyperfixation/) often fades on its own, and in my experience the gap after one ends can feel like boredom with everything at once.
+One is the end of an interest. A [hyperfixation](https://jmstruijk.com/blog/hyperfixation/) often fades on its own, and the gap after one ends can feel like boredom with everything at once.
 
-The other is a boring task that won't start. In my experience, the duller the task, the harder it is to begin. The guide to [ADHD task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/) covers how to get moving. The opposite problem, too much input, has its own article on [ADHD overstimulation](https://jmstruijk.com/blog/adhd-overstimulation/).
+The other is a boring task that won't start. The duller the task, the harder it can be to begin. The guide to [ADHD task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/) covers how to get moving. The opposite problem, too much input, has its own article on [ADHD overstimulation](https://jmstruijk.com/blog/adhd-overstimulation/).
 
 ### Is it boredom or depression?
 
@@ -2619,27 +2617,27 @@ An adult with ADHD who forgets the leftovers at the back of the fridge knows per
 
 A [2017 paper on infant development](https://doi.org/10.1186/s13052-017-0408-2) described object permanence as needing attention to the object and holding it in visual memory, and called it an early stage of working memory development. That gives a useful bridge. In babies the two are linked. In adults with ADHD the part that differs is working memory, which brings us to what the phrase really describes.
 
-I don't think anyone should stop using the phrase. It is quick and widely understood, and it names the experience well. It just helps to know it is a metaphor.
+There is no need to stop using the phrase. It is quick and widely understood, and it names the experience well. It just helps to know it is a metaphor.
 
 ### What people mean by ADHD object permanence
 
-In my experience, when people in ADHD communities talk about object permanence, they mean one of these:
+When people in ADHD communities talk about object permanence, they usually mean one of these:
 
 - Things you can't see don't come to mind on their own, so you only think of them when you happen to see them again.
 - Tasks, plans and promises fade from awareness unless something keeps them in front of you.
 - People you aren't currently in contact with drift out of your thoughts, even people you love.
 
-The NHS lists being easily distracted or forgetful, and losing things often, among the [signs of ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/). Out of sight, out of mind is how many of us experience that forgetfulness from the inside. The thing is still stored in memory; what is missing is anything that brings it back into attention.
+The NHS lists being easily distracted or forgetful, and losing things often, among the [signs of ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/). Out of sight, out of mind is how many people with ADHD describe that forgetfulness from the inside. The thing is still stored in memory; what is missing is anything that brings it back into attention.
 
 ### How out of sight, out of mind shows up
 
-In my experience the pattern turns up in the same places for most people, and it helps to recognise it rather than treat each case as a separate failing.
+The pattern tends to turn up in the same places, and it helps to recognise it rather than treat each case as a separate failing.
 
 Food in the fridge. Whatever is at the front gets eaten. Whatever goes behind it, or into a drawer, or into an opaque tub, gets found three weeks later. Shopping often repeats itself for the same reason: you can't picture what is already in the cupboard, so you buy it again.
 
 Bills and post. A letter in a drawer or an email you've scrolled past has stopped existing as far as your attention goes. Nothing about the bill reminds you it is due. The article on [paying bills on time with ADHD](https://jmstruijk.com/blog/adhd-paying-bills-on-time/) sets out a system that takes remembering out of it.
 
-Projects and hobbies. A half-built model goes back in its box, the box goes on a shelf, and the project ends there. Many of us have a cupboard of abandoned hobbies that ended this way rather than through lost interest.
+Projects and hobbies. A half-built model goes back in its box, the box goes on a shelf, and the project ends there. A cupboard of abandoned hobbies can fill up this way rather than through lost interest.
 
 Clothes and belongings. Clothes in a closed wardrobe get forgotten while the same few on the chair get worn. This is one reason things end up in visible piles: a pile is at least in view. The article on [ADHD doom piles](https://jmstruijk.com/blog/adhd-doom-piles/) covers what happens when those piles take over a room.
 
@@ -2653,13 +2651,13 @@ The relationship version is what many people mean by "ADHD object permanence rel
 
 From the other side it can look very different. A friend who hears nothing for months can reasonably read silence as not caring, and a partner can read forgetting as a sign of priorities. The article on [ADHD in relationships](https://jmstruijk.com/blog/adhd-and-relationships/) goes into how forgetting gets misread as indifference, and what couples can do about it.
 
-"Emotional permanence" usually means something slightly different again: struggling to feel someone's love or connection when they aren't with you. I found no research on it as a concept. It is a community term, and whether it has anything to do with ADHD is an open question.
+"Emotional permanence" usually means something slightly different again: struggling to feel someone's love or connection when they aren't with you. There appears to be no research on it as a concept. It is a community term, and whether it has anything to do with ADHD is an open question.
 
-Some things that help with people, from my own experience:
+Some things that can help with people:
 
 - Tell close friends about the pattern directly. "If I go quiet, it isn't you. Please nudge me" saves a lot of hurt on both sides.
 - Put people somewhere you will see them. A short list of friends on the fridge or on a phone widget, or a recurring reminder to message one person a week, puts back the cue that silence takes away.
-- Keep reconnecting low-cost. A one-line message after months is better than waiting until you can write the perfect long one, which in my experience is how six months becomes a year.
+- Keep reconnecting low-cost. A one-line message after months is better than waiting until you can write the perfect long one, which is how six months can become a year.
 
 ### Why it happens: working memory and remembering to remember
 
@@ -2671,15 +2669,15 @@ The second is prospective memory: remembering to do something at the right momen
 
 Put together, this fits the out of sight, out of mind experience well. The memory of the thing is stored. What doesn't happen reliably is the thing coming back to mind at the right moment without a cue. A visible object is a cue. A hidden one isn't.
 
-These are lab and diary studies with modest numbers of people, and no study I found looks at "object permanence" in ADHD as such. The link between these findings and the everyday experience is a reasonable reading of them, not a proven mechanism.
+These are lab and diary studies with modest numbers of people, and no published study appears to look at "object permanence" in ADHD as such. The link between these findings and the everyday experience is a reasonable reading of them, not a proven mechanism.
 
 ### How to work with out of sight, out of mind
 
-The principle is the same everywhere: if you can't rely on things coming to mind, put them where your eyes already go. These are things that work for me and for many people I know. None of them is a treatment.
+The principle is the same everywhere: if you can't rely on things coming to mind, put them where your eyes already go. None of them is a treatment.
 
 Visible storage. Open shelves, hooks and labelled baskets keep things in view in a way drawers and cupboards don't. If something matters, it should live somewhere you'll see it daily.
 
-Clear containers. Clear tubs in the fridge and cupboards let you see what you have. Putting the food that needs using up at the front, at eye level, does more than any meal plan for me.
+Clear containers. Clear tubs in the fridge and cupboards let you see what you have. Putting the food that needs using up at the front, at eye level, can do more than a meal plan.
 
 A launch pad by the door. One tray or hook for keys, wallet, medication and anything that needs to leave the house tomorrow. If it isn't on the launch pad, it doesn't come with you.
 
@@ -2732,7 +2730,7 @@ Because they aren't in front of you to prompt the thought, and many people with 
 
 ### What is emotional permanence in ADHD?
 
-It is a community term for difficulty feeling someone's love or connection when they aren't with you. I couldn't find research on it, so it isn't clear whether it is linked to ADHD. If it is causing you real distress in relationships, a therapist can help you look at what is going on.
+It is a community term for difficulty feeling someone's love or connection when they aren't with you. There appears to be no research on it, so it isn't clear whether it is linked to ADHD. If it is causing you real distress in relationships, a therapist can help you look at what is going on.
 
 ### How do you deal with out of sight, out of mind?
 
@@ -2754,7 +2752,7 @@ What research does exist on time perception, on remembering to act at a set time
 
 ### Key takeaways
 
-- Waiting mode is a description from ADHD communities, not a diagnosis. The only academic paper I found on PubMed that mentions it is a study of autobiographical ADHD comics.
+- Waiting mode is a description from ADHD communities, not a diagnosis. The only academic paper on PubMed that appears to mention it is a study of autobiographical ADHD comics.
 - It usually looks like this: one fixed event later in the day, and the hours before it lost to hovering and clock-watching.
 - Research on time perception and on remembering to do things at a set time in ADHD offers a likely explanation, but none of it studies waiting mode as such.
 - What helps most is handing the time-keeping job to something outside your head, so your attention is free to do something else.
@@ -2762,19 +2760,19 @@ What research does exist on time perception, on remembering to act at a set time
 
 ### What is ADHD waiting mode?
 
-The phrase comes from ADHD communities rather than from clinicians, and in my experience people recognise it as soon as they hear it. You have one thing in the diary: a dentist appointment at three, a call at four, a friend arriving at seven. Until it happens, you feel unable to start anything that matters.
+The phrase comes from ADHD communities rather than from clinicians. You have one thing in the diary: a dentist appointment at three, a call at four, a friend arriving at seven. Until it happens, you feel unable to start anything that matters.
 
-I searched PubMed for the phrase and found a single paper. A [2025 article in Perspectives in Biology and Medicine](https://doi.org/10.1353/pbm.2025.a953457) by Tolani and Venkatesan studies how ADHD artists draw their experience of time in autobiographical comics, and it lists waiting mode alongside time blindness, the now and not now split, and hyperfocus as key parts of that experience. It is a humanities paper reading comics, which is useful for showing the idea is widely shared. It isn't evidence about causes or treatment.
+A PubMed search for the phrase finds a single paper. A [2025 article in Perspectives in Biology and Medicine](https://doi.org/10.1353/pbm.2025.a953457) by Tolani and Venkatesan studies how ADHD artists draw their experience of time in autobiographical comics, and it lists waiting mode alongside time blindness, the now and not now split, and hyperfocus as key parts of that experience. It is a humanities paper reading comics, which is useful for showing the idea is widely shared. It isn't evidence about causes or treatment.
 
 So treat everything below about why it happens as a reasonable reading of related research, not a settled explanation.
 
 ### What waiting mode feels like
 
-In my own experience it goes something like this.
+A typical day might go like this.
 
 You wake up knowing about the 3pm appointment. You think about starting a piece of work, then decide against it, because you might get absorbed and miss the time. You do a few small things instead: emails, the dishwasher, a bit of scrolling. You check the time. It is 10.40. You check again at 10.52. A bigger task seems pointless because you'd only have to stop. By lunch you feel restless and slightly guilty, and by 2pm you are dressed and ready, with an hour to fill. Afterwards you are tired, and the day feels as if it was spent on the appointment, even though the appointment took forty minutes.
 
-Some other things I and people I know have noticed:
+Other things people describe:
 
 - It can be triggered by quite small events: a delivery slot, a phone call, a child's pick-up time.
 - An evening event can spoil the whole day before it, and an early-morning one can spoil the night before.
@@ -2819,11 +2817,11 @@ The [out of sight, out of mind](https://jmstruijk.com/blog/adhd-object-permanenc
 
 ### How to get out of waiting mode
 
-The common thread is to make the appointment someone else's job: an alarm's, a timer's, a written plan's. Then your attention is free for something else. These come from my experience and that of people I know. Try one or two, not all of them at once.
+The common thread is to make the appointment someone else's job: an alarm's, a timer's, a written plan's. Then your attention is free for something else. None has been tested for waiting mode. Try one or two, not all of them at once.
 
 Set the leaving alarm first thing. Work out when you need to walk out of the door, not when the appointment starts, and set an alarm for then plus a warning alarm fifteen minutes before. Do it in the morning, as the first thing. Once the alarm exists, you can tell yourself the clock is covered.
 
-Say it out loud or write it down. "The alarm will tell me at 2.20. Until then I'm free." It sounds silly. In my experience putting it into words is what lets the brain stand down.
+Say it out loud or write it down. "The alarm will tell me at 2.20. Until then I'm free." It sounds silly. Putting it into words can help the brain stand down.
 
 Use a visible countdown. A timer that shows time draining away in colour lets you see how much space you have without calculating. The free [visual timer](https://jmstruijk.com/tools/visual-timer/) runs full screen in a browser. Set it for the block before your leaving alarm and leave it on a second screen or a phone stand.
 
@@ -2839,7 +2837,7 @@ Get there early and do the task there. Some people leave much earlier than they 
 
 Work alongside someone. Having another person present, in person or online, can make starting easier. The [body doubling timer](https://jmstruijk.com/tools/body-doubling/) runs a focus session with a clear end time.
 
-Go easier on yourself afterwards. If you lose a day to waiting mode, note what triggered it and what you might try next time. In my experience, being angry at yourself does nothing for the next one.
+Go easier on yourself afterwards. If you lose a day to waiting mode, note what triggered it and what you might try next time. Being angry at yourself does little for the next one.
 
 ### When to get help
 
@@ -2869,7 +2867,7 @@ It is when an appointment or event later in the day stops you doing anything pro
 
 ### Is waiting mode a real thing?
 
-The experience is widely reported, but it hasn't been studied as such. The only academic paper I found that mentions it analyses ADHD comics. Research on time perception, time-based prospective memory and how people with ADHD experience waiting suggests plausible reasons for it, though none of it tests waiting mode directly.
+The experience is widely reported, but it hasn't been studied as such. The only academic paper that appears to mention it analyses ADHD comics. Research on time perception, time-based prospective memory and how people with ADHD experience waiting suggests plausible reasons for it, though none of it tests waiting mode directly.
 
 ### Why can't I do anything before an appointment?
 
@@ -2891,7 +2889,7 @@ Summary: ADHD brain fog is the slow, cloudy, can't-think-straight feeling many A
 
 ADHD brain fog is the slow, cloudy feeling many adults with ADHD describe, where words go missing, you read the same line three times and your thoughts won't come into focus. Brain fog is not a medical term or a diagnosis, and the NHS does not list it among the symptoms of ADHD. In ADHD adults, research links foggy thinking to a mind that wanders more than most, a related pattern called cognitive disengagement syndrome, poor sleep, and depression or anxiety. Brain fog also has causes that have nothing to do with ADHD, such as an underactive thyroid, anaemia, long COVID and the menopause, so fog that is new or getting worse needs a doctor.
 
-In my experience it is easy to call every foggy day ADHD and stop there. Sometimes that is right. But poor sleep and low mood can feel much the same from inside, and they need different help.
+It is easy to call every foggy day ADHD and stop there. Sometimes that is right. But poor sleep and low mood can feel much the same from inside, and they need different help.
 
 ### Key takeaways
 
@@ -2905,10 +2903,10 @@ In my experience it is easy to call every foggy day ADHD and stop there. Sometim
 
 Brain fog means different things to different people. A 2022 study read 717 Reddit posts that used the phrase (McWhirter and colleagues). People described forgetfulness, difficulty concentrating, feeling detached or unreal, slow thinking that took excessive effort, difficulty communicating, a fuzzy or pressured feeling in the head, and fatigue. The posts came from forums on long COVID, neurodevelopmental conditions, drug use and more, and the authors concluded that the phrase covers quite different experiences.
 
-When I say brain fog, I usually mean one of these:
+Brain fog can mean any of these:
 
 - Reading a paragraph and keeping nothing of it.
-- Losing the word I want halfway through a sentence.
+- Losing the word you want halfway through a sentence.
 - Thinking that feels like wading, so a short email takes an hour.
 - Being half present in a conversation, nodding while the meaning slides past.
 
@@ -2939,7 +2937,7 @@ CDS is not a diagnosis you can be given. The 2016 review found too little eviden
 
 Sleep problems are common in adults with ADHD. A 2018 analysis of 13 studies found that adults with ADHD reported more sleep problems than other adults on most measures, and movement trackers showed they took longer to fall asleep and spent less of their time in bed asleep (Díaz-Román and colleagues, 2018). Overnight sleep lab studies didn't show the same differences.
 
-The NHS lists difficulty concentrating during the day among the symptoms of insomnia, and finding it hard to concentrate among the symptoms of sleep apnoea, where your breathing stops and starts while you sleep. So the fog on a given morning may come from the night before. In my experience the two feed each other: a foggy day gets less done, the evening becomes the only time that feels free, and bedtime slides later. The article on [ADHD and sleep](https://jmstruijk.com/blog/adhd-and-sleep/) covers why ADHD brains come alive at night and what helps.
+The NHS lists difficulty concentrating during the day among the symptoms of insomnia, and finding it hard to concentrate among the symptoms of sleep apnoea, where your breathing stops and starts while you sleep. So the fog on a given morning may come from the night before. The two can feed each other: a foggy day gets less done, the evening becomes the only time that feels free, and bedtime slides later. The article on [ADHD and sleep](https://jmstruijk.com/blog/adhd-and-sleep/) covers why ADHD brains come alive at night and what helps.
 
 ### Brain fog, depression and anxiety
 
@@ -2951,7 +2949,7 @@ Depression is an illness with its own treatment, and putting the fog down to ADH
 
 ### ADHD brain fog vs burnout vs depression
 
-These overlap, and you can have more than one at once. The depression column comes from the NHS. The other two are patterns from my own experience and the [ADHD burnout](https://jmstruijk.com/blog/adhd-burnout/) article, not research findings.
+These overlap, and you can have more than one at once. The depression column comes from the NHS. The other two are patterns from the [ADHD burnout](https://jmstruijk.com/blog/adhd-burnout/) article, not research findings.
 
 | | Everyday ADHD fog | ADHD burnout | Depression |
 | --- | --- | --- | --- |
@@ -2981,21 +2979,21 @@ A 2020 expert consensus statement on girls and women with ADHD says symptoms may
 
 ### What helps ADHD brain fog day to day
 
-Nobody has tested treatments for ADHD brain fog itself. This is the NHS's general advice plus what helps me.
+Nobody has tested treatments for ADHD brain fog itself. This is the NHS's general advice plus practical ideas.
 
 Look after sleep first. The NHS advice for ADHD includes a regular bedtime, a quiet, dark bedroom, and avoiding screens, caffeine, sugar and alcohol close to bedtime. If you snore, gasp at night or are very sleepy in the day, see a GP about sleep apnoea.
 
-Eat regular meals and move. The NHS suggests regular mealtimes for ADHD, and says exercise helps reduce anxiety and depression. Fog and [forgetting to eat](https://jmstruijk.com/blog/adhd-meal-paralysis-forgetting-to-eat/) often arrive together for me, and a short walk is the quickest way I know to clear my head a little.
+Eat regular meals and move. The NHS suggests regular mealtimes for ADHD, and says exercise helps reduce anxiety and depression. Fog and [forgetting to eat](https://jmstruijk.com/blog/adhd-meal-paralysis-forgetting-to-eat/) can arrive together.
 
 Get thoughts out of your head and onto paper. The brain dump in the [ADHD planner](https://jmstruijk.com/tools/adhd-planner/) is there for that.
 
-Match the task to the fog. My fog has a daily rhythm, so I put work that needs real thinking in my clearest hours and keep routine jobs for the foggy ones.
+Match the task to the fog. If your fog has a daily rhythm, put work that needs real thinking in your clearest hours and keep routine jobs for the foggy ones.
 
 Make the next step tiny. On a foggy day "write the report" is impossible and "open the document and type the heading" is not. The [task initiation worksheet](https://jmstruijk.com/tools/task-initiation-worksheet/) walks through this, and a [visual timer](https://jmstruijk.com/tools/visual-timer/) or [body doubling](https://jmstruijk.com/tools/body-doubling/) helps some people keep going.
 
 Budget your energy. If the fog is part of a wider exhaustion, the [spoon theory planner](https://jmstruijk.com/tools/spoon-planner/) shows whether a day fits what you have.
 
-Keep a short diary of when the fog is worse, how you slept and what you ate, and where you are in your cycle if you have one. In my experience a week of notes helps a doctor far more than "I feel foggy".
+Keep a short diary of when the fog is worse, how you slept and what you ate, and where you are in your cycle if you have one. A week of notes gives a doctor more to go on than "I feel foggy".
 
 Get support for the ADHD. The NHS says ADHD can be managed with lifestyle changes, changes at work and medicines, and that talking therapies such as CBT may be recommended for adults. If you take ADHD medication and the fog has changed, talk to your prescriber rather than adjusting anything yourself.
 
@@ -3041,7 +3039,7 @@ Not officially. Brain fog isn't a medical term, and the NHS doesn't list it amon
 
 ### What does ADHD brain fog feel like?
 
-People describe forgetfulness, trouble concentrating, losing words, slow and effortful thinking, feeling detached or half present, and tiredness. For me it is reading a page and keeping nothing.
+People describe forgetfulness, trouble concentrating, losing words, slow and effortful thinking, feeling detached or half present, and tiredness.
 
 ### How do you get rid of ADHD brain fog?
 
@@ -3091,7 +3089,7 @@ There isn't one cause, and research on shame in ADHD adults specifically is thin
 
 In a 2022 study, Danielle Beaton and colleagues asked 162 adults with ADHD or high ADHD traits to write about their experiences of criticism. Inattention-related things such as disorganisation and lateness were the most criticised, and impulsive behaviour drew criticism mostly in social settings. Some described criticism from parents for not being the same as everyone else, or feeling that family and acquaintances saw them as stupid or lazy. Participants said the criticism hurt their self-worth and wellbeing. Some coped by avoiding situations where they might be criticised.
 
-If you were diagnosed late, you may have spent years hearing "you're not trying" about things you could not control, and in my experience that kind of message becomes the voice in your own head.
+If you were diagnosed late, you may have spent years hearing "you're not trying" about things you could not control, and that kind of message can become the voice in your own head.
 
 ### Lower self-esteem
 
@@ -3115,11 +3113,11 @@ A 2011 meta-analysis of 108 studies found that shame was more strongly associate
 
 That matters for ADHD and guilt. A lot of ADHD guilt is the free-floating kind: a constant low hum about the unanswered messages, the half-finished projects and the things you said you would do. That hum is closer to shame than it looks, and it tends to behave like it.
 
-A rough test I use: does this feeling point at one thing I could do something about? If it does, it is probably guilt, and it is information. If it points at me as a whole person, it is shame, and arguing with it on its own terms rarely gets anywhere.
+A rough test: does this feeling point at one thing you could do something about? If it does, it is probably guilt, and it is information. If it points at you as a whole person, it is shame, and arguing with it on its own terms rarely gets anywhere.
 
 ### How shame links to RSD, avoidance and the 2 a.m. spiral
 
-The same review describes a way of measuring how people cope with shame, based on what is called the Compass of Shame. It has four directions: attacking yourself, withdrawing from others, avoidance in the sense of minimising and distancing yourself from the problem, and attacking others. The research behind it isn't about ADHD, but I recognise all four, and they map onto other ADHD patterns.
+The same review describes a way of measuring how people cope with shame, based on what is called the Compass of Shame. It has four directions: attacking yourself, withdrawing from others, avoidance in the sense of minimising and distancing yourself from the problem, and attacking others. The research behind it isn't about ADHD, but all four map onto other ADHD patterns.
 
 - Attacking yourself is the internal monologue of blame and self-disgust. At night it can become the [2 a.m. overthinking spiral](https://jmstruijk.com/blog/adhd-overthinking-2am-spiral/), replaying the day's mistakes until they feel like the most important thing that has ever happened.
 - Withdrawing means hiding from the people you feel you have let down. Over months that can turn into isolation, which the article on [ADHD loneliness](https://jmstruijk.com/blog/adhd-loneliness/) looks at.
@@ -3130,7 +3128,7 @@ The same review describes a way of measuring how people cope with shame, based o
 
 ### How to stop an ADHD shame spiral
 
-None of this is a treatment, and the research on what works for shame in ADHD specifically is limited. These are the things that help me and that fit what the studies describe.
+None of this is a treatment, and the research on what works for shame in ADHD specifically is limited. These are practical steps that fit what the studies describe.
 
 ### Name it while it is happening
 
@@ -3142,7 +3140,7 @@ Write the sentence your head is saying, then rewrite it about the specific behav
 
 ### Do the smallest possible repair
 
-Guilt points towards repair, so give it one. Not the whole backlog: one thing. Send the two-line reply. Open the letter without dealing with it yet. Pay the fine. In my experience the spiral loosens fast once one concrete thing has moved, and the shame about the rest is easier to look at.
+Guilt points towards repair, so give it one. Not the whole backlog: one thing. Send the two-line reply. Open the letter without dealing with it yet. Pay the fine. The spiral can loosen once one concrete thing has moved, and the shame about the rest is easier to look at.
 
 If the backlog is too big to face, the [task initiation worksheet](https://jmstruijk.com/tools/task-initiation-worksheet/) breaks one job into a first step small enough to start.
 
@@ -3237,7 +3235,7 @@ Wanting a lot of time alone is a different thing, and many ADHD adults need it. 
 
 ### What research says about ADHD and loneliness
 
-The largest adult study I found is by Stickley and colleagues, who analysed the 2007 Adult Psychiatric Morbidity Survey, a general-population survey of 7,403 people aged 16 and over. People who scored above the cut-off on a short ADHD screening questionnaire had about two and a half times the odds of reporting loneliness, after accounting for other factors. The link rose step by step with symptom severity. More than a third of it was explained by common mental health problems such as anxiety and depression. The survey measured symptoms, not diagnoses, and the authors note that research on adult ADHD and loneliness is scarce.
+The largest adult study so far appears to be by Stickley and colleagues, who analysed the 2007 Adult Psychiatric Morbidity Survey, a general-population survey of 7,403 people aged 16 and over. People who scored above the cut-off on a short ADHD screening questionnaire had about two and a half times the odds of reporting loneliness, after accounting for other factors. The link rose step by step with symptom severity. More than a third of it was explained by common mental health problems such as anxiety and depression. The survey measured symptoms, not diagnoses, and the authors note that research on adult ADHD and loneliness is scarce.
 
 Other studies point the same way:
 
@@ -3250,7 +3248,7 @@ So the pattern holds across ages, but nearly all of it is correlation. It doesn'
 
 ### Why friendships drift with ADHD
 
-This is the part I recognise most. In my experience very few friendships end with an argument. They thin out.
+Friendships often end without an argument. They thin out.
 
 ### Forgetting to reply
 
@@ -3258,7 +3256,7 @@ The [NHS](https://www.nhs.uk/conditions/adhd-adults/) lists being easily distrac
 
 ### Out of sight, out of mind
 
-ADHD communities often talk about [object permanence](https://jmstruijk.com/blog/adhd-object-permanence/): the sense that people you don't see regularly drop out of your awareness, even people you love. The phrase is borrowed loosely, and I couldn't find research testing the idea in ADHD adults, but many people say it describes something real for them. In my experience a friend who moves away or changes jobs can slip out of your daily thoughts within weeks, and nothing in your day prompts you to get in touch.
+ADHD communities often talk about [object permanence](https://jmstruijk.com/blog/adhd-object-permanence/): the sense that people you don't see regularly drop out of your awareness, even people you love. The phrase is borrowed loosely, and there appears to be no research testing the idea in ADHD adults, but many people say it describes something real for them. A friend who moves away or changes jobs can slip out of your daily thoughts, and nothing in your day prompts you to get in touch.
 
 ### Lateness, disorganisation and interrupting
 
@@ -3292,7 +3290,7 @@ The NHS describes three kinds of loneliness:
 - social loneliness, lacking friends to go out with or who share your interests;
 - existential loneliness, feeling alone in a room full of people you know.
 
-That helps sort out what is going on. You can enjoy whole weekends alone and still have emotional loneliness if there is nobody you can call when something goes wrong. A rough check I use: after time alone, do I feel restored, or do I feel more cut off? Restored is a social battery doing its job. Cut off is loneliness, even if I chose the solitude.
+That helps sort out what is going on. You can enjoy whole weekends alone and still have emotional loneliness if there is nobody you can call when something goes wrong. A rough check: after time alone, do you feel restored, or more cut off? Restored is a social battery doing its job. Cut off is loneliness, even if you chose the solitude.
 
 ### How to stay connected with ADHD
 
@@ -3300,7 +3298,7 @@ None of these are fixes for loneliness, and what suits one person won't suit ano
 
 ### Make contact smaller
 
-A short reply now beats a perfect reply never. "Saw this, thinking of you, will answer properly at the weekend" keeps the thread alive. A voice note can be easier than writing. If a message has been sitting for months, a short "Sorry I went quiet, I'd love to catch up" is usually enough. Most people are more relieved to hear from you than bothered by the gap, in my experience.
+A short reply now beats a perfect reply never. "Saw this, thinking of you, will answer properly at the weekend" keeps the thread alive. A voice note can be easier than writing. If a message has been sitting for months, a short "Sorry I went quiet, I'd love to catch up" is usually enough.
 
 ### Put people where you will see them
 
@@ -3308,11 +3306,11 @@ If people drop out of mind when they drop out of sight, put them back in sight. 
 
 ### Let the plan do the remembering
 
-In my experience standing arrangements are far easier to keep than one-off plans. The same walk on the first Saturday of the month, a weekly call, or a class you go to together means nobody has to organise anything each time. The NHS suggests joining a group built around something you like; a regular group comes with that structure already built in.
+Standing arrangements can be easier to keep than one-off plans. The same walk on the first Saturday of the month, a weekly call, or a class you go to together means nobody has to organise anything each time. The NHS suggests joining a group built around something you like; a regular group comes with that structure already built in.
 
 ### Spend time side by side
 
-I find long catch-up calls harder work than time spent side by side. [Body doubling](https://jmstruijk.com/blog/adhd-body-doubling/), working on your own tasks while someone else does theirs, can double as time with a friend, in person or on a video call. The free [body doubling timer](https://jmstruijk.com/tools/body-doubling/) helps you set up a session with someone.
+Time side by side can be easier than a long catch-up call. [Body doubling](https://jmstruijk.com/blog/adhd-body-doubling/), working on your own tasks while someone else does theirs, can double as time with a friend, in person or on a video call. The free [body doubling timer](https://jmstruijk.com/tools/body-doubling/) helps you set up a session with someone.
 
 ### Tell people what is going on
 
@@ -3441,7 +3439,7 @@ Stress usually builds over time, and one particular event becomes the final trig
 
 There is no fixed length, and research hasn't pinned it down. In the 2026 study, autistic adults described shutdowns often lasting a matter of minutes to hours and occasionally lasting days. The authors also noted that some of the longer accounts might have been burnout, because the vocabulary is still new and people use the words differently.
 
-In my experience a shutdown is shorter when you can get somewhere quiet quickly and nobody is asking you anything, and longer when the input and the questions keep coming.
+A shutdown may be shorter when you can get somewhere quiet quickly and nobody is asking you anything, and longer when the input and the questions keep coming.
 
 Recovery is a separate stretch after the shutdown itself, and it can take a while. Participants in the study talked about needing time alone afterwards to recover and replenish their energy, and the [National Autistic Society](https://www.autism.org.uk/advice-and-guidance/behaviour/meltdowns/all-audiences) notes that it can take a while to recover from information or sensory overload.
 
@@ -7077,7 +7075,7 @@ AuDHD is not a diagnosis in its own right. It is an informal community term for 
 
 - AuDHD means being autistic and ADHD. The signs are those of both conditions, plus the friction between them.
 - AuDHD is not a diagnosis. Autism and ADHD are each diagnosed separately, sometimes by different services.
-- The two sets of needs frequently contradict each other, and in my experience advice written for either condition alone tends to fail, because following it worsens the other side.
+- The two sets of needs frequently contradict each other, so advice written for either condition alone can fail when following it worsens the other side.
 - The contradictions can make people appear less affected than they are, which delays identification.
 - In my experience, and in what other AuDHD adults describe, burnout arrives harder, because both sets of demands are being managed at once.
 - Designing for the conflict directly works better than picking a side.
@@ -7107,7 +7105,7 @@ Signs of ADHD in adults, from the [NHS](https://www.nhs.uk/conditions/adhd-adult
 
 The NHS says ADHD symptoms usually start before the age of 12. It also notes that ADHD may be recognised less often in women, because inattentive symptoms are harder to spot, and that signs of autism can be harder to see in women because of masking.
 
-When both are present, these are the patterns adults who are both describe most often, in my experience and in the AuDHD community:
+When both are present, these are patterns adults who are both often describe in the AuDHD community:
 
 - Needing routine, then getting bored of it and breaking it.
 - Wanting company and needing to be alone, sometimes in the same evening.
@@ -7129,7 +7127,7 @@ One part of you needs routine, predictability, and sameness. The same meal, the 
 
 So you build a beautiful system. It works. The autistic part relaxes into the structure, which is a real relief. Then around week three the ADHD part has had enough, the system becomes intolerable, and you abandon something that was working perfectly well for reasons you cannot defend.
 
-This happens with food, with work, with sleep, with hobbies, with the layout of a room. For me it is the defining pattern.
+This happens with food, with work, with sleep, with hobbies, with the layout of a room.
 
 Social life runs on the same fault line. You want contact and you want to be left alone, often within the same hour. Socialising is draining in the autistic way and sought out in the ADHD way, which produces a cycle of overcommitting, enjoying it, and then needing to vanish for a fortnight.
 
@@ -7150,7 +7148,7 @@ Some services assess for autism and ADHD together and some only do one, so it is
 
 ### Why it goes unnoticed
 
-A common idea in the AuDHD community is that the two sides partly hide each other, which can make people look more functional than they are. The [NHS](https://www.nhs.uk/conditions/autism/signs/adults/) notes that signs of autism can be harder to see in an adult who also has ADHD. Research on how the two mask each other is thin, but the idea matches my experience.
+A common idea in the AuDHD community is that the two sides partly hide each other, which can make people look more functional than they are. The [NHS](https://www.nhs.uk/conditions/autism/signs/adults/) notes that signs of autism can be harder to see in an adult who also has ADHD. Research on how the two mask each other is thin.
 
 The ADHD chaos is dampened by autistic systems and rule-following, so you are not as visibly disorganised as ADHD alone would predict. The autistic rigidity is softened by ADHD flexibility and distractibility, so you are not as visibly rigid as autism alone would predict. From outside, neither picture is complete, so neither gets investigated.
 
@@ -7228,7 +7226,7 @@ Start with your doctor or the service that assessed you, and ask to be assessed 
 
 ### Do the traits cancel each other out?
 
-Many AuDHD adults describe them hiding each other from the outside, which is different from cancelling out internally. The effort of managing both continues regardless of how it appears. I think this is part of why AuDHD people are often identified late and told they seem fine.
+Many AuDHD adults describe them hiding each other from the outside, which is different from cancelling out internally. The effort of managing both continues regardless of how it appears. This may be part of why AuDHD people are often identified late and told they seem fine.
 
 ## Article: Autistic burnout, ADHD burnout and depression: telling them apart
 
@@ -7384,7 +7382,7 @@ On top of that, suppressing stimming removes your main regulation tool at exactl
 
 The bill arrives afterwards, which is why it is hard to connect to its cause. You were fine at the event. You were fine on the way home. Then, for me, there are a couple of flat days, and it looks like nothing happened, because from outside nothing did.
 
-Sustained over years, it can lead to [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/). Autistic adults in the [first study of burnout](https://doi.org/10.1089/aut.2019.0079) linked recovery to unmasking, and the authors warned of the potential dangers of teaching autistic people to mask. Day to day, it is a large part of why a [social battery](https://jmstruijk.com/blog/social-battery/) runs down so fast. A [2021 study of autistic adults](https://doi.org/10.1186/s13229-021-00421-1) found camouflaging was associated with more anxiety and depression, though only to a small extent once autistic traits and age were taken into account. The other drivers of [anxiety in autistic adults](https://jmstruijk.com/blog/autistic-anxiety/) include uncertainty and sensory load. The NAS also lists isolation and feeling disconnected from other people, and I would add a particular kind of loneliness: being surrounded by people who like a version of you that you built and maintain at considerable expense.
+Sustained over years, it can lead to [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/). Autistic adults in the [first study of burnout](https://doi.org/10.1089/aut.2019.0079) linked recovery to unmasking, and the authors warned of the potential dangers of teaching autistic people to mask. Day to day, it is a large part of why a [social battery](https://jmstruijk.com/blog/social-battery/) runs down so fast. A [2021 study of autistic adults](https://doi.org/10.1186/s13229-021-00421-1) found camouflaging was associated with more anxiety and depression, though only to a small extent once autistic traits and age were taken into account. The other drivers of [anxiety in autistic adults](https://jmstruijk.com/blog/autistic-anxiety/) include uncertainty and sensory load. The NAS also lists isolation and feeling disconnected from other people.
 
 > People liking the mask is not the same as being known, and the gap between those two is where the loneliness lives.
 
