@@ -3991,15 +3991,17 @@ def share_panel(path, title, image, kind, date=None, printable=False):
             % (noun, note, esc(url), links, noun, fields, embed))
 
 
-def add_share_panels(pages, by_post, printable_tools):
+def add_share_panels(pages, by_post, printable_tools, lastmod):
     for path, page in pages.items():
         anchor = '<p class="disclaimer">'
         if anchor not in page:
             continue
         kind = share_kind(path)
         m = re.search(r'<meta property="og:image" content="([^"]+)"', page)
-        title = TITLES.get(path) or re.search(r"<title>(.*?)</title>", page).group(1)
-        date = None
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S)
+        title = re.sub(r"<[^>]+>|\s+", lambda m: " " if m.group(0).strip() == "" else "", h1.group(1)).strip() if h1 else ""
+        title = title or TITLES.get(path) or re.search(r"<title>(.*?)</title>", page).group(1)
+        date = lastmod.get(path)  # the sitemap's date for the page, so a citation never says "n.d."
         if kind == "article":
             date = by_post[path.strip("/").split("/")[1]].get("updated") or by_post[path.strip("/").split("/")[1]]["date"]
         panel = share_panel(path, html.unescape(title), m.group(1) if m else DEFAULT_OG, kind, date,
@@ -4249,26 +4251,8 @@ def main():
     home = render_home(posts, books, by_book, situations)
     not_found = render_404(posts, books)
 
-    printable_tools = {t[0] for t in TOOLS if "printable" in t[3].lower()}
-    add_share_panels(pages, by_post, printable_tools)
-    embeds = {p: embed_page(pages[p], p) for p in pages if share_kind(p) == "tool"}
-
-    known = set(pages) | {"/", "/blog/feed.xml", "/llms.txt", "/llms-full.txt"}
-    anchors = {"/glossary/": set(terms_by_slug) | {"letter-" + c for c in "abcdefghijklmnopqrstuvwxyz"},
-               "/resources/": set(resources_by_id),
-               "/start/": {s["id"] for s in situations},
-               "/books/": {g["id"] for g in LIBRARY["groups"]}}
-    check_links(dict(pages, **{"/": home, "/404.html": not_found}), known, anchors)
-
-    for path, page in pages.items():
-        write(path.lstrip("/") + "index.html", page)
-    for path, page in embeds.items():
-        write("embed/%s/index.html" % path.strip("/").split("/")[-1], page)
-    write("index.html", home)
-    write("404.html", not_found)
-    write("blog/feed.xml", render_feed(posts))
     newest_topic = max(t["modified"] for t in topics)
-    write("sitemap.xml", render_sitemap(posts, books, glossary_date, [
+    sitemap = render_sitemap(posts, books, glossary_date, [
         ("/start/", start_date, "monthly", "0.9"),
         (TOOLKIT_PATH, mtime_date(os.path.join(TEMPLATES, "toolkit.html")), "monthly", "0.8"),
         ("/topics/", newest_topic, "monthly", "0.8"),
@@ -4295,7 +4279,27 @@ def main():
         (BURNOUT_PATH, tool_date("burnout-recovery-planner.js"), "monthly", "0.9"),
         (CARDS_PATH, tool_date("communication-cards.js"), "monthly", "0.9"),
         (DOUBLING_PATH, tool_date("body-doubling.js"), "monthly", "0.9"),
-    ]))
+    ])
+    lastmod = dict(re.findall(r"<loc>%s(.*?)</loc>\s*<lastmod>(.*?)</lastmod>" % re.escape(SITE), sitemap))
+    printable_tools = {t[0] for t in TOOLS if "printable" in t[3].lower()}
+    add_share_panels(pages, by_post, printable_tools, lastmod)
+    embeds = {p: embed_page(pages[p], p) for p in pages if share_kind(p) == "tool"}
+
+    known = set(pages) | {"/", "/blog/feed.xml", "/llms.txt", "/llms-full.txt"}
+    anchors = {"/glossary/": set(terms_by_slug) | {"letter-" + c for c in "abcdefghijklmnopqrstuvwxyz"},
+               "/resources/": set(resources_by_id),
+               "/start/": {s["id"] for s in situations},
+               "/books/": {g["id"] for g in LIBRARY["groups"]}}
+    check_links(dict(pages, **{"/": home, "/404.html": not_found}), known, anchors)
+
+    for path, page in pages.items():
+        write(path.lstrip("/") + "index.html", page)
+    for path, page in embeds.items():
+        write("embed/%s/index.html" % path.strip("/").split("/")[-1], page)
+    write("index.html", home)
+    write("404.html", not_found)
+    write("blog/feed.xml", render_feed(posts))
+    write("sitemap.xml", sitemap)
     llms = render_llms(posts, books, terms, topics, resources)
     write("llms.txt", llms)
     write("llms-full.txt", render_llms_full(llms, posts, books, terms, topics, resources))
