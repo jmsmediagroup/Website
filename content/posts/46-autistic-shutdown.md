@@ -114,6 +114,8 @@ Time alone, usually. Expect tiredness, and don't plan anything demanding straigh
 
 Once you are calm, which may be the next day, look at what built up beforehand. Autism Space suggests talking through needs and triggers then, so you can agree a plan for next time with the people around you. A short note after each shutdown is enough to start seeing patterns.
 
+The free [shutdown plan (PDF)](/assets/downloads/worksheets/shutdown-plan.pdf) gives you somewhere to write that plan down: early signs, triggers, what brings you back, and a card you can hand to the people around you that asks for fewer questions and less pressure to explain. No sign-up.
+
 The same site lists things that make shutdowns less likely: reducing known triggers, time spent on special interests, regular physical activity such as walking, and keeping soothing sensory items to hand. Counting your energy also helps, and the [spoon theory planner](/tools/spoon-planner/) does that on one page.
 
 ## Shutdown, dissociation and depression

@@ -132,6 +132,8 @@ Expect to feel tired, flat or a little embarrassed afterwards. That is common, a
 
 Once you have recovered, it can be worth looking back at what built up beforehand. The point is to find the parts of the load you could reduce, and blame doesn't help with that. A short note on your phone after each one is enough. Patterns often show up after a while: a particular day of the week, a kind of meeting, the hour after a commute, a certain kind of conversation.
 
+To have a plan ready before the next one, print the free [shutdown plan (PDF)](/assets/downloads/worksheets/shutdown-plan.pdf). Page one has space for your early signs, triggers and what brings you back, plus a card for the people around you. Page two puts the lists on this page on one sheet. No sign-up.
+
 ## Making shutdowns less frequent
 
 Most of what helps is about running with more room to spare.
