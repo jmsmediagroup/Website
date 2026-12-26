@@ -2445,7 +2445,7 @@ Need to remember as little as possible. Put every bill on one list, move fixed b
 
 ### Is there a free printable bill tracker?
 
-Yes. Add your bills and press Print the year for a twelve-month bill tracker with one row per bill and one box per month. If you print it before adding anything, you get a blank sheet to fill in by hand.
+Yes. Add your bills and press Print the year for a twelve-month bill tracker with one row per bill and one box per month. If you print it before adding anything, you get a blank sheet to fill in by hand. There is also a ready-made [printable bill tracker PDF](/assets/downloads/worksheets/bill-tracker-printable.pdf) with a monthly sheet and a twelve-month grid.
 
 ### What if a bill is due on the 29th, 30th or 31st?
 

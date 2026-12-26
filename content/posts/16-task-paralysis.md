@@ -4,7 +4,7 @@ seo_title: "ADHD Paralysis: What It Is, Types of Task Paralysis, and What Helps"
 slug: adhd-task-paralysis
 description: "ADHD paralysis is being stuck, unable to start something you want to do. The types people describe (task, choice, overload), what helps right now, what helps long term, and when to get help."
 date: 2026-10-21
-updated: 2026-12-20
+updated: 2026-12-26
 featured: 4
 keywords: adhd paralysis, what is adhd paralysis, adhd task paralysis, task paralysis adhd, task paralysis, how to get out of adhd paralysis, adhd analysis paralysis, choice paralysis adhd, adhd freeze, adhd overwhelm, adhd paralysis treatment, task paralysis depression, executive dysfunction paralysis
 book: adhd-decision-reset
@@ -76,7 +76,7 @@ What helps most: cutting the input before you try to do anything, then picking o
 
 ## How to get out of ADHD paralysis right now
 
-Every method that works does one of two things: it makes the first step smaller, or it adds something that pushes you across the gap. Pick one to try. The free [task initiation worksheet](/tools/task-initiation-worksheet/) takes one stuck task through these steps on a single page.
+Every method that works does one of two things: it makes the first step smaller, or it adds something that pushes you across the gap. Pick one to try. The free [task initiation worksheet](/tools/task-initiation-worksheet/) takes one stuck task through these steps on a single page. To keep on the fridge or your desk, print the free [Get Unstuck sheet (PDF)](/assets/downloads/worksheets/adhd-paralysis-unstuck.pdf): the three kinds of paralysis, a box for one stuck task and these ways across the gap, on one page.
 
 1. Shrink the first step until it is almost silly. Skip "do the tax return", and skip "find the tax documents" too. "Open the drawer where the tax documents might be." Refusing a step that small feels absurd. Once you have started, momentum often carries you further than you planned, and if it does not, you have still done one thing.
 2. Set a timer for five minutes, and let yourself stop when it rings. Five minutes is tolerable for almost anything, and after five minutes the task is no longer unstarted. The free [visual timer](/tools/visual-timer/) on this site shows the time draining away, which many people find easier to work against than a number.

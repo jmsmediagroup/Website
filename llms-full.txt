@@ -4953,7 +4953,7 @@ Count the day in advance. On days you know will be heavy, plan a lighter evening
 
 ### Plan your decompression in advance
 
-All of this is easier decided on a calm weekend than at the front door. The free [after-work decompression planner](https://jmstruijk.com/tools/decompression-planner/) puts it on one page: when the collapse usually comes, what drains you during the day, a buffer with minutes beside each step, a few sentences for the people at home, and a week tracker to show whether the buffer is making a difference. It prints on two pages, so the plan can go on the fridge.
+All of this is easier decided on a calm weekend than at the front door. The free [after-work decompression planner](https://jmstruijk.com/tools/decompression-planner/) puts it on one page: when the collapse usually comes, what drains you during the day, a buffer with minutes beside each step, a few sentences for the people at home, and a week tracker to show whether the buffer is making a difference. It prints on two pages, so the plan can go on the fridge. If you would rather start on paper, the free [after-work recovery plan (PDF)](https://jmstruijk.com/assets/downloads/worksheets/after-work-recovery-plan.pdf) has the same steps on one printable sheet, with no sign-up.
 
 ### Reducing what the day takes
 
@@ -4998,6 +4998,10 @@ A state where processing slows, speech gets difficult and you need to withdraw, 
 ### What is restraint collapse in adults?
 
 A term coined by parenting educator Andrea Loewen Nair for children who hold it together at school and fall apart at home. Many adults describe the same thing: holding it together through the working day, then losing the ability to function once they are somewhere safe enough to stop.
+
+### Can adults have restraint collapse?
+
+Yes, in the sense that many adults describe it. The term was coined for children who hold it together at school and fall apart at home, and plenty of adults, especially autistic and ADHD adults, recognise the same crash after holding it together through the working day. It is not a diagnosis or a clinical term, and there is no research on it in adults yet. The free [after-work recovery plan (PDF)](https://jmstruijk.com/assets/downloads/worksheets/after-work-recovery-plan.pdf) puts the signs and the first hour home on one page.
 
 ### What does restraint collapse look like in autistic adults?
 
@@ -8181,7 +8185,7 @@ What helps most: cutting the input before you try to do anything, then picking o
 
 ### How to get out of ADHD paralysis right now
 
-Every method that works does one of two things: it makes the first step smaller, or it adds something that pushes you across the gap. Pick one to try. The free [task initiation worksheet](https://jmstruijk.com/tools/task-initiation-worksheet/) takes one stuck task through these steps on a single page.
+Every method that works does one of two things: it makes the first step smaller, or it adds something that pushes you across the gap. Pick one to try. The free [task initiation worksheet](https://jmstruijk.com/tools/task-initiation-worksheet/) takes one stuck task through these steps on a single page. To keep on the fridge or your desk, print the free [Get Unstuck sheet (PDF)](https://jmstruijk.com/assets/downloads/worksheets/adhd-paralysis-unstuck.pdf): the three kinds of paralysis, a box for one stuck task and these ways across the gap, on one page.
 
 1. Shrink the first step until it is almost silly. Skip "do the tax return", and skip "find the tax documents" too. "Open the drawer where the tax documents might be." Refusing a step that small feels absurd. Once you have started, momentum often carries you further than you planned, and if it does not, you have still done one thing.
 2. Set a timer for five minutes, and let yourself stop when it rings. Five minutes is tolerable for almost anything, and after five minutes the task is no longer unstarted. The free [visual timer](https://jmstruijk.com/tools/visual-timer/) on this site shows the time draining away, which many people find easier to work against than a number.

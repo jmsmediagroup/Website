@@ -4,7 +4,7 @@ seo_title: "Restraint collapse in adults: why you shut down after work"
 slug: why-you-shut-down-after-work
 description: "Restraint collapse in adults: home from work and unable to move, talk or start anything. The signs, why autistic and ADHD adults crash after work, and what helps."
 date: 2026-10-30
-updated: 2026-12-20
+updated: 2026-12-26
 keywords: restraint collapse in adults, restraint collapse in autistic adults, restraint collapse adhd adults, why do i shut down after work, adhd paralysis after work, autistic shutdown after work, unable to move after work, restraint collapse adults, too tired to do anything after work adhd
 book: adhd-burnout-recovery
 about: [adhd, autism, masking, executive-dysfunction]
@@ -96,7 +96,7 @@ Count the day in advance. On days you know will be heavy, plan a lighter evening
 
 ## Plan your decompression in advance
 
-All of this is easier decided on a calm weekend than at the front door. The free [after-work decompression planner](/tools/decompression-planner/) puts it on one page: when the collapse usually comes, what drains you during the day, a buffer with minutes beside each step, a few sentences for the people at home, and a week tracker to show whether the buffer is making a difference. It prints on two pages, so the plan can go on the fridge.
+All of this is easier decided on a calm weekend than at the front door. The free [after-work decompression planner](/tools/decompression-planner/) puts it on one page: when the collapse usually comes, what drains you during the day, a buffer with minutes beside each step, a few sentences for the people at home, and a week tracker to show whether the buffer is making a difference. It prints on two pages, so the plan can go on the fridge. If you would rather start on paper, the free [after-work recovery plan (PDF)](/assets/downloads/worksheets/after-work-recovery-plan.pdf) has the same steps on one printable sheet, with no sign-up.
 
 ## Reducing what the day takes
 
@@ -141,6 +141,10 @@ A state where processing slows, speech gets difficult and you need to withdraw, 
 ### What is restraint collapse in adults?
 
 A term coined by parenting educator Andrea Loewen Nair for children who hold it together at school and fall apart at home. Many adults describe the same thing: holding it together through the working day, then losing the ability to function once they are somewhere safe enough to stop.
+
+### Can adults have restraint collapse?
+
+Yes, in the sense that many adults describe it. The term was coined for children who hold it together at school and fall apart at home, and plenty of adults, especially autistic and ADHD adults, recognise the same crash after holding it together through the working day. It is not a diagnosis or a clinical term, and there is no research on it in adults yet. The free [after-work recovery plan (PDF)](/assets/downloads/worksheets/after-work-recovery-plan.pdf) puts the signs and the first hour home on one page.
 
 ### What does restraint collapse look like in autistic adults?
 
