@@ -35,7 +35,7 @@ Dr Amitta Shah, in her 2019 book on catatonia, shutdown and breakdown in autism,
 
 Ambitious about Autism quotes autistic people describing it as a temporary computer crash in the brain and body. Many adults in the 2026 study used the same image. One said shutdowns are like being stuck on the blue screen of death for hours before rebooting.
 
-This page is about the shutdown itself. For the side-by-side comparison with meltdowns, see [autistic meltdown vs shutdown](/blog/autistic-meltdown-vs-shutdown/). If you are also ADHD, or are not sure which kind of shutdown you have, the comparison of [ADHD shutdown vs autistic shutdown](/blog/adhd-shutdown/#adhd-shutdown-vs-autistic-shutdown) sets out how to tell them apart.
+This page is about the shutdown itself. Meltdowns have their own guide, [autistic meltdown in adults](/blog/autistic-meltdown/), and the side-by-side comparison is at [autistic meltdown vs shutdown](/blog/autistic-meltdown-vs-shutdown/). If you are also ADHD, or are not sure which kind of shutdown you have, the comparison of [ADHD shutdown vs autistic shutdown](/blog/adhd-shutdown/#adhd-shutdown-vs-autistic-shutdown) sets out how to tell them apart.
 
 ## What a shutdown feels like from inside
 

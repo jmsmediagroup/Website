@@ -38,6 +38,8 @@ It can look like crying that will not stop, shouting, intense agitation, pacing,
 
 The comparison to a tantrum comes up all the time and is worth answering directly. Autism organisations are clear that a meltdown is not a tantrum. The [National Autistic Society](https://www.autism.org.uk/advice-and-guidance/behaviour/meltdowns/all-audiences) says it is "not bad or naughty behaviour", and Ambitious about Autism describes meltdowns and shutdowns as involuntary responses to overwhelming stress, "not tantrums, attention-seeking or deliberate behaviour". The Open University's [OpenLearn guide](https://www.open.edu/openlearn/health-sports-psychology/why-autistic-meltdown-or-shutdown-not-tantrum) calls meltdowns and shutdowns a stress response, and a sign that the environment has become overwhelming.
 
+The guide to [autistic meltdowns in adults](/blog/autistic-meltdown/) covers meltdowns on their own: the signs, the warning stage, what helps during one and recovery afterwards.
+
 ## What a shutdown is
 
 A shutdown is the same overload turned inward. Instead of exploding, the system goes offline.

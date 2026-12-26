@@ -2,7 +2,7 @@
 
 > J.M. Struijk writes practical books for adults with ADHD, autism, or both. J.M. was diagnosed as an adult with Asperger's (now part of the autism spectrum) and ADHD, and has raised a son alone since the boy was about three. The books come from that experience and from published research. J.M. is not a clinician.
 
-The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 62 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
+The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 63 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
 
 ## Author
 
@@ -87,6 +87,7 @@ The burnout guide links the other groups, because burnout often grows out of mon
 
 Long-form writing on ADHD and autism, from lived experience. Not clinical guidance.
 
+- [Autistic meltdown in adults: what it is, the signs, causes and what helps](https://jmstruijk.com/blog/autistic-meltdown/): An autistic meltdown is an involuntary loss of control under overload. The signs in adults, triggers, the warning stage, and what helps during and after. Published 2026-12-26.
 - [ADHD burnout: symptoms, exhaustion, how long it lasts and recovery](https://jmstruijk.com/blog/adhd-burnout/): ADHD burnout is long-lasting exhaustion after months of pushing to keep up with ADHD. The symptoms, why ADHD adults get so tired, how long it lasts and what helps recovery. Published 2026-12-21.
 - [ADHD emotional dysregulation in adults: big feelings, mood swings and what helps](https://jmstruijk.com/blog/adhd-emotional-dysregulation/): ADHD emotional dysregulation means feelings that arrive fast, hit hard and are slow to settle. What research says, how it shows up in adults, mood swings, and what helps. Published 2026-12-21.
 - [ADHD vs OCD: how they differ, where they overlap, and having both](https://jmstruijk.com/blog/adhd-vs-ocd/): ADHD vs OCD in adults: what drives each, why checking, perfectionism and overthinking look alike, how often they occur together, and why both is harder to treat. Published 2026-12-21.
