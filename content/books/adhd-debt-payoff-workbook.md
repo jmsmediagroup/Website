@@ -1,55 +1,59 @@
 ---
 slug: adhd-debt-payoff-workbook
 published: 2026-08-08
+pages: 86
 badge: new
 tagline: Pay off debt, build momentum, and create financial freedom
-description: "The ADHD Debt Payoff Workbook by J.M. Struijk: a six-month plan built around ADHD, with autopay, 10-minute check-ins and restart pages."
+description: "The ADHD Debt Payoff Workbook by J.M. Struijk: list every debt, handle collectors, choose a payoff method and do one short Debt Day a month."
 keywords: adhd debt payoff workbook, adhd debt, debt payoff for adhd, adhd credit card debt, debt snowball adhd, adhd money workbook
 about: [adhd]
-# The library.yaml pitch describes the 2026 revision; this one describes the edition on sale now.
-# Delete it when the revised edition is live.
-pitch: "Gives you pages to list every debt, choose a payoff method and track each payment for six months, with weekly check-ins and pages for restarting after a missed month."
 ---
 
-Every debt plan most of us have quit relied on exactly what ADHD makes hardest: remembering due dates, resisting the pull of spending, feeling consequences that are months away, and doing a boring task the same way for years.
+Unopened mail, apps you avoid, minimums you can't always cover. This fill-in workbook is for adults with ADHD who owe money, including those who can't pay everything and those with a collector calling.
 
-This workbook does not ask your brain to change. It replaces memory with autopilot, puts visible wins on a weekly schedule, and gives you restart pages for the times you disappear.
+It puts the plan on paper, so you can see the next step and come back after a gap. The pages are large, 8.5 x 11 inches, with room to write.
 
 ## Who it's for
 
-Anyone with ADHD carrying debt they have tried and failed to clear, whether that is credit cards, buy-now-pay-later accounts, medical bills, or all of them at once. It is written for the reality of a pile of unopened post and plans that always start on Monday.
+- You have a pile of unopened bills and don't know the total.
+- You can pay, but every payoff plan has faded after a month or two.
+- You can't cover all the minimum payments this month.
+- A collector is calling or writing, or you have received court papers.
 
 ## What's inside
 
-It is a six-month workbook. You will:
+The workbook has five parts:
 
-- Face every debt in one sitting with the "Envelope Amnesty", where estimates are allowed and shame is not required.
-- Choose a payoff method in two minutes with a short quiz: snowball, avalanche, or the ADHD Hybrid.
-- Put the minimum payment on every debt on autopay, with a buffer box for when autopay feels risky.
-- Run 10-minute weekly check-ins designed to survive bad weeks.
-- Colour in debt thermometers that make progress hard to ignore.
-- Use Missed-Payment and Restart pages when life gets in the way.
+1. Face it, about an hour: the Envelope Amnesty, a Debt List, a credit report check, and a check of whether every minimum payment fits after rent, food and other essentials.
+2. The safety net, for any time: a script for calling a lender, your rights with debt collectors, sample letters, a check for very old debts, what to do if you're sued, debt relief scams, credit counseling, bankruptcy, student loans, and debt someone else took out in your name.
+3. Pick your method, about 20 minutes: snowball, avalanche or a hybrid, chosen with a short quiz.
+4. Build the plan: a starter emergency fund first, then your payoff order, an extra payment you can afford, autopay, and scripts for asking for a lower rate.
+5. Twelve Debt Days, about 20 minutes once a month, with a balance log and payoff thermometers to color in.
 
-There are no spreadsheets to maintain and no 47-category budgets. The system assumes you will vanish for three weeks at some point and keeps working when you come back.
+If you are behind, start with the safety net in Part 2. If you stop for a while, the payments you made still count, and you begin again on the next blank page.
 
-This edition assumes you can cover your minimum payments. It does not cover debt collectors, which debts to pay first when you cannot pay them all, or credit reports. If you are already behind or a collector is contacting you, start with a free nonprofit credit counselor (see the [free debt advice list](/resources/#money)), and read the CFPB's debt collection pages at consumerfinance.gov for your rights.
+The workbook is general education. It is not legal or financial advice, and it promises no amount paid off and no date. Never ignore court papers. In some states a payment on an old debt can restart the clock on being sued, so the book has you check that before you pay anything. A [free nonprofit debt advice service](/resources/#money) can help you now.
 
 ## Where it fits
 
-[The ADHD Tax](/books/adhd-tax/) introduces the patterns behind ADHD money problems, including debt. This workbook is the dedicated tool for paying debt down.
+[The ADHD Tax](/books/adhd-tax/) covers the everyday leaks that often add to debt. [The ADHD Budget Planner](/books/adhd-budget-planner/) tracks your spending for a year and can be used next to this one. The two share only a pair of one-page forms, for a missed payment and for restarting.
 
-It overlaps with [The ADHD Budget Planner](/books/adhd-budget-planner/). About 45 of this workbook's 71 pages use the same page designs as the planner: the month openers, weekly check-ins, month reviews, the autopilot checklist, the progress thermometers, and the missed-payment and restart pages. The pages only this workbook has are the Envelope Amnesty, the debt inventory, the payoff method pages and quiz, the kill order and the leak hunt. If debt is your main problem, this workbook is the one to buy. If you want a year of tracking for all your money, buy the planner instead. Using both at the same time means filling in two near-identical check-ins every week. The article on [why payoff plans keep failing](/blog/adhd-debt-and-payoff-plans/) explains the thinking behind the approach, and the free [ADHD Debt Payoff Spreadsheet](/tools/adhd-debt-payoff-spreadsheet/) does the sums on a screen if you want to try that first.
+The article on [why payoff plans keep failing](/blog/adhd-debt-and-payoff-plans/) explains the thinking behind the approach. The free [ADHD Debt Payoff Spreadsheet](/tools/adhd-debt-payoff-spreadsheet/) does the sums on a screen.
 
 ## Common questions
 
+### Does it help if I can't pay everything?
+
+Yes. The Minimums Check and Priority Check in Part 1 show which bills come first, such as housing, utilities and transport to work. Part 2 has a script for calling lenders and points you to nonprofit credit counseling.
+
 ### Snowball or avalanche: which does the workbook use?
 
-You choose. A short quiz at the start helps you pick between the snowball method, the avalanche method, or the ADHD Hybrid, depending on what will keep you going.
+You choose. A short quiz helps you pick between the smallest balance first, the highest rate first, and a hybrid of the two.
 
-### What if I miss a payment or abandon the workbook for a while?
+### What if I miss a payment or stop using it for a while?
 
-The workbook expects that. There is a Missed-Payment page and a Restart page specifically for coming back after a gap, without starting from zero.
+There is a page for a missed payment and a Money Restart page for coming back. You continue on the next blank Debt Day.
 
 ### How long does it take?
 
-The workbook is structured around six months, with a 10-minute check-in each week. If you have several debts, paying them off will probably take longer than that, and the printed check-ins stop at month six.
+The setup takes a few short sittings, then about 20 minutes a month. There are pages for twelve months, and some debts will take longer than that to clear.

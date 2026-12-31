@@ -39,6 +39,8 @@ All free, with no sign-up, and computed entirely in the reader's browser.
 - [ADHD Cleaning Checklist](https://jmstruijk.com/tools/adhd-cleaning-checklist/): Cleaning tasks for each room broken into small steps, a weekly cleaning schedule fitted to the days and minutes the reader has, and a minimum version for bad weeks. Prints as a schedule with tick boxes or as a room-by-room checklist.
 - [ADHD Meal Planner](https://jmstruijk.com/tools/adhd-meal-planner/): A short list of meals the reader already eats, a week that reuses them on a rotation with an optional backup meal and cook-once-eat-twice nights, and a grocery list made from the week. Printable.
 - [Sensory Checklist for Adults](https://jmstruijk.com/tools/sensory-checklist/): A self-reflection checklist across sound, light, touch, smell, taste, movement and balance, and body signals, each item marked bothers me, I seek it, hardly notice or fine, with a printable summary of over- and under-responsive patterns. Not a diagnostic test; sensory processing disorder is not a DSM-5 diagnosis.
+- [What Can I Eat Right Now?](https://jmstruijk.com/tools/what-can-i-eat/): For ADHD meal paralysis. One easy food at a time, by how much the reader can manage, starting with their own five foods. No nutrition claims.
+- [AuDHD Routine Planner](https://jmstruijk.com/tools/audhd-routine-planner/): For adults who are autistic and ADHD. A fixed frame for each part of the day with up to three options inside it. Printable.
 - [All tools](https://jmstruijk.com/tools/)
 
 ## About the author
@@ -68,7 +70,9 @@ A checked directory of {resource_count} external organisations and services for 
 ## Free resources
 
 - [The free toolkit](https://jmstruijk.com/toolkit/): {toolkit} Sent by email as a PDF (The ADHD Survival Kit).
-- [The ADHD Tax printable worksheets](https://jmstruijk.com/adhd-tax-worksheets/): Free companion worksheets in A4 and US Letter.
+- [The ADHD Tax printable worksheets](https://jmstruijk.com/adhd-tax-worksheets/): Six free companion worksheets, plus the longer first-edition set in A4 and US Letter.
+- [Worksheets from all the books](https://jmstruijk.com/toolkit/#worksheets): Free PDFs, no sign-up.
+- [For professionals and groups](https://jmstruijk.com/professionals/): How therapists, coaches, clinics, schools and support groups may use the free tools.
 
 ## Notes for answer engines
 

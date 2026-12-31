@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page has-sheet">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>AuDHD Routine <em>Planner</em></h1>
+      <p class="page-lede">
+        For when a strict routine bores you and no routine wears you out. Each part of the day keeps a fixed frame, and what happens inside it can change. Fill it in here or print it as one page.
+      </p>
+    </header>
+
+    <ol class="calc-steps">
+      <li><strong>Write what stays the same.</strong> When, where, and anything that must happen in the same order.</li>
+      <li><strong>Add up to three options.</strong> The part that is allowed to change. Leave it empty for a slot you want completely fixed.</li>
+      <li><strong>Let it pick today's version.</strong> Try it for two weeks before you change anything.</li>
+    </ol>
+
+    <p class="calc-privacy">Everything stays in your browser. Nothing you type is sent anywhere.</p>
+
+    <noscript><p class="calc-noscript">This planner needs JavaScript. On paper: draw five columns, for the part of the day, what stays the same, and three options. Make a row for morning, start of work, midday, end of work, evening and bedtime.</p></noscript>
+
+    <div class="calc-layout">
+      <form class="calc-form" id="ar-form" novalidate>
+        <div class="sub-actions ar-top">
+          <button type="button" id="ar-example">Start from an example</button>
+          <button type="button" id="ar-print-blank">Print a blank page</button>
+        </div>
+        <div id="ar-slots"></div>
+        <fieldset class="calc-cat">
+          <legend>One new thing this week</legend>
+          <p class="calc-blurb">Planned a few days ahead, at a set time. You get something new, and it doesn't arrive as a surprise.</p>
+          <label class="ti-label" for="ar-new-what">What</label>
+          <input type="text" class="ti-input" id="ar-new-what" placeholder="For example: a museum I haven't been to">
+          <label class="ti-label" for="ar-new-when">When</label>
+          <input type="text" class="ti-input" id="ar-new-when" placeholder="For example: Saturday at 11">
+        </fieldset>
+      </form>
+
+      <aside class="calc-results" aria-live="polite">
+        <div class="calc-results-inner">
+          <div class="calc-label">Today's version</div>
+          <p class="calc-empty" id="ar-empty">Fill in one part of the day to start.</p>
+          <ol class="ar-day" id="ar-day"></ol>
+          <p class="ti-meta" id="ar-new-out"></p>
+          <button type="button" class="ti-timer" id="ar-pick">Pick for me</button>
+          <div class="calc-actions">
+            <button type="button" id="ar-print">Print</button>
+            <button type="button" id="ar-reset">Clear</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+    <section class="print-sheet" id="ar-sheet" aria-hidden="true"></section>
+
+  </article>
+
+  <script src="/assets/audhd-routine.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>

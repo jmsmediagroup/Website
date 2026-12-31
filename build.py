@@ -82,12 +82,13 @@ FORMAT_SCHEMA = {"paperback": "https://schema.org/Paperback", "hardcover": "http
 HIDDEN_SERIES = {"Wired Different"}
 
 # How the site describes its author, written once. The author box, the Person in structured
-# data, llms.txt and /about/ all read from here. Confirmed by the author on 18 Nov 2026
+# data, llms.txt and /about/ all read from here. Confirmed by the author on 18 Nov 2026,
+# "mostly alone" on 31 Dec 2026
 # (00_Channel_Docs/shared-text/about-the-author.md). Publish nothing more about the son.
 BIO_PERSON = (
     "J.M. Struijk writes practical books for adults with ADHD, autism, or both. J.M. was diagnosed "
     "as an adult with Asperger's (now part of the autism spectrum) and ADHD, and has raised a son "
-    "alone since the boy was about three. The books come from that experience and from published "
+    "mostly alone since the boy was about three. The books come from that experience and from published "
     "research. J.M. is not a clinician."
 )
 BIO_SHORT = ("an author diagnosed as an adult with Asperger's (now part of the autism spectrum) "
@@ -1084,13 +1085,44 @@ def free_pages(book):
     pdf = "/assets/downloads/worksheets/%s.pdf" % book["slug"]
     if not os.path.exists(ROOT + pdf):
         return ""
-    newer = " Some of these pages are newer than the edition on sale." if book["slug"] in NEWER_THAN_BOOK else ""
     return ('<div class="bud-download" id="free-worksheets"><div><strong>Free printable worksheets</strong> '
-            'The worksheets that go with this book, as a PDF. No sign-up.%s</div>'
-            '<a class="bud-download-link" href="%s">Open the worksheets (PDF)</a></div>' % (newer, pdf))
+            'The worksheets that go with this book, as a PDF. No sign-up. Already have the book? '
+            '<a href="#companion">Find your chapter and the free tools that go with it</a>.</div>'
+            '<a class="bud-download-link" href="%s">Open the worksheets (PDF)</a></div>' % pdf)
 
 
-def render_book(book, posts, books, by_book):
+def load_companions(by_book):
+    """content/companions.yaml: for readers who own a book, where to start and which tools match."""
+    name = "content/companions.yaml"
+    data = yaml.safe_load(open(os.path.join(CONTENT, "companions.yaml"), encoding="utf-8"))
+    if set(data) != set(by_book):
+        fail("%s and the library differ: %s." % (name, ", ".join(sorted(set(data) ^ set(by_book)))))
+    for slug, c in data.items():
+        for row in c["start"]:
+            if len(row) != 2:
+                fail("%s, %s: a start row needs a situation and a place: %r" % (name, slug, row))
+        for row in c["tools"]:
+            if len(row) != 3 or row[2] not in TITLES:
+                fail("%s, %s: a tool row needs a name, a place and a known page: %r" % (name, slug, row))
+    return data
+
+
+def companion(book, companions):
+    """The part of a book page for people who already own the book (the QR code in it lands here)."""
+    c = companions[book["slug"]]
+    start = "".join('<li><span>%s</span><strong>%s</strong></li>' % (esc(a), esc(b)) for a, b in c["start"])
+    tools = "".join('<li><a href="%s">%s</a><span>%s · %s</span></li>' % (href, esc(TITLES[href]), esc(tool), esc(where))
+                    for tool, where, href in c["tools"])
+    return ('<section class="companion" id="companion" aria-labelledby="companion-h">'
+            '<span class="eyebrow">For readers</span><h2 id="companion-h">Already have the book?</h2>'
+            '<h3>Find your starting point</h3><ul class="companion-start">%s</ul>'
+            '<h3>Free tools that go with it</h3><ul class="companion-tools">%s</ul>'
+            '<p class="companion-note">These places match copies printed since late November 2026. In an older copy the '
+            'chapters are in a different order; look for the topic in the table of contents. The tools work with any copy.</p>'
+            '</section>' % (start, tools))
+
+
+def render_book(book, posts, books, by_book, companions):
     path = "/books/%s/" % book["slug"]
     url = SITE + path
     image = og_image("book", book["slug"])
@@ -1136,6 +1168,7 @@ def render_book(book, posts, books, by_book):
         group=book["group"], group_title=esc(group_title(book["group"])),
         facts="".join(facts),
         free_pages=free_pages(book),
+        companion=companion(book, companions),
         body=autolink_glossary(book["body"]),
         get_book=get_the_book(book),
         series_box=series_box(book, books),
@@ -1462,11 +1495,21 @@ The ADHD tax is money that leaves your account because of how your brain works r
 
 The seven categories here come from the ADHD Tax Calculator worksheet in Chapter 1 of [The ADHD Tax](/books/adhd-tax/). If you prefer paper, the same worksheet is in the free [printable worksheets](/adhd-tax-worksheets/).
 
+## What to leave out
+
+Ask one question about each charge: would you willingly pay for it again? If yes, leave it out. A dinner delivery you planned and enjoyed is not ADHD tax. The delivery you ordered because the groceries had gone off in the fridge is.
+
+Count each charge once. If it could go in two places, pick one and move on.
+
+## One month or three
+
+One month is enough to see the pattern, and it is what the worksheet in the book uses. Three months gives a better estimate, because yearly renewals and parking tickets don't turn up every month. Choose the three-month option above, enter the totals for all three, and the calculator divides by three for you.
+
 ## Reading your result
 
 The ten-year figure is there to make the number concrete, not to make you feel bad. In my experience the total is often larger than expected and more fixable than feared, because a handful of sources tend to account for most of it.
 
-Start with your top category and nothing else. For most people that means putting bills on autopay or doing one subscription audit. One change that sticks is worth more than a plan to fix everything. The article on [what the ADHD tax costs](/blog/adhd-tax-what-it-costs/) explains each category in more depth.
+Start with your top category and nothing else. If it is the forgetting tax, the free [subscription audit](/tools/subscription-audit/) is the next step. For the late tax it is autopay, and for the impulse tax the [impulse spending checklist](/tools/impulse-spending-checklist/). One change that sticks is worth more than a plan to fix everything. The article on [what the ADHD tax costs](/blog/adhd-tax-what-it-costs/) explains each category in more depth.
 
 ## Common questions
 
@@ -1480,7 +1523,7 @@ Nothing you enter is sent anywhere. The calculation happens in your browser, and
 
 ### How accurate is the result?
 
-As accurate as your estimates. Working from three months of bank and card statements and dividing by three gives a fair monthly figure. Rough numbers are fine, because the point is to see the pattern.
+As accurate as your estimates. One month of bank and card statements shows the pattern. Three months gives a fairer monthly figure, and the calculator does the dividing. The yearly and ten-year figures assume every month looks like the ones you entered.
 
 ### Where do the categories come from?
 
@@ -2386,6 +2429,199 @@ def render_meal_planner(by_book):
                      MEAL_PATH, og_image("tool", "adhd-meal-planner")),
         schema=schema(graph), explainer=autolink_glossary(body),
         book_cta=book_cta(by_book["adhd-eating-reset"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
+
+
+EAT_PATH = "/tools/what-can-i-eat/"
+
+EAT_EXPLAINER = """## How it works
+
+"What should I eat?" is a big question when you're hungry. What do I have, what do I want, what's healthy, what will I regret? Each question leads to more. This tool swaps it for smaller ones and gives you a single answer at a time.
+
+It follows the Food Funnel from [The ADHD Eating Reset](/books/adhd-eating-reset/). First comes something you already know you like, which is why your own five foods are offered before anything else. After that comes the easiest thing you could manage. If you get through the whole list, have whatever you ate the last time you were stuck.
+
+If you pick "past hungry", it only suggests food you can open and eat. That is on purpose. A sandwich with four steps is too much when you're shaky.
+
+## Fill in your own five on a good day
+
+Write down five foods you've eaten in the last two weeks that were fine. They don't have to be healthy, cooked or impressive. On a bad day you are then choosing from five things you know, which is much less work.
+
+Press Print to put the list on the fridge. The page also has the three questions on it, for when your phone is in another room.
+
+## Why ten minutes
+
+After a long gap without food you'll often still feel hungry right after eating. The ten-minute timer is a pause before you decide what's next: a proper meal, or carrying on with your day. It is a practical pause and says nothing about how fast anyone digests food.
+
+## When it keeps happening
+
+This page is for the moment itself. If you're here most days, the thing to fix is earlier: reminders to eat, food within reach, fewer decisions. The article on [meal paralysis and forgetting to eat](/blog/adhd-meal-paralysis-forgetting-to-eat/) covers that, and the free [ADHD meal planner](/tools/adhd-meal-planner/) fills a week with meals you already eat.
+
+## Getting help
+
+If you have diabetes and feel shaky, sweaty, dizzy or confused, it may be low blood sugar. The NHS says to check your blood sugar if you can and to have something that raises it quickly, such as a small glass of fruit juice, then check again after 10 to 15 minutes. If you don't have diabetes and you get those symptoms, the NHS advises seeing a GP.
+
+Talk to a doctor if you're losing weight without trying, if your list of foods keeps getting shorter, or if you eat much less since starting a medicine. Don't change the dose yourself.
+
+If eating feels out of control, frightening or secret, please talk to someone who works with eating disorders. In the US, the National Alliance for Eating Disorders helpline is 1-866-662-1235 (weekdays, 9 a.m. to 7 p.m. Eastern). In a crisis, call or text 988 in the US or call Samaritans on 116 123 in the UK and Ireland, or see the [crisis lines](/resources/#crisis).
+
+## Sources
+
+- [Low blood sugar (hypoglycaemia)](https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/), NHS: symptoms, what to do and when to see a GP.
+- The Food Funnel, the 90-Second Food Rescue and the Fridge Five are practical tools from [The ADHD Eating Reset](/books/adhd-eating-reset/). They have not been tested in studies.
+
+## Common questions
+
+### What should I eat when I can't decide?
+
+Something you know you like and can have in front of you within a few minutes. Repeating yesterday's lunch counts, and so does cereal for dinner. Set a two-minute limit and take the first answer that will do.
+
+### What is meal paralysis?
+
+An informal name for being hungry, having food in the house, and still not being able to choose or start. It isn't a diagnosis. Many people with ADHD describe it, and the [meal paralysis article](/blog/adhd-meal-paralysis-forgetting-to-eat/) explains why it happens.
+
+### Are these foods healthy?
+
+The list is about getting something eaten, and it makes no health claims. For advice about what to eat, ask a doctor or a dietitian.
+
+### Is anything I enter stored or sent anywhere?
+
+No. The tool runs in your browser. Your five foods are kept only on this device, if your browser allows it, and the Clear button removes them."""
+
+
+def render_what_can_i_eat(by_book):
+    url = SITE + EAT_PATH
+    body, _, _, faq = render_markdown(EAT_EXPLAINER)
+    graph = [
+        tool_app(url, "What Can I Eat Right Now?",
+                 "A free tool for meal paralysis: say how much you can manage and get one easy food at a time, starting "
+                 "with five foods you already know are fine. Prints as a list for the fridge.",
+                 ["adhd", "executive-dysfunction"], based_on="adhd-eating-reset"),
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("What Can I Eat Right Now?", EAT_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "what-can-i-eat.html",
+        nav="/tools/",
+        seo=seo_head("What Can I Eat Right Now? A Free Tool for ADHD Meal Paralysis",
+                     "Hungry and can't decide? Say how much you can manage and get one easy food at a time, starting with "
+                     "your own five. For ADHD meal paralysis. No recipes, no sign-up.",
+                     EAT_PATH, og_image("tool", "what-can-i-eat")),
+        schema=schema(graph), explainer=autolink_glossary(body),
+        book_cta=book_cta(by_book["adhd-eating-reset"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
+
+
+AUDHD_PATH = "/tools/audhd-routine-planner/"
+
+AUDHD_EXPLAINER = """## Why routines fail in two directions
+
+If you are autistic and ADHD ([AuDHD](/blog/audhd-autistic-and-adhd/)), a routine can fail because it is too rigid and also because it is too loose. Many AuDHD adults describe the same cycle: they build a careful routine, it works for a couple of weeks, it starts to feel like a cage, and they drop it. Then the days get chaotic, and they build another careful routine.
+
+Advice for one side tends to break the other. "Stick to the plan" is hard on the ADHD side, and "just be flexible" is hard on the autistic side.
+
+## Same frame, new content
+
+One way out is to split each part of the day in two. The frame stays the same: the time, the place, the order of the steps. The content inside it can change.
+
+Breakfast is always at 7:30 at the kitchen table, and you rotate between three breakfasts you like. Work always starts with the same three steps, with a different playlist. You walk the same route to the bus and choose another podcast.
+
+This is the Menu Routine from [The Late-Diagnosed AuDHD Workbook](/books/late-diagnosed-audhd-workbook/). It keeps to three options per slot on purpose, because a long list turns every slot into a decision.
+
+## How to use it
+
+Start with one part of the day, the one that breaks most often. Write what has to stay the same, then two or three things that can change. Leave the options empty if you want that part completely fixed.
+
+Decide the options while you're calm. On the day, press Pick for me, or press one of the picks to change it. Use it for two weeks before you change the frame. If a slot gets boring, swap an option and leave the frame alone.
+
+## When switching is the hard part
+
+The ADHD side may want to jump to something new before the last thing is done, while the autistic side can't let go of what it's doing. It helps to:
+
+- decide beforehand when the switch happens and what comes next
+- put something short and easy in between, like refilling your water or a song you always play
+- set two warnings, one about 15 minutes before and one at the switch
+
+The free [visual timer](/tools/visual-timer/) can show the last fifteen minutes. If getting stuck in one thing is the bigger problem, read about [autistic inertia](/blog/autistic-inertia/).
+
+## What the research says
+
+Being both is common. A 2021 meta-analysis of 63 articles put current ADHD at about 38.5 in 100 autistic people, though the figure changes a lot with age and how it was measured. Research on what helps adults who have both is only beginning. This planner comes from what AuDHD adults commonly describe, and no study has tested it.
+
+## When to get help
+
+If routines keep collapsing because you're exhausted, or you're losing skills you used to have, look at [AuDHD burnout](/blog/audhd-burnout/) first and make the day smaller. Talk to a doctor if low mood or exhaustion has lasted for weeks. If you're thinking about ending your life, call or text 988 in the US, call Samaritans on 116 123 in the UK and Ireland, or see the [crisis lines](/resources/#crisis).
+
+## Sources
+
+- [Rong Y and others. Prevalence of attention-deficit/hyperactivity disorder in individuals with autism spectrum disorder: a meta-analysis. Research in Autism Spectrum Disorders, 2021](https://doi.org/10.1016/j.rasd.2021.101759).
+- The Menu Routine is a practical tool from [The Late-Diagnosed AuDHD Workbook](/books/late-diagnosed-audhd-workbook/), Chapter 3.
+
+## Common questions
+
+### What is a good routine for AuDHD?
+
+One with a fixed frame and some choice inside it. Keep the time, the place and the order the same, and let the content change between two or three things you already like. That gives you predictability and something new at the same time.
+
+### Why do I need routine and hate it at the same time?
+
+Many people who are autistic and ADHD describe exactly that. Sameness is steadying, and doing the same thing every day gets boring. Neither need is wrong, so the routine has to feed both.
+
+### How many parts of the day should I plan?
+
+One to begin with. Add a second once the first has lasted two weeks.
+
+### Can I use this if I only have ADHD, or only autism?
+
+Yes. With ADHD you may want looser frames, and if you're autistic you may prefer to leave most options empty. The [ADHD planner](/tools/adhd-planner/) is there for planning tasks and hours.
+
+### Is anything I enter stored or sent anywhere?
+
+No. The planner runs in your browser. Your routine is kept only on this device, if your browser allows it, and the Clear button removes it."""
+
+
+def render_audhd_routine(by_book):
+    url = SITE + AUDHD_PATH
+    body, _, _, faq = render_markdown(AUDHD_EXPLAINER)
+    graph = [
+        tool_app(url, "AuDHD Routine Planner",
+                 "A free routine planner for adults who are autistic and ADHD: a fixed frame for each part of the day and up "
+                 "to three options that can change inside it. Interactive and printable.",
+                 ["autism", "adhd"], based_on="late-diagnosed-audhd-workbook"),
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("AuDHD Routine Planner", AUDHD_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "audhd-routine-planner.html",
+        nav="/tools/",
+        seo=seo_head("AuDHD Routine Planner (Free, Printable)",
+                     "A free AuDHD routine planner for when routine calms you and bores you: keep a fixed frame for each part "
+                     "of the day and swap what happens inside it. Printable, no sign-up.",
+                     AUDHD_PATH, og_image("tool", "audhd-routine-planner")),
+        schema=schema(graph), explainer=autolink_glossary(body),
+        book_cta=book_cta(by_book["late-diagnosed-audhd-workbook"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
+
+
+# Who may use what, for clinics, coaches, schools and groups. It only states permissions that the
+# share panels and the PDFs already give; widening the book worksheets' "personal use" is J.M.'s call.
+PRO_PATH = "/professionals/"
+
+
+def render_professionals():
+    meta, body = read_source(os.path.join(CONTENT, "professionals.md"))
+    require(meta, ("title", "description"), "content/professionals.md")
+    printable = "".join('<li><a href="%s">%s</a></li>' % (p, esc(n)) for p, n, _, k in TOOLS if p.startswith("/tools/") and "printable" in k.lower())
+    rendered, _, _, faq = render_markdown(body)
+    rendered = rendered.replace("<p>PRINTABLE_TOOLS</p>", '<ul>%s</ul>' % printable)
+    url = SITE + PRO_PATH
+    graph = [
+        {"@type": "WebPage", "@id": url, "url": url, "name": meta["title"], "description": meta["description"],
+         "isPartOf": {"@id": WEBSITE_ID}, "inLanguage": "en-US"},
+        person_node(), publisher_ref(),
+        breadcrumbs((AUTHOR, "/"), ("For professionals", PRO_PATH)),
+        faq_node(url, faq),
+    ]
+    return render("professionals.html", nav="", seo=seo_head(meta["title"], meta["description"], PRO_PATH),
+                  schema=schema(graph), body=rendered, disclaimer=DISCLAIMER_HTML)
 
 
 TIMER_PATH = "/tools/visual-timer/"
@@ -3721,6 +3957,9 @@ TOOLS = [
     (MEAL_PATH, "ADHD Meal Planner",
      "List the meals you already eat, fill the week with them, and get the grocery list made for you.",
      "Interactive and printable"),
+    (EAT_PATH, "What Can I Eat Right Now?",
+     "For when you're hungry and can't choose. Say how much you can manage and get one food at a time, starting with "
+     "your own five.", "Interactive and printable"),
     (TIMER_PATH, "Visual Timer",
      "A coloured disc that shrinks as time runs out. Presets, full screen, an end chime and focus and break "
      "cycles.", "Interactive"),
@@ -3733,6 +3972,9 @@ TOOLS = [
     (PLANNER_PATH, "ADHD Planner",
      "A daily and weekly planner with few boxes: a top three, a doing-now line, the day hour by hour with the "
      "time left on screen, and a brain dump. Prints as daily and weekly sheets.", "Interactive and printable"),
+    (AUDHD_PATH, "AuDHD Routine Planner",
+     "A fixed frame for each part of the day, with up to three options inside it, for when routine calms you and "
+     "bores you. Prints on one page.", "Interactive and printable"),
     (INITIATION_PATH, "Task Initiation Worksheet",
      "For one task that won't start: what makes it hard, a first step under two minutes, when you will start and "
      "what will help. Prints as a one-page worksheet.", "Interactive and printable"),
@@ -3758,8 +4000,8 @@ TOOLS = [
      "Mark where everyday tasks are often hard, from starting and planning to time and switching, and note "
      "what helps. Prints as a map to take to a clinician. Not a test.", "Interactive and printable"),
     ("/adhd-tax-worksheets/", "The ADHD Tax printable worksheets",
-     "Five printable worksheets from the book: the ADHD Tax Calculator, a money personality quiz, a trigger "
-     "map, a 48-hour action plan and a monthly check-in.", "PDF, A4 and US Letter"),
+     "Six printable worksheets from the book: the ADHD Tax Calculator, a trigger map, a subscription sweep, bills "
+     "and payment days, a 3-bucket calculator and a restart page.", "Printable PDF"),
 ]
 
 
@@ -3797,13 +4039,9 @@ KIT_PDF = "/assets/files/ADHD-Survival-Kit.pdf"
 KIT_ITEMS = ["A daily check-in", "Early warning signs of burnout", "A weekly energy budget",
              "A card for interrupting overthinking", "A spending-spiral tracker", "A Sunday reset routine"]
 # Printable worksheets from the books. Drop a PDF at assets/downloads/worksheets/<site_slug>.pdf
-# and the book appears on /toolkit/ (listed openly, linked after sign-up). Nothing is promised
+# and the book appears on /toolkit/ and on its book page, open to everyone. Nothing is promised
 # for a book until its PDF exists.
 WORKSHEETS_DIR = os.path.join(ROOT, "assets", "downloads", "worksheets")
-# Worksheet PDFs made from a revised manuscript that has pages the edition on sale lacks (the medication
-# companion PDF names medications; the debt workbook PDF covers debt collectors). Labelled on /toolkit/
-# so nobody buys the book expecting them. Remove a slug once its revised edition is on sale.
-NEWER_THAN_BOOK = {"adhd-medication-companion", "adhd-debt-payoff-workbook"}
 
 
 def worksheet_books(books):
@@ -3824,18 +4062,16 @@ def toolkit_intro():
 def render_toolkit(books):
     sheets = worksheet_books(books)
     items = "".join("<li>%s</li>" % esc(i) for i in KIT_ITEMS)
-    sheet_section, sheet_links = "", ""
+    sheet_section = ""
     if sheets:
-        rows = "".join('<li>%s<div><strong>%s</strong><span>Printable worksheets, PDF, %d KB%s</span></div></li>'
-                       % (cover_frame(b, SIZES_TINY), esc(b["title"]), round(size / 1024),
-                          ". Includes pages that are not in the edition on sale now" if b["slug"] in NEWER_THAN_BOOK else "")
-                       for b, _, size in sheets)
-        sheet_section = ('<section class="section" aria-labelledby="ws-h"><h2 id="ws-h">Printable worksheets from the books</h2>'
-                         '<p class="lede">Copies of the worksheets in these books, so you can print them and fill them in '
-                         'more than once. They are part of the toolkit: the download links appear on this page after you sign up.</p>'
-                         '<ul class="worksheet-list">%s</ul></section>' % rows)
-        sheet_links = "".join('<li><a href="%s" download>%s: printable worksheets (PDF)</a></li>' % (href, esc(b["title"]))
-                              for b, href, _ in sheets)
+        rows = "".join('<li>%s<div><strong>%s</strong><a href="%s">Open the worksheets</a><span>PDF, %d KB · '
+                       '<a href="/books/%s/">About the book</a></span></div></li>'
+                       % (cover_frame(b, SIZES_TINY), esc(b["title"]), href, round(size / 1024), b["slug"])
+                       for b, href, size in sheets)
+        sheet_section = ('<section class="section" id="worksheets" aria-labelledby="ws-h"><h2 id="ws-h">Printable worksheets from the books</h2>'
+                         '<p class="lede">The worksheets from %d books, free to print as often as you need for yourself. No sign-up, '
+                         'and you can use them without owning the book.</p><ul class="worksheet-list">%s</ul></section>'
+                         % (len(sheets), rows))
     graph = [
         {"@type": "WebPage", "@id": SITE + TOOLKIT_PATH, "url": SITE + TOOLKIT_PATH, "name": "The free ADHD survival kit",
          "description": toolkit_intro(), "isPartOf": {"@id": WEBSITE_ID}, "inLanguage": "en-US"},
@@ -3853,7 +4089,7 @@ def render_toolkit(books):
                      "a weekly energy budget, an overthinking card and more. PDF by email.", TOOLKIT_PATH,
                      og_image("page", "toolkit")),
         schema=schema(graph), intro=esc(toolkit_intro()), items=items, kit_pdf=KIT_PDF,
-        sheet_section=sheet_section, sheet_links=sheet_links, disclaimer=DISCLAIMER_HTML)
+        sheet_section=sheet_section, disclaimer=DISCLAIMER_HTML)
 
 
 # ---------------------------------------------------------------- printable worksheets (The ADHD Tax)
@@ -3871,8 +4107,8 @@ def render_tax_worksheets(by_book):
         "worksheets.html",
         nav="/tools/",
         seo=seo_head("The ADHD Tax Printable Worksheets (Free PDF, A4 and US Letter)",
-                     "Free printable worksheets from The ADHD Tax by J.M. Struijk: the ADHD Tax Calculator, a money "
-                     "personality quiz, a trigger map, a 48-hour action plan and a monthly check-in.", path),
+                     "Free printable worksheets from The ADHD Tax by J.M. Struijk: the ADHD Tax Calculator, a trigger map, "
+                     "a subscription sweep, bills and payment days, and a 3-bucket calculator.", path),
         schema=schema(graph), book_cta=book_cta(by_book["adhd-tax"], "The book these come from"),
         disclaimer=DISCLAIMER_HTML)
 
@@ -3880,6 +4116,8 @@ def render_tax_worksheets(by_book):
 # ---------------------------------------------------------------- homepage
 
 HOME_SITUATIONS = ["money", "head", "exhausted", "just-diagnosed", "autistic", "audhd", "masking", "debt"]
+# The homepage shows a few tools, one or two per problem; /tools/ has them all.
+HOME_TOOLS = [BUDGET_PATH, CALC_PATH, EAT_PATH, PLANNER_PATH, INITIATION_PATH, TIMER_PATH, CARDS_PATH, SPOON_PATH]
 HOME_COVERS = ["adhd-tax", "late-diagnosed-autistic-workbook", "adhd-overthinking-reset"]
 
 
@@ -3902,7 +4140,8 @@ def render_home(posts, books, by_book, situations):
     covers = "".join('<a href="/books/%s/">%s</a>' % (s, cover_picture(
         s, "Cover of " + esc(by_book[s]["title"]), *by_book[s]["cover_size"], SIZES_HOME,
         'fetchpriority="high"' if i == 2 else 'loading="eager"')) for i, s in enumerate(HOME_COVERS))
-    tools = "".join('<li><a href="%s">%s<span>%s</span></a></li>' % (p, esc(n), esc(k)) for p, n, _, k in TOOLS)
+    by_tool = {t[0]: t for t in TOOLS}
+    tools = "".join('<li><a href="%s">%s<span>%s</span></a></li>' % (p, esc(by_tool[p][1]), esc(by_tool[p][3])) for p in HOME_TOOLS)
     featured = sorted((p for p in posts if p.get("featured")), key=lambda p: p["featured"])
     chosen = (featured + [p for p in posts if not p.get("featured")])[:6]
     post_list = "".join('<a href="/blog/%s/"><span class="meta">%d min read</span><strong>%s</strong>'
@@ -3934,7 +4173,7 @@ def render_home(posts, books, by_book, situations):
     return render(
         "home.html",
         seo=seo_head(home["title"], home["description"], "/"),
-        schema=schema(graph), covers=covers, groups="".join(groups), situations=sits, tools=tools,
+        schema=schema(graph), covers=covers, groups="".join(groups), situations=sits, tools=tools, tool_count=len(TOOLS),
         kit_items="".join("<li>%s</li>" % esc(i) for i in KIT_ITEMS), posts=post_list, post_count=len(posts),
         book_count=len(books), faq=faq_html, bio=esc(BIO_PERSON))
 
@@ -4388,6 +4627,8 @@ def render_og_images(posts, books, topics, force):
     jobs.append(("tool", "communication-cards", "Nonverbal Communication Cards", "Free tool",
                  "late-diagnosed-autistic-workbook"))
     jobs.append(("tool", "body-doubling", "The Body Doubling Timer", "Free tool", "late-diagnosed-adhd-workbook"))
+    jobs.append(("tool", "what-can-i-eat", "What Can I Eat Right Now?", "Free tool", "adhd-eating-reset"))
+    jobs.append(("tool", "audhd-routine-planner", "The AuDHD Routine Planner", "Free tool", "late-diagnosed-audhd-workbook"))
     jobs.append(("page", "about", "J.M. Struijk", "About the author", "late-diagnosed-adhd-workbook"))
     jobs.append(("page", "toolkit", "The free toolkit", "Free printable tools", "adhd-burnout-recovery"))
     jobs.append(("page", "home", "Practical books for the brain you actually have", "Books for adults with ADHD, autism, or both", "adhd-overthinking-reset"))
@@ -4497,11 +4738,14 @@ def main():
                    ER_PATH: "Emotional Regulation Worksheet", EF_PATH: "Executive Function Checklist for Adults",
                    DECOMP_PATH: "After-Work Decompression Planner", BURNOUT_PATH: "Autistic Burnout Recovery Planner",
                    CARDS_PATH: "Nonverbal Communication Cards", DOUBLING_PATH: "Body Doubling Timer",
+                   EAT_PATH: "What Can I Eat Right Now?", AUDHD_PATH: "AuDHD Routine Planner", PRO_PATH: "For professionals and groups",
                    "/adhd-tax-worksheets/": "ADHD Tax printable worksheets", TOOLKIT_PATH: "The free toolkit"})
     TITLES.update(("/blog/%s/" % p["slug"], p["title"]) for p in posts)
     TITLES.update(("/books/%s/" % b["slug"], b["title"]) for b in books)
     TITLES.update(("/topics/%s/" % t["slug"], t["title"]) for t in topics)
     TITLES.update(("/resources/#%s" % s["id"], s["title"]) for s in resources)
+
+    companions = load_companions(by_book)
 
     if "--check-links" in args:
         check_external(resources)
@@ -4510,7 +4754,7 @@ def main():
 
     pages = {"/blog/%s/" % p["slug"]: render_post(p, by_post, by_book) for p in posts}
     pages["/blog/"] = render_blog_index(posts, by_book)
-    pages.update({"/books/%s/" % b["slug"]: render_book(b, posts, books, by_book) for b in books})
+    pages.update({"/books/%s/" % b["slug"]: render_book(b, posts, books, by_book, companions) for b in books})
     pages["/books/"] = render_books_index(books, by_book)
     pages["/glossary/"] = render_glossary(terms, by_post, by_book)
     pages.update({"/topics/%s/" % t["slug"]: render_topic(t, posts, books, by_book, terms_by_slug, resources_by_id)
@@ -4541,6 +4785,9 @@ def main():
     pages[BURNOUT_PATH] = render_burnout_recovery_planner(by_book)
     pages[CARDS_PATH] = render_communication_cards(by_book)
     pages[DOUBLING_PATH] = render_body_doubling(by_book)
+    pages[EAT_PATH] = render_what_can_i_eat(by_book)
+    pages[AUDHD_PATH] = render_audhd_routine(by_book)
+    pages[PRO_PATH] = render_professionals()
     pages["/tools/"] = render_tools_index()
     pages["/about/"] = render_about(books, posts)
     pages["/privacy/"] = render_privacy()
@@ -4577,6 +4824,9 @@ def main():
         (BURNOUT_PATH, tool_date("burnout-recovery-planner.js"), "monthly", "0.9"),
         (CARDS_PATH, tool_date("communication-cards.js"), "monthly", "0.9"),
         (DOUBLING_PATH, tool_date("body-doubling.js"), "monthly", "0.9"),
+        (EAT_PATH, tool_date("what-can-i-eat.js"), "monthly", "0.9"),
+        (AUDHD_PATH, tool_date("audhd-routine.js"), "monthly", "0.9"),
+        (PRO_PATH, mtime_date(os.path.join(CONTENT, "professionals.md")), "monthly", "0.6"),
     ])
     lastmod = dict(re.findall(r"<loc>%s(.*?)</loc>\s*<lastmod>(.*?)</lastmod>" % re.escape(SITE), sitemap))
     printable_tools = {t[0] for t in TOOLS if "printable" in t[3].lower()}

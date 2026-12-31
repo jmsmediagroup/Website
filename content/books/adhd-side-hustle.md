@@ -1,54 +1,54 @@
 ---
 slug: adhd-side-hustle
 published: 2025-11-15
-pages: 214
+pages: 168
 tagline: Turn your hyperfocus into extra income without burning out
-description: "The ADHD Side Hustle by J.M. Struijk: extra income with ADHD, including side hustles rated for ADHD fit, which ones to avoid, and a 48-hour launch plan."
+description: "The ADHD Side Hustle by J.M. Struijk: choose a side income that fits ADHD, check the rules, launch in 48 hours, price your time and set limits."
 keywords: adhd side hustle, adhd entrepreneur, side hustles for adhd, adhd freelancing, adhd hyperfocus income, adhd business book
 about: [adhd, hyperfocus]
-# The library.yaml pitch describes the 2026 revision; this one describes the edition on sale now.
-# Delete it when the revised edition is live.
-pitch: "Helps you choose, price and run a side income that fits how you work, with limits on your workload to help prevent burnout."
 ---
 
-At some point, cutting costs stops being enough and the only remaining lever is earning more. Most side hustle advice then tells you to stay focused and be consistent, which is the advice least likely to work for an ADHD brain.
+A new idea can carry you for a few weeks. Then the interest fades, or the work takes over every evening.
 
-This book is about building extra income around the way ADHD actually behaves: in bursts, driven by interest, with variable energy. It is the third book in the ADHD Money Mastery Series.
+This book is for adults with ADHD who want to earn some money on the side and have watched that happen more than once. It helps you choose something that fits how you work, check the rules before your first sale, charge for your real time, and set limits before you start. It is the third book in the ADHD Money Mastery Series and is written for the United States.
 
 ## Who it's for
 
-Adults with ADHD who are tired of jobs that do not fit how they work. People who have got their spending under control and still cannot earn enough for budgeting to matter. Anyone who has started several businesses and finished none of them. Freelancers who need systems that hold up on bad days.
+- You have a job and want some extra income.
+- You have started several projects and dropped most of them.
+- You want to use your hyperfocus without losing every evening to it.
+- You already freelance and need better systems for pricing, invoices and slow months.
 
 ## What's inside
 
-The book treats hyperfocus, pattern recognition and tolerance for risk as advantages, then deals honestly with the costs that come with them. It covers:
+There are 17 chapters in four stages: what you bring, choosing and checking an idea, launching and getting paid, and keeping it going.
 
-- What still works in 2026 and what AI has squeezed out: local services, reselling, services for small businesses, digital products and AI-assisted work, with notes on how well each suits an ADHD brain, plus a chapter on which hustles to avoid.
-- The 48-Hour Launch, for starting without overthinking.
-- Getting your first client without feeling like a salesperson.
-- The 3-Bucket Business Money System.
-- Time management for variable energy levels.
-- Using AI to cover the tasks ADHD makes hardest.
-- The 90-Day Focus Rule, for breaking the cycle of starting and quitting.
-- How to tell when to quit and when to pivot.
-- An overview of US legal and tax basics. Tax rules changed for 2026, so check estimated payments and how much to set aside with the IRS or a tax professional before you rely on the book's figures, especially if you also have a day job.
+- The Strengths Inventory, the Fit Check and the Ceiling Question, for turning your interests into a few ideas and testing them.
+- Chapters on local services and on digital products, and an Avoid List of schemes and scams with their red flags.
+- The Check-Before-You-Start List: licenses, insurance, sales tax, platform and employer rules, and benefits.
+- The 48-Hour Launch, which means making an offer to people who already know you.
+- Pricing from your real time, invoice follow-up scripts, and splitting each payment into Tax, Costs and Pay.
+- A chapter on US taxes for side income, with a way to set money aside and a quarterly plan.
+- The Hours Cap, the 90-Day Focus Rule with its Idea Shelf, a plan for slow months, and how to decide whether to grow, pause or stop.
 
-The appendices hold a 7-day fast-cash plan, the ADHD Business Scorecard, email and message templates, a pricing calculator, a client onboarding checklist, a monthly business review, and a tax deduction tracking sheet. The last chapter maps the stages from a first paying client to a steady part-time income and what tends to go wrong at each one. It does not promise any particular income, and side income often starts small.
+At the back are message templates, eleven tool cards and ten worksheets, including a pricing calculator and a monthly business review.
+
+The book promises no income. Many people who start a side business earn little, especially at first, and some lose money. It is general education, so check tax and legal questions with a professional. If you get SSI, SSDI, Medicaid or SNAP, extra income can change those benefits, and the book asks you to talk to a benefits counselor before your first payment.
 
 ## Where it fits
 
-[The ADHD Tax](/books/adhd-tax/) and [The ADHD Budget Workbook](/books/adhd-budget-workbook/) deal with money going out. This book is about money coming in. The article on [hyperfocus without the crash](/blog/adhd-hyperfocus-without-burnout/) covers the burnout side of working in bursts.
+[The ADHD Tax](/books/adhd-tax/) and [The ADHD Budget Workbook](/books/adhd-budget-workbook/) deal with money going out, and this one with money coming in. If you need money this week, a new business is the slow route: the [help with money list](/resources/#money) is a better first stop. The article on [hyperfocus without the crash](/blog/adhd-hyperfocus-without-burnout/) covers working in bursts.
 
 ## Common questions
 
 ### Do I need a business idea before reading it?
 
-No. The book walks through the main kinds of side hustle that still work, with notes on ADHD fit and a strengths inventory, so you can choose one that suits how you work, rather than starting from an idea and hoping it fits.
+No. Chapters 3 and 4 start from your interests, energy and what people already ask you for, and help you compare ideas against those.
 
-### How does it deal with shiny object syndrome?
+### How does it deal with starting things and dropping them?
 
-Directly. The 90-Day Focus Rule is about channelling the urge to start new things instead of trying to eliminate it, and there is guidance on telling a genuine pivot from another abandoned project.
+You run one idea for 90 days before adding or switching. New ideas go on the Idea Shelf, written down and dated, until the 90 days are up.
 
-### Is it only for people starting a business?
+### Does it cover taxes?
 
-It is also written for existing freelancers who need better systems for time, clients and money, particularly ones that survive low-energy weeks.
+Yes, for the United States. Chapter 11 covers self-employment tax, how much to set aside and quarterly payments, with dated IRS figures. Check current figures with the IRS or a tax professional before you rely on them.

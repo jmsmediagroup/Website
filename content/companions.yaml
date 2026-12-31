@@ -1,0 +1,212 @@
+# "Already have the book?" on each book page: where to start in the book, and which free tool on
+# this site does the same job as a page in it. The books print jmstruijk.com/books/<slug>/ and a QR
+# code to it, so this is where a reader with a copy lands. Rendered by companion() in build.py.
+# start: the reader's situation and the chapter, from "Start here" in each manuscript.
+# tools: what the book calls it, where it is in the book, and the page here (link-checked).
+# Chapter numbers are the revised editions (uploaded 25 Nov 2026).
+
+adhd-tax:
+  start:
+    - [The money has to stop draining away this week, Chapter 4]
+    - [Subscriptions keep charging me and I can't cancel them, Chapter 5]
+    - [I keep forgetting bills and paying late fees, Chapter 6]
+    - [I buy things I didn't plan to and regret it, Chapters 9 and 10]
+    - [I've tried budgets and they always collapse, Chapters 2 and 7]
+    - [A collector is calling or I can't cover this month's bills, Chapter 12]
+  tools:
+    - [ADHD Tax Calculator, Chapter 1, /tools/adhd-tax-calculator/]
+    - [Subscription Sweep, Chapter 5, /tools/subscription-audit/]
+    - [Bills Buffer and Payment Days, Chapter 6, /tools/bill-tracker/]
+    - [3-Bucket System, Chapter 7, /tools/adhd-budget-template/]
+    - [Cool-Off Rule and Pause Points, Chapter 10, /tools/impulse-spending-checklist/]
+    - [Lift List, Chapter 10, /tools/dopamine-menu/]
+    - [Money Body Double, Chapter 11, /tools/body-doubling/]
+
+adhd-budget-workbook:
+  start:
+    - [I'm starting from zero, Day 1]
+    - [I've been away for a while, "Day 62, then where you stopped"]
+    - [I already did the setup in The ADHD Tax, Week 2]
+    - [A collector is calling or I can't cover this month's bills, Days 50 and 57]
+  tools:
+    - [Subscription Sweep, Week 1, /tools/subscription-audit/]
+    - [Bills on autopay and Payment Days, Weeks 1 to 3, /tools/bill-tracker/]
+    - [Three buckets and a first spending plan, Weeks 4 and 5, /tools/adhd-budget-template/]
+    - [A plan by paycheck, Weeks 4 and 5, /tools/biweekly-budget-template/]
+    - [Impulse spending, Week 6, /tools/impulse-spending-checklist/]
+    - [A simple debt plan, Week 8, /tools/adhd-debt-payoff-spreadsheet/]
+
+adhd-side-hustle:
+  start:
+    - [I don't know what to do, Chapters 3 and 4]
+    - [I have an idea and want to start this weekend, "Chapter 8, then Chapter 9"]
+    - ["I get SSI, SSDI or Medicaid", "Chapter 8, the benefits section"]
+    - [I've earned some money and I'm worried about taxes, Chapter 11]
+    - [I keep starting projects and dropping them, Chapter 14]
+    - [I'm exhausted from the job and the hustle, Chapter 15]
+  tools:
+    - [48-Hour Launch, Chapter 9, /tools/task-initiation-worksheet/]
+    - [Hours Cap, Chapter 13, /tools/visual-timer/]
+    - [Systems for tasks and time, Chapter 13, /tools/adhd-planner/]
+    - [Slow-Month Plan, Chapter 15, /tools/adhd-budget-template/]
+
+adhd-debt-payoff-workbook:
+  start:
+    - [A collector is calling or writing to me, "Part 2, Collector Rights Checklist"]
+    - [I've been sued or got court papers, "Part 2, If you're sued, today"]
+    - [I can't cover this month's bills, "Part 1, Minimums Check and Priority Check"]
+    - ["I'm not behind, but it's a lot", "Part 1, Envelope Amnesty"]
+    - [I need money this week, "Part 2, Money This Week"]
+  tools:
+    - [Debt List and Payoff Order, Parts 1 and 4, /tools/adhd-debt-payoff-spreadsheet/]
+    - [Extra Payment Finder, Part 4, /tools/subscription-audit/]
+    - [Debt autopay, Part 4, /tools/bill-tracker/]
+
+adhd-budget-planner:
+  start:
+    - [This is all new to me, "The setup pages, then Month 01"]
+    - [I finished The ADHD Budget Workbook, "Copy your numbers over, then Month 01"]
+    - [I'm coming back after a gap, "Money Restart, then the next blank month"]
+    - [I have ten minutes a week at most, Weekly Money Check-In]
+  tools:
+    - [Bills master list and Bill Tracker, Setup and every month, /tools/bill-tracker/]
+    - [Subscription Sweep, Setup, /tools/subscription-audit/]
+    - [Monthly Plan vs Actual, Every month, /tools/adhd-budget-template/]
+    - [A plan by paycheck, Every month, /tools/biweekly-budget-template/]
+    - [ADHD Tax Log, Every month, /tools/adhd-tax-calculator/]
+
+adhd-overthinking-reset:
+  start:
+    - [I'm spiraling right now, "Chapter 4, or Chapter 5 if your heart is pounding"]
+    - [It's 2 a.m. and my brain won't shut up, Chapter 6]
+    - [Everything is too much and I'm frozen, Chapter 7]
+    - [I keep replaying what I said, Chapters 9 and 10]
+    - [I'm stuck on a choice, Chapter 8]
+    - ["My thoughts scare me, or I can't stop checking", Chapter 3]
+  tools:
+    - [5-Minute Grounding Protocol, Chapter 5, /tools/visual-timer/]
+    - [Overwhelm Triage and the One-Thing Rule, Chapter 7, /tools/adhd-planner/]
+    - [Rejection and shame spirals, Chapter 9, /tools/emotional-regulation-worksheet/]
+    - [Money spirals, Chapter 11, /tools/adhd-budget-template/]
+    - [Low-Input Reset, Chapter 13, /tools/sensory-checklist/]
+
+adhd-eating-reset:
+  start:
+    - [It's 4 p.m. and I haven't eaten, Chapter 5]
+    - [I'm hungry and I can't decide what to eat, Chapter 6]
+    - [I forget to eat all day, Chapter 8]
+    - [I take ADHD medication and my appetite goes, Chapter 9]
+    - [I eat when I'm not hungry and then feel awful, "Chapter 7, then Chapter 4"]
+    - ["Eating feels out of control, scary or secret", Chapter 4 first]
+  tools:
+    - [Food Rescue and Food Funnel, Chapters 5 and 6, /tools/what-can-i-eat/]
+    - [Four-by-Four Menu and Grocery Template, Chapter 15, /tools/adhd-meal-planner/]
+    - [Four-Needs Check, Chapter 7, /tools/dopamine-menu/]
+    - [A kitchen that does the work, Chapter 12, /tools/adhd-cleaning-checklist/]
+
+adhd-decision-reset:
+  start:
+    - [I'm frozen right now, Chapter 7]
+    - [Small daily choices eat my day, "Chapter 4, then Chapter 13"]
+    - [I'm stuck on a purchase or lost in research, Chapters 5 and 9]
+    - [I'm facing a big life decision, "Chapter 3, then Chapter 6"]
+    - [The decision is about a relationship, Chapter 12]
+    - [I don't know which task to do first, Chapter 10]
+  tools:
+    - [2-Minute Pick, Chapter 4, /tools/visual-timer/]
+    - [What to eat, Chapter 8, /tools/what-can-i-eat/]
+    - [Shopping and research spirals, Chapter 9, /tools/impulse-spending-checklist/]
+    - [Two-Task Rule, Chapter 10, /tools/task-initiation-worksheet/]
+    - [Decide Once, Chapter 13, /tools/adhd-meal-planner/]
+
+late-diagnosed-adhd-workbook:
+  start:
+    - ["I just found out, and I'm not sure what it means", Chapter 1]
+    - [I'm deciding about medication or therapy, Chapter 2]
+    - ["I can't start things, even things I care about", Chapter 3]
+    - ["I'm always late, or one appointment eats my day", Chapter 4]
+    - [My feelings hit hard and fast, Chapter 6]
+    - [I'm running on empty, Chapter 7]
+  tools:
+    - [Name the Wall and the Done Sentence, Chapter 3, /tools/task-initiation-worksheet/]
+    - [Time Reality Check, Chapter 4, /tools/visual-timer/]
+    - [Focus Week Planner, Chapter 4, /tools/adhd-planner/]
+    - [Boredom Menu, Chapter 5, /tools/dopamine-menu/]
+    - [Flood Plan, Chapter 6, /tools/emotional-regulation-worksheet/]
+    - [Boom-Bust Log, Chapter 7, /tools/spoon-planner/]
+    - [Work Friction Map, Chapter 9, /tools/executive-function-checklist/]
+
+late-diagnosed-autistic-workbook:
+  start:
+    - ["I just found out I'm autistic, or I'm still wondering", Chapter 1]
+    - ["Noise, light, crowds or clothes wear me out", Chapter 2]
+    - [I melt down or shut down and don't know why, Chapter 3]
+    - [I'm exhausted and losing skills I used to have, Chapter 4]
+    - [I'm worn out from pretending, Chapter 5]
+    - [I need changes at work or at the doctor's, Chapter 8]
+  tools:
+    - [Sensory Profile, Chapter 2, /tools/sensory-checklist/]
+    - [Overload Card, Chapter 3, /tools/communication-cards/]
+    - [Demand and Recovery Log, Chapter 4, /tools/spoon-planner/]
+    - [Low-Demand Plan, Chapter 4, /tools/autistic-burnout-recovery-planner/]
+    - [Landing after a hard day, Chapter 7, /tools/decompression-planner/]
+
+late-diagnosed-audhd-workbook:
+  start:
+    - [I want to understand what being both means, Chapter 1]
+    - [My routines either bore me or break me, Chapter 3]
+    - [It's too loud and I'm bored at the same time, Chapter 4]
+    - ["I can't start, or I can't stay with anything", Chapter 5]
+    - [I can't tell whether I'm upset or overloaded, Chapter 6]
+    - ["I want people around me, then need days to recover", Chapter 7]
+    - [I'm exhausted in a way rest doesn't fix, Chapter 9]
+  tools:
+    - [Menu Routine, Chapter 3, /tools/audhd-routine-planner/]
+    - ["Volume Up, Volume Down", Chapter 4, /tools/sensory-checklist/]
+    - [Volume Up ideas, Chapter 4, /tools/dopamine-menu/]
+    - [Stuck-or-Scattered Check, Chapter 5, /tools/task-initiation-worksheet/]
+    - [Flood-or-Overload Check, Chapter 6, /tools/emotional-regulation-worksheet/]
+    - [Two-Need Social Plan, Chapter 7, /tools/decompression-planner/]
+    - [Four-Week Energy Grid, Chapter 9, /tools/spoon-planner/]
+
+autism-masking-reset:
+  start:
+    - [I'm not sure I'm allowed to call myself autistic, Chapter 1]
+    - [I'm exhausted from pretending all day, Chapters 3 and 12]
+    - [I want to unmask but I'm scared, Chapters 4 and 5]
+    - [I want to tell someone I'm autistic, Chapter 7]
+    - [I need changes at work, Chapter 8]
+    - [I can't unmask where I am right now, Chapter 12]
+  tools:
+    - [What masking costs, Chapter 3, /tools/spoon-planner/]
+    - [Stim Reclamation, Chapter 6, /tools/sensory-checklist/]
+    - [Masking with doctors and in a crisis, Chapter 9, /tools/communication-cards/]
+    - [Masking Survival Kit, Chapter 12, /tools/decompression-planner/]
+
+adhd-burnout-recovery:
+  start:
+    - [I'm crashing right now, "Chapter 4, or the Crash Kit at the back"]
+    - [I can't tell if this is burnout or depression, Chapter 2]
+    - [It has been building and I keep saying I'm fine, Chapter 3]
+    - [I'm about to quit or I need time off, Chapter 8]
+    - [It keeps happening the same way, "Chapters 9 to 12, then 15"]
+  tools:
+    - [Flat-Day Protocol, Chapter 5, /tools/dopamine-menu/]
+    - [Minimum Viable Day, Chapter 6, /tools/adhd-planner/]
+    - [Social Battery, Chapter 7, /tools/decompression-planner/]
+    - [Bad-First-Draft Protocol, Chapter 10, /tools/visual-timer/]
+    - [Energy Budget, Chapter 14, /tools/spoon-planner/]
+    - [If you are autistic too, Chapter 13, /tools/autistic-burnout-recovery-planner/]
+
+adhd-medication-companion:
+  start:
+    - [Something feels seriously wrong, "The Don't-Wait Page, now"]
+    - [I'm about to start my first ADHD medicine, "Part One, then Part Two"]
+    - [My dose or medicine is changing, "Part Three, the next free Cycle Opener"]
+    - [I have an appointment tomorrow, Appointment Prep Page in your current cycle]
+    - [My pharmacy is out, "Part Five, Out-of-Stock Plan"]
+    - [It's been working for a while, "Part Four, Maintenance Months"]
+  tools:
+    - [Working Goals, Part Two, /tools/executive-function-checklist/]
+    - [Mood and big feelings in the logs, Part Three, /tools/emotional-regulation-worksheet/]
+    - [Appetite in the Daily Log, Part Three, /tools/what-can-i-eat/]

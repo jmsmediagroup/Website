@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page has-sheet">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>What can I eat <em>right now?</em></h1>
+      <p class="page-lede">
+        For when you're hungry and can't choose, or it's 4 p.m. and you forgot to eat. Say how much you can manage, and it gives you one thing at a time. No recipes, calories or meal plans.
+      </p>
+    </header>
+
+    <p class="we-care"><strong>Have diabetes and feeling shaky?</strong> It may be low blood sugar. Follow your plan for that first. If eating feels out of control, frightening or secret, <a href="https://jmstruijk.com/tools/what-can-i-eat/#getting-help" target="_blank" rel="noopener">there is better help than this page</a>.</p>
+
+    <p class="calc-privacy">Everything stays in your browser. Nothing you type is sent anywhere.</p>
+
+    <noscript><p class="calc-noscript">This tool needs JavaScript. Without it: set a timer for two minutes and ask three questions. Is there something I know I like? What is the easiest food here? What have I ordered before? Take the first answer.</p></noscript>
+
+    <div class="calc-layout">
+      <form class="calc-form" id="we-form" novalidate>
+        <fieldset class="calc-cat">
+          <legend>How is it right now?</legend>
+          <div class="ti-pills" id="we-now"></div>
+        </fieldset>
+        <fieldset class="calc-cat">
+          <legend>How much can you manage?</legend>
+          <div class="ti-pills" id="we-effort"></div>
+        </fieldset>
+        <fieldset class="calc-cat">
+          <legend>What could you face?</legend>
+          <p class="calc-blurb">Skip this if it's one question too many.</p>
+          <div class="ti-pills" id="we-feels"></div>
+        </fieldset>
+        <fieldset class="calc-cat">
+          <legend>Leave out</legend>
+          <p class="calc-blurb">A rough filter only. If you have an allergy, check the label as you always do.</p>
+          <div class="ti-pills" id="we-avoid"></div>
+        </fieldset>
+        <fieldset class="calc-cat">
+          <legend>Your own five</legend>
+          <p class="calc-blurb">Five foods you've eaten lately that were fine. Fill this in on a good day, and these come up first when you're stuck.</p>
+          <div class="we-five" id="we-five"></div>
+        </fieldset>
+        <div class="sub-actions">
+          <button type="button" id="we-print-blank">Print a blank fridge list</button>
+        </div>
+      </form>
+
+      <aside class="calc-results" aria-live="polite">
+        <div class="calc-results-inner">
+          <div class="calc-label" id="we-from">Something easy</div>
+          <p class="we-food" id="we-food"></p>
+          <p class="ti-meta" id="we-note"></p>
+          <button type="button" class="ti-timer" id="we-next">Not that. Something else</button>
+          <button type="button" class="ti-timer" id="we-timer">I'm eating: start 10 minutes</button>
+          <p class="ti-meta" id="we-timer-out" aria-live="off"></p>
+          <div class="calc-actions">
+            <button type="button" id="we-print">Print</button>
+            <button type="button" id="we-reset">Clear</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+    <section class="print-sheet" id="we-sheet" aria-hidden="true"></section>
+
+  </article>
+
+  <script src="/assets/what-can-i-eat.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>

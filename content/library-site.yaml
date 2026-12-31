@@ -29,7 +29,7 @@ groups:
         why: Monthly plans and weekly check-ins for the year after setup.
       - book: adhd-debt-payoff-workbook
         step: If you are in debt
-        why: Every debt on one page and a six-month payoff tracker. It shares many page designs with the planner, so most people need one or the other.
+        why: Every debt on one page, help with collectors, and one short Debt Day a month.
       - book: adhd-side-hustle
         step: If you want to earn more
         why: Choosing, pricing and running side work without letting it take every evening.
@@ -59,13 +59,13 @@ groups:
     path:
       - book: late-diagnosed-adhd-workbook
         step: Start here if ADHD
-        why: Making sense of the diagnosis, with write-in tools for focus, time and strong emotions.
+        why: Making sense of the diagnosis, an overview of treatment, and write-in tools for focus, time and strong emotions.
       - book: late-diagnosed-autistic-workbook
         step: Start here if autistic
-        why: Sensory needs, masking, autistic burnout and accommodations, in write-in form.
+        why: Sensory needs, overload, masking, autistic burnout and asking for changes, in write-in form.
       - book: late-diagnosed-audhd-workbook
         step: If you are both
-        why: What changes when you have both. Much of it also appears in the other two workbooks, so most readers need only one of the three.
+        why: What changes when you have both, and how to plan for the clashes.
       - book: autism-masking-reset
         step: Go deeper on masking
         why: What masking costs you, and where it may be safe to drop some of it.
@@ -82,7 +82,7 @@ groups:
         why: Spotting burnout early, getting through the crash and rebuilding your energy.
       - book: adhd-medication-companion
         step: Companion
-        why: Logs and appointment pages for starting or changing ADHD medication.
+        why: Logs, appointment pages and pharmacy help for starting or changing ADHD medication.
 
 map_note: >-
   Every book stands on its own. A book page suggests another book only when there is a reason to
@@ -94,7 +94,7 @@ related:
     - book: adhd-budget-workbook
       reason: The guided version, with one short task a day until a first budget is in place.
     - book: adhd-debt-payoff-workbook
-      reason: If debt is the biggest part of the problem, it puts every debt on one page and tracks each payment.
+      reason: If debt is the biggest part of the problem. It puts every debt on one page and covers what to do about collectors.
     - book: adhd-burnout-recovery
       reason: If money stress has become part of a wider crash in energy.
   adhd-budget-workbook:
@@ -111,12 +111,12 @@ related:
     - book: adhd-tax
       reason: Covers the everyday leaks, such as late fees and subscriptions, that often add to debt.
     - book: adhd-budget-planner
-      reason: Tracks a whole budget for twelve months. Many of its pages share designs with this workbook, so most readers need one or the other.
+      reason: For your everyday spending while this workbook handles the debt.
   adhd-budget-planner:
     - book: adhd-budget-workbook
       reason: If you have never set up a budget, the workbook walks you through the setup first.
     - book: adhd-debt-payoff-workbook
-      reason: If paying off debt matters more than tracking the whole budget. It reuses many of this planner's page designs.
+      reason: If debt is the main problem. It has its own plan, and you can use the two side by side.
   adhd-overthinking-reset:
     - book: adhd-decision-reset
       reason: When the loop is about a choice you can't make.
@@ -126,7 +126,7 @@ related:
     - book: adhd-decision-reset
       reason: Meal paralysis is partly a decision problem, and this book covers everyday choices in general.
     - book: adhd-medication-companion
-      reason: Its daily log has an appetite column, which helps if you want to raise appetite changes with your prescriber.
+      reason: Its daily log includes appetite, which helps if you want to raise changes with your prescriber.
   adhd-decision-reset:
     - book: adhd-overthinking-reset
       reason: When thinking about a choice turns into a loop that won't stop.
@@ -136,19 +136,19 @@ related:
     - book: adhd-medication-companion
       reason: If you are starting or adjusting medication, it gives you daily logs and pages to prepare for appointments.
     - book: late-diagnosed-audhd-workbook
-      reason: If you are autistic as well. It repeats much of this workbook, so choose one of the two.
+      reason: If you are autistic as well. It covers what changes when you have both.
     - book: adhd-burnout-recovery
       reason: If you found out after years of running on empty.
   late-diagnosed-autistic-workbook:
     - book: autism-masking-reset
       reason: Goes further into masking, what it costs and where you might drop some of it.
     - book: late-diagnosed-audhd-workbook
-      reason: If you have ADHD as well. About two thirds of this workbook's wording is also in that one, so choose one of the two.
+      reason: If you have ADHD as well. It covers what changes when you have both.
   late-diagnosed-audhd-workbook:
     - book: late-diagnosed-adhd-workbook
       reason: Goes further on attention, hyperfocus and big feelings, if the ADHD side matters most to you.
     - book: late-diagnosed-autistic-workbook
-      reason: Has whole parts on connection and on change and transitions, if the autistic side matters most.
+      reason: Goes further on sensory needs, overload, change and accommodations, if the autistic side matters most.
     - book: autism-masking-reset
       reason: The full guide to masking.
   autism-masking-reset:
@@ -165,6 +165,6 @@ related:
       reason: If you are adjusting medication while you recover, it helps you log what you notice for your prescriber.
   adhd-medication-companion:
     - book: late-diagnosed-adhd-workbook
-      reason: For making sense of the diagnosis itself, with tools for focus, time and strong emotions.
+      reason: For making sense of the diagnosis itself, with an overview of treatment options.
     - book: adhd-eating-reset
-      reason: If eating has become harder, for example forgetting meals or not knowing what to make.
+      reason: If eating has become harder. It has a chapter on eating on ADHD medication.

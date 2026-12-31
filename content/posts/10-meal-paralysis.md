@@ -57,7 +57,7 @@ Shrink the menu, hard. Pick four or five meals you can make nearly automatically
 
 People feel guilty about this. The guilt comes from a cultural idea that eating should be varied and interesting, which is a fine aspiration for people who are eating at all. To me, eating the same four dinners reliably is a better outcome than cooking something interesting twice a week and having cereal the other five nights.
 
-Keep food that requires nothing. Not as a nutritional strategy, as a floor. Things that can be eaten with no preparation, no decision, and no washing up, kept somewhere visible. On the worst days this is the difference between eating badly and not eating, and for me not eating makes everything else worse, including the capacity to make a better choice later.
+Keep food that requires nothing. Not as a nutritional strategy, as a floor. Things that can be eaten with no preparation, no decision, and no washing up, kept somewhere visible. On the worst days this is the difference between eating badly and not eating, and for me not eating makes everything else worse, including the capacity to make a better choice later. If you are at that point now, [What can I eat right now?](/tools/what-can-i-eat/) suggests one thing at a time.
 
 Eat on a schedule rather than on hunger, if your hunger signal is unreliable. An alarm is a cruder instrument than appetite and considerably more dependable. Eating something small at a fixed time helps me avoid the emergency-hunger state in which no good decision is available.
 

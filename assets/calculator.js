@@ -7,6 +7,7 @@
 
   const categories = JSON.parse(dataEl.textContent);
   const currency = document.getElementById('calc-currency');
+  const period = document.getElementById('calc-period');
   const out = {
     month: document.getElementById('calc-month'),
     year: document.getElementById('calc-year'),
@@ -47,13 +48,15 @@
   };
 
   function update() {
-    const state = { currency: currency.value, values: {} };
+    const state = { v: 2, currency: currency.value, period: period.value, values: {} };
+    const months = period.value === '3' ? 3 : 1;
     const totals = categories.map((cat) => {
       let sum = 0;
       form.querySelectorAll('[data-cat="' + cat.id + '"]').forEach((input) => {
         sum += amount(input);
         if (input.value !== '') state.values[input.name] = input.value;
       });
+      sum = sum / months;
       const sub = form.querySelector('[data-subtotal="' + cat.id + '"]');
       if (sub) sub.textContent = money(sum, 2);
       return { cat: cat, sum: sum };
@@ -78,7 +81,7 @@
         head.appendChild(el('span', 'calc-top-sum', money(t.sum, 0) + '/mo'));
         li.appendChild(head);
         li.appendChild(el('p', 'calc-top-tip', t.cat.tip));
-        const link = el('a', 'calc-top-link', 'Read more');
+        const link = el('a', 'calc-top-link', t.cat.link.startsWith('/tools/') ? 'Open the free tool' : 'Read more');
         link.href = t.cat.link;
         li.appendChild(link);
         list.appendChild(li);
@@ -90,6 +93,9 @@
 
   const saved = load();
   if (saved.currency) currency.value = saved.currency;
+  if (saved.period) period.value = saved.period;
+  // Until 31 Dec 2026 these three rows asked about something else, so an old amount would be wrong.
+  if (saved.values && saved.v !== 2) ['convenience-2', 'disorganisation-1', 'disorganisation-2'].forEach((k) => { delete saved.values[k]; });
   Object.entries(saved.values || {}).forEach(([name, value]) => {
     const input = form.elements[name];
     if (input) input.value = value;

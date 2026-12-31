@@ -1,50 +1,62 @@
 ---
 slug: adhd-burnout-recovery
 published: 2026-01-01
-pages: 178
+pages: 156
 tagline: Recognize the signs, stop the crash, and rebuild your energy
 seo_title: "ADHD Burnout Book: The ADHD Burnout Recovery Guide by J.M. Struijk"
-description: "A book on ADHD burnout for adults, by J.M. Struijk: a five-minute triage, burnout warning zones, and recovery and prevention plans built for ADHD brains."
+description: "A book on ADHD burnout for adults, by J.M. Struijk: a five-minute triage, how to tell burnout from depression, time off work, and a recovery plan."
 keywords: adhd burnout book, adhd burnout recovery, adhd exhaustion, adhd burnout signs, neurodivergent burnout recovery
 about: [adhd, executive-dysfunction]
 ---
 
-Standard burnout advice is rest, boundaries and self-care. It assumes a brain with steady energy and reliable executive function, which ADHD brains do not have. That is why the advice keeps failing.
+You sleep ten hours and wake up as flat as you were. A plan keeps forming in the back of your head: quit everything.
 
-This book treats ADHD burnout as a high-cost system that broke from running too long without enough maintenance, and gives you protocols built for that.
+This guide is for adults with ADHD who have run out of something and can't get it back by resting. "ADHD burnout" is not a medical diagnosis, and it can look a lot like depression, so the book helps you tell them apart early. The tools are built to need very little willpower, because willpower is one of the first things burnout takes.
 
 ## Who it's for
 
-- You have been called lazy or told you were not applying yourself for as long as you can remember.
-- You have crashed, recovered, and crashed again, and you are tired of the cycle.
-- Standard burnout advice reads as though it was written for someone else.
-- You want something specific and honest about how your brain works.
+- You are crashing now and need to know what to do today.
+- You can't tell whether this is burnout or depression.
+- You keep saying you're fine, and it has been building for weeks.
+- You are about to quit your job, or you need time off.
+- You have recovered before, and it keeps coming back the same way.
+
+Many readers will be autistic as well, and the book is written with that in mind.
 
 ## What's inside
 
-- A five-minute triage you can do in bed when you are already crashing.
-- Yellow, orange and red burnout zones, and what to do at each level.
-- Recovery protocols for the three things the book sees failing in ADHD burnout: motivation, executive function and masking.
-- The four patterns that produce ADHD burnout: overcommitment, perfectionism, understimulation and hyperfocus crashes, with ways to interrupt each.
-- Energy management in place of time management.
-- Prevention systems that keep working once willpower runs out.
+- The 5-Minute Burnout Triage, which you can do in bed: four questions, three zones and five things to do today.
+- The Burnout-or-Depression Check, medical causes to ask a doctor about, and when to get help.
+- An Early Warning System for the signs you tend to miss.
+- The Flat-Day Protocol, the Minimum Viable Day and the Social Battery, for days when nothing feels worth doing or people are too much.
+- A chapter on work, money and time off in the US: the Before-You-Quit Check, doctor's notes, job-protected leave and accommodations in plain words.
+- The four patterns that bring burnout back: overcommitment, perfectionism, boredom and the hyperfocus crash.
+- A recovery plan in phases, an energy budget, and an Off-Ramp Protocol you write while you're well.
 
-The book is laid out for how you will actually arrive at it. If you are crashing right now, Chapter 4 has the five-minute triage. If you are noticing warning signs, start at Chapter 2. If you have recovered once and are crashing again, the middle of the book covers the patterns behind the cycle.
+At the back are twelve tool cards and seven worksheets, starting with a Crash Kit to tear out. Where the research is thin, the text says so.
+
+If you are crashing right now, go straight to Chapter 4. If you have a calm hour, read Chapters 1 to 3 first.
 
 ## Where it fits
 
-This is a standalone book. If you are autistic, [The Late-Diagnosed Autistic Workbook](/books/late-diagnosed-autistic-workbook/) covers autistic burnout alongside masking, and if you are both ADHD and autistic, [The Late-Diagnosed AuDHD Workbook](/books/late-diagnosed-audhd-workbook/) has a part on energy and burnout when you have both. The book says not to stop or change ADHD medication during burnout without talking to your prescriber first. If your medication seems to have stopped working, [The ADHD Medication Companion](/books/adhd-medication-companion/) helps you log what you notice and take it to your prescriber. The article on [autistic burnout, ADHD burnout and depression](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) explains how to tell them apart, and [hyperfocus without the crash](/blog/adhd-hyperfocus-without-burnout/) covers one of the four patterns.
+This is a standalone book. If you are autistic, [The Late-Diagnosed Autistic Workbook](/books/late-diagnosed-autistic-workbook/) has a chapter on autistic burnout, and [The Late-Diagnosed AuDHD Workbook](/books/late-diagnosed-audhd-workbook/) covers burnout when you have both. If money stress is part of it, [The ADHD Tax](/books/adhd-tax/) is the next book to open.
+
+The article on [autistic burnout, ADHD burnout and depression](/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) explains how they differ, and [hyperfocus without the crash](/blog/adhd-hyperfocus-without-burnout/) covers one of the four patterns.
 
 ## Common questions
 
-### Where should I start if I am burnt out right now?
+### Where should I start if I am burned out right now?
 
-Chapter 4, which is a five-minute triage designed to be done in bed. The rest can wait until you have some capacity back.
+Chapter 4. It is a five-minute triage you can do in bed. The rest can wait.
 
 ### Is ADHD burnout the same as depression?
 
-No, although they can overlap and occur together. If you have persistent low mood, have lost interest in things you used to enjoy, or are having thoughts of harming yourself, please speak to a doctor. If you are thinking about suicide, call or text 988 in the US, or find a [crisis line](/resources/#crisis) where you live. This book is not a substitute for that.
+No, although they can overlap. Chapter 2 has five questions that help separate them. If you have ongoing low mood, have lost interest in things you used to enjoy, or are having thoughts of harming yourself, please speak to a doctor. If you are thinking about suicide, call or text 988 in the US, or find a [crisis line](/resources/#crisis) where you live. A book is not a substitute for that.
 
-### Does it cover masking?
+### Does it help with taking time off work?
 
-Yes. Masking is one of the three failures the recovery protocols address, along with motivation and executive function.
+Chapter 8 explains doctor's notes, FMLA leave and ADA accommodations in plain words, with a one-page planner. It is written for the US. The scripts are samples and not legal advice.
+
+### How long does recovery take?
+
+It is uneven, and the book gives rough ranges by zone as a guide only. It also covers how to notice the next slide sooner.

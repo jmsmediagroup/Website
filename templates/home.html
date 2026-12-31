@@ -22,9 +22,21 @@
         <a class="btn" href="/start/">Find where to start</a>
         <a class="btn btn-ghost" href="/books/">Browse the library</a>
       </div>
-      <p class="hero-note">New here? <a class="textlink" href="/toolkit/">The free toolkit</a> has six printable one-page tools for hard weeks.</p>
+      <p class="hero-note">Already have a book? <a class="textlink" href="/toolkit/#worksheets">Print its worksheets</a>, free and without signing up.</p>
     </div>
     <div class="hero-shelf" aria-label="Three of the books">{covers}</div>
+  </section>
+
+  <section class="section" aria-labelledby="sit-h">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Start here</span>
+        <h2 id="sit-h">What would help you right now?</h2>
+        <p>Pick the closest. Each one leads to what to read first, any free tool that helps, and the book that goes further.</p>
+      </div>
+      <a class="textlink arrow" href="/start/">All situations</a>
+    </div>
+    <div class="situations">{situations}</div>
   </section>
 
   <section class="section" aria-labelledby="groups-h">
@@ -38,24 +50,13 @@
     <div class="groups">{groups}</div>
   </section>
 
-  <section class="section" aria-labelledby="sit-h">
-    <div class="section-head">
-      <div>
-        <span class="eyebrow">Start here</span>
-        <h2 id="sit-h">What is costing you the most right now?</h2>
-        <p>Pick the closest. Each one leads to what to read first, any free tool that helps, and the book that goes further.</p>
-      </div>
-      <a class="textlink arrow" href="/start/">All situations</a>
-    </div>
-    <div class="situations">{situations}</div>
-  </section>
-
   <section class="section split" aria-label="Free things">
     <div class="panel">
       <span class="eyebrow">Free, no sign-up</span>
       <h2>Tools that do the boring part</h2>
       <p>Each one runs in your browser, and nothing you type is sent anywhere.</p>
       <ul class="tool-list">{tools}</ul>
+      <p style="margin-top:18px"><a class="textlink arrow" href="/tools/">All {tool_count} free tools</a></p>
     </div>
     <div class="panel panel-dark" id="toolkit">
       <span class="eyebrow">Free by email</span>

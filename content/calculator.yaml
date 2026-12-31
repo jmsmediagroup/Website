@@ -3,49 +3,49 @@
 # Chapter 1 of The ADHD Tax, so the tool and the book give the same answer.
 
 - id: forgetfulness
-  name: Forgetfulness tax
+  name: Forgetting tax
   blurb: Money paid for things you stopped using but never stopped paying for.
   items: [Unused subscriptions, Forgotten memberships, Auto-renewals you don't use]
-  tip: One pass through your card statement, cancelling everything you cannot justify, beats any resolution to stay on top of it.
-  link: /blog/adhd-tax-what-it-costs/
+  tip: List every recurring charge once and mark each one keep or cancel. The free subscription audit does the adding up.
+  link: /tools/subscription-audit/
 
 - id: time-blindness
-  name: Time blindness tax
+  name: Late tax
   blurb: Penalties for paying, returning or arriving late, and paying extra to make up time.
   items: [Late fees on bills and cards, Overdraft fees, Parking tickets and meters, Rush shipping and expedited services, Other time-related penalties]
   tip: Put every recurring bill on autopay. It turns a monthly memory task into a one-time setup task.
   link: /blog/adhd-time-blindness/
 
 - id: impulse
-  name: Impulse purchase tax
+  name: Impulse tax
   blurb: Spending driven by stimulation or relief rather than by wanting the thing.
-  items: [Online shopping on non-essentials, In-app purchases, Treat-yourself spending, Hobby supplies you don't use]
+  items: [Online shopping on non-essentials, In-app purchases, Treat-yourself spending]
   tip: Take saved card details off the two or three sites where most of this happens. A few seconds of friction outlasts many impulses.
-  link: /blog/why-adhd-brains-overspend/
+  link: /tools/impulse-spending-checklist/
 
 - id: disorganisation
-  name: Disorganisation tax
+  name: Duplicate tax
   blurb: Buying things you already own because you cannot find them.
-  items: [Duplicate purchases, Replacement items, Lost-item replacements]
+  items: [Things bought twice because you couldn't find the first one, Replacing things you lost, Groceries you already had]
   tip: The fix is usually storage, not willpower. Give the things you keep losing a fixed home.
   link: /blog/adhd-tax-what-it-costs/
 
 - id: convenience
   name: Convenience tax
   blurb: Paying extra because the cheaper option had too many steps on a low-energy day.
-  items: [Food delivery fees and tips, Grocery delivery, Express shipping, Convenience store markups, Ride-sharing instead of a cheaper option]
+  items: [Food delivery fees and tips, Grocery delivery, Pre-cut or ready-made food, Convenience store markups, Ride-sharing instead of a cheaper option]
   tip: Some of this is a reasonable trade. The part worth fixing is what you pay daily because the cheaper route was never set up.
   link: /blog/adhd-meal-paralysis-forgetting-to-eat/
 
 - id: avoidance
   name: Avoidance tax
   blurb: What it costs to not open the letter, not make the call, not do the form.
-  items: [Penalties from avoided tasks, Extra interest and fees, Missed savings or rebates]
+  items: [Penalties for forms or tasks you put off, Interest on a balance you haven't looked at, Refunds or rebates never claimed]
   tip: The pile is almost always worse than its contents. Open everything in one sitting, ideally with someone else in the room.
   link: /blog/adhd-debt-and-payoff-plans/
 
 - id: hyperfocus
-  name: Hyperfocus tax
+  name: New-interest tax
   blurb: Money spent during bursts of intense interest that faded.
   items: [New hobby supplies, Abandoned project costs, Courses and training not completed]
   tip: Put a waiting period on anything bought for a brand-new interest. If it still matters in two weeks, buy it then.

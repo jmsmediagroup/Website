@@ -5,15 +5,19 @@ Five free templates in the J.M. Struijk Notion workspace, published to the web o
 
 | Template | Public link |
 | --- | --- |
-| ADHD Budget Template | https://ossified-gong-078.notion.site/ADHD-Budget-Template-44799721246f80b58086fe6e38de3fd9 |
-| ADHD Cleaning Checklist | https://ossified-gong-078.notion.site/ADHD-Cleaning-Checklist-44799721246f80f7b628fdb7d6edf337 |
-| Dopamine Menu Template | https://ossified-gong-078.notion.site/Dopamine-Menu-Template-44799721246f80469540feacc9fd49c2 |
-| ADHD Meal Planner | https://ossified-gong-078.notion.site/ADHD-Meal-Planner-44799721246f80e8a911d894ca3f8285 |
-| ADHD Planner | https://ossified-gong-078.notion.site/ADHD-Planner-44799721246f800db37bd68a54087b0f |
+| ADHD Budget Template | https://jmstruijk.notion.site/ADHD-Budget-Template-44799721246f80b58086fe6e38de3fd9 |
+| ADHD Cleaning Checklist | https://jmstruijk.notion.site/ADHD-Cleaning-Checklist-44799721246f80f7b628fdb7d6edf337 |
+| Dopamine Menu Template | https://jmstruijk.notion.site/Dopamine-Menu-Template-44799721246f80469540feacc9fd49c2 |
+| ADHD Meal Planner | https://jmstruijk.notion.site/ADHD-Meal-Planner-44799721246f80e8a911d894ca3f8285 |
+| ADHD Planner | https://jmstruijk.notion.site/ADHD-Planner-44799721246f800db37bd68a54087b0f |
 
 - `make_pages.py` writes the Markdown from the site's own content; `budget.md` is written by hand.
 - Each page is pasted into Notion as Markdown. Cleaning jobs, the dopamine menu and the budget tables were then
   turned into databases by hand, so later changes are made in Notion, not by pasting again.
 - Empty to-dos paste as a literal "[ ]" and have to be cleared by hand.
 - Links to the site carry `utm_source=notion&utm_medium=template`.
-- Not in Notion's template gallery yet. Biweekly budget and debt payoff were left out: Notion handles the sums badly.
+- Submitted to the Notion Marketplace on 2026-12-31 (free, creator profile J.M. Struijk): ADHD Budget Planner, ADHD Cleaning
+  Checklist, Dopamine Menu, ADHD Meal Planner, ADHD Daily and Weekly Planner. Status is at app.notion.com/profile/templates and
+  Notion emails on approval; it publishes no review time. Texts are in `listings.py`, pictures in `images/`.
+- The workspace address changed from ossified-gong-078 to jmstruijk.notion.site on 2026-12-31.
+- Biweekly budget and debt payoff were left out: Notion handles the sums badly.

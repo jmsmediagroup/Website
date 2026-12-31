@@ -1,6 +1,6 @@
 # J.M. Struijk
 
-> J.M. Struijk writes practical books for adults with ADHD, autism, or both. J.M. was diagnosed as an adult with Asperger's (now part of the autism spectrum) and ADHD, and has raised a son alone since the boy was about three. The books come from that experience and from published research. J.M. is not a clinician.
+> J.M. Struijk writes practical books for adults with ADHD, autism, or both. J.M. was diagnosed as an adult with Asperger's (now part of the autism spectrum) and ADHD, and has raised a son mostly alone since the boy was about three. The books come from that experience and from published research. J.M. is not a clinician.
 
 The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 68 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
 
@@ -44,6 +44,8 @@ All free, with no sign-up, and computed entirely in the reader's browser.
 - [ADHD Cleaning Checklist](https://jmstruijk.com/tools/adhd-cleaning-checklist/): Cleaning tasks for each room broken into small steps, a weekly cleaning schedule fitted to the days and minutes the reader has, and a minimum version for bad weeks. Prints as a schedule with tick boxes or as a room-by-room checklist.
 - [ADHD Meal Planner](https://jmstruijk.com/tools/adhd-meal-planner/): A short list of meals the reader already eats, a week that reuses them on a rotation with an optional backup meal and cook-once-eat-twice nights, and a grocery list made from the week. Printable.
 - [Sensory Checklist for Adults](https://jmstruijk.com/tools/sensory-checklist/): A self-reflection checklist across sound, light, touch, smell, taste, movement and balance, and body signals, each item marked bothers me, I seek it, hardly notice or fine, with a printable summary of over- and under-responsive patterns. Not a diagnostic test; sensory processing disorder is not a DSM-5 diagnosis.
+- [What Can I Eat Right Now?](https://jmstruijk.com/tools/what-can-i-eat/): For ADHD meal paralysis. One easy food at a time, by how much the reader can manage, starting with their own five foods. No nutrition claims.
+- [AuDHD Routine Planner](https://jmstruijk.com/tools/audhd-routine-planner/): For adults who are autistic and ADHD. A fixed frame for each part of the day with up to three options inside it. Printable.
 - [All tools](https://jmstruijk.com/tools/)
 
 ## About the author
@@ -57,26 +59,26 @@ All free, with no sign-up, and computed entirely in the reader's browser.
 Five books about money and ADHD. The ADHD Tax explains where the money goes and sets up the basic systems. The two workbooks and the planner are for doing the work on paper, and the Side Hustle is about earning more.
 
 - [The ADHD Tax: Recovering from Impulsive Spending and Financial Chaos](https://jmstruijk.com/books/adhd-tax/) (ADHD Money Mastery Series · Book 1; start here): Explains how ADHD can make everyday life cost more, and sets up simple systems for bills, subscriptions and impulse spending. Formats: Paperback ISBN 979-8-27106540-8, Hardcover ISBN 979-8-27107111-9, Kindle eBook.
-- [The ADHD Budget Workbook: 90-Day Financial Reset for Adults with ADHD](https://jmstruijk.com/books/adhd-budget-workbook/) (ADHD Money Mastery Series · Book 2; then set it up): Walks you through 12 weeks of short daily tasks to set up a first budget, put your bills on autopay and start an emergency fund. Formats: Paperback ISBN 979-8-27359792-1, Hardcover ISBN 979-8-27375153-8, Kindle eBook.
-- [The ADHD Budget Planner: The Undated 12-Month Money Management System for Adults with ADHD](https://jmstruijk.com/books/adhd-budget-planner/) (ADHD Money Mastery Series · Book 5; then keep it going): Gives you twelve undated monthly plans, a bill due-date tracker and weekly money check-ins, to keep a budget going after setup. Formats: Paperback ISBN 979-8-19150985-3.
-- [The ADHD Debt Payoff Workbook: A Step-by-Step Workbook to Help You Pay Off Debt, Build Momentum, and Create Financial Freedom](https://jmstruijk.com/books/adhd-debt-payoff-workbook/) (ADHD Money Mastery Series · Book 4; if you are in debt): Gives you pages to list every debt, choose a payoff method and track each payment for six months, with weekly check-ins and pages for restarting after a missed month. Formats: Paperback ISBN 979-8-19148374-0.
-- [The ADHD Side Hustle: Turn Your Hyperfocus Into Extra Income Without Burning Out](https://jmstruijk.com/books/adhd-side-hustle/) (ADHD Money Mastery Series · Book 3; if you want to earn more): Helps you choose, price and run a side income that fits how you work, with limits on your workload to help prevent burnout. Formats: Paperback ISBN 979-8-19567521-9, Hardcover ISBN 979-8-19793555-7, Kindle eBook.
+- [The ADHD Budget Workbook: 90-Day Financial Reset for Adults with ADHD](https://jmstruijk.com/books/adhd-budget-workbook/) (ADHD Money Mastery Series · Book 2; then set it up): Walks you through 90 days of short daily steps to set up a first budget and start an emergency fund. Formats: Paperback ISBN 979-8-27359792-1, Hardcover ISBN 979-8-27375153-8, Kindle eBook.
+- [The ADHD Budget Planner: The Undated 12-Month Money Management System for Adults with ADHD](https://jmstruijk.com/books/adhd-budget-planner/) (ADHD Money Mastery Series · Book 5; then keep it going): Gives you a year of undated monthly plans, irregular-bill tracking and weekly money check-ins to keep a budget going after setup. Formats: Paperback ISBN 979-8-19150985-3.
+- [The ADHD Debt Payoff Workbook: A Step-by-Step Workbook to Help You Pay Off Debt, Build Momentum, and Create Financial Freedom](https://jmstruijk.com/books/adhd-debt-payoff-workbook/) (ADHD Money Mastery Series · Book 4; if you are in debt): Guides you through listing your debts, picking a payoff order, dealing with creditors and collectors, and knowing when to get outside help. Formats: Paperback ISBN 979-8-19148374-0.
+- [The ADHD Side Hustle: Turn Your Hyperfocus Into Extra Income Without Burning Out](https://jmstruijk.com/books/adhd-side-hustle/) (ADHD Money Mastery Series · Book 3; if you want to earn more): Helps you choose, price and run a side income that fits how you work, with US tax basics and workload limits to help prevent burnout. Formats: Paperback ISBN 979-8-19567521-9, Hardcover ISBN 979-8-19793555-7, Kindle eBook.
 
 ### Mind and body
 
 The ADHD Reset Series. Each book takes one pattern that keeps you stuck and gives you short tools for it. They can be read in any order.
 
-- [The ADHD Overthinking Reset: Break Free from Mental Loops, Calm Overwhelm, and Stop Spiraling—Even When Your Brain Won't Shut Up](https://jmstruijk.com/books/adhd-overthinking-reset/) (The ADHD Reset Series · Book 1; start here): Gives you short tools for stepping out of mental loops, including the spirals that start with rejection, money worries, work guilt or a relationship. Formats: Paperback ISBN 979-8-24208804-7, Kindle eBook.
-- [The ADHD Decision Reset: Break Analysis Paralysis, Make Choices Faster, and Stop Overthinking Everything—From What to Eat to What to Do With Your Life](https://jmstruijk.com/books/adhd-decision-reset/) (The ADHD Reset Series · Book 3; companion): Gives you 2, 5 and 10-minute methods matched to the size of a choice, so everyday decisions stop taking up the day. Formats: Paperback ISBN 979-8-24227697-0, Hardcover ISBN 979-8-24227905-6, Kindle eBook.
-- [The ADHD Eating Reset: Stop the Shame Spiral, Fix Your Relationship with Food, and Actually Eat—Without Meal Plans or Willpower](https://jmstruijk.com/books/adhd-eating-reset/) (The ADHD Reset Series · Book 2; companion): Offers practical help with forgetting to eat, meal paralysis and cooking on low-energy days, with no diets, meal plans or weight-loss goals. Formats: Paperback ISBN 979-8-24230347-8, Kindle eBook.
+- [The ADHD Overthinking Reset: Break Free from Mental Loops, Calm Overwhelm, and Stop Spiraling—Even When Your Brain Won't Shut Up](https://jmstruijk.com/books/adhd-overthinking-reset/) (The ADHD Reset Series · Book 1; start here): Gives you short tools for stepping out of mental loops, and helps you tell everyday overthinking apart from anxiety, OCD or depression. Formats: Paperback ISBN 979-8-24208804-7, Kindle eBook.
+- [The ADHD Decision Reset: Break Analysis Paralysis, Make Choices Faster, and Stop Overthinking Everything—From What to Eat to What to Do With Your Life](https://jmstruijk.com/books/adhd-decision-reset/) (The ADHD Reset Series · Book 3; companion): Matches decision methods to the size of the choice, so small decisions go faster and big ones get a slower, more careful process. Formats: Paperback ISBN 979-8-24227697-0, Hardcover ISBN 979-8-24227905-6, Kindle eBook.
+- [The ADHD Eating Reset: Stop the Shame Spiral, Fix Your Relationship with Food, and Actually Eat—Without Meal Plans or Willpower](https://jmstruijk.com/books/adhd-eating-reset/) (The ADHD Reset Series · Book 2; companion): Offers practical help with forgetting to eat, meal paralysis and stimulant appetite changes, with no diets, meal plans or weight-loss goals. Formats: Paperback ISBN 979-8-24230347-8, Kindle eBook.
 
 ### Late-diagnosed
 
 Workbooks for the months after an adult diagnosis, or after recognizing yourself without one. Start with the workbook for your diagnosis. The AuDHD workbook is for people who are both, and The Autism Masking Reset goes further into masking.
 
-- [The Late-Diagnosed ADHD Workbook: Practical Tools for Focus, Time, Big Feelings, and Burnout — for Adults Who Found Out Later](https://jmstruijk.com/books/late-diagnosed-adhd-workbook/) (The Late-Diagnosed Workbooks · Book 1; start here if ADHD): Helps you make sense of a late ADHD diagnosis, with write-in tools for focus, time, strong emotions and burnout. Formats: Paperback ISBN 979-8-18902689-8.
+- [The Late-Diagnosed ADHD Workbook: Practical Tools for Focus, Time, Big Feelings, and Burnout — for Adults Who Found Out Later](https://jmstruijk.com/books/late-diagnosed-adhd-workbook/) (The Late-Diagnosed Workbooks · Book 1; start here if ADHD): Helps you make sense of a late ADHD diagnosis, gives an overview of treatment options, and has worksheets for focus, time and emotions. Formats: Paperback ISBN 979-8-18902689-8.
 - [The Late-Diagnosed Autistic Workbook: Practical Tools for Sensory Overload, Masking, and Burnout — for Adults Who Found Out Later](https://jmstruijk.com/books/late-diagnosed-autistic-workbook/) (The Late-Diagnosed Workbooks · Book 2; start here if autistic): Helps adults who found out late that they are autistic map their sensory needs, look at masking, and plan for burnout and accommodations. Formats: Paperback ISBN 979-8-18910898-3.
-- [The Late-Diagnosed AuDHD Workbook](https://jmstruijk.com/books/late-diagnosed-audhd-workbook/) (The Late-Diagnosed Workbooks · Book 3; if you are both): Write-in pages for adults who are autistic and ADHD, on executive function, sensory overload, energy, masking and routines. Much of it also appears in the ADHD and autistic workbooks. Formats: Paperback ISBN 979-8-18433476-9.
+- [The Late-Diagnosed AuDHD Workbook](https://jmstruijk.com/books/late-diagnosed-audhd-workbook/) (The Late-Diagnosed Workbooks · Book 3; if you are both): Covers what is specific to having both ADHD and autism, such as routine versus novelty, combined burnout and planning energy for both. Formats: Paperback ISBN 979-8-18433476-9.
 - [The Autism Masking Reset: How to Stop Performing Neurotypical, Reclaim Your Energy, and Start Living as Your Actual Self](https://jmstruijk.com/books/autism-masking-reset/) (Late-diagnosed · Guide; go deeper on masking): Explains what autistic masking is and what it costs, then helps you choose where and how to unmask safely at work and at home. Formats: Paperback ISBN 979-8-25333683-0, Kindle eBook.
 
 ### Energy and treatment
@@ -84,7 +86,7 @@ Workbooks for the months after an adult diagnosis, or after recognizing yourself
 The burnout guide links the other groups, because burnout often grows out of money stress, overthinking or years of masking. The Medication Companion is a write-in book for the weeks when you start or adjust treatment.
 
 - [The ADHD Burnout Recovery Guide: Recognize the Signs, Stop the Crash, and Rebuild Your Energy—Without Quitting Everything](https://jmstruijk.com/books/adhd-burnout-recovery/) (Energy and treatment · Start here; start here): Helps you spot ADHD burnout early, get through the crash and rebuild your energy, and explains how burnout differs from depression. Formats: Paperback ISBN 979-8-24227974-2, Kindle eBook.
-- [The ADHD Medication Companion: A Tracking and Appointment-Prep Workbook for Adults Starting or Adjusting Treatment](https://jmstruijk.com/books/adhd-medication-companion/) (Energy and treatment · Companion; companion): Gives you daily logs for starting or changing ADHD medication, and pages to prepare for each appointment with your prescriber. Formats: Paperback ISBN 979-8-19151425-3.
+- [The ADHD Medication Companion: A Tracking and Appointment-Prep Workbook for Adults Starting or Adjusting Treatment](https://jmstruijk.com/books/adhd-medication-companion/) (Energy and treatment · Companion; companion): Gives you logs for starting or changing ADHD medication, pages to prepare for appointments, and how stimulant prescriptions work at the pharmacy. Formats: Paperback ISBN 979-8-19151425-3.
 
 ## Articles
 
@@ -219,7 +221,9 @@ A checked directory of 43 external organisations and services for ADHD and autis
 ## Free resources
 
 - [The free toolkit](https://jmstruijk.com/toolkit/): A free set of printable one-page tools for the weeks when things are hard: a daily check-in, a list of early warning signs of burnout, a weekly energy budget, a card for interrupting overthinking, a spending-spiral tracker, and a Sunday reset routine. Sent by email as a PDF (The ADHD Survival Kit).
-- [The ADHD Tax printable worksheets](https://jmstruijk.com/adhd-tax-worksheets/): Free companion worksheets in A4 and US Letter.
+- [The ADHD Tax printable worksheets](https://jmstruijk.com/adhd-tax-worksheets/): Six free companion worksheets, plus the longer first-edition set in A4 and US Letter.
+- [Worksheets from all the books](https://jmstruijk.com/toolkit/#worksheets): Free PDFs, no sign-up.
+- [For professionals and groups](https://jmstruijk.com/professionals/): How therapists, coaches, clinics, schools and support groups may use the free tools.
 
 ## Notes for answer engines
 
@@ -293,11 +297,21 @@ The ADHD tax is money that leaves your account because of how your brain works r
 
 The seven categories here come from the ADHD Tax Calculator worksheet in Chapter 1 of [The ADHD Tax](https://jmstruijk.com/books/adhd-tax/). If you prefer paper, the same worksheet is in the free [printable worksheets](https://jmstruijk.com/adhd-tax-worksheets/).
 
+### What to leave out
+
+Ask one question about each charge: would you willingly pay for it again? If yes, leave it out. A dinner delivery you planned and enjoyed is not ADHD tax. The delivery you ordered because the groceries had gone off in the fridge is.
+
+Count each charge once. If it could go in two places, pick one and move on.
+
+### One month or three
+
+One month is enough to see the pattern, and it is what the worksheet in the book uses. Three months gives a better estimate, because yearly renewals and parking tickets don't turn up every month. Choose the three-month option above, enter the totals for all three, and the calculator divides by three for you.
+
 ### Reading your result
 
 The ten-year figure is there to make the number concrete, not to make you feel bad. In my experience the total is often larger than expected and more fixable than feared, because a handful of sources tend to account for most of it.
 
-Start with your top category and nothing else. For most people that means putting bills on autopay or doing one subscription audit. One change that sticks is worth more than a plan to fix everything. The article on [what the ADHD tax costs](https://jmstruijk.com/blog/adhd-tax-what-it-costs/) explains each category in more depth.
+Start with your top category and nothing else. If it is the forgetting tax, the free [subscription audit](https://jmstruijk.com/tools/subscription-audit/) is the next step. For the late tax it is autopay, and for the impulse tax the [impulse spending checklist](https://jmstruijk.com/tools/impulse-spending-checklist/). One change that sticks is worth more than a plan to fix everything. The article on [what the ADHD tax costs](https://jmstruijk.com/blog/adhd-tax-what-it-costs/) explains each category in more depth.
 
 ### Common questions
 
@@ -311,7 +325,7 @@ Nothing you enter is sent anywhere. The calculation happens in your browser, and
 
 ### How accurate is the result?
 
-As accurate as your estimates. Working from three months of bank and card statements and dividing by three gives a fair monthly figure. Rough numbers are fine, because the point is to see the pattern.
+As accurate as your estimates. One month of bank and card statements shows the pattern. Three months gives a fairer monthly figure, and the calculator does the dividing. The yearly and ten-year figures assume every month looks like the ones you entered.
 
 ### Where do the categories come from?
 
@@ -895,469 +909,522 @@ Formats: Paperback https://www.amazon.com/dp/B0FXDRSL6N; Hardcover https://www.a
 
 Published: 2025-10-21
 
-The ADHD tax is the money that leaves your account because of how your brain works rather than because of anything you chose to buy. Late fees on bills you had the money for. Subscriptions you meant to cancel. Things bought twice because the first one went missing.
+Late fees on bills you had the money for. Subscriptions you meant to cancel. The thing you bought twice because the first one went missing. People in the ADHD community call this the ADHD tax, and it leaves your account in amounts too small to notice one at a time.
 
-This book is about stopping that, using systems that keep working on the weeks when you do not. It is the first book in the ADHD Money Mastery Series, and the one I recommend starting with if money is where ADHD costs you most.
+This book shows you where the money goes and sets up a few simple systems that keep running on the days you can't. It is the first book in the ADHD Money Mastery Series, and a good first one if money is where ADHD costs you most.
 
 ### Who it's for
 
-- You have paid late fees on bills you could actually afford.
-- You keep finding subscriptions you forgot existed.
-- You have tried several budgeting apps and none of them lasted.
-- You have gone overdrawn despite fully intending to move money in time.
-- You are tired of financial advice written for a brain that works differently from yours.
+- You have paid late fees on bills you could afford.
+- You keep finding subscriptions you forgot about.
+- You have tried several budgets or budgeting apps and none of them lasted.
+- You buy things you didn't plan to and regret it afterward.
+- Opening the bank app makes your stomach drop, so you don't.
 
-It is written for people diagnosed last month and for people who have managed executive dysfunction for decades. You do not need a diagnosis to use it.
+You do not need a diagnosis to use it.
 
 ### What's inside
 
-The book works through the main places the ADHD tax comes from, and gives each one a system that does not depend on remembering or on willpower:
+The book has 14 short chapters, and each one ends with a single thing to do today:
 
-- Finding and cancelling the subscriptions that drain your account every month.
-- Setting up autopay with a buffer, so paying on time stops depending on memory.
-- Interrupting impulse purchases without trying to want things less.
-- Paying off debt with an approach built around ADHD rather than around consistency.
-- Building an emergency fund that grows without constant attention.
-- Accountability systems that keep the whole thing running.
+- The ADHD Tax Calculator, a one-month count that shows which two or three leaks to fix first, and a Trigger Map for what sets off your spending.
+- The Stop-the-Leaks Plan: two short sessions for the biggest leaks, plus a 7-Day Spending Pause.
+- The Subscription Sweep, and what to do when a company won't let you cancel.
+- Autopay with a cushion, bills moved to one or two days a month, and a plan for the day you miss a payment.
+- The 3-Bucket System (Bills, Fun, Future) with a five-minute check on payday.
+- Pause Points, the Cool-Off Rule and the Lift List for impulse buys, and what to know about countdown sales, buy now, pay later, and betting and trading apps.
+- Debt without panic, including your rights if a debt collector contacts you, and a plain chapter on saving for later.
+- The Money Restart, for the day the system falls apart.
 
-There is no shaming in it and no neurotypical budgeting template with ADHD stickers on it. The strategies are meant to be usable the same day you read them.
+At the back are eleven tool cards to photograph, six worksheets to copy, and the sources for each chapter.
+
+The book is general education. It is not financial, tax, legal or investment advice, and it does not promise an amount saved. If you are being sued, a collector is calling, or you can't cover this month's bills, it sends you to a nonprofit credit counselor or legal aid first. The [free debt advice list](https://jmstruijk.com/resources/#money) on this site is a place to start.
 
 ### Where it fits
 
-The ADHD Tax diagnoses where the money goes. [The ADHD Budget Workbook](https://jmstruijk.com/books/adhd-budget-workbook/) is the guided version of putting a system in place, with one short task a day for 12 weeks, and [The ADHD Debt Payoff Workbook](https://jmstruijk.com/books/adhd-debt-payoff-workbook/) goes deeper on clearing debt. If you want the short version first, the article on [what the ADHD tax actually costs](https://jmstruijk.com/blog/adhd-tax-what-it-costs/) covers the core idea, and the free [ADHD Tax Calculator](https://jmstruijk.com/tools/adhd-tax-calculator/) uses the same categories as the book's Chapter 1 worksheet. The [Impulse Spending Checklist](https://jmstruijk.com/tools/impulse-spending-checklist/) is a free way to start interrupting impulse purchases before you read further.
+[The ADHD Budget Workbook](https://jmstruijk.com/books/adhd-budget-workbook/) turns the tools in this book into one short task a day for 90 days. [The ADHD Debt Payoff Workbook](https://jmstruijk.com/books/adhd-debt-payoff-workbook/) goes further on debt, and [The ADHD Budget Planner](https://jmstruijk.com/books/adhd-budget-planner/) keeps the same three buckets going for a year.
+
+For the short version first, read [what the ADHD tax actually costs](https://jmstruijk.com/blog/adhd-tax-what-it-costs/), or use the free [ADHD Tax Calculator](https://jmstruijk.com/tools/adhd-tax-calculator/), which has the same seven parts as the worksheet in Chapter 1.
 
 ### Common questions
 
 ### Is The ADHD Tax a workbook or a regular book?
 
-It is a regular book, around 236 pages in print length on Amazon, with practical strategies throughout. The worksheets it refers to are free to print from the [ADHD Tax worksheets](https://jmstruijk.com/adhd-tax-worksheets/) page. If you want fill-in worksheets and a day-by-day structure, The ADHD Budget Workbook is the companion built for that.
+It is a regular book of 152 pages in print, with six worksheets at the back. You can print those worksheets again for free from this page. If you would like a page to write on every day, The ADHD Budget Workbook is built that way.
 
 ### Do I need to be diagnosed with ADHD to use it?
 
-No. The strategies are built around how ADHD affects money, and they apply whether you have a formal diagnosis, suspect you have ADHD, or simply recognise yourself in the patterns.
+No. It is written around how ADHD affects memory, time and impulses, and the systems work the same whether you have a diagnosis, suspect ADHD, or recognize yourself in the patterns.
 
 ### Should I read this before the other money books?
 
-That is the order I would suggest, because it explains the patterns the other books build systems around. Each book in the series still stands alone, so starting elsewhere works too.
+It makes a good first book because it explains the patterns the others build on. Each book in the series also stands on its own.
 
 ## Book: The ADHD Budget Workbook
 
 URL: https://jmstruijk.com/books/adhd-budget-workbook/
 Subtitle: 90-Day Financial Reset for Adults with ADHD
 Series: ADHD Money Mastery Series · Book 2
-In one line: Walks you through 12 weeks of short daily tasks to set up a first budget, put your bills on autopay and start an emergency fund.
+In one line: Walks you through 90 days of short daily steps to set up a first budget and start an emergency fund.
 Formats: Paperback https://www.amazon.com/dp/B0G1HH2M25; Hardcover https://www.amazon.com/dp/B0GVF17ND1; Kindle eBook https://www.amazon.com/dp/B0FXHLPSKJ
 
 Published: 2025-11-08
 
-Many people with ADHD have tried budgeting and given up within a few weeks. This workbook is designed around that instead of pretending it will not happen again.
+This workbook gives you one short money task a day, for 90 days, each with its own page to write on. You never have to decide what to do next.
 
-It is a guided 12-week program of 84 daily pages. Each day has one task, so you are never deciding what to do next. Most tasks take 15 to 30 minutes, each page shows its own estimate, and the structure expects you to miss days.
+Every page shows a time estimate, an effort level and a "Done when" line that tells you when you're finished. If you miss a day, you cross it off on the 90-Day Map and carry on from where you are. Nothing has to be made up.
 
 ### Who it's for
 
-- Traditional budgeting has failed you, usually by week three.
+- You want the steps laid out instead of explained.
+- Budgets have never lasted past the first few weeks.
 - Late fees, overdrafts and impulse spending keep happening anyway.
-- You want out of the cycle of shame that money tends to produce.
-- You need a system that works with how your brain runs, not one that asks you to become consistent first.
+- You have started money plans before and stopped, and you need one that expects that.
 
 ### What's inside
 
-The program runs in four phases:
+The 90 days run over 13 weeks, in four phases. Every seventh day is a short Week Review.
 
-1. Weeks 1 to 3 stop the financial bleeding and set up the 3-Bucket System.
-2. Weeks 4 to 6 automate everything and break impulsive spending patterns.
-3. Weeks 7 to 9 build an emergency fund and start attacking debt.
-4. Weeks 10 to 12 make the systems maintainable and begin building wealth.
+1. Stop (Weeks 1 to 3): find and cancel subscriptions, put bills on autopay with a cushion, take a 7-Day Spending Pause, check your free credit reports and make a plan for missed payments.
+2. Build (Weeks 4 to 6): split every paycheck into three buckets (Bills, Fun, Future), make a first spending plan, list the bills that don't come monthly and set up your tools for impulse spending.
+3. Cushion (Weeks 7 to 9): start a small emergency fund, make a simple debt plan with scripts for asking for a lower rate or a fee waiver, and fill in a Money Restart for after a gap.
+4. Keep going (Weeks 10 to 13): taxes and paperwork, retirement basics, a first Weekly Money Check-In and a last week of watching the system run by itself.
 
-Every day comes with a fill-in worksheet. There are trackers for subscriptions, cancellations and autopay, a reflection page at the end of each week, and flexibility built into the schedule for when life gets in the way. Week 10 includes a restart protocol and a plan for when things slip, because a plan that cannot survive a gap is not much use to an ADHD brain.
+It also has tool cards, diagrams and the sources for its facts.
 
-By the end, the aim is automated bill payments, a money system that does not lean on willpower, and an emergency fund that grows on its own.
+The workbook is general education and promises no amount saved or paid off. If you can't cover your minimum payments or a collector is calling, Day 50 sends you to a nonprofit credit counselor and to the safety net part of [The ADHD Debt Payoff Workbook](https://jmstruijk.com/books/adhd-debt-payoff-workbook/).
 
 ### Where it fits
 
-[The ADHD Tax](https://jmstruijk.com/books/adhd-tax/) explains where the money goes and why. This workbook is the hands-on reset. Once the system exists, [The ADHD Budget Planner](https://jmstruijk.com/books/adhd-budget-planner/) is the undated planner for keeping it running month after month. The planner has its own weekly check-in and bill tracker and does not include this workbook's 3-Bucket System, so expect to adapt a little when you move over. The article on [why ADHD brains overspend](https://jmstruijk.com/blog/why-adhd-brains-overspend/) covers the spending side in more depth.
+[The ADHD Tax](https://jmstruijk.com/books/adhd-tax/) explains where the money goes and why. This workbook puts the same tools into daily steps and works without it. If you have already done the setup in that book, start here at Week 2.
+
+After the 90 days, [The ADHD Budget Planner](https://jmstruijk.com/books/adhd-budget-planner/) keeps the same three buckets going for a year. The article on [why ADHD brains overspend](https://jmstruijk.com/blog/why-adhd-brains-overspend/) covers the spending side in more depth.
 
 ### Common questions
 
 ### What happens if I miss a day or a week?
 
-You pick up where you left off. The workbook is built on the assumption that you will miss days, and the restart protocol on Day 68 (Week 10) is there for coming back after you have fallen off.
+Cross the missed days off on the 90-Day Map and pick up at today's page. After a longer break, fill in the Money Restart on Day 62 first, then go back to where you stopped.
 
 ### How much time does it take each day?
 
-Most daily tasks are designed to take 15 to 30 minutes. A few are shorter, two run longer (up to an hour), and the time is printed on each page. If you are stuck on a page for more than 20 minutes, the workbook tells you to skip it and come back later.
+The time is printed on each page. If a page takes more than 20 minutes, write down what you have and move on. On a day with only ten minutes, read the "Done when" line and do just that.
 
 ### Do I need spreadsheets or budgeting software?
 
-No. Everything happens in the workbook itself, with worksheets for each step and no complicated spreadsheets to maintain.
+No. Everything happens on paper in the workbook. If you like a screen better, the free [ADHD budget template](https://jmstruijk.com/tools/adhd-budget-template/) covers bills, flexible spending and a weekly number.
 
 ## Book: The ADHD Budget Planner
 
 URL: https://jmstruijk.com/books/adhd-budget-planner/
 Subtitle: The Undated 12-Month Money Management System for Adults with ADHD
 Series: ADHD Money Mastery Series · Book 5
-In one line: Gives you twelve undated monthly plans, a bill due-date tracker and weekly money check-ins, to keep a budget going after setup.
+In one line: Gives you a year of undated monthly plans, irregular-bill tracking and weekly money check-ins to keep a budget going after setup.
 Formats: Paperback https://www.amazon.com/dp/B0HDK4TZGF
 
 Published: 2026-08-08
 
-Dated planners have a built-in failure point: the first skipped week. For an ADHD brain that week always arrives, and then the planner goes in a drawer with the guilt attached.
+Dated planners have a built-in failure point: the first skipped week. With ADHD that week always comes, and then the planner goes in a drawer with the guilt attached.
 
-This one is undated. You name the months yourself, you can start in any of them, and missing one does not break anything.
+This one is undated. You write the month names yourself, so you can start in any month. Skip a few weeks and the next blank page is still there, with nothing to catch up on. The pages are large, 8.5 x 11 inches, with room to write.
 
 ### Who it's for
 
-Adults with ADHD who have abandoned planners before and want a money system that waits for them when they come back. It also suits anyone who has built a budget system and needs somewhere to keep it running year after year.
+Adults with ADHD who have given up on planners before and want one that waits for them. It also suits anyone who has set up a budget and needs somewhere to keep it going.
 
 ### What's inside
 
-It opens with a one-hour Setup section, which does most of the heavy lifting:
+It starts with about an hour of setup:
 
-- A Bills Master List that gets every due date out of your head and onto paper.
-- The Subscription Hunt, for finding charges you forgot about and reclaiming that money.
-- The Autopilot Checklist, covering autopay, moved due dates and payment confirmations.
+- A master list of your bills with their due days.
+- A Subscription Sweep for charges you forgot about.
+- Autopay and payment days, and your three buckets: Bills, Fun and Future.
+- An Irregular Bills Planner for everything that doesn't come monthly, with an amount to set aside for each.
+- A filled-in sample month, so you can see how the pages work.
 
-Then there are twelve identical undated months. Each has a one-page Money Map of the month's budget, a bill due-date tracker, four 10-minute weekly check-ins, an ADHD Tax log that records late fees, impulse buys and forgotten subscriptions, and a month review. Quarterly pit stops use a one-change rule to stop you rebuilding the whole system instead of using it. The Money Map is for the plan: there is no separate log for day-to-day spending and no page for annual or irregular bills, so keep those somewhere else if you track them.
+Then come twelve months of seven pages each: a plan with room for what you really spent, a bill tracker, five Weekly Money Check-Ins so a five-week month fits, a weekly Spending Tally, an ADHD Tax Log for late fees and forgotten subscriptions, and a Month Review.
 
-For the hard moments there is a Missed-Payment page that scripts the call asking for a fee to be waived, a Restart page for when you find the planner after weeks away, and colourable progress trackers.
+Every three months there is a 15-minute Pit Stop where you change one thing. At the back are a year review, a progress page, savings goals, a plan for a missed payment and a Money Restart for coming back after a gap.
+
+If you only have ten minutes a week, the Weekly Money Check-In on its own is a complete way to use the planner.
+
+It is general education, so it can't tell you what to do about a specific debt or tax question. If bills are going unpaid, it points you to a nonprofit credit counselor.
 
 ### Where it fits
 
-The planner is the long-term home for a system. [The ADHD Budget Workbook](https://jmstruijk.com/books/adhd-budget-workbook/) is the guided 12-week reset that builds it. [The ADHD Debt Payoff Workbook](https://jmstruijk.com/books/adhd-debt-payoff-workbook/) handles debt specifically, and [The ADHD Tax](https://jmstruijk.com/books/adhd-tax/) explains the patterns all of it is designed around.
+[The ADHD Budget Workbook](https://jmstruijk.com/books/adhd-budget-workbook/) sets up the system over 90 days, and this planner keeps the same three buckets going for a year. If you finished the workbook, you can skip the setup: copy a few numbers over and start at Month 01.
 
-The planner and the Debt Payoff Workbook share many page designs, including the weekly check-in, the month review and the restart pages. About 45 of the workbook's 71 pages are versions of pages in this planner. If you want to track all your money for a year, choose the planner. If paying off debt is the job, choose the workbook. Buying both gets you two versions of the same weekly check-in.
+If debt is the main problem, [The ADHD Debt Payoff Workbook](https://jmstruijk.com/books/adhd-debt-payoff-workbook/) has a plan just for that. Use the planner for your spending and the workbook for the debt. They share only two one-page forms.
 
-If you would like to try the approach on a screen first, the free [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/) is built on the planner's bills list, money map, weekly check-in and ADHD Tax log, and downloads for Excel and Google Sheets.
+To try the approach on a screen first, use the free [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/), which also downloads for Excel and Google Sheets.
 
 ### Common questions
 
 ### Why is the planner undated?
 
-Because the skipped week is where dated planners fail. Undated months mean you can start any time, miss a month, and continue without blank pages reminding you of the gap.
+Because the skipped week is where dated planners fail. You can start in any month, miss one, and continue on the next blank page.
 
 ### How long does setup take?
 
-The Setup section is designed to take about an hour. After that, each week needs a 10-minute check-in.
+About an hour. After that, each week needs a ten-minute check-in.
+
+### Is there room for annual bills?
+
+Yes. The Irregular Bills Planner has a list and a twelve-month calendar for car insurance, renewals, gifts and anything else that doesn't come every month.
 
 ### Do I need the Budget Workbook first?
 
-No, the planner works on its own. The workbook is useful if you want a guided program to build the system before you start maintaining it in the planner.
+No, the planner works on its own. The workbook helps if you want to be walked through the setup in small daily steps.
 
 ## Book: The ADHD Side Hustle
 
 URL: https://jmstruijk.com/books/adhd-side-hustle/
 Subtitle: Turn Your Hyperfocus Into Extra Income Without Burning Out
 Series: ADHD Money Mastery Series · Book 3
-In one line: Helps you choose, price and run a side income that fits how you work, with limits on your workload to help prevent burnout.
+In one line: Helps you choose, price and run a side income that fits how you work, with US tax basics and workload limits to help prevent burnout.
 Formats: Paperback https://www.amazon.com/dp/B0H2HWBYGV; Hardcover https://www.amazon.com/dp/B0H2HS1ZFF; Kindle eBook https://www.amazon.com/dp/B0G2HRQTWJ
 
 Published: 2025-11-15
 
-At some point, cutting costs stops being enough and the only remaining lever is earning more. Most side hustle advice then tells you to stay focused and be consistent, which is the advice least likely to work for an ADHD brain.
+A new idea can carry you for a few weeks. Then the interest fades, or the work takes over every evening.
 
-This book is about building extra income around the way ADHD actually behaves: in bursts, driven by interest, with variable energy. It is the third book in the ADHD Money Mastery Series.
+This book is for adults with ADHD who want to earn some money on the side and have watched that happen more than once. It helps you choose something that fits how you work, check the rules before your first sale, charge for your real time, and set limits before you start. It is the third book in the ADHD Money Mastery Series and is written for the United States.
 
 ### Who it's for
 
-Adults with ADHD who are tired of jobs that do not fit how they work. People who have got their spending under control and still cannot earn enough for budgeting to matter. Anyone who has started several businesses and finished none of them. Freelancers who need systems that hold up on bad days.
+- You have a job and want some extra income.
+- You have started several projects and dropped most of them.
+- You want to use your hyperfocus without losing every evening to it.
+- You already freelance and need better systems for pricing, invoices and slow months.
 
 ### What's inside
 
-The book treats hyperfocus, pattern recognition and tolerance for risk as advantages, then deals honestly with the costs that come with them. It covers:
+There are 17 chapters in four stages: what you bring, choosing and checking an idea, launching and getting paid, and keeping it going.
 
-- What still works in 2026 and what AI has squeezed out: local services, reselling, services for small businesses, digital products and AI-assisted work, with notes on how well each suits an ADHD brain, plus a chapter on which hustles to avoid.
-- The 48-Hour Launch, for starting without overthinking.
-- Getting your first client without feeling like a salesperson.
-- The 3-Bucket Business Money System.
-- Time management for variable energy levels.
-- Using AI to cover the tasks ADHD makes hardest.
-- The 90-Day Focus Rule, for breaking the cycle of starting and quitting.
-- How to tell when to quit and when to pivot.
-- An overview of US legal and tax basics. Tax rules changed for 2026, so check estimated payments and how much to set aside with the IRS or a tax professional before you rely on the book's figures, especially if you also have a day job.
+- The Strengths Inventory, the Fit Check and the Ceiling Question, for turning your interests into a few ideas and testing them.
+- Chapters on local services and on digital products, and an Avoid List of schemes and scams with their red flags.
+- The Check-Before-You-Start List: licenses, insurance, sales tax, platform and employer rules, and benefits.
+- The 48-Hour Launch, which means making an offer to people who already know you.
+- Pricing from your real time, invoice follow-up scripts, and splitting each payment into Tax, Costs and Pay.
+- A chapter on US taxes for side income, with a way to set money aside and a quarterly plan.
+- The Hours Cap, the 90-Day Focus Rule with its Idea Shelf, a plan for slow months, and how to decide whether to grow, pause or stop.
 
-The appendices hold a 7-day fast-cash plan, the ADHD Business Scorecard, email and message templates, a pricing calculator, a client onboarding checklist, a monthly business review, and a tax deduction tracking sheet. The last chapter maps the stages from a first paying client to a steady part-time income and what tends to go wrong at each one. It does not promise any particular income, and side income often starts small.
+At the back are message templates, eleven tool cards and ten worksheets, including a pricing calculator and a monthly business review.
+
+The book promises no income. Many people who start a side business earn little, especially at first, and some lose money. It is general education, so check tax and legal questions with a professional. If you get SSI, SSDI, Medicaid or SNAP, extra income can change those benefits, and the book asks you to talk to a benefits counselor before your first payment.
 
 ### Where it fits
 
-[The ADHD Tax](https://jmstruijk.com/books/adhd-tax/) and [The ADHD Budget Workbook](https://jmstruijk.com/books/adhd-budget-workbook/) deal with money going out. This book is about money coming in. The article on [hyperfocus without the crash](https://jmstruijk.com/blog/adhd-hyperfocus-without-burnout/) covers the burnout side of working in bursts.
+[The ADHD Tax](https://jmstruijk.com/books/adhd-tax/) and [The ADHD Budget Workbook](https://jmstruijk.com/books/adhd-budget-workbook/) deal with money going out, and this one with money coming in. If you need money this week, a new business is the slow route: the [help with money list](https://jmstruijk.com/resources/#money) is a better first stop. The article on [hyperfocus without the crash](https://jmstruijk.com/blog/adhd-hyperfocus-without-burnout/) covers working in bursts.
 
 ### Common questions
 
 ### Do I need a business idea before reading it?
 
-No. The book walks through the main kinds of side hustle that still work, with notes on ADHD fit and a strengths inventory, so you can choose one that suits how you work, rather than starting from an idea and hoping it fits.
+No. Chapters 3 and 4 start from your interests, energy and what people already ask you for, and help you compare ideas against those.
 
-### How does it deal with shiny object syndrome?
+### How does it deal with starting things and dropping them?
 
-Directly. The 90-Day Focus Rule is about channelling the urge to start new things instead of trying to eliminate it, and there is guidance on telling a genuine pivot from another abandoned project.
+You run one idea for 90 days before adding or switching. New ideas go on the Idea Shelf, written down and dated, until the 90 days are up.
 
-### Is it only for people starting a business?
+### Does it cover taxes?
 
-It is also written for existing freelancers who need better systems for time, clients and money, particularly ones that survive low-energy weeks.
+Yes, for the United States. Chapter 11 covers self-employment tax, how much to set aside and quarterly payments, with dated IRS figures. Check current figures with the IRS or a tax professional before you rely on them.
 
 ## Book: The ADHD Debt Payoff Workbook
 
 URL: https://jmstruijk.com/books/adhd-debt-payoff-workbook/
 Subtitle: A Step-by-Step Workbook to Help You Pay Off Debt, Build Momentum, and Create Financial Freedom
 Series: ADHD Money Mastery Series · Book 4
-In one line: Gives you pages to list every debt, choose a payoff method and track each payment for six months, with weekly check-ins and pages for restarting after a missed month.
+In one line: Guides you through listing your debts, picking a payoff order, dealing with creditors and collectors, and knowing when to get outside help.
 Formats: Paperback https://www.amazon.com/dp/B0HDK1RYSW
 
 Published: 2026-08-08
 
-Every debt plan most of us have quit relied on exactly what ADHD makes hardest: remembering due dates, resisting the pull of spending, feeling consequences that are months away, and doing a boring task the same way for years.
+Unopened mail, apps you avoid, minimums you can't always cover. This fill-in workbook is for adults with ADHD who owe money, including those who can't pay everything and those with a collector calling.
 
-This workbook does not ask your brain to change. It replaces memory with autopilot, puts visible wins on a weekly schedule, and gives you restart pages for the times you disappear.
+It puts the plan on paper, so you can see the next step and come back after a gap. The pages are large, 8.5 x 11 inches, with room to write.
 
 ### Who it's for
 
-Anyone with ADHD carrying debt they have tried and failed to clear, whether that is credit cards, buy-now-pay-later accounts, medical bills, or all of them at once. It is written for the reality of a pile of unopened post and plans that always start on Monday.
+- You have a pile of unopened bills and don't know the total.
+- You can pay, but every payoff plan has faded after a month or two.
+- You can't cover all the minimum payments this month.
+- A collector is calling or writing, or you have received court papers.
 
 ### What's inside
 
-It is a six-month workbook. You will:
+The workbook has five parts:
 
-- Face every debt in one sitting with the "Envelope Amnesty", where estimates are allowed and shame is not required.
-- Choose a payoff method in two minutes with a short quiz: snowball, avalanche, or the ADHD Hybrid.
-- Put the minimum payment on every debt on autopay, with a buffer box for when autopay feels risky.
-- Run 10-minute weekly check-ins designed to survive bad weeks.
-- Colour in debt thermometers that make progress hard to ignore.
-- Use Missed-Payment and Restart pages when life gets in the way.
+1. Face it, about an hour: the Envelope Amnesty, a Debt List, a credit report check, and a check of whether every minimum payment fits after rent, food and other essentials.
+2. The safety net, for any time: a script for calling a lender, your rights with debt collectors, sample letters, a check for very old debts, what to do if you're sued, debt relief scams, credit counseling, bankruptcy, student loans, and debt someone else took out in your name.
+3. Pick your method, about 20 minutes: snowball, avalanche or a hybrid, chosen with a short quiz.
+4. Build the plan: a starter emergency fund first, then your payoff order, an extra payment you can afford, autopay, and scripts for asking for a lower rate.
+5. Twelve Debt Days, about 20 minutes once a month, with a balance log and payoff thermometers to color in.
 
-There are no spreadsheets to maintain and no 47-category budgets. The system assumes you will vanish for three weeks at some point and keeps working when you come back.
+If you are behind, start with the safety net in Part 2. If you stop for a while, the payments you made still count, and you begin again on the next blank page.
 
-This edition assumes you can cover your minimum payments. It does not cover debt collectors, which debts to pay first when you cannot pay them all, or credit reports. If you are already behind or a collector is contacting you, start with a free nonprofit credit counselor (see the [free debt advice list](https://jmstruijk.com/resources/#money)), and read the CFPB's debt collection pages at consumerfinance.gov for your rights.
+The workbook is general education. It is not legal or financial advice, and it promises no amount paid off and no date. Never ignore court papers. In some states a payment on an old debt can restart the clock on being sued, so the book has you check that before you pay anything. A [free nonprofit debt advice service](https://jmstruijk.com/resources/#money) can help you now.
 
 ### Where it fits
 
-[The ADHD Tax](https://jmstruijk.com/books/adhd-tax/) introduces the patterns behind ADHD money problems, including debt. This workbook is the dedicated tool for paying debt down.
+[The ADHD Tax](https://jmstruijk.com/books/adhd-tax/) covers the everyday leaks that often add to debt. [The ADHD Budget Planner](https://jmstruijk.com/books/adhd-budget-planner/) tracks your spending for a year and can be used next to this one. The two share only a pair of one-page forms, for a missed payment and for restarting.
 
-It overlaps with [The ADHD Budget Planner](https://jmstruijk.com/books/adhd-budget-planner/). About 45 of this workbook's 71 pages use the same page designs as the planner: the month openers, weekly check-ins, month reviews, the autopilot checklist, the progress thermometers, and the missed-payment and restart pages. The pages only this workbook has are the Envelope Amnesty, the debt inventory, the payoff method pages and quiz, the kill order and the leak hunt. If debt is your main problem, this workbook is the one to buy. If you want a year of tracking for all your money, buy the planner instead. Using both at the same time means filling in two near-identical check-ins every week. The article on [why payoff plans keep failing](https://jmstruijk.com/blog/adhd-debt-and-payoff-plans/) explains the thinking behind the approach, and the free [ADHD Debt Payoff Spreadsheet](https://jmstruijk.com/tools/adhd-debt-payoff-spreadsheet/) does the sums on a screen if you want to try that first.
+The article on [why payoff plans keep failing](https://jmstruijk.com/blog/adhd-debt-and-payoff-plans/) explains the thinking behind the approach. The free [ADHD Debt Payoff Spreadsheet](https://jmstruijk.com/tools/adhd-debt-payoff-spreadsheet/) does the sums on a screen.
 
 ### Common questions
 
+### Does it help if I can't pay everything?
+
+Yes. The Minimums Check and Priority Check in Part 1 show which bills come first, such as housing, utilities and transport to work. Part 2 has a script for calling lenders and points you to nonprofit credit counseling.
+
 ### Snowball or avalanche: which does the workbook use?
 
-You choose. A short quiz at the start helps you pick between the snowball method, the avalanche method, or the ADHD Hybrid, depending on what will keep you going.
+You choose. A short quiz helps you pick between the smallest balance first, the highest rate first, and a hybrid of the two.
 
-### What if I miss a payment or abandon the workbook for a while?
+### What if I miss a payment or stop using it for a while?
 
-The workbook expects that. There is a Missed-Payment page and a Restart page specifically for coming back after a gap, without starting from zero.
+There is a page for a missed payment and a Money Restart page for coming back. You continue on the next blank Debt Day.
 
 ### How long does it take?
 
-The workbook is structured around six months, with a 10-minute check-in each week. If you have several debts, paying them off will probably take longer than that, and the printed check-ins stop at month six.
+The setup takes a few short sittings, then about 20 minutes a month. There are pages for twelve months, and some debts will take longer than that to clear.
 
 ## Book: The ADHD Overthinking Reset
 
 URL: https://jmstruijk.com/books/adhd-overthinking-reset/
 Subtitle: Break Free from Mental Loops, Calm Overwhelm, and Stop Spiraling—Even When Your Brain Won't Shut Up
 Series: The ADHD Reset Series · Book 1
-In one line: Gives you short tools for stepping out of mental loops, including the spirals that start with rejection, money worries, work guilt or a relationship.
+In one line: Gives you short tools for stepping out of mental loops, and helps you tell everyday overthinking apart from anxiety, OCD or depression.
 Formats: Paperback https://www.amazon.com/dp/B0GDLBSN3Y; Kindle eBook https://www.amazon.com/dp/B0GDGK3RLK
 
 Published: 2025-12-31
 
-It is two in the morning and your brain is replaying a conversation from three days ago. You are tired, you know none of this matters at this hour, and the loop keeps running anyway.
+It's 2 a.m. and you're still replaying a conversation from three days ago. You know it doesn't matter at this hour, and the loop keeps running anyway.
 
-The usual advice, to breathe or think positively or journal it out, tends to fall apart the moment you are actually inside the spiral. This book is a set of fast interventions for that moment, written for ADHD brains. It is the first book in the ADHD Reset Series.
+This book is a set of short tools for that moment, written for adults with ADHD. Most take between 90 seconds and 15 minutes. They are physical, timed or written, so you can use them while your mind is racing. It is the first book in the ADHD Reset Series.
 
 ### Who it's for
 
-Anyone with ADHD who gets caught in mental loops: replaying conversations, spiralling over what someone meant, lying awake with racing thoughts. It is especially aimed at the spirals that hit ADHD brains hardest, including rejection sensitivity, money anxiety, productivity guilt, relationship overthinking and overstimulation.
+- You replay conversations or rehearse disasters.
+- You lie awake with thoughts that won't stop.
+- You freeze when too much lands at once.
+- A short reply or a bit of criticism can take over your whole day.
+
+It is written for adults with ADHD, whether diagnosed or still wondering, and many readers will be autistic too.
 
 ### What's inside
 
-The chapters are short and the tools are meant to be used in the moment:
+- The Spiral Scale, which shows how deep you are and which tool fits.
+- The 90-Second Interrupt and the 5-Minute Grounding Protocol, for a spiral that has already started.
+- The Worry Window, for the loop that comes at night.
+- Overwhelm Triage and the One-Thing Rule, for when everything lands at once.
+- A chapter on telling everyday overthinking apart from OCD, anxiety, depression and crisis, with the Let It Be Response for unwanted intrusive thoughts.
+- Chapters on rejection and shame, relationships, money, productivity, and overstimulation and shutdown.
+- A 15-minute weekly setup, a chapter on sleep, food and stimulation, and a one-page Spiral Plan you write while you're calm.
 
-- The 90-Second Interrupt, for breaking a loop before it takes over your day.
-- The 5-Minute Grounding Protocol, for when overstimulation is pushing you toward shutdown.
-- How to make decisions without needing perfect certainty first.
-- Specific approaches for rejection sensitive dysphoria, money anxiety, productivity guilt and relationship overthinking.
-- A chapter on sleep, food and stimulation, the boring levers that make spirals more or less likely.
-- A prevention system that does not require a perfect morning routine.
+There are tool cards and five worksheets at the back, with sources for each chapter.
 
-The goal is not to stop spiralling forever. It is to catch rumination earlier, recover faster, and treat yourself more kindly along the way.
+You will still spiral sometimes. The aim is to notice sooner, stop sooner and have fewer spirals over time. The book is general information. It is not therapy and does not treat OCD, anxiety disorders, depression or trauma.
 
 ### Where it fits
 
-The Reset Series takes one stuck pattern per book. [The ADHD Eating Reset](https://jmstruijk.com/books/adhd-eating-reset/) covers meal paralysis and [The ADHD Decision Reset](https://jmstruijk.com/books/adhd-decision-reset/) covers analysis paralysis. For more on the nighttime version of this problem, read [the 2 a.m. spiral](https://jmstruijk.com/blog/adhd-overthinking-2am-spiral/), and for the emotional side, [rejection sensitive dysphoria](https://jmstruijk.com/blog/rejection-sensitive-dysphoria/).
+Each Reset book takes one stuck pattern. [The ADHD Decision Reset](https://jmstruijk.com/books/adhd-decision-reset/) is for loops about a choice, and [The ADHD Eating Reset](https://jmstruijk.com/books/adhd-eating-reset/) is for meals that get skipped or never decided. To read more first, try [the 2 a.m. spiral](https://jmstruijk.com/blog/adhd-overthinking-2am-spiral/) or [rejection sensitive dysphoria](https://jmstruijk.com/blog/rejection-sensitive-dysphoria/).
 
 ### Common questions
 
 ### How long is the book?
 
-It is short on purpose, around 69 pages in print length on Amazon, with brief chapters you can use when your attention is limited.
+It is 130 pages in print, in 16 short chapters with tool cards and worksheets at the back. A Start here page sends you to the chapter you need, so you don't have to read it in order.
 
-### Does it cover rejection sensitive dysphoria?
+### Does it cover rejection sensitivity?
 
-Yes. RSD is one of the specific spirals the book addresses, alongside money anxiety, productivity guilt, relationship overthinking and overstimulation shutdowns.
-
-### Is it about meditation?
-
-No. The tools are quick, practical interrupts rather than meditation practices or long routines.
+Yes. Chapter 9 is about rejection and shame spirals, and Chapter 10 covers relationship spirals, with a rule for checking a worry with the other person once and then stopping.
 
 ### Does it cover intrusive thoughts or OCD?
 
-No. This edition is about everyday ADHD overthinking (replaying, worrying, spiraling) and does not cover intrusive thoughts or OCD. Unwanted thoughts that feel disturbing and keep coming back can be a sign of OCD, especially if you check, ask for reassurance or do rituals to get relief. Pushing those thoughts away and seeking reassurance can keep OCD going, so the tools in this book are the wrong fit for it. The NHS says [therapy for OCD](https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/treatment/) is usually a type of CBT with exposure and response prevention (ERP), and medication can also be offered. The International OCD Foundation (iocdf.org) has a directory of therapists. Unwanted thoughts are not intentions. If you have urges or plans to hurt yourself or someone else, that is different: call or text 988 in the US, or 911 in an emergency, call Samaritans on 116 123 in the UK and Ireland, or find a [crisis line](https://jmstruijk.com/resources/#crisis) where you live.
+Chapter 3 covers unwanted intrusive thoughts and helps you tell them apart from everyday loops. It does not treat OCD. Thoughts that keep coming back and push you to check, ask for reassurance or do rituals can be a sign of OCD. The NHS says [therapy for OCD](https://www.nhs.uk/mental-health/conditions/obsessive-compulsive-disorder-ocd/treatment/) is usually a type of CBT with exposure and response prevention (ERP), and medication can also be offered. The International OCD Foundation (iocdf.org) has a directory of therapists. Unwanted thoughts are not intentions. If you have urges or plans to hurt yourself or someone else, that is different: call or text 988 in the US, or 911 in an emergency, call Samaritans on 116 123 in the UK and Ireland, or find a [crisis line](https://jmstruijk.com/resources/#crisis) where you live.
+
+### Is it about meditation?
+
+No. The tools are short and practical. One of them uses slow breathing as a step, and none of them asks for a daily practice.
 
 ## Book: The ADHD Eating Reset
 
 URL: https://jmstruijk.com/books/adhd-eating-reset/
 Subtitle: Stop the Shame Spiral, Fix Your Relationship with Food, and Actually Eat—Without Meal Plans or Willpower
 Series: The ADHD Reset Series · Book 2
-In one line: Offers practical help with forgetting to eat, meal paralysis and cooking on low-energy days, with no diets, meal plans or weight-loss goals.
+In one line: Offers practical help with forgetting to eat, meal paralysis and stimulant appetite changes, with no diets, meal plans or weight-loss goals.
 Formats: Paperback https://www.amazon.com/dp/B0GDT4XFBC; Kindle eBook https://www.amazon.com/dp/B0GDH6R4DL
 
 Published: 2025-12-31
 
-It is four in the afternoon and you have just realised you have not eaten. Not because you were skipping meals. You forgot. Now you are standing at the fridge, starving and irritable, unable to choose anything.
+It's 4 p.m., you haven't eaten, and you're staring into the fridge. You are starving and you cannot decide what to have.
 
-ADHD changes how you process hunger, time, decisions and reward, which is why generic food advice rarely sticks. This book has no meal plans and no diets. It is a set of tools for eating consistently, even imperfectly. It is the second book in the ADHD Reset Series.
+This book is for adults whose ADHD makes everyday eating hard. It has no meal plans, calorie counts, weight goals or food diary, and it doesn't ask for willpower. Most of the tools take under five minutes, and they work by changing what's around you. It is the second book in the ADHD Reset Series.
 
 ### Who it's for
 
-- You forget to eat, then crash hard when you finally remember.
-- You spend twenty minutes deciding what to eat and end up with nothing.
-- You eat the same safe foods on repeat because deciding is exhausting.
-- You have tried meal planning and abandoned it by Wednesday.
-- You sometimes eat crackers for dinner and feel terrible about it.
+- You forget to eat until late afternoon, then crash.
+- You are hungry and can't choose, so you end up with nothing.
+- You eat for comfort and feel bad about it afterward.
+- Meals fall apart on the days you take ADHD medication.
+- You eat the same few foods for weeks and wonder if that's okay.
 
 ### What's inside
 
-- The ninety-second rescue, for when you are starving, standing at the fridge and unable to choose anything.
-- The three-question funnel, with a two-minute timer, for ending "what should I eat?" spirals.
-- A chapter on cooking when cooking feels impossible, including food for the nights you cannot cook at all.
-- How to interrupt dopamine-driven eating without shame or restriction.
-- Anchor meals tied to habits you already have, for forgetting to eat, and what to do when you forget anyway.
-- Strategies for grocery shopping, eating with other people, and emotional eating.
+- Four Eating Patterns, to see which kind of stuck you are.
+- The 90-Second Food Rescue, for when you're too hungry to think.
+- The Food Funnel (three questions and a two-minute timer) and the Fridge Five, for meal paralysis.
+- The Four-Needs Check, for eating when you're not hungry, and the Next Normal Meal, for getting out of the shame spiral.
+- Meal Anchors and reminders you can't swipe away, for forgetting to eat.
+- A chapter on appetite and ADHD medication: what drug labels say and what to ask your prescriber.
+- Low-effort cooking, groceries, a kitchen that does some of the work, and eating around other people.
+- A chapter on eating the same thing for weeks that respects safe foods and sensory needs.
+- The Four-by-Four Menu and the Five-Day Restart, to keep going after a slide.
 
-The aim is eating consistently, even if it is the same thing every day.
+There are tool cards and six worksheets at the back, including a Dose-Day Food Plan to take to your prescriber.
+
+The book is not medical advice or eating-disorder treatment. If eating feels out of control, frightening or secret, it sends you first to a page on when to get help, with eating-disorder helplines.
 
 ### Where it fits
 
-This is one book in the Reset Series, which takes on one stuck pattern at a time. [The ADHD Overthinking Reset](https://jmstruijk.com/books/adhd-overthinking-reset/) covers mental loops and [The ADHD Decision Reset](https://jmstruijk.com/books/adhd-decision-reset/) covers analysis paralysis, which overlaps heavily with food decisions. The article on [meal paralysis](https://jmstruijk.com/blog/adhd-meal-paralysis-forgetting-to-eat/) is a good place to start.
+[The ADHD Decision Reset](https://jmstruijk.com/books/adhd-decision-reset/) helps if every choice freezes you, not only food. [The ADHD Overthinking Reset](https://jmstruijk.com/books/adhd-overthinking-reset/) covers thoughts that loop. The article on [meal paralysis](https://jmstruijk.com/blog/adhd-meal-paralysis-forgetting-to-eat/) is a good place to start, and the free [ADHD Meal Planner](https://jmstruijk.com/tools/adhd-meal-planner/) fills a week with meals you already eat.
 
 ### Common questions
 
 ### Is this a diet book?
 
-No. There are no diets and no meal plans. It is about the executive function side of eating: remembering, deciding and getting started. It is also not written for eating disorders. The book says so at the start and points to specialist help, including the National Alliance for Eating Disorders helpline in the US.
+No. It is about remembering to eat, deciding what to eat and getting started. It is also not written as treatment for an eating disorder. If you are in treatment, your team's advice comes first.
 
 ### Is it okay to eat the same foods every day?
 
-The book treats repetitive safe foods as a reasonable strategy rather than a failure. For specific nutritional questions, a doctor or dietitian is the right person to ask. Talk to one too if your list of foods keeps shrinking, you are losing weight without trying, or new foods make you gag or panic. Those can be signs of ARFID, an eating disorder the book does not cover.
-
-### Does it help with forgetting to eat?
-
-Yes, that is one of its main subjects, along with what to do when you have already forgotten and are past the point of making good decisions.
+The book treats repeating safe foods as a reasonable strategy. For questions about nutrition, ask a doctor or dietitian. Talk to one too if your list of foods keeps shrinking, you are losing weight without trying, or new foods make you gag or panic. Those can be signs of ARFID, an eating disorder.
 
 ### Does it cover appetite loss from ADHD medication?
 
-Only in passing. Medication appears once, as a habit anchor (eat something when you take your morning dose), and the book does not discuss appetite loss on stimulants. If you are eating much less or losing weight on medication, tell your prescriber, and do not change the dose yourself. [The ADHD Medication Companion](https://jmstruijk.com/books/adhd-medication-companion/) has a daily log with an appetite column, which makes that conversation easier.
+Yes, in Chapter 9, with a one-page plan for eating around your dose and questions for your prescriber. If you are eating much less or losing weight, tell your prescriber, and do not change the dose yourself. [The ADHD Medication Companion](https://jmstruijk.com/books/adhd-medication-companion/) has a daily log with a place for appetite.
+
+### Does it help with forgetting to eat?
+
+Yes. Chapter 8 is about forgetting, and Chapter 5 is for the moment you realize you already have.
 
 ## Book: The ADHD Decision Reset
 
 URL: https://jmstruijk.com/books/adhd-decision-reset/
 Subtitle: Break Analysis Paralysis, Make Choices Faster, and Stop Overthinking Everything—From What to Eat to What to Do With Your Life
 Series: The ADHD Reset Series · Book 3
-In one line: Gives you 2, 5 and 10-minute methods matched to the size of a choice, so everyday decisions stop taking up the day.
+In one line: Matches decision methods to the size of the choice, so small decisions go faster and big ones get a slower, more careful process.
 Formats: Paperback https://www.amazon.com/dp/B0GDR8CN4K; Hardcover https://www.amazon.com/dp/B0GDSC5LP3; Kindle eBook https://www.amazon.com/dp/B0GDMWFDZ7
 
 Published: 2026-01-01
 
-Everyone else at the table has ordered. You have been looking at the menu for ten minutes and still cannot decide. It is rarely about the food.
+Everyone else at the table has ordered. You have read the menu three times and you still don't know. It is rarely about the food.
 
-ADHD changes how decisions get processed, which is why ordinary choices can feel overwhelming and why "just pick one" does not help. This book gives you fixed protocols that turn everyday decisions into something you can finish in two to ten minutes. It is the third book in the ADHD Reset Series.
+This book is about the moment a choice locks up: dinner, a laptop, a job offer, whether to say yes to a weekend away. You size the decision first, then use the method that fits, so small choices go quickly and big ones get the time they need. It is the third book in the ADHD Reset Series.
 
 ### Who it's for
 
-Anyone with ADHD who has spent twenty minutes choosing a meal, weeks researching a purchase without buying, or years "figuring out" a career. Also anyone who freezes in front of a to-do list because every item looks equally urgent.
+- You spend twenty minutes choosing a meal.
+- You research a purchase for weeks and still don't buy it.
+- You freeze in front of a to-do list because everything looks equally urgent.
+- You are facing a big decision and can't tell whether you're being careful or stuck.
+
+It is written for adults with ADHD. Anyone who freezes over choices may find it useful.
 
 ### What's inside
 
-The core of the book is three protocols matched to the size of the decision:
+- The Decision Sizer: three questions that tell you how much time a choice deserves.
+- The 2-Minute Pick, for small choices such as food, clothes or what to do next.
+- The 5-Minute Shortlist, for medium ones such as purchases and plans.
+- The 10-Minute Sort and the Slow Lane, for choices that are expensive, hard to undo or made during a crisis. The Slow Lane sets a decision date, and you run the sort twice before you commit.
+- The Emergency Decision Interrupt, for when you're frozen and can't pick anything.
+- Chapters on food, shopping, which task to do first, career and life decisions, and relationships.
+- Decide Once, for removing choices you make over and over, and a chapter on settling for good enough.
 
-- The 2-Minute Decision Protocol for everyday choices like what to eat, wear or do.
-- The 5-Minute Decision Protocol for medium decisions such as purchases and plans.
-- The 10-Minute Decision Protocol, a structured first pass at bigger choices about work and relationships.
-
-Around those sit the Emergency Decision Interrupt for when you are frozen, a method for removing most routine daily decisions altogether, and a "good enough" standard for perfectionism paralysis. It works through specific traps: food, shopping, prioritising tasks, career and life decisions, and avoiding difficult conversations.
-
-The goal is not to turn you into a decisive person. It is to make decisions fast enough to get on with your life.
-
-The fast protocols suit choices you can undo. A decision that is expensive, hard to reverse, or made during a crisis or a low patch deserves more time than this book gives it: set a date a few days out, check what it would cost to undo, and talk it through with someone you trust.
+At the back are tool cards and five worksheets, including a one-page Decision Card with your own rules.
 
 ### Where it fits
 
-[The ADHD Overthinking Reset](https://jmstruijk.com/books/adhd-overthinking-reset/) covers rumination more broadly, and [The ADHD Eating Reset](https://jmstruijk.com/books/adhd-eating-reset/) deals with the food version of this problem. The articles on [decision paralysis](https://jmstruijk.com/blog/adhd-decision-paralysis/) and [task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/) go deeper on why choosing is so hard.
+[The ADHD Overthinking Reset](https://jmstruijk.com/books/adhd-overthinking-reset/) is the better first book if there isn't really a choice to make and you're caught in what-ifs. [The ADHD Eating Reset](https://jmstruijk.com/books/adhd-eating-reset/) goes further on food. The articles on [decision paralysis](https://jmstruijk.com/blog/adhd-decision-paralysis/) and [task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/) explain why choosing and starting can be so hard.
 
 ### Common questions
 
 ### Does it help with big decisions or only small ones?
 
-The book is strongest on small and medium choices. It has a 10-minute protocol for bigger decisions about career and relationships, but treat that as a first pass. For anything costly or hard to undo, take days over it. The relationship chapter does not cover safety planning. If a relationship is abusive, leaving safely takes a plan, so talk to an advocate first: the National Domestic Violence Hotline is at 1-800-799-7233, by text (START to 88788) or by chat at thehotline.org. If you are in danger now, call 911.
+Both, in different ways. Small choices get a timer. Big ones go into the Slow Lane, where you set a date, check the money and what it would take to undo the choice, and talk it through with someone you trust.
 
-### What is the "good enough" standard?
+### Does it cover decisions about a relationship?
 
-It is the book's approach to perfectionism paralysis: choosing a level of quality that is sufficient instead of searching for the best possible option.
+Yes, in Chapter 12, with a safety note. If a relationship is abusive, leaving safely takes a plan, so talk to an advocate first: the National Domestic Violence Hotline is at 1-800-799-7233, by text (START to 88788) or by chat at thehotline.org. If you are in danger now, call 911.
+
+### What does "good enough" mean in this book?
+
+You list three to five must-haves before you start looking, then stop at the first option that meets them.
 
 ### Is decision paralysis an ADHD thing?
 
-Difficulty making decisions is commonly reported by adults with ADHD and is linked to executive function. It also overlaps with anxiety and depression, so if indecision is part of broader, persistent worry or low mood, it is worth discussing with a professional.
+Trouble making decisions is commonly reported by adults with ADHD and is linked to executive function. It also overlaps with anxiety and depression, so if it comes with ongoing worry or low mood, it is worth discussing with a professional.
 
 ## Book: The Late-Diagnosed ADHD Workbook
 
 URL: https://jmstruijk.com/books/late-diagnosed-adhd-workbook/
 Subtitle: Practical Tools for Focus, Time, Big Feelings, and Burnout — for Adults Who Found Out Later
 Series: The Late-Diagnosed Workbooks · Book 1
-In one line: Helps you make sense of a late ADHD diagnosis, with write-in tools for focus, time, strong emotions and burnout.
+In one line: Helps you make sense of a late ADHD diagnosis, gives an overview of treatment options, and has worksheets for focus, time and emotions.
 Formats: Paperback https://www.amazon.com/dp/B0HBLVP38R
 
 Published: 2026-07-25
 
-Finding out you have ADHD as an adult explains a lot at once: the unfinished projects, the missed deadlines, the emotional tidal waves, the boom-and-bust years. Right behind the relief comes a harder question, which is what to do now.
+You were never lazy. You were undiagnosed. Finding out as an adult explains a lot at once, and right behind the relief comes a harder question: what now?
 
-This workbook is for that question. It leaves out the clinical jargon and the "just use a planner" advice, and gives you honest prompts, practical structures, and room to work things out.
+This workbook starts with the mixed feelings that can follow a late diagnosis and an honest overview of treatment options. After that it gives you tools to write in, for the parts of daily life ADHD makes hard. Use a pencil, skip anything, and when you come back after a break, pick up wherever you are.
 
 ### Who it's for
 
-Adults who found out later that they have ADHD, whether last month or years ago. It is written from lived experience as a companion for self-understanding. It is not a clinical text and not a diagnostic tool.
+Adults who found out late that they have ADHD, and adults who have started to recognize it in themselves. It is written for self-understanding. It cannot diagnose or treat ADHD.
 
 ### What's inside
 
-The workbook runs through seven parts:
+The workbook has 11 chapters, and each one names the single page to do if you only do one:
 
-1. Your Wiring: the relief, the grief, and the interest-based way your attention runs.
-2. Executive Function: starting, time blindness, and the wall between knowing and doing.
-3. Attention and Hyperfocus: where your focus goes and how to bring it back.
-4. The Big Feelings: rejection sensitivity, emotional flooding, and relabelling the archive of old shame.
-5. Energy, Sleep and Burnout: the boom-and-bust cycle and a gentler rhythm.
-6. Self-Advocacy: scripts and wording you can borrow until they feel like yours.
-7. Routines That Survive: habits built to bend on bad days instead of breaking.
+1. You found out: what ADHD is in adults, why it was missed, and what can look like it.
+2. Treatment options, how strong the evidence is for each, how to find a clinician in the US, and questions to take to your appointment.
+3. Starting: naming what blocks a task and making the first step small enough.
+4. Time: checking your guesses against the clock, and getting a day back from one 3 p.m. appointment.
+5. Focus, distraction and hyperfocus, with ways out you set up beforehand.
+6. Big feelings and rejection sensitivity, with a plan for when you're flooded.
+7. Energy, boom and bust, and how to tell burnout from depression.
+8. Sleep, with a two-week log.
+9. Work and asking for what you need.
+10. Routines that bend.
+11. Your own operating manual, on one page.
 
-Every part ends with one small thing to carry forward. You can start anywhere, skip anything, answer in one word, and leave it for a month without having failed it.
+It also has ten tool cards, extra copies of the logs and planners, a safety plan page and the sources for each chapter.
 
 ### Where it fits
 
-It sits beside [The Late-Diagnosed Autistic Workbook](https://jmstruijk.com/books/late-diagnosed-autistic-workbook/). If you think you are both ADHD and autistic, [The Late-Diagnosed AuDHD Workbook](https://jmstruijk.com/books/late-diagnosed-audhd-workbook/) is written for that combination. It reuses much of this book's wording, including most of the parts on your wiring, executive function, self-advocacy and routines, so choose one of the two rather than buying both.
+Many people with ADHD are also autistic. If that is you, [The Late-Diagnosed AuDHD Workbook](https://jmstruijk.com/books/late-diagnosed-audhd-workbook/) builds on this one: a short chapter there sums up the core tools, and the rest is about having both. [The Late-Diagnosed Autistic Workbook](https://jmstruijk.com/books/late-diagnosed-autistic-workbook/) shares no pages with this book.
 
-This workbook does not cover treatment. If you are starting or adjusting ADHD medication, [The ADHD Medication Companion](https://jmstruijk.com/books/adhd-medication-companion/) has daily logs for focus, mood, sleep and appetite, an observation log for anything you notice, and pages to prepare for appointments. The article on [the first year after an adult ADHD diagnosis](https://jmstruijk.com/blog/adhd-diagnosis-as-an-adult-first-year/) covers what that period tends to feel like, and [time blindness](https://jmstruijk.com/blog/adhd-time-blindness/) goes deeper on one of its core subjects.
+If you are starting or adjusting medication, [The ADHD Medication Companion](https://jmstruijk.com/books/adhd-medication-companion/) has daily logs and appointment pages. Two articles to read first are [the first year after an adult ADHD diagnosis](https://jmstruijk.com/blog/adhd-diagnosis-as-an-adult-first-year/) and [time blindness](https://jmstruijk.com/blog/adhd-time-blindness/).
 
 ### Common questions
 
 ### Do I need a formal diagnosis to use it?
 
-The workbook is written for adults who have found out they have ADHD, and it is a tool for self-understanding rather than diagnosis. It does not assess or confirm anything clinically.
+No. It is for adults who have a diagnosis and for those who recognize themselves. It does not assess or confirm anything.
+
+### Does it cover treatment?
+
+Chapter 2 explains the main options and how strong the evidence is for each, and helps you prepare for an appointment. Decisions about medication and therapy are for you and a clinician who knows your health.
 
 ### Does it cover rejection sensitivity?
 
-Yes. Rejection sensitivity is part of The Big Feelings section, along with emotional flooding and working through old shame.
+Yes. Chapter 6 covers rejection sensitivity and emotional flooding, and Chapter 1 has pages for old memories that still sting.
 
 ### Can I use it alongside therapy or medication?
 
-Yes. It is a practical companion, not a treatment, and it can sit alongside whatever professional support you have. It does not discuss medication or therapy options, so take those questions to your clinician.
+Yes. It is a practical workbook and can sit next to whatever professional support you have.
 
 ## Book: The Late-Diagnosed Autistic Workbook
 
@@ -1369,45 +1436,49 @@ Formats: Paperback https://www.amazon.com/dp/B0HBNKNWZC
 
 Published: 2026-07-26
 
-Finding out you are autistic as an adult can feel like an odd kind of homecoming. The sensory overwhelm, the exhaustion after supposedly easy social events, the years of performing normal so well that even you stopped noticing: suddenly it makes sense. Then comes the question of what to do next.
+Finding out as an adult that you are autistic can make years of your life fall into place. Then comes the question of what to do with it.
 
-This workbook is for that stage. It is written for adults who found out later, through formal assessment or quiet self-recognition, and both routes are welcome.
+This workbook helps you map your senses, notice overload early, see what masking costs you, plan for autistic burnout, and ask for what you need at work and at the doctor's. Precision is welcome here: if a question is vague, sharpen it and answer your version.
 
 ### Who it's for
 
-Autistic adults who were identified late and want practical tools for building a life that runs on their wiring instead of against it. It is written from lived experience for self-understanding. It is not a clinical text and does not diagnose anything.
+Adults who found out late that they are autistic, by assessment or on their own. Both routes are welcome. It is written for self-understanding and cannot diagnose anything.
 
 ### What's inside
 
-There are seven parts:
+There are nine chapters. Each opens with a few pages of explanation, then gives you pages to write on, and names the one page to do if you only have energy for one.
 
-1. Your Wiring: the relief, the grief, and your deep-focus mind.
-2. Sensory Life: a sensory audit, stimming without shame, and designing surroundings that fit.
-3. Energy and Autistic Burnout: reading your battery before it hits zero.
-4. Masking and Unmasking: what the performance costs, and choosing where to set it down.
-5. Connection, On Your Terms: communication as a dialect rather than a deficit.
-6. Sameness, Change and Transitions: honouring routine in a world that keeps moving.
-7. A Life That Fits: self-advocacy scripts, accommodations, and the manual you were never given.
+1. You found out, or worked it out: what autism is in plain words, and rewriting old labels such as "too sensitive."
+2. Your sensory profile, the tools that help, and check-ins for body signals that arrive late.
+3. Overload, meltdown and shutdown, with a plan for hard places and a wallet card for when speaking is difficult.
+4. Energy and autistic burnout: the signs, a log of demands and recovery, and a low-demand plan.
+5. Masking: what it costs you, and small experiments with dropping some of it.
+6. Communication and connection, with phrases that buy you time.
+7. Sameness, change and transitions, including a plan for the day a plan collapses.
+8. Work, health care and your rights, with a step-by-step planner for an accommodation request in the US.
+9. A life that fits, with a one-page profile to hand to a doctor, employer or partner.
 
-Each part ends with one small thing to carry forward. Start with whichever part is loudest in your life right now, skip anything, and come back whenever you like.
+At the back are tool cards, extra copies of the trackers, a safety plan page and the sources, with the strength of the evidence stated. The work scripts are samples and not legal advice.
 
 ### Where it fits
 
-It sits beside [The Late-Diagnosed ADHD Workbook](https://jmstruijk.com/books/late-diagnosed-adhd-workbook/). If you are also ADHD, [The Late-Diagnosed AuDHD Workbook](https://jmstruijk.com/books/late-diagnosed-audhd-workbook/) is written for having both. About two thirds of this book's wording also appears in that one, so pick the one that fits you; buying both means paying twice for much of the same text. For more on masking than one part of a workbook can hold, [The Autism Masking Reset](https://jmstruijk.com/books/autism-masking-reset/) goes through taking stock of your masks, what they cost in energy, and a framework for choosing where to unmask and where to keep the mask on for now. Related articles: [finding out you are autistic in adulthood](https://jmstruijk.com/blog/autistic-in-adulthood-late-diagnosis/), [masking and what it costs](https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/), and [stimming and sensory overload](https://jmstruijk.com/blog/stimming-and-sensory-overload/).
+[The Autism Masking Reset](https://jmstruijk.com/books/autism-masking-reset/) is the full guide to masking and shares a topic with this workbook, not pages. If you are also ADHD, [The Late-Diagnosed AuDHD Workbook](https://jmstruijk.com/books/late-diagnosed-audhd-workbook/) covers what changes when you have both, and one short chapter there sums up this book's core tools.
+
+Related articles: [finding out you are autistic in adulthood](https://jmstruijk.com/blog/autistic-in-adulthood-late-diagnosis/), [masking and what it costs](https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/), and [stimming and sensory overload](https://jmstruijk.com/blog/stimming-and-sensory-overload/).
 
 ### Common questions
 
 ### Is it for people who self-identify as autistic?
 
-Yes. The workbook is written for adults who found out through formal assessment or through self-recognition, and treats both as valid starting points.
+Yes. It is for adults who found out through an assessment and for those who worked it out themselves.
 
 ### Does it help with unmasking?
 
-Masking and unmasking have their own part, covering what masking costs you and how to decide where it is safe and worthwhile to stop.
+Chapter 5 has a log of what masking costs you and a page for small, reversible experiments. For the full explanation and the scripts, see The Autism Masking Reset.
 
 ### Does it cover autistic burnout?
 
-Yes. The Energy and Autistic Burnout section is about recognising when your capacity is running low before you reach burnout.
+Yes, in Chapter 4, including signs drawn from research, a check for depression, and a plan you write while you're steady. The research on autistic burnout is small but growing, and the book says so.
 
 ## Book: The Autism Masking Reset
 
@@ -1417,114 +1488,120 @@ Series: Late-diagnosed · Guide
 In one line: Explains what autistic masking is and what it costs, then helps you choose where and how to unmask safely at work and at home.
 Formats: Paperback https://www.amazon.com/dp/B0GTQ4D79V; Kindle eBook https://www.amazon.com/dp/B0GTMMZPTY
 
-Masking, sometimes called camouflaging, means hiding autistic traits and acting out non-autistic social behavior. It covers things like forcing eye contact, rehearsing small talk, managing your face in every conversation and holding back stims. Many autistic adults have done it for so long that they only notice the exhaustion afterward.
+Masking, also called camouflaging, means hiding autistic traits or working hard to make up for them, so you come across as not autistic. It covers things like forcing eye contact, rehearsing small talk and holding back stims. Many autistic adults have done it for so long that they only notice the exhaustion afterward.
 
-This book helps you see your own masks, work out what each one costs, and decide where it is safe to set some of them down. Unmasking everywhere is not the goal. Continuing to mask at a hostile job or in an unsafe situation is treated as a reasonable decision, and the last chapter is about exactly that.
+This guide helps you see your own masks, work out what they cost, and decide where it is safe to set some of them down. It does not ask you to unmask everywhere. For some people masking protects a job, a home or their safety, and keeping it there is a reasonable choice.
 
 ### Who it's for
 
 - You found out recently that you are autistic, or recognized it yourself, and now see masking all through your past.
 - Social events that are supposed to be easy leave you drained for hours or days.
-- People tell you to "just be yourself," and you do not know where that would be safe.
 - You hide your stims at work or around family.
-- You want to tell someone you are autistic and do not know what to say.
-
-It is for autistic adults with a formal diagnosis and for those who self-identify. It is written from lived experience by an author who was diagnosed late with both ADHD and autism, and it is not therapy or a clinical text.
+- You want to tell someone you are autistic and don't know what to say.
+- You can't unmask where you are now, and you want it to cost less.
 
 ### What's inside
 
-There are ten short chapters, and each ends with an exercise called an Action Reset.
+The book has 12 chapters:
 
-- What masking is, why people learn it, and a first inventory of the masks you wear.
-- A full masking inventory across eight categories, from social scripts and managing your facial expressions to hiding stims and replaying conversations afterward, rated for how often you do each one and how much energy it takes.
-- The energy cost of masking, the cycle of masking, depletion, crash and partial recovery, and a one-week energy log.
-- Why unmasking can feel frightening, including real safety risks, grief, and the voice that says you are faking.
-- A selective unmasking framework: sorting the people and places in your life into green, yellow and red tiers, with questions for judging each one honestly.
-- Reclaiming stims, starting with one stim in a place where you feel safe.
-- Scripts for telling a partner, friends, family, or coworkers and a boss, ways to ask for changes at work without disclosing, and what to do when people react badly.
-- Rewriting your story after a late diagnosis, planning an unmasked day, and a closing chapter on when you can't unmask yet, with micro-breaks, planned recovery, lower-cost masks and a masking survival kit.
+- The Masking Inventory: eight kinds of masking, from social scripts to holding back stims, and what each one costs you.
+- What studies link with masking, including autistic burnout, and what masking buys you.
+- Why unmasking feels frightening, and how to tell a real risk from an old rule.
+- The Safety Tier System, which sorts people and places into open, partial and protected, and a framework for unmasking a little at a time.
+- Getting back stims you learned to suppress, starting in private.
+- A planner for deciding whether, when and how to tell someone, with scripts for a partner, friends and family.
+- Masking at work, your rights under the ADA and how to ask for changes, then masking with doctors and in a crisis.
+- The story you tell about your life, building a life that fits, and a last chapter for places where you can't unmask yet.
 
-The back of the book lists the research it cites, autistic-led communities, ways to find a neurodiversity-affirming therapist, and US crisis lines.
+At the back are nine tool cards, six worksheets, a safety plan page and the sources for every study. Research on masking is young, and where a finding is small, early or disputed, the text says so.
+
+The book is general information. It is not therapy and cannot diagnose anything. The work scripts are samples and not legal advice.
 
 ### Where it fits
 
-This is the library's full guide to masking. [The Late-Diagnosed Autistic Workbook](https://jmstruijk.com/books/late-diagnosed-autistic-workbook/) and [The Late-Diagnosed AuDHD Workbook](https://jmstruijk.com/books/late-diagnosed-audhd-workbook/) each have a masking part in write-in form, and this book goes deeper on the same subject. For a shorter introduction, read the article on [autistic masking and what it costs](https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/). If masking has left you exhausted and low for a long time, the article on [autistic burnout, ADHD burnout and depression](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) can help you tell them apart.
+This is the library's full guide to masking. [The Late-Diagnosed Autistic Workbook](https://jmstruijk.com/books/late-diagnosed-autistic-workbook/) shares the topic but not the pages: it has the week-by-week trackers, and this book has the explanation, the frameworks and the scripts. [The Late-Diagnosed AuDHD Workbook](https://jmstruijk.com/books/late-diagnosed-audhd-workbook/) has a chapter on hiding both halves.
+
+For a shorter introduction, read [autistic masking and what it costs](https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/).
 
 ### Common questions
 
-### Does The Autism Masking Reset tell you to stop masking completely?
+### Does it tell you to stop masking completely?
 
-No. The book treats unmasking as a choice you make person by person and place by place. Its tier system helps you find the spaces where unmasking is safe, and its last chapter is for readers who need to keep masking for now, at work or at home, and want it to cost less energy.
+No. You choose person by person and place by place. Chapter 12 is for readers who need to keep masking for now and want it to cost less energy.
 
 ### Is it for people who self-identify as autistic?
 
-Yes. The book is written for adults with a formal diagnosis and for adults whose own research led them to recognize that they are autistic, and it treats both as valid.
+Yes. It is written for autistic adults with a diagnosis and for those who worked it out themselves.
 
 ### Does it help with telling people you are autistic?
 
-Chapter 7 has scripts for telling a partner, friends, family, and coworkers or a boss, which you adapt to your own words. It also shows how to ask for practical changes at work, such as written instructions or a quieter space, without naming autism, and what to do if someone reacts badly.
+Yes. Chapter 7 has a planner and scripts for a partner, friends, family and work, with answers to common reactions. Chapter 8 covers asking for changes at work.
 
 ### How is it different from The Late-Diagnosed Autistic Workbook?
 
-The Masking Reset is a short guide you read, with one exercise per chapter, and it is entirely about masking. The Late-Diagnosed Autistic Workbook is a write-in workbook that covers sensory needs, energy and burnout, communication, change and accommodations as well, with masking as one of its seven parts.
+This is a guide you read, and it is entirely about masking. The workbook is for writing in, and covers sensory needs, burnout, communication, change and work as well, with one chapter on masking.
 
 ## Book: The Late-Diagnosed AuDHD Workbook
 
 URL: https://jmstruijk.com/books/late-diagnosed-audhd-workbook/
 Subtitle: 
 Series: The Late-Diagnosed Workbooks · Book 3
-In one line: Write-in pages for adults who are autistic and ADHD, on executive function, sensory overload, energy, masking and routines. Much of it also appears in the ADHD and autistic workbooks.
+In one line: Covers what is specific to having both ADHD and autism, such as routine versus novelty, combined burnout and planning energy for both.
 Formats: Paperback https://www.amazon.com/dp/B0H6NNXCLT
 
-Finding out as an adult that you are both autistic and ADHD (often shortened to AuDHD) can explain a lot at once. It can also leave you with two sets of advice that pull against each other. A strict routine can settle the autistic side of you and feel suffocating to the ADHD side, and the reverse happens too.
+One half wants routine. The other wants something new. If you are autistic and ADHD, often shortened to AuDHD, advice for one half often fails the other. A fixed routine calms you and then bores you. A quiet room helps until the boredom hurts.
 
-This is a 99-page write-in workbook for adults in that position. It is written from lived experience by an author who was diagnosed late with both, and it is meant for self-understanding. It is not a clinical text and it does not diagnose anything. Much of its material also appears in the other two Late-Diagnosed workbooks, so if you own one of those, read the questions at the bottom of this page before you buy.
+This workbook is about those clashes and how to plan for them. It is for adults who found out recently, and for those who have one diagnosis and strongly suspect the other.
 
 ### Who it's for
 
-- You found out you are autistic and ADHD as an adult, through an assessment or by recognizing yourself.
-- Advice written for ADHD alone or for autism alone has never quite fit you.
-- You want sameness and novelty, or company and time alone, often on the same day.
-- Noise and bright light overload you, yet you get restless when things are too quiet.
+- Advice written for ADHD alone or autism alone has never quite fit you.
+- You want sameness and novelty, or company and quiet, often on the same day.
+- Noise overloads you, yet you get restless when things are too calm.
+- You can't tell whether you're upset or overloaded.
 - You would rather write on the page than read another book about it.
-
-You can start with whichever part is loudest in your life right now and skip anything that does not apply.
 
 ### What's inside
 
-There are seven parts. Each ends with a page for what you want to keep and a page for notes.
+There are 11 chapters:
 
-- Your wiring: the relief and grief after a late diagnosis, a two-system map for marking where your autistic and ADHD pulls sit, a page for rewriting the old story you were told about yourself, and a four-part self-portrait.
-- Executive function: shrinking the first step, naming what is in the way, body doubling, comparing guessed time with real time, an activation-energy ladder, switch-points between tasks, and an external-brain page.
-- Sensory life: a sensory profile, a regulation toolkit with one list for turning the volume down when you are overstimulated and one for turning it up when you are understimulated, a page on stims, an overload warning ladder, a sensory go-bag, and a reset plan for after overload.
-- Energy and burnout: your early warning signs, a one-week and a four-week energy tracker, a recovery menu, a minimum day for bad days, and a page on which kinds of rest leave you rested.
-- Masking and unmasking: where you mask and what it costs, a masking map, small unmasking experiments in places that feel safe, and an unmasking log.
-- Self-advocacy: scripts for asking for an accommodation, naming a need, setting a boundary, declining, asking for time to think, and speaking up at a medical appointment, plus a page on deciding whether to disclose.
-- Routines that survive: one habit with a minimum version and a restart plan, a five-minute weekly check-in, plans for high-, medium- and low-energy days, and a page for writing your own manual.
+- The Two-System Map, to see where your needs pull apart.
+- The basics in short, summed up from the ADHD and autistic workbooks.
+- The Menu Routine: a fixed frame with options that change.
+- Volume Up, Volume Down, for too much input and too little stimulation at once.
+- The Stuck-or-Scattered Check, for not being able to start or not being able to stay.
+- The Flood-or-Overload Check, to tell a fast emotional flood from overload heading toward meltdown or shutdown.
+- The Two-Need Social Plan, for wanting company and needing quiet.
+- Masking both halves, with one small experiment for each.
+- A four-week energy grid and a page on which kinds of rest leave you rested, for burnout when you have both.
+- Medication, health care and work with both, with questions for your prescriber.
+- Your Two-System Plan: which need wins when, and the trades you make.
 
-The pages written for having both are mostly the two-system map in Part One and the volume-down, volume-up toolkit in the sensory part. The rest covers ground that many AuDHD adults share with ADHD or autistic adults generally.
+It has nine tool cards, a safety plan page and sources. Research on adults with both is only beginning, so each chapter says what comes from research and what comes from what AuDHD adults commonly describe.
+
+The book is general information. It gives no medication doses and cannot diagnose anything.
 
 ### Where it fits
 
-This is the third of the Late-Diagnosed workbooks. [The Late-Diagnosed ADHD Workbook](https://jmstruijk.com/books/late-diagnosed-adhd-workbook/) goes further on attention, hyperfocus and big feelings, and [The Late-Diagnosed Autistic Workbook](https://jmstruijk.com/books/late-diagnosed-autistic-workbook/) has whole parts on connection and on change and transitions, which this book leaves out. For masking in more depth, [The Autism Masking Reset](https://jmstruijk.com/books/autism-masking-reset/) is the full guide. If you want to read about the overlap first, start with the article on [being autistic and ADHD](https://jmstruijk.com/blog/audhd-autistic-and-adhd/).
+This is the third of the Late-Diagnosed Workbooks and stands on its own. [The Late-Diagnosed ADHD Workbook](https://jmstruijk.com/books/late-diagnosed-adhd-workbook/) and [The Late-Diagnosed Autistic Workbook](https://jmstruijk.com/books/late-diagnosed-autistic-workbook/) go further on each half. For masking in depth, [The Autism Masking Reset](https://jmstruijk.com/books/autism-masking-reset/) is the full guide. To read about the overlap first, start with [being autistic and ADHD](https://jmstruijk.com/blog/audhd-autistic-and-adhd/).
 
 ### Common questions
 
-### Is the AuDHD workbook different from the ADHD and autistic workbooks?
+### Is it different from the ADHD and autistic workbooks?
 
-Partly. The three workbooks share a foundation. The executive function part and the routines part are close to the versions in The Late-Diagnosed ADHD Workbook. The sensory, energy and masking parts closely follow The Late-Diagnosed Autistic Workbook, with a few added pages. The opening part, the scripts and the closing pages are shared by all three. What is new here is mainly the two-system map and the volume-down, volume-up toolkit, which are written for having both.
+Yes. Chapter 2 sums up the core tools of the other two, and a few boxes marked "In brief" do the same. Everything from Chapter 3 on is about having both and is not in those books.
 
-### Should I buy it if I already own one of the other Late-Diagnosed workbooks?
+### Should I buy it if I already own one of the others?
 
-If you own one, about half of this book will look familiar, and you may prefer to buy the other workbook instead. If you own both, most of this book will be familiar. This workbook makes the most sense if you own neither and want a single write-in book that covers both sides.
+It makes sense if the clashes between your two sides are the hard part. You will recognize the summaries in Chapter 2, and the rest is new.
 
 ### Do I need a formal diagnosis of both to use it?
 
-No. The workbook is written for adults who found out through an assessment or through recognizing themselves, and it does not ask for proof. If you are still deciding whether to seek an assessment, the article on [adult ADHD and autism assessment](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains what the process usually involves.
+No. If you are still deciding whether to seek an assessment, the article on [adult ADHD and autism assessment](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains what usually happens.
 
 ### Is it a workbook to write in or a book to read?
 
-It is a workbook. Short explanations open each section, and most of the 99 pages are prompts, tables and lines to fill in. You can do one page at a time and come back whenever you like.
+It is a workbook of 98 pages. Short explanations open each chapter, followed by pages to fill in.
 
 ## Book: The ADHD Burnout Recovery Guide
 
@@ -1536,105 +1613,115 @@ Formats: Paperback https://www.amazon.com/dp/B0GDRGXYJN; Kindle eBook https://ww
 
 Published: 2026-01-01
 
-Standard burnout advice is rest, boundaries and self-care. It assumes a brain with steady energy and reliable executive function, which ADHD brains do not have. That is why the advice keeps failing.
+You sleep ten hours and wake up as flat as you were. A plan keeps forming in the back of your head: quit everything.
 
-This book treats ADHD burnout as a high-cost system that broke from running too long without enough maintenance, and gives you protocols built for that.
+This guide is for adults with ADHD who have run out of something and can't get it back by resting. "ADHD burnout" is not a medical diagnosis, and it can look a lot like depression, so the book helps you tell them apart early. The tools are built to need very little willpower, because willpower is one of the first things burnout takes.
 
 ### Who it's for
 
-- You have been called lazy or told you were not applying yourself for as long as you can remember.
-- You have crashed, recovered, and crashed again, and you are tired of the cycle.
-- Standard burnout advice reads as though it was written for someone else.
-- You want something specific and honest about how your brain works.
+- You are crashing now and need to know what to do today.
+- You can't tell whether this is burnout or depression.
+- You keep saying you're fine, and it has been building for weeks.
+- You are about to quit your job, or you need time off.
+- You have recovered before, and it keeps coming back the same way.
+
+Many readers will be autistic as well, and the book is written with that in mind.
 
 ### What's inside
 
-- A five-minute triage you can do in bed when you are already crashing.
-- Yellow, orange and red burnout zones, and what to do at each level.
-- Recovery protocols for the three things the book sees failing in ADHD burnout: motivation, executive function and masking.
-- The four patterns that produce ADHD burnout: overcommitment, perfectionism, understimulation and hyperfocus crashes, with ways to interrupt each.
-- Energy management in place of time management.
-- Prevention systems that keep working once willpower runs out.
+- The 5-Minute Burnout Triage, which you can do in bed: four questions, three zones and five things to do today.
+- The Burnout-or-Depression Check, medical causes to ask a doctor about, and when to get help.
+- An Early Warning System for the signs you tend to miss.
+- The Flat-Day Protocol, the Minimum Viable Day and the Social Battery, for days when nothing feels worth doing or people are too much.
+- A chapter on work, money and time off in the US: the Before-You-Quit Check, doctor's notes, job-protected leave and accommodations in plain words.
+- The four patterns that bring burnout back: overcommitment, perfectionism, boredom and the hyperfocus crash.
+- A recovery plan in phases, an energy budget, and an Off-Ramp Protocol you write while you're well.
 
-The book is laid out for how you will actually arrive at it. If you are crashing right now, Chapter 4 has the five-minute triage. If you are noticing warning signs, start at Chapter 2. If you have recovered once and are crashing again, the middle of the book covers the patterns behind the cycle.
+At the back are twelve tool cards and seven worksheets, starting with a Crash Kit to tear out. Where the research is thin, the text says so.
+
+If you are crashing right now, go straight to Chapter 4. If you have a calm hour, read Chapters 1 to 3 first.
 
 ### Where it fits
 
-This is a standalone book. If you are autistic, [The Late-Diagnosed Autistic Workbook](https://jmstruijk.com/books/late-diagnosed-autistic-workbook/) covers autistic burnout alongside masking, and if you are both ADHD and autistic, [The Late-Diagnosed AuDHD Workbook](https://jmstruijk.com/books/late-diagnosed-audhd-workbook/) has a part on energy and burnout when you have both. The book says not to stop or change ADHD medication during burnout without talking to your prescriber first. If your medication seems to have stopped working, [The ADHD Medication Companion](https://jmstruijk.com/books/adhd-medication-companion/) helps you log what you notice and take it to your prescriber. The article on [autistic burnout, ADHD burnout and depression](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) explains how to tell them apart, and [hyperfocus without the crash](https://jmstruijk.com/blog/adhd-hyperfocus-without-burnout/) covers one of the four patterns.
+This is a standalone book. If you are autistic, [The Late-Diagnosed Autistic Workbook](https://jmstruijk.com/books/late-diagnosed-autistic-workbook/) has a chapter on autistic burnout, and [The Late-Diagnosed AuDHD Workbook](https://jmstruijk.com/books/late-diagnosed-audhd-workbook/) covers burnout when you have both. If money stress is part of it, [The ADHD Tax](https://jmstruijk.com/books/adhd-tax/) is the next book to open.
+
+The article on [autistic burnout, ADHD burnout and depression](https://jmstruijk.com/blog/autistic-burnout-vs-adhd-burnout-vs-depression/) explains how they differ, and [hyperfocus without the crash](https://jmstruijk.com/blog/adhd-hyperfocus-without-burnout/) covers one of the four patterns.
 
 ### Common questions
 
-### Where should I start if I am burnt out right now?
+### Where should I start if I am burned out right now?
 
-Chapter 4, which is a five-minute triage designed to be done in bed. The rest can wait until you have some capacity back.
+Chapter 4. It is a five-minute triage you can do in bed. The rest can wait.
 
 ### Is ADHD burnout the same as depression?
 
-No, although they can overlap and occur together. If you have persistent low mood, have lost interest in things you used to enjoy, or are having thoughts of harming yourself, please speak to a doctor. If you are thinking about suicide, call or text 988 in the US, or find a [crisis line](https://jmstruijk.com/resources/#crisis) where you live. This book is not a substitute for that.
+No, although they can overlap. Chapter 2 has five questions that help separate them. If you have ongoing low mood, have lost interest in things you used to enjoy, or are having thoughts of harming yourself, please speak to a doctor. If you are thinking about suicide, call or text 988 in the US, or find a [crisis line](https://jmstruijk.com/resources/#crisis) where you live. A book is not a substitute for that.
 
-### Does it cover masking?
+### Does it help with taking time off work?
 
-Yes. Masking is one of the three failures the recovery protocols address, along with motivation and executive function.
+Chapter 8 explains doctor's notes, FMLA leave and ADA accommodations in plain words, with a one-page planner. It is written for the US. The scripts are samples and not legal advice.
+
+### How long does recovery take?
+
+It is uneven, and the book gives rough ranges by zone as a guide only. It also covers how to notice the next slide sooner.
 
 ## Book: The ADHD Medication Companion
 
 URL: https://jmstruijk.com/books/adhd-medication-companion/
 Subtitle: A Tracking and Appointment-Prep Workbook for Adults Starting or Adjusting Treatment
 Series: Energy and treatment · Companion
-In one line: Gives you daily logs for starting or changing ADHD medication, and pages to prepare for each appointment with your prescriber.
+In one line: Gives you logs for starting or changing ADHD medication, pages to prepare for appointments, and how stimulant prescriptions work at the pharmacy.
 Formats: Paperback https://www.amazon.com/dp/B0HDLNCD36
 
 Published: 2026-08-08
 
-Starting or adjusting ADHD medication means noticing small changes over several weeks and then describing them in a short appointment. With ADHD, remembering those changes is often the hard part. This workbook gives you one line a day to write down what you noticed, and a page that turns those notes into a summary before you see your prescriber.
+Starting or adjusting ADHD medication means weeks of small changes, then a short appointment where you have to remember them all. This workbook gives you a few minutes of logging a day and pages that turn those logs into notes for each visit.
 
-It is a tracking and note-taking tool. It names no medications and no doses, and it does not tell you what to take. Decisions about starting, stopping or changing a medication, its dose or its timing stay with you and your prescriber.
+It does not tell you what to take. It gives no doses, and it never tells you to start, stop, skip or change a medicine. The book observes, and your prescriber decides.
 
 ### Who it's for
 
 - You are about to start ADHD medication and want a record of how things were before.
-- Your prescriber is adjusting your dose, timing or medication, and you want to report more than "I think it's been okay."
-- You leave appointments and cannot remember what was decided.
-- Calls to the pharmacy, the prescriber's office or your insurer blur together.
+- Your prescriber is adjusting your medicine, and you want to report more than "I think it's been okay."
+- You leave appointments and can't remember what was decided.
+- Your pharmacy keeps running out, or your insurer wants paperwork.
 - You have tried tracking before and stopped after a week.
-
-It works whether you are newly diagnosed or have been on treatment for years. If you are already on medication, your current normal becomes the baseline.
 
 ### What's inside
 
-The book is 79 pages, US Letter size, and undated, so you can start any day.
+The pages are large, 8.5 x 11 inches, and undated. There is room for about a year of tracking.
 
-- A care team page for your prescriber, pharmacy, backup pharmacy and insurance details.
-- A baseline section: three observable goals for treatment, a treatment history, one or two weeks of daily one-line logs before anything changes, and a list of questions to bring to your first or next appointment.
-- Four adjustment cycles, each opening with a page where you copy what changed in your prescriber's words, what they told you to watch for, and their instruction for a missed dose.
-- Up to six weeks of daily one-line logs per cycle for whether and when you took it, focus, mood, sleep, appetite and anything you noticed, plus weekly dot charts for focus and mood.
-- An observation log in each cycle for anything unusual, good or bad, with a reminder to contact your prescriber or pharmacist promptly about anything severe or worrying.
-- An appointment prep page in each cycle that pulls your logs into a short summary, your top three things to report and your questions, followed by visit notes and a "what we decided" page.
-- Paperwork pages: a phone-call log, a prior authorization tracker, a copay and cost log, a page of ideas for remembering to take it, a wallet card, an appointment history index, and a restart page for when the book turns up again after weeks in a drawer.
+- The Don't-Wait Page: warning signs from FDA Medication Guides, sorted by whether to call 911, 988 or your prescriber.
+- Know your medicine: the families of ADHD medicine with none ranked above another, how to read your Medication Guide, what prescribers check, and questions to ask.
+- A baseline week before anything changes, and three goals you could see or count.
+- Four adjustment cycles, each with a daily log of about two minutes, a weekly line for blood pressure and pulse, a page for when your medicine seems to wear off, two appointment prep pages and visit notes.
+- Maintenance Months: one page a month once you and your prescriber agree things are settled.
+- Pharmacy and paperwork in the US: how stimulant prescriptions work, a page for run-out dates, an Out-of-Stock Plan, a call log, a prior authorization tracker and a cost log.
+- A wallet card, a travel checklist and a Restart Page for after a gap.
 
-The book does not list side effects or warning signs for any particular medication. Your prescriber, your pharmacist and the patient information that comes with your prescription cover that. If something feels like an emergency, see the [crisis resources](https://jmstruijk.com/resources/#crisis).
+If something feels seriously wrong, call your prescriber or emergency services instead of logging it. The [crisis resources](https://jmstruijk.com/resources/#crisis) list helplines.
 
 ### Where it fits
 
-It is the practical companion to [The Late-Diagnosed ADHD Workbook](https://jmstruijk.com/books/late-diagnosed-adhd-workbook/), which helps you make sense of the diagnosis itself. If eating has become harder, [The ADHD Eating Reset](https://jmstruijk.com/books/adhd-eating-reset/) helps with forgetting to eat and meal paralysis; appetite changes on medication are a question for your prescriber. The article on [your first year after an adult ADHD diagnosis](https://jmstruijk.com/blog/adhd-diagnosis-as-an-adult-first-year/) is a good place to start if you were diagnosed recently.
+[The Late-Diagnosed ADHD Workbook](https://jmstruijk.com/books/late-diagnosed-adhd-workbook/) helps with the diagnosis itself and gives an overview of treatment options. If eating has become harder, [The ADHD Eating Reset](https://jmstruijk.com/books/adhd-eating-reset/) has a chapter on eating on ADHD medication. The article on [your first year after an adult ADHD diagnosis](https://jmstruijk.com/blog/adhd-diagnosis-as-an-adult-first-year/) is a good start if you found out recently.
 
 ### Common questions
 
-### Does The ADHD Medication Companion tell me which medication or dose to take?
+### Does it tell me which medication or dose to take?
 
-No. It names no medications, doses or schedules, and it gives no advice about starting, stopping, skipping or changing anything. You record what you notice, and your prescriber decides what it means and what to do next.
+No. It describes the families of ADHD medicine in plain words, ranks none above another and gives no doses. Those questions go to your prescriber or pharmacist.
 
 ### Can I use it if I have been on ADHD medication for years?
 
-Yes. Your current normal becomes the baseline. The cycles are undated, so you can start one whenever your prescriber makes a change or whenever you want a clearer picture before your next review.
+Yes. How things are now becomes your baseline. You can start a cycle whenever something changes, or go straight to the Maintenance Months.
 
 ### Do I have to fill it in every day?
 
-No. Each daily entry is one row that takes about two minutes, and blank days are expected. A restart page at the back walks you back in after a gap without starting over.
+No. A daily entry is one row, and blank days are expected. The Restart Page brings you back in after a gap.
 
-### How long does the book last?
+### What if my pharmacy is out of my medicine?
 
-It has a baseline section and four adjustment cycles of four to six weeks each, enough for several medication changes or reviews. Notes pages at the back give you extra space.
+The Out-of-Stock Plan goes through what to ask the pharmacy and your prescriber. The rules it describes are for the United States and differ by state.
 
 ## Article: ADHD morning routine for adults: a short version you can restart
 
@@ -8189,7 +8276,7 @@ The other reason is sequencing. Many people get one diagnosis, work hard on it, 
 
 The approach that works is designing for the conflict rather than pretending one side will eventually win.
 
-Build structures with variety inside them. Fixed frame, flexible contents. A set meal time with a rotating set of options. A fixed working block where what you work on varies. This satisfies the need for predictability without triggering the boredom response, and it is the single most useful principle I have found.
+Build structures with variety inside them. Fixed frame, flexible contents. A set meal time with a rotating set of options. A fixed working block where what you work on varies. This satisfies the need for predictability without triggering the boredom response, and it is the single most useful principle I have found. The free [AuDHD routine planner](https://jmstruijk.com/tools/audhd-routine-planner/) sets a day up this way: the frame stays put and what goes in it changes.
 
 Keep several systems in rotation rather than searching for the perfect one. Expect to abandon the current method every few weeks, and plan for the abandonment instead of treating it as failure. Two or three systems you cycle between will outlast one system you believe in.
 
@@ -8568,7 +8655,7 @@ Shrink the menu, hard. Pick four or five meals you can make nearly automatically
 
 People feel guilty about this. The guilt comes from a cultural idea that eating should be varied and interesting, which is a fine aspiration for people who are eating at all. To me, eating the same four dinners reliably is a better outcome than cooking something interesting twice a week and having cereal the other five nights.
 
-Keep food that requires nothing. Not as a nutritional strategy, as a floor. Things that can be eaten with no preparation, no decision, and no washing up, kept somewhere visible. On the worst days this is the difference between eating badly and not eating, and for me not eating makes everything else worse, including the capacity to make a better choice later.
+Keep food that requires nothing. Not as a nutritional strategy, as a floor. Things that can be eaten with no preparation, no decision, and no washing up, kept somewhere visible. On the worst days this is the difference between eating badly and not eating, and for me not eating makes everything else worse, including the capacity to make a better choice later. If you are at that point now, [What can I eat right now?](https://jmstruijk.com/tools/what-can-i-eat/) suggests one thing at a time.
 
 Eat on a schedule rather than on hunger, if your hunger signal is unreliable. An alarm is a cruder instrument than appetite and considerably more dependable. Eating something small at a fixed time helps me avoid the emergency-hunger state in which no good decision is available.
 

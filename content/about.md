@@ -5,7 +5,7 @@ keywords: j.m. struijk, jm struijk author, adhd author, autistic author, asperge
 about: [adhd, autism]
 ---
 
-J.M. Struijk writes practical books for adults with ADHD, autism, or both. J.M. was diagnosed as an adult with Asperger's (now part of the autism spectrum) and ADHD, and has raised a son alone since the boy was about three. The books come from that experience and from published research. J.M. is not a clinician.
+J.M. Struijk writes practical books for adults with ADHD, autism, or both. J.M. was diagnosed as an adult with Asperger's (now part of the autism spectrum) and ADHD, and has raised a son mostly alone since the boy was about three. The books come from that experience and from published research. J.M. is not a clinician.
 
 ## What the books cover
 
@@ -17,7 +17,7 @@ Each book is about one specific way ADHD or autism shows up in adult life. The [
 
 The books are written for adults who are often tired and have tried advice that did not fit. That means short sections, concrete steps, and systems that still work after a missed week.
 
-Where a book describes research, it should say how strong the evidence is and where it comes from. In 2026 every book is being revised against a written standard: facts checked against published sources, a list of sources at the back, stories about other people labeled as composites, and help lines in the places they are needed. Until a book's revised edition is out, its page on this site describes the edition that is on sale.
+Where a book describes research, it should say how strong the evidence is and where it comes from. In November 2026 every book was revised against a written standard: facts checked against published sources, a list of sources at the back, stories about other people labeled as composites, and help lines in the places they are needed. The pages on this site describe those revised editions.
 
 Where something comes from J.M.'s own experience, the books say so. Experience can explain what something feels like. It is never offered as proof that a method works.
 
@@ -36,5 +36,6 @@ The books are published independently by JMS Media Group LLC and sold on Amazon.
 - [All the articles](/blog/), or browse them [by topic](/topics/)
 - [The glossary](/glossary/) for terms you will meet in ADHD and autistic communities
 - [Organizations and helplines](/resources/) beyond this site
+- [For professionals and groups](/professionals/), on using the free tools with other people
 
 You can write to hello@jmstruijk.com.

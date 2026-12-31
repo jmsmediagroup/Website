@@ -27,9 +27,9 @@
     </header>
 
     <ol class="calc-steps">
-      <li><strong>Open your last three months of statements.</strong> Bank account and credit cards.</li>
-      <li><strong>Enter a rough monthly amount for anything that applies.</strong> Add the three months together and divide by three. Estimates are fine; this is about visibility, not precision.</li>
-      <li><strong>Look at your top three categories.</strong> That is where to start.</li>
+      <li><strong>Open last month's statements.</strong> Bank account and credit cards. For a better estimate, use the last three months.</li>
+      <li><strong>Enter what applies, roughly.</strong> Would you willingly pay for it again? Then leave it out.</li>
+      <li><strong>Look at your top category.</strong> That is where to start.</li>
     </ol>
 
     <p class="calc-privacy">Everything is calculated in your browser. Nothing you type is sent anywhere.</p>
@@ -46,6 +46,11 @@
             <option value="EUR">€ Euro</option>
             <option value="CAD">$ Canadian dollar</option>
             <option value="AUD">$ Australian dollar</option>
+          </select>
+          <label for="calc-period">My amounts cover</label>
+          <select id="calc-period" name="period">
+            <option value="1">One month</option>
+            <option value="3">Three months (divided by three)</option>
           </select>
         </div>
 {fieldsets}

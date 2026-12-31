@@ -104,4 +104,14 @@ committed HTML at the repo root, and the repo root is what gets served.
   `assets/downloads/worksheets/adhd-burnout-recovery.pdf` (p.4 recovery ranges labelled as the author's
   experience, plus see-a-doctor line). If either is regenerated from the book sources, make the same
   changes there. The book manuscript still has the original burnout table text.
-- `NEWER_THAN_BOOK` in build.py labels worksheet PDFs that contain pages the edition on sale lacks.
+- The author bio says J.M. raised a son "mostly alone". Publish nothing else about the son and nothing about the mother.
+
+## Books and their pages (rewritten 2026-12-31 for the November 2026 editions)
+
+- `content/books/*.md` describes the revised editions: page counts, contents and FAQs come from the manuscripts in
+  `~/Projects/03_Books/01_ADHD_and_Autism`. When a book changes, change its page in the same go.
+- `content/companions.yaml` fills the "Already have the book?" box on each book page (where to start, and which free tool goes
+  with which page of the book). The build checks every link. The books print the book-page address, so keep it there.
+- The money calculator (`content/calculator.yaml`) uses the same seven category names as Chapter 1 of The ADHD Tax. Keep them equal.
+- `HOME_TOOLS` in build.py picks the tools shown on the homepage. `/professionals/` (`content/professionals.md`) is for therapists,
+  coaches and groups. The book worksheets are still licensed for personal use only; the free tools may be printed and shared.

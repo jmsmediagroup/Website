@@ -1,49 +1,54 @@
 ---
 slug: late-diagnosed-autistic-workbook
 published: 2026-07-26
+pages: 128
 badge: new
 tagline: Practical tools for sensory overload, masking, and burnout
-description: "The Late-Diagnosed Autistic Workbook by J.M. Struijk: prompts and tools for adults who found out later, on sensory needs, masking and burnout."
+description: "The Late-Diagnosed Autistic Workbook by J.M. Struijk: write-in tools for adults who found out later, on sensory needs, overload, masking and burnout."
 keywords: late diagnosed autistic workbook, autistic adult workbook, autism diagnosed as an adult, unmasking workbook, autistic burnout workbook
 about: [autism, masking, stimming]
 ---
 
-Finding out you are autistic as an adult can feel like an odd kind of homecoming. The sensory overwhelm, the exhaustion after supposedly easy social events, the years of performing normal so well that even you stopped noticing: suddenly it makes sense. Then comes the question of what to do next.
+Finding out as an adult that you are autistic can make years of your life fall into place. Then comes the question of what to do with it.
 
-This workbook is for that stage. It is written for adults who found out later, through formal assessment or quiet self-recognition, and both routes are welcome.
+This workbook helps you map your senses, notice overload early, see what masking costs you, plan for autistic burnout, and ask for what you need at work and at the doctor's. Precision is welcome here: if a question is vague, sharpen it and answer your version.
 
 ## Who it's for
 
-Autistic adults who were identified late and want practical tools for building a life that runs on their wiring instead of against it. It is written from lived experience for self-understanding. It is not a clinical text and does not diagnose anything.
+Adults who found out late that they are autistic, by assessment or on their own. Both routes are welcome. It is written for self-understanding and cannot diagnose anything.
 
 ## What's inside
 
-There are seven parts:
+There are nine chapters. Each opens with a few pages of explanation, then gives you pages to write on, and names the one page to do if you only have energy for one.
 
-1. Your Wiring: the relief, the grief, and your deep-focus mind.
-2. Sensory Life: a sensory audit, stimming without shame, and designing surroundings that fit.
-3. Energy and Autistic Burnout: reading your battery before it hits zero.
-4. Masking and Unmasking: what the performance costs, and choosing where to set it down.
-5. Connection, On Your Terms: communication as a dialect rather than a deficit.
-6. Sameness, Change and Transitions: honouring routine in a world that keeps moving.
-7. A Life That Fits: self-advocacy scripts, accommodations, and the manual you were never given.
+1. You found out, or worked it out: what autism is in plain words, and rewriting old labels such as "too sensitive."
+2. Your sensory profile, the tools that help, and check-ins for body signals that arrive late.
+3. Overload, meltdown and shutdown, with a plan for hard places and a wallet card for when speaking is difficult.
+4. Energy and autistic burnout: the signs, a log of demands and recovery, and a low-demand plan.
+5. Masking: what it costs you, and small experiments with dropping some of it.
+6. Communication and connection, with phrases that buy you time.
+7. Sameness, change and transitions, including a plan for the day a plan collapses.
+8. Work, health care and your rights, with a step-by-step planner for an accommodation request in the US.
+9. A life that fits, with a one-page profile to hand to a doctor, employer or partner.
 
-Each part ends with one small thing to carry forward. Start with whichever part is loudest in your life right now, skip anything, and come back whenever you like.
+At the back are tool cards, extra copies of the trackers, a safety plan page and the sources, with the strength of the evidence stated. The work scripts are samples and not legal advice.
 
 ## Where it fits
 
-It sits beside [The Late-Diagnosed ADHD Workbook](/books/late-diagnosed-adhd-workbook/). If you are also ADHD, [The Late-Diagnosed AuDHD Workbook](/books/late-diagnosed-audhd-workbook/) is written for having both. About two thirds of this book's wording also appears in that one, so pick the one that fits you; buying both means paying twice for much of the same text. For more on masking than one part of a workbook can hold, [The Autism Masking Reset](/books/autism-masking-reset/) goes through taking stock of your masks, what they cost in energy, and a framework for choosing where to unmask and where to keep the mask on for now. Related articles: [finding out you are autistic in adulthood](/blog/autistic-in-adulthood-late-diagnosis/), [masking and what it costs](/blog/autistic-masking-and-what-it-costs/), and [stimming and sensory overload](/blog/stimming-and-sensory-overload/).
+[The Autism Masking Reset](/books/autism-masking-reset/) is the full guide to masking and shares a topic with this workbook, not pages. If you are also ADHD, [The Late-Diagnosed AuDHD Workbook](/books/late-diagnosed-audhd-workbook/) covers what changes when you have both, and one short chapter there sums up this book's core tools.
+
+Related articles: [finding out you are autistic in adulthood](/blog/autistic-in-adulthood-late-diagnosis/), [masking and what it costs](/blog/autistic-masking-and-what-it-costs/), and [stimming and sensory overload](/blog/stimming-and-sensory-overload/).
 
 ## Common questions
 
 ### Is it for people who self-identify as autistic?
 
-Yes. The workbook is written for adults who found out through formal assessment or through self-recognition, and treats both as valid starting points.
+Yes. It is for adults who found out through an assessment and for those who worked it out themselves.
 
 ### Does it help with unmasking?
 
-Masking and unmasking have their own part, covering what masking costs you and how to decide where it is safe and worthwhile to stop.
+Chapter 5 has a log of what masking costs you and a page for small, reversible experiments. For the full explanation and the scripts, see The Autism Masking Reset.
 
 ### Does it cover autistic burnout?
 
-Yes. The Energy and Autistic Burnout section is about recognising when your capacity is running low before you reach burnout.
+Yes, in Chapter 4, including signs drawn from research, a check for depression, and a plan you write while you're steady. The research on autistic burnout is small but growing, and the book says so.

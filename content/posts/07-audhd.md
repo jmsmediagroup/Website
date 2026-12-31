@@ -109,7 +109,7 @@ The other reason is sequencing. Many people get one diagnosis, work hard on it, 
 
 The approach that works is designing for the conflict rather than pretending one side will eventually win.
 
-Build structures with variety inside them. Fixed frame, flexible contents. A set meal time with a rotating set of options. A fixed working block where what you work on varies. This satisfies the need for predictability without triggering the boredom response, and it is the single most useful principle I have found.
+Build structures with variety inside them. Fixed frame, flexible contents. A set meal time with a rotating set of options. A fixed working block where what you work on varies. This satisfies the need for predictability without triggering the boredom response, and it is the single most useful principle I have found. The free [AuDHD routine planner](/tools/audhd-routine-planner/) sets a day up this way: the frame stays put and what goes in it changes.
 
 Keep several systems in rotation rather than searching for the perfect one. Expect to abandon the current method every few weeks, and plan for the abandonment instead of treating it as failure. Two or three systems you cycle between will outlast one system you believe in.
 

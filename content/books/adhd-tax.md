@@ -1,7 +1,7 @@
 ---
 slug: adhd-tax
 published: 2025-10-21
-pages: 236
+pages: 152
 badge: start
 tagline: Recovering from impulsive spending and financial chaos
 description: "The ADHD Tax by J.M. Struijk: a practical book on late fees, forgotten subscriptions and impulse spending, with systems that do not rely on willpower."
@@ -9,47 +9,53 @@ keywords: the adhd tax book, adhd money book, adhd finances book, adhd late fees
 about: [adhd]
 ---
 
-The ADHD tax is the money that leaves your account because of how your brain works rather than because of anything you chose to buy. Late fees on bills you had the money for. Subscriptions you meant to cancel. Things bought twice because the first one went missing.
+Late fees on bills you had the money for. Subscriptions you meant to cancel. The thing you bought twice because the first one went missing. People in the ADHD community call this the ADHD tax, and it leaves your account in amounts too small to notice one at a time.
 
-This book is about stopping that, using systems that keep working on the weeks when you do not. It is the first book in the ADHD Money Mastery Series, and the one I recommend starting with if money is where ADHD costs you most.
+This book shows you where the money goes and sets up a few simple systems that keep running on the days you can't. It is the first book in the ADHD Money Mastery Series, and a good first one if money is where ADHD costs you most.
 
 ## Who it's for
 
-- You have paid late fees on bills you could actually afford.
-- You keep finding subscriptions you forgot existed.
-- You have tried several budgeting apps and none of them lasted.
-- You have gone overdrawn despite fully intending to move money in time.
-- You are tired of financial advice written for a brain that works differently from yours.
+- You have paid late fees on bills you could afford.
+- You keep finding subscriptions you forgot about.
+- You have tried several budgets or budgeting apps and none of them lasted.
+- You buy things you didn't plan to and regret it afterward.
+- Opening the bank app makes your stomach drop, so you don't.
 
-It is written for people diagnosed last month and for people who have managed executive dysfunction for decades. You do not need a diagnosis to use it.
+You do not need a diagnosis to use it.
 
 ## What's inside
 
-The book works through the main places the ADHD tax comes from, and gives each one a system that does not depend on remembering or on willpower:
+The book has 14 short chapters, and each one ends with a single thing to do today:
 
-- Finding and cancelling the subscriptions that drain your account every month.
-- Setting up autopay with a buffer, so paying on time stops depending on memory.
-- Interrupting impulse purchases without trying to want things less.
-- Paying off debt with an approach built around ADHD rather than around consistency.
-- Building an emergency fund that grows without constant attention.
-- Accountability systems that keep the whole thing running.
+- The ADHD Tax Calculator, a one-month count that shows which two or three leaks to fix first, and a Trigger Map for what sets off your spending.
+- The Stop-the-Leaks Plan: two short sessions for the biggest leaks, plus a 7-Day Spending Pause.
+- The Subscription Sweep, and what to do when a company won't let you cancel.
+- Autopay with a cushion, bills moved to one or two days a month, and a plan for the day you miss a payment.
+- The 3-Bucket System (Bills, Fun, Future) with a five-minute check on payday.
+- Pause Points, the Cool-Off Rule and the Lift List for impulse buys, and what to know about countdown sales, buy now, pay later, and betting and trading apps.
+- Debt without panic, including your rights if a debt collector contacts you, and a plain chapter on saving for later.
+- The Money Restart, for the day the system falls apart.
 
-There is no shaming in it and no neurotypical budgeting template with ADHD stickers on it. The strategies are meant to be usable the same day you read them.
+At the back are eleven tool cards to photograph, six worksheets to copy, and the sources for each chapter.
+
+The book is general education. It is not financial, tax, legal or investment advice, and it does not promise an amount saved. If you are being sued, a collector is calling, or you can't cover this month's bills, it sends you to a nonprofit credit counselor or legal aid first. The [free debt advice list](/resources/#money) on this site is a place to start.
 
 ## Where it fits
 
-The ADHD Tax diagnoses where the money goes. [The ADHD Budget Workbook](/books/adhd-budget-workbook/) is the guided version of putting a system in place, with one short task a day for 12 weeks, and [The ADHD Debt Payoff Workbook](/books/adhd-debt-payoff-workbook/) goes deeper on clearing debt. If you want the short version first, the article on [what the ADHD tax actually costs](/blog/adhd-tax-what-it-costs/) covers the core idea, and the free [ADHD Tax Calculator](/tools/adhd-tax-calculator/) uses the same categories as the book's Chapter 1 worksheet. The [Impulse Spending Checklist](/tools/impulse-spending-checklist/) is a free way to start interrupting impulse purchases before you read further.
+[The ADHD Budget Workbook](/books/adhd-budget-workbook/) turns the tools in this book into one short task a day for 90 days. [The ADHD Debt Payoff Workbook](/books/adhd-debt-payoff-workbook/) goes further on debt, and [The ADHD Budget Planner](/books/adhd-budget-planner/) keeps the same three buckets going for a year.
+
+For the short version first, read [what the ADHD tax actually costs](/blog/adhd-tax-what-it-costs/), or use the free [ADHD Tax Calculator](/tools/adhd-tax-calculator/), which has the same seven parts as the worksheet in Chapter 1.
 
 ## Common questions
 
 ### Is The ADHD Tax a workbook or a regular book?
 
-It is a regular book, around 236 pages in print length on Amazon, with practical strategies throughout. The worksheets it refers to are free to print from the [ADHD Tax worksheets](/adhd-tax-worksheets/) page. If you want fill-in worksheets and a day-by-day structure, The ADHD Budget Workbook is the companion built for that.
+It is a regular book of 152 pages in print, with six worksheets at the back. You can print those worksheets again for free from this page. If you would like a page to write on every day, The ADHD Budget Workbook is built that way.
 
 ### Do I need to be diagnosed with ADHD to use it?
 
-No. The strategies are built around how ADHD affects money, and they apply whether you have a formal diagnosis, suspect you have ADHD, or simply recognise yourself in the patterns.
+No. It is written around how ADHD affects memory, time and impulses, and the systems work the same whether you have a diagnosis, suspect ADHD, or recognize yourself in the patterns.
 
 ### Should I read this before the other money books?
 
-That is the order I would suggest, because it explains the patterns the other books build systems around. Each book in the series still stands alone, so starting elsewhere works too.
+It makes a good first book because it explains the patterns the others build on. Each book in the series also stands on its own.
