@@ -10,6 +10,9 @@
 - adhd-paralysis-unstuck.pdf: one page. Every line comes from content/posts/16-task-paralysis.md ("The
   types of ADHD paralysis", "How to get out of ADHD paralysis right now", "When to get help").
 
+- adhd-planner-printable.pdf: a blank daily page and a blank weekly page, the same boxes as
+  /tools/adhd-planner/ (no facts, just forms).
+
 Reuses the fonts, colours and helpers of make_dopamine_pdf.py.
 """
 
@@ -225,7 +228,79 @@ def paralysis():
          "A one-page worksheet for ADHD task, choice and overload paralysis")
 
 
+# ------------------------------------------------------------------ ADHD planner
+
+def lines(p, x, y, w, n, gap):
+    for _ in range(n):
+        y += gap
+        p.draw_line((x, y), (x + w, y), color=LINE, width=0.7)
+    return y
+
+
+def planner():
+    d = Doc()
+    p = d.page()
+    header(d, p, "FREE PRINTABLE  /  DAILY PAGE", "ADHD Daily Planner",
+           "Date: ______________________     Fixed things first. Then pick three.")
+    top = M + 106
+    left_w = 250
+    d.text(p, M, top, "Hour by hour", "disp", 13, NAVY)
+    y = top + 8
+    row = 31.5
+    for h in range(7, 23):
+        label = "%d %s" % ((h - 1) % 12 + 1, "am" if h < 12 else "pm")
+        d.text(p, M, y + 20, label, "cond", 10, MUTED)
+        p.draw_line((M + 40, y + row - 5), (M + left_w, y + row - 5), color=LINE, width=0.7)
+        y += row
+    x = M + left_w + 26
+    w = W - M - x
+    d.text(p, x, top, "Doing now", "disp", 13, NAVY)
+    p.draw_rect(fitz.Rect(x, top + 10, x + w, top + 50), color=GOLD, width=1.4)
+    yy = top + 78
+    d.text(p, x, yy, "Today's top three", "disp", 13, NAVY)
+    d.text(p, x, yy + 14, "Give each one an hour on the left.", "ital", 9, MUTED)
+    for i in range(3):
+        ly = yy + 42 + i * 30
+        p.draw_rect(fitz.Rect(x, ly - 11, x + 12, ly + 1), color=NAVY, width=0.9)
+        p.draw_line((x + 20, ly + 2), (x + w, ly + 2), color=LINE, width=0.7)
+    yy += 142
+    d.text(p, x, yy, "Brain dump", "disp", 13, NAVY)
+    d.text(p, x, yy + 14, "Everything else. Write it here and go back.", "ital", 9, MUTED)
+    lines(p, x, yy + 18, w, 10, 25.5)
+    footer(d, p, "/tools/adhd-planner/", "adhd-planner-printable")
+
+    p = d.page()
+    header(d, p, "FREE PRINTABLE  /  WEEKLY PAGE", "ADHD Weekly Planner",
+           "Week starting: ______________________     Ten minutes, once a week.")
+    y = M + 106
+    d.text(p, M, y, "Three things that matter this week", "disp", 13, NAVY)
+    for i in range(3):
+        ly = y + 28 + i * 27
+        p.draw_rect(fitz.Rect(M, ly - 11, M + 12, ly + 1), color=NAVY, width=0.9)
+        p.draw_line((M + 20, ly + 2), (W - M, ly + 2), color=LINE, width=0.7)
+    y += 114
+    d.text(p, M, y, "Fixed appointments", "disp", 13, NAVY)
+    d.text(p, M, y + 14, "Only things with a time attached, including travel.", "ital", 9, MUTED)
+    y += 22
+    for i, day in enumerate(["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]):
+        if i % 2 == 0:
+            p.draw_rect(fitz.Rect(M, y, W - M, y + 41), color=None, fill=CARD)
+        d.text(p, M + 8, y + 25, day, "semi", 10.5, INK)
+        p.draw_line((M + 84, y + 31), (W - M - 8, y + 31), color=LINE, width=0.7)
+        y += 41
+    y += 26
+    d.text(p, M, y, "Weekly reset", "disp", 13, NAVY)
+    for label in ["What worked:", "What slipped (no blame):", "One thing to change next week:"]:
+        y += 29
+        lw = d.text(p, M, y, label, "semi", 10, INK)
+        p.draw_line((M + lw + 8, y + 2), (W - M, y + 2), color=LINE, width=0.7)
+    footer(d, p, "/tools/adhd-planner/", "adhd-planner-printable")
+    save(d, "adhd-planner-printable.pdf", "ADHD Planner: daily and weekly pages (free printable)",
+         "A blank daily planner page and a blank weekly planner page for adults with ADHD")
+
+
 if __name__ == "__main__":
+    planner()
     bill_tracker()
     after_work()
     paralysis()

@@ -667,10 +667,25 @@ h3 { font-family: var(--sans); font-weight: 700; font-size: 20px; line-height: 1
 .bud-download-link { flex: 0 0 auto; font-weight: 700; font-size: 16px; padding: 11px 18px; border-radius: 6px; background: var(--navy); color: #fff; white-space: nowrap; }
 .bud-download-link:hover { background: var(--navy-2); }
 @media (max-width: 620px) {
-  .bud-row { grid-template-columns: 1fr 92px 62px; grid-template-areas: "name cost day" "auto auto auto"; gap: 8px; padding: 12px 30px 12px 0; position: relative; }
-  .bud-row .bud-name { grid-area: name; } .bud-row .bud-cost { grid-area: cost; } .bud-row .bud-day { grid-area: day; } .bud-auto { grid-area: auto; }
+  .bud-head { display: none; }
+  .bud-row { grid-template-columns: 1fr 92px 62px; grid-template-areas: "name cost day" "pay pay pay"; gap: 8px; padding: 12px 30px 12px 0; position: relative; }
+  .bud-row .bud-name { grid-area: name; } .bud-row .bud-cost { grid-area: cost; } .bud-row .bud-day { grid-area: day; } .bud-auto { grid-area: pay; }
   .bud-row .sub-remove { position: absolute; right: -6px; top: 14px; }
   .bud-download-link { width: 100%; text-align: center; }
+}
+.paper-line { max-width: 780px; margin: -4px 0 18px; font-size: 16px; line-height: 1.55; color: var(--ink-2); }
+.paper-line a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; }
+.debt-head, .bud-row.debt-row { grid-template-columns: 1fr 104px 74px 104px 36px; }
+.debt-row .debt-balance, .debt-row .debt-rate, .debt-row .debt-min { text-align: right; }
+.debt-total { font-size: 32px; }
+.debt-method { grid-template-columns: 1fr minmax(0, 236px); }
+.debt-order-label { margin-top: 18px; }
+.debt-order { margin: 10px 0 0; padding-left: 22px; display: grid; gap: 8px; font-size: 16px; }
+.debt-order span { display: block; font-size: 15px; color: #dbe4ea; }
+@media (max-width: 620px) {
+  .bud-row.debt-row { grid-template-columns: 1fr 1fr 1fr; grid-template-areas: "name name name" "balance rate min"; }
+  .debt-row .debt-name { grid-area: name; } .debt-row .debt-balance { grid-area: balance; } .debt-row .debt-rate { grid-area: rate; } .debt-row .debt-min { grid-area: min; }
+  .debt-method { grid-template-columns: 1fr; }
 }
 .imp-checks { display: grid; gap: 10px; }
 .imp-checks label { display: flex; gap: 12px; align-items: flex-start; font-size: 16.5px; line-height: 1.45; color: var(--ink-2); cursor: pointer; }
@@ -796,11 +811,11 @@ h3 { font-family: var(--sans); font-weight: 700; font-size: 20px; line-height: 1
 .file .meta { font-size: 15px; color: var(--muted); }
 
 @media print {
-  .site-header, .site-footer, .calc-actions, .book-cta, .author-box, .calc-explainer, .calc-privacy, .calc-steps, .crumbs, .section-tag, .bud-download, .sub-actions, .signup-box, .skip { display: none !important; }
+  .site-header, .site-footer, .calc-actions, .book-cta, .author-box, .calc-explainer, .calc-privacy, .calc-steps, .crumbs, .section-tag, .bud-download, .paper-line, .sub-actions, .signup-box, .skip { display: none !important; }
   .calc-layout { grid-template-columns: 1fr; }
   .calc-results { position: static; }
   .calc-results-inner { border: 2px solid #000; background: #fff; color: #000; }
-  .calc-top-tip, .calc-projection dt, .calc-total small, .calc-empty { color: #333; }
+  .debt-order span, .calc-top-tip, .calc-projection dt, .calc-total small, .calc-empty { color: #333; }
   .imp-add, .imp-checks, .imp-verdict, .imp-note, .imp-pick { display: none !important; }
   .has-sheet > *:not(.print-sheet) { display: none !important; }
   .has-sheet .print-sheet { display: block; color: #000; font-size: 11pt; line-height: 1.35; }
@@ -1237,5 +1252,5 @@ body.cc-open { overflow: hidden; }
 .embed-bar a { color: #fff; text-decoration: none; }
 .embed-bar a:last-child { text-decoration: underline; text-underline-offset: 3px; }
 .is-embed main { padding-top: 8px; }
-.is-embed .crumbs, .is-embed .calc-explainer, .is-embed .book-cta, .is-embed .author-box, .is-embed .share,
+.is-embed .crumbs, .is-embed .calc-explainer, .is-embed .paper-line, .is-embed .book-cta, .is-embed .author-box, .is-embed .share,
 .is-embed .signup-box, .is-embed .related, .is-embed .skip, .is-embed .page-lede, .is-embed .eyebrow { display: none; }

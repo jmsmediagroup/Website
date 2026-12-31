@@ -14,6 +14,8 @@ This site is run by JMS Media Group LLC, a Wyoming limited liability company, wh
 
 **Share buttons.** The share buttons are plain links. Nothing from Facebook, Pinterest or the other networks loads on this site; a network only learns about the page if you click its button and go there. When you click a share or copy button, Google Analytics records which one, along with the page.
 
+**Links out and downloads.** When you click a link to Amazon or another site, or download a file, Google Analytics records the click, the link and the page it was on. It does not learn whether you bought anything.
+
 **Tools embedded on other websites.** Other sites may show one of the free tools in a frame. The framed version does not load Google Analytics. It does send the visit beacon described above, so the page you came from is then the address of the site showing the tool, without its query.
 
 **Your email address, if you sign up.** The sign-up forms send your address to MailerLite, the email service. MailerLite first emails you a link to confirm the address; once you click it, it sends the free toolkit and then occasional emails about ADHD, autism and new books. Your address is kept until you unsubscribe (every email has a one-click link) or ask for it to be deleted. It is not sold or shared with anyone else.

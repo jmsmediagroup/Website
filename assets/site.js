@@ -96,3 +96,11 @@ document.querySelectorAll('form.signup-form').forEach((form) => {
     });
   }
 })();
+
+// Which page sends readers to Amazon: one GA event per click, with the page path and the book's Amazon number.
+document.addEventListener('click', (e) => {
+  const a = e.target.closest && e.target.closest('a[href*="amazon.com/"]');
+  if (!a || !window.gtag) return;
+  const asin = (a.href.match(/\/dp\/([A-Z0-9]{10})/) || [])[1] || 'author-page';
+  gtag('event', 'amazon_click', { item_id: asin, content_type: 'book', transport_type: 'beacon' });
+});

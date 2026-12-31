@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>ADHD Debt Payoff <em>Spreadsheet</em></h1>
+      <p class="page-lede">
+        List what you owe, choose an order, and see which debt to pay extra on now, when each one clears and what the interest comes to. Work it out here, or download the free spreadsheet for Excel or Google Sheets. If you miss a month, type in today's balances and carry on.
+      </p>
+    </header>
+
+    <ol class="calc-steps">
+      <li><strong>List every debt</strong> with its balance, yearly interest rate and minimum payment. Estimates are fine to start.</li>
+      <li><strong>Add what you can pay on top</strong> each month. Zero is a valid answer.</li>
+      <li><strong>Pay the extra on the first debt only.</strong> When it clears, its payment moves on to the next one.</li>
+    </ol>
+
+    <div class="bud-download">
+      <div>
+        <strong>Prefer a spreadsheet?</strong>
+        The same plan as an Excel file, with a month-by-month balance and a payment log. It opens in Excel, Numbers and Google Sheets. No sign-up.
+      </div>
+      <a class="bud-download-link" href="/assets/downloads/adhd-debt-payoff-workbook/ADHD-Debt-Payoff-Spreadsheet.xlsx" download>Download the spreadsheet (.xlsx)</a>
+    </div>
+
+    {paper_line}
+
+    <p class="calc-privacy">Everything stays in your browser. Nothing you type is sent anywhere. If you can't cover the minimums, start with <a href="/resources/#money">free debt advice</a> instead.</p>
+
+    <noscript><p class="calc-noscript">This tool needs JavaScript. The <a href="/assets/downloads/adhd-debt-payoff-workbook/ADHD-Debt-Payoff-Spreadsheet.xlsx">spreadsheet version</a> works without it.</p></noscript>
+
+    <div class="calc-layout">
+      <form class="calc-form" id="debt-form" novalidate>
+        <div class="calc-currency">
+          <label for="debt-currency">Currency</label>
+          <select id="debt-currency" name="currency">
+            <option value="USD">$ US dollar</option>
+            <option value="GBP">£ Pound sterling</option>
+            <option value="EUR">€ Euro</option>
+            <option value="CAD">$ Canadian dollar</option>
+            <option value="AUD">$ Australian dollar</option>
+          </select>
+        </div>
+
+        <fieldset class="calc-cat">
+          <legend>What you owe</legend>
+          <p class="calc-blurb">Cards, loans, buy now pay later, money owed to a person. The rate is the yearly one on the statement.</p>
+          <div class="bud-head debt-head">
+            <span>Debt</span><span>Balance</span><span>Rate %</span><span>Minimum</span><span class="sr-only">Remove</span>
+          </div>
+          <div id="debt-rows"></div>
+          <div class="sub-actions">
+            <button type="button" id="debt-add">+ Add a debt</button>
+          </div>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>What you can pay</legend>
+          <div class="calc-rows">
+            <label class="calc-row"><span>Extra a month, on top of the minimums</span><input type="text" inputmode="decimal" id="debt-extra" placeholder="0"></label>
+            <label class="calc-row debt-method"><span>Pay the extra on</span>
+              <select id="debt-method" class="imp-select">
+                <option value="small">The smallest balance first</option>
+                <option value="high">The highest interest first</option>
+              </select>
+            </label>
+          </div>
+        </fieldset>
+      </form>
+
+      <aside class="calc-results" aria-live="polite">
+        <div class="calc-results-inner">
+          <div class="calc-label">Debt free by</div>
+          <div class="calc-total debt-total"><span id="debt-free">Not yet</span></div>
+          <dl class="calc-projection">
+            <div><dt>You owe</dt><dd id="debt-owed">0</dd></div>
+            <div><dt>Pay a month</dt><dd id="debt-monthly">0</dd></div>
+          </dl>
+          <div class="calc-top" id="debt-summary">
+            <p class="calc-empty">Enter a balance, a rate and a minimum payment to see your plan.</p>
+          </div>
+          <div class="calc-actions">
+            <button type="button" id="debt-print">Print</button>
+            <button type="button" id="debt-reset">Clear</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+  </article>
+
+  <script src="/assets/debt-payoff.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>

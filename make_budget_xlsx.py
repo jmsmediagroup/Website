@@ -10,12 +10,15 @@ log. Amounts carry no currency symbol, because readers use several.
 
 Needs openpyxl. Every total is a formula, so the file works in Excel, Google
 Sheets (File, Import, Upload) and Numbers without anything precomputed.
-openpyxl writes formulas without cached results, so recalculate once (open and
-save in LibreOffice or Excel) before committing; otherwise phone previews,
-which do not calculate, show the totals as blank.
+openpyxl writes formulas without cached results, so the file is passed through
+LibreOffice (recalculate) at the end; otherwise phone previews, which do not
+calculate, show the totals as blank.
 """
 
 import os
+import shutil
+import subprocess
+import tempfile
 
 from openpyxl import Workbook
 from openpyxl.comments import Comment
@@ -51,6 +54,21 @@ def header(ws, row, labels, widths):
         ws.column_dimensions[c.column_letter].width = width
 
 
+def link(ws, row, text, url):
+    c = ws.cell(row=row, column=1, value=text)
+    c.hyperlink = url
+    c.font, c.alignment = Font(name=FONT, size=11, color="0563C1", underline="single"), WRAP
+
+
+def recalculate(path):
+    """Open and save the file in LibreOffice, so every formula has a stored result."""
+    soffice = shutil.which("soffice") or "/Applications/LibreOffice.app/Contents/MacOS/soffice"
+    with tempfile.TemporaryDirectory() as tmp:
+        subprocess.run([soffice, "-env:UserInstallation=file://" + tmp + "/profile", "--headless", "--convert-to",
+                        "xlsx:Calc MS Excel 2007 XML", "--outdir", tmp, path], check=True, capture_output=True, timeout=120)
+        shutil.copyfile(os.path.join(tmp, os.path.basename(path)), path)
+
+
 def start_sheet(wb):
     ws = wb.active
     ws.title = "Start here"
@@ -77,6 +95,12 @@ def start_sheet(wb):
     for i, (text, font) in enumerate(lines, start=1):
         c = ws.cell(row=i, column=1, value=text)
         c.font, c.alignment = font, WRAP
+    utm = "?utm_source=xlsx&utm_medium=sheet&utm_campaign=budget-template"
+    link(ws, len(lines) + 2, "The version on paper: The ADHD Budget Planner by J.M. Struijk, twelve undated months",
+         "https://jmstruijk.com/books/adhd-budget-planner/" + utm)
+    link(ws, len(lines) + 3, "Paying off debt too? The free ADHD Debt Payoff Spreadsheet",
+         "https://jmstruijk.com/tools/adhd-debt-payoff-spreadsheet/" + utm)
+    link(ws, len(lines) + 4, "More free tools: jmstruijk.com/tools", "https://jmstruijk.com/tools/" + utm)
 
 
 def bills_sheet(wb):
@@ -223,6 +247,7 @@ def main():
     wb.active = 0
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     wb.save(OUT)
+    recalculate(OUT)
     print("wrote", OUT)
 
 

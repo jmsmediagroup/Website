@@ -63,6 +63,8 @@ Pick one target debt at a time, and pick the one that will clear soonest. Mathem
 
 Keep a single sheet showing every debt, the balance, and the minimum, and put it somewhere you will physically see it. Not a spreadsheet you have to open. A piece of paper. Out of sight genuinely does mean out of mind here, and most of the avoidance happens in the gap between knowing a thing exists and being able to look at it.
 
+If you want the order and the dates worked out for you, the free [ADHD Debt Payoff Spreadsheet](/tools/adhd-debt-payoff-spreadsheet/) does that from today's balances. Print the plan and put it where you will see it.
+
 Finally, give yourself a defined review slot, once a month, with a time limit. Twenty minutes, diarised. The limit matters as much as the slot, because an open-ended financial review is exactly the kind of task that gets postponed forever.
 
 ## Talk to the people you owe

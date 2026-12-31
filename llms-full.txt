@@ -37,6 +37,7 @@ All free, with no sign-up, and computed entirely in the reader's browser.
 - [ADHD Tax Calculator](https://jmstruijk.com/tools/adhd-tax-calculator/): Monthly, yearly and ten-year cost of ADHD-related late fees, forgotten subscriptions, impulse buys, lost items, convenience spending, avoidance and abandoned hyperfocus projects. Uses the seven categories from the Chapter 1 worksheet of The ADHD Tax.
 - [Subscription Audit](https://jmstruijk.com/tools/subscription-audit/): List recurring charges, mark each keep, cancel or unsure, and see what cancelling is worth over a year.
 - [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/): A free budget built for ADHD, with bills listed by due day and autopay, three flexible categories, an ADHD tax line and one weekly spending figure. Online, or as an .xlsx for Excel, Numbers and Google Sheets.
+- [ADHD Debt Payoff Spreadsheet](https://jmstruijk.com/tools/adhd-debt-payoff-spreadsheet/): A debt payoff planner that restarts from today's balances after a missed month, with smallest-balance-first or highest-interest-first order, a payoff date for each debt and the total interest. Online, or as an .xlsx for Excel, Numbers and Google Sheets.
 - [Impulse Spending Checklist](https://jmstruijk.com/tools/impulse-spending-checklist/): A quick check of the usual triggers before buying, and a dated waiting list for anything over a set limit, showing what waiting saved and which situations spending clusters in.
 - [ADHD Cleaning Checklist](https://jmstruijk.com/tools/adhd-cleaning-checklist/): Cleaning tasks for each room broken into small steps, a weekly cleaning schedule fitted to the days and minutes the reader has, and a minimum version for bad weeks. Prints as a schedule with tick boxes or as a room-by-room checklist.
 - [ADHD Meal Planner](https://jmstruijk.com/tools/adhd-meal-planner/): A short list of meals the reader already eats, a week that reuses them on a rotation with an optional backup meal and cook-once-eat-twice nights, and a grocery list made from the week. Printable.
@@ -233,7 +234,7 @@ ADHD and money problems tend to go together, and money is where ADHD leaves the 
 
 The writing collected here starts from that point. It treats money problems as patterns with causes rather than as failures of character, and it looks for systems that keep working on the weeks when you do not: autopay instead of memory, friction placed where your spending is worst, plans built to restart rather than to be followed perfectly.
 
-If you are new to this, start with [ADHD and money problems](https://jmstruijk.com/blog/adhd-and-money-problems/), which covers why they happen and the systems that help, then the article on [the ADHD tax](https://jmstruijk.com/blog/adhd-tax-what-it-costs/), and the [ADHD Tax Calculator](https://jmstruijk.com/tools/adhd-tax-calculator/) will show you roughly what it is costing you. When you want a budget that allows for it, the free [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/) works online or as a spreadsheet for Excel and Google Sheets, and the [Monthly Bill Tracker](https://jmstruijk.com/tools/bill-tracker/) shows which bills are paid and which are still due. For spending you regret, the [Impulse Spending Checklist](https://jmstruijk.com/tools/impulse-spending-checklist/) puts a dated wait between wanting and buying. If you are carrying debt, the free not-for-profit services listed below will look at your situation for nothing.
+If you are new to this, start with [ADHD and money problems](https://jmstruijk.com/blog/adhd-and-money-problems/), which covers why they happen and the systems that help, then the article on [the ADHD tax](https://jmstruijk.com/blog/adhd-tax-what-it-costs/), and the [ADHD Tax Calculator](https://jmstruijk.com/tools/adhd-tax-calculator/) will show you roughly what it is costing you. When you want a budget that allows for it, the free [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/) works online or as a spreadsheet for Excel and Google Sheets, and the [Monthly Bill Tracker](https://jmstruijk.com/tools/bill-tracker/) shows which bills are paid and which are still due. For spending you regret, the [Impulse Spending Checklist](https://jmstruijk.com/tools/impulse-spending-checklist/) puts a dated wait between wanting and buying. If you are carrying debt, the [ADHD Debt Payoff Spreadsheet](https://jmstruijk.com/tools/adhd-debt-payoff-spreadsheet/) works out which one to pay first, and the free not-for-profit services listed below will look at your situation for nothing.
 
 ## Topic: Everyday ADHD: focus, time and feelings
 
@@ -344,6 +345,8 @@ Then move as many bills as you can onto autopay. Each one you move is a date you
 
 After that it is ten minutes a week. Look at the weekly number, compare it with what you spent, and if it is off, change one thing and leave the rest alone. Rebuilding the whole system is usually how a budget gets abandoned.
 
+If there is money left over and you have debts, the free [ADHD Debt Payoff Spreadsheet](https://jmstruijk.com/tools/adhd-debt-payoff-spreadsheet/) shows which one to put it towards.
+
 ### Using it in Google Sheets or Excel
 
 Download the template and open it in Excel or Numbers directly. For Google Sheets, open Sheets, choose File, then Import, then Upload, and pick the file. Every total is a formula, so it keeps working once it is in your account.
@@ -379,6 +382,89 @@ There is no standard figure, because it depends on your own pattern. The [ADHD T
 ### Is my information stored or sent anywhere?
 
 No. The online tool runs entirely in your browser and keeps your figures only on this device, if your browser allows it, so you can come back to them. The Clear button removes them. The spreadsheet lives wherever you save it.
+
+## Tool: ADHD Debt Payoff Spreadsheet
+
+URL: https://jmstruijk.com/tools/adhd-debt-payoff-spreadsheet/
+Spreadsheet: https://jmstruijk.com/assets/downloads/adhd-debt-payoff-workbook/ADHD-Debt-Payoff-Spreadsheet.xlsx
+
+## What makes it ADHD-friendly
+
+Most payoff spreadsheets expect you to keep them up every month for years. ADHD tends to supply effort in bursts, so the first missed month often ends the plan. The article on [why debt payoff plans keep failing](https://jmstruijk.com/blog/adhd-debt-and-payoff-plans/) goes into that.
+
+This one has very little to keep up. You enter today's balances, and it works out the rest from there. If you disappear for three months, you type in the new balances and the plan starts again from that day. There are no empty rows to fill in first.
+
+It also gives you one answer to act on: the name of the debt that gets the extra money now. Every other debt gets its minimum, which can run on autopay.
+
+### How to use it
+
+Set aside one sitting to collect the numbers. For each debt you need the balance, the yearly interest rate and the minimum monthly payment, and all three are normally on the statement. If opening the post is the hard part, put in estimates and correct them later.
+
+Then put every minimum on autopay, if your account can cover it. A late fee costs money and moves the end date back.
+
+Decide what you can pay on top. A small amount you can manage every month is worth more here than a big one you have to cancel. If you are not sure what is left at the end of the month, the free [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/) gives you that figure.
+
+Once a month, or whenever you remember, type in the new balances.
+
+### Smallest balance or highest interest first?
+
+Paying the highest interest rate first, often called the avalanche method, normally costs the least. Paying the smallest balance first, the snowball method, clears a whole debt sooner, so you see a result earlier.
+
+There is some evidence for the second one. A [2012 study of people in a debt settlement programme](https://doi.org/10.1509/jmr.11.0272) found that closing accounts predicted getting out of debt, whatever the size of the balances closed. It did not look at ADHD, and it does not prove that the order caused the result.
+
+You can switch between the two above and compare the dates and the interest. If the difference is small, choose the one you will keep doing.
+
+### An example
+
+Say you owe 500 on a card at 24.9%, 2,200 on another card at 19.9% and 4,500 on a loan at 8%. The minimums are 25, 60 and 120, and you can add 100 a month.
+
+You pay 305 every month. The first card clears in month 5, the second in month 17 and the loan in month 27, with about 954 in interest. If you paid only those minimums, and stopped paying each one as it cleared, it would take 57 months and cost about 2,065 in interest.
+
+Most of the difference comes from two habits: the extra 100, and moving each cleared payment on to the next debt.
+
+### Using it in Google Sheets or Excel
+
+Download the file and open it in Excel or Numbers directly. For Google Sheets, open Sheets, choose File, then Import, then Upload, and pick the file.
+
+Fill in the Debts sheet. The Plan sheet shows the order, the month each debt clears and the total you still owe month by month, for up to ten debts and ten years. The Payment log is optional.
+
+### What it can't tell you
+
+The plan assumes your rates stay the same, your minimums stay the same and you borrow nothing new on these debts. On many credit cards the minimum falls as the balance falls, and lenders often work out interest daily, so your real dates will differ a little. Your lender's figures are the ones that count.
+
+It is a calculator and does not give financial advice. It is also the wrong tool if you can't pay for essentials such as rent, energy or food, if you can't cover the minimums, or if a creditor is threatening court action. In that case get free debt advice first. The [resources page](https://jmstruijk.com/resources/#money) lists free services in the US, UK, Ireland, Australia and Canada.
+
+Debt can weigh heavily on your mental health. If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](https://jmstruijk.com/resources/#crisis).
+
+### Sources
+
+- [Gal D, McShane BB. Can Small Victories Help Win the War? Evidence from Consumer Debt Management. Journal of Marketing Research, 2012](https://doi.org/10.1509/jmr.11.0272).
+
+### Common questions
+
+### Is there a free ADHD debt payoff spreadsheet for Google Sheets?
+
+Yes. The file on this page is a free Excel file that imports into Google Sheets through File, Import, Upload. There is no sign-up and no email address needed.
+
+### Is this a debt snowball spreadsheet?
+
+It can be. Choose "The smallest balance first" for the snowball method or "The highest interest first" for the avalanche method. In both, the minimum from a cleared debt moves on to the next one.
+
+### What if I miss a month?
+
+Type in today's balances and carry on. The plan is worked out from what you owe now, so a gap in the middle doesn't break it. If you missed a payment, contact the lender soon and ask what they can do.
+
+### What if I can't pay anything extra?
+
+Leave the extra at zero. You still get a plan, because each cleared debt's minimum moves on to the next one. If the tool says there is no end date, the payments are barely covering the interest, and a free debt adviser is the right next step.
+
+### Which debts should I pay first?
+
+Bills with serious consequences come before this list: rent or mortgage, energy, and taxes. If you are behind on any of those, talk to a free debt adviser before paying extra on cards or loans.
+
+### Is my information stored or sent anywhere?
+
+No. The online tool runs in your browser and keeps your figures only on this device, if your browser allows it, so you can come back to them. The Clear button removes them. The spreadsheet lives wherever you save it.
 
 ## Tool: Impulse Spending Checklist
 
@@ -961,7 +1047,7 @@ This edition assumes you can cover your minimum payments. It does not cover debt
 
 [The ADHD Tax](https://jmstruijk.com/books/adhd-tax/) introduces the patterns behind ADHD money problems, including debt. This workbook is the dedicated tool for paying debt down.
 
-It overlaps with [The ADHD Budget Planner](https://jmstruijk.com/books/adhd-budget-planner/). About 45 of this workbook's 71 pages use the same page designs as the planner: the month openers, weekly check-ins, month reviews, the autopilot checklist, the progress thermometers, and the missed-payment and restart pages. The pages only this workbook has are the Envelope Amnesty, the debt inventory, the payoff method pages and quiz, the kill order and the leak hunt. If debt is your main problem, this workbook is the one to buy. If you want a year of tracking for all your money, buy the planner instead. Using both at the same time means filling in two near-identical check-ins every week. The article on [why payoff plans keep failing](https://jmstruijk.com/blog/adhd-debt-and-payoff-plans/) explains the thinking behind the approach.
+It overlaps with [The ADHD Budget Planner](https://jmstruijk.com/books/adhd-budget-planner/). About 45 of this workbook's 71 pages use the same page designs as the planner: the month openers, weekly check-ins, month reviews, the autopilot checklist, the progress thermometers, and the missed-payment and restart pages. The pages only this workbook has are the Envelope Amnesty, the debt inventory, the payoff method pages and quiz, the kill order and the leak hunt. If debt is your main problem, this workbook is the one to buy. If you want a year of tracking for all your money, buy the planner instead. Using both at the same time means filling in two near-identical check-ins every week. The article on [why payoff plans keep failing](https://jmstruijk.com/blog/adhd-debt-and-payoff-plans/) explains the thinking behind the approach, and the free [ADHD Debt Payoff Spreadsheet](https://jmstruijk.com/tools/adhd-debt-payoff-spreadsheet/) does the sums on a screen if you want to try that first.
 
 ### Common questions
 
@@ -6890,6 +6976,8 @@ Then make extra payments manual and opportunistic. Counterintuitive, but the bur
 Pick one target debt at a time, and pick the one that will clear soonest. Mathematically this is usually not optimal. It is still what I would recommend, because closing an account produces a visible, final result, and visible results are the fuel that keeps the thing going. An approach that is slightly more efficient and gets abandoned in month four loses to a slightly worse approach that survives. There is some evidence for this: a [study of people in a debt programme](https://doi.org/10.1509/jmr.11.0272) found that closing accounts predicted getting out of debt, whatever the size of the balances closed.
 
 Keep a single sheet showing every debt, the balance, and the minimum, and put it somewhere you will physically see it. Not a spreadsheet you have to open. A piece of paper. Out of sight genuinely does mean out of mind here, and most of the avoidance happens in the gap between knowing a thing exists and being able to look at it.
+
+If you want the order and the dates worked out for you, the free [ADHD Debt Payoff Spreadsheet](https://jmstruijk.com/tools/adhd-debt-payoff-spreadsheet/) does that from today's balances. Print the plan and put it where you will see it.
 
 Finally, give yourself a defined review slot, once a month, with a time limit. Twenty minutes, diarised. The limit matters as much as the slot, because an open-ended financial review is exactly the kind of task that gets postponed forever.
 

@@ -838,9 +838,23 @@ def formats_line(book):
 
 # ---------------------------------------------------------------- articles
 
+def print_format(book):
+    """The paperback, or the first format when a book has none."""
+    return next((f for f in book["formats"] if f["kind"] == "paperback"), book["formats"][0])
+
+
+def paper_line(book, text):
+    """One line near the top of a tool for readers who would rather have it on paper."""
+    f = print_format(book)
+    return ('<p class="paper-line">%s The same approach is in my printed book, <a href="/books/%s/">%s</a>: '
+            '<a href="%s" rel="noopener" target="_blank">see the %s on Amazon</a>.</p>'
+            % (esc(text), book["slug"], esc(book["title"]), amazon_url(f), FORMAT_LABEL[f["kind"]].lower()))
+
+
 def book_cta(book, label="The book on this"):
     if not book:
         return ""
+    buy = print_format(book)
     return """<aside class="book-cta" style="{style}">
       <a class="book-cta-cover" href="/books/{slug}/" tabindex="-1" aria-hidden="true">{frame}</a>
       <div class="book-cta-body">
@@ -849,11 +863,11 @@ def book_cta(book, label="The book on this"):
         <p>{pitch}</p>
         <div class="book-cta-actions">
           <a class="btn btn-light" href="/books/{slug}/">About the book</a>
-          <a class="btn btn-outline" style="background:transparent;border-color:rgba(255,255,255,.7)" href="/books/{slug}/#get-the-book">{formats}</a>
+          <a class="btn btn-outline" style="background:transparent;border-color:rgba(255,255,255,.7)" href="{buy_url}" rel="noopener" target="_blank">{buy_label} on Amazon</a>
         </div>
       </div>
     </aside>""".format(slug=book["slug"], title=esc(book["title"]), pitch=esc(book["pitch"]), label=esc(label),
-                       style=theme_style(book), formats=esc(formats_line(book)), frame=cover_frame(book, SIZES_CTA))
+                       style=theme_style(book), buy_url=amazon_url(buy), buy_label=FORMAT_LABEL[buy["kind"]], frame=cover_frame(book, SIZES_CTA))
 
 
 def render_post(post, by_post, by_book):
@@ -1672,6 +1686,8 @@ Then move as many bills as you can onto autopay. Each one you move is a date you
 
 After that it is ten minutes a week. Look at the weekly number, compare it with what you spent, and if it is off, change one thing and leave the rest alone. Rebuilding the whole system is usually how a budget gets abandoned.
 
+If there is money left over and you have debts, the free [ADHD Debt Payoff Spreadsheet](/tools/adhd-debt-payoff-spreadsheet/) shows which one to put it towards.
+
 ## Using it in Google Sheets or Excel
 
 Download the template and open it in Excel or Numbers directly. For Google Sheets, open Sheets, choose File, then Import, then Upload, and pick the file. Every total is a formula, so it keeps working once it is in your account.
@@ -1737,7 +1753,120 @@ def render_budget_template(by_book):
                      "categories and one weekly number. Use it online or download the spreadsheet.",
                      BUDGET_PATH, og_image("tool", "adhd-budget-template")),
         schema=schema(graph), explainer=autolink_glossary(body),
+        paper_line=paper_line(by_book["adhd-budget-planner"], "Would you rather write it down?"),
         book_cta=book_cta(by_book["adhd-budget-planner"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
+
+
+# The spreadsheet is written by make_debt_xlsx.py; assets/debt-payoff.js does the same sums.
+DEBT_PATH = "/tools/adhd-debt-payoff-spreadsheet/"
+DEBT_XLSX = "/assets/downloads/adhd-debt-payoff-workbook/ADHD-Debt-Payoff-Spreadsheet.xlsx"
+
+DEBT_EXPLAINER = """## What makes it ADHD-friendly
+
+Most payoff spreadsheets expect you to keep them up every month for years. ADHD tends to supply effort in bursts, so the first missed month often ends the plan. The article on [why debt payoff plans keep failing](/blog/adhd-debt-and-payoff-plans/) goes into that.
+
+This one has very little to keep up. You enter today's balances, and it works out the rest from there. If you disappear for three months, you type in the new balances and the plan starts again from that day. There are no empty rows to fill in first.
+
+It also gives you one answer to act on: the name of the debt that gets the extra money now. Every other debt gets its minimum, which can run on autopay.
+
+## How to use it
+
+Set aside one sitting to collect the numbers. For each debt you need the balance, the yearly interest rate and the minimum monthly payment, and all three are normally on the statement. If opening the post is the hard part, put in estimates and correct them later.
+
+Then put every minimum on autopay, if your account can cover it. A late fee costs money and moves the end date back.
+
+Decide what you can pay on top. A small amount you can manage every month is worth more here than a big one you have to cancel. If you are not sure what is left at the end of the month, the free [ADHD Budget Template](/tools/adhd-budget-template/) gives you that figure.
+
+Once a month, or whenever you remember, type in the new balances.
+
+## Smallest balance or highest interest first?
+
+Paying the highest interest rate first, often called the avalanche method, normally costs the least. Paying the smallest balance first, the snowball method, clears a whole debt sooner, so you see a result earlier.
+
+There is some evidence for the second one. A [2012 study of people in a debt settlement programme](https://doi.org/10.1509/jmr.11.0272) found that closing accounts predicted getting out of debt, whatever the size of the balances closed. It did not look at ADHD, and it does not prove that the order caused the result.
+
+You can switch between the two above and compare the dates and the interest. If the difference is small, choose the one you will keep doing.
+
+## An example
+
+Say you owe 500 on a card at 24.9%, 2,200 on another card at 19.9% and 4,500 on a loan at 8%. The minimums are 25, 60 and 120, and you can add 100 a month.
+
+You pay 305 every month. The first card clears in month 5, the second in month 17 and the loan in month 27, with about 954 in interest. If you paid only those minimums, and stopped paying each one as it cleared, it would take 57 months and cost about 2,065 in interest.
+
+Most of the difference comes from two habits: the extra 100, and moving each cleared payment on to the next debt.
+
+## Using it in Google Sheets or Excel
+
+Download the file and open it in Excel or Numbers directly. For Google Sheets, open Sheets, choose File, then Import, then Upload, and pick the file.
+
+Fill in the Debts sheet. The Plan sheet shows the order, the month each debt clears and the total you still owe month by month, for up to ten debts and ten years. The Payment log is optional.
+
+## What it can't tell you
+
+The plan assumes your rates stay the same, your minimums stay the same and you borrow nothing new on these debts. On many credit cards the minimum falls as the balance falls, and lenders often work out interest daily, so your real dates will differ a little. Your lender's figures are the ones that count.
+
+It is a calculator and does not give financial advice. It is also the wrong tool if you can't pay for essentials such as rent, energy or food, if you can't cover the minimums, or if a creditor is threatening court action. In that case get free debt advice first. The [resources page](/resources/#money) lists free services in the US, UK, Ireland, Australia and Canada.
+
+Debt can weigh heavily on your mental health. If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](/resources/#crisis).
+
+## Sources
+
+- [Gal D, McShane BB. Can Small Victories Help Win the War? Evidence from Consumer Debt Management. Journal of Marketing Research, 2012](https://doi.org/10.1509/jmr.11.0272).
+
+## Common questions
+
+### Is there a free ADHD debt payoff spreadsheet for Google Sheets?
+
+Yes. The file on this page is a free Excel file that imports into Google Sheets through File, Import, Upload. There is no sign-up and no email address needed.
+
+### Is this a debt snowball spreadsheet?
+
+It can be. Choose "The smallest balance first" for the snowball method or "The highest interest first" for the avalanche method. In both, the minimum from a cleared debt moves on to the next one.
+
+### What if I miss a month?
+
+Type in today's balances and carry on. The plan is worked out from what you owe now, so a gap in the middle doesn't break it. If you missed a payment, contact the lender soon and ask what they can do.
+
+### What if I can't pay anything extra?
+
+Leave the extra at zero. You still get a plan, because each cleared debt's minimum moves on to the next one. If the tool says there is no end date, the payments are barely covering the interest, and a free debt adviser is the right next step.
+
+### Which debts should I pay first?
+
+Bills with serious consequences come before this list: rent or mortgage, energy, and taxes. If you are behind on any of those, talk to a free debt adviser before paying extra on cards or loans.
+
+### Is my information stored or sent anywhere?
+
+No. The online tool runs in your browser and keeps your figures only on this device, if your browser allows it, so you can come back to them. The Clear button removes them. The spreadsheet lives wherever you save it."""
+
+
+def render_debt_payoff(by_book):
+    url = SITE + DEBT_PATH
+    body, _, _, faq = render_markdown(DEBT_EXPLAINER)
+    graph = [
+        dict(tool_app(url, "ADHD Debt Payoff Spreadsheet",
+                      "A debt payoff planner for adults with ADHD: list your debts, choose smallest balance or highest "
+                      "interest first, and see which one to pay now, when each clears and the total interest.",
+                      ["adhd"]), applicationCategory="FinanceApplication"),
+        {"@type": "DigitalDocument", "@id": url + "#spreadsheet", "name": "ADHD Debt Payoff Spreadsheet (.xlsx)",
+         "url": SITE + DEBT_XLSX, "isAccessibleForFree": True, "author": {"@id": PERSON_ID},
+         "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+         "description": "Spreadsheet version for Excel, Numbers and Google Sheets, with a debt list, a payoff plan "
+                        "and a payment log."},
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("ADHD Debt Payoff Spreadsheet", DEBT_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "debt-payoff.html",
+        nav="/tools/",
+        seo=seo_head("Free ADHD Debt Payoff Spreadsheet for Excel and Google Sheets",
+                     "A free debt payoff spreadsheet that survives a missed month. See which debt to pay now, when "
+                     "each one clears and the interest. Online, Excel or Google Sheets.",
+                     DEBT_PATH, og_image("tool", "adhd-debt-payoff-spreadsheet")),
+        schema=schema(graph), explainer=autolink_glossary(body),
+        paper_line=paper_line(by_book["adhd-debt-payoff-workbook"], "Would you rather do it on paper?"),
+        book_cta=book_cta(by_book["adhd-debt-payoff-workbook"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
 
 
 # The waiting rule from the overspending article, made into a list that
@@ -2602,7 +2731,7 @@ Go through the brain dump while you are there. Cross out what no longer matters 
 
 ## Printing it
 
-Print day and Print week give you today's page or this week's page with what you have filled in. Print blank sheets gives you an empty daily page and an empty weekly page to copy or print as often as you like. They fit A4 and US Letter, and you can save them as a PDF from the print dialog. Some people find paper easier than a screen, because it stays on the desk where they can see it.
+Print day and Print week give you today's page or this week's page with what you have filled in. Print blank sheets gives you an empty daily page and an empty weekly page to copy or print as often as you like. They fit A4 and US Letter, and you can save them as a PDF from the print dialog. There is also a ready-made [printable ADHD planner PDF](/assets/downloads/worksheets/adhd-planner-printable.pdf) with a blank daily page and a blank weekly page. Some people find paper easier than a screen, because it stays on the desk where they can see it.
 
 ## When a planner is not enough
 
@@ -2629,7 +2758,7 @@ Yes. It is free with no sign-up and no account. It runs in your browser, and you
 
 ### Can I print the ADHD planner?
 
-Yes. You can print today's page or this week's page with your plan filled in, or blank daily and weekly sheets. They are laid out to fit both A4 and US Letter, and you can save them as a PDF from the print dialog.
+Yes. The free [printable planner PDF](/assets/downloads/worksheets/adhd-planner-printable.pdf) has a blank daily page and a blank weekly page. You can also print today's page or this week's page with your plan filled in. The pages fit both A4 and US Letter.
 
 ### Why only three priorities a day?
 
@@ -3447,6 +3576,9 @@ TOOLS = [
     (BUDGET_PATH, "ADHD Budget Template",
      "Bills with due days and autopay, three flexible categories and one weekly number. Use it online "
      "or download it for Excel and Google Sheets.", "Interactive and .xlsx"),
+    (DEBT_PATH, "ADHD Debt Payoff Spreadsheet",
+     "List what you owe and see which debt to pay extra on now, when each one clears and the interest. Use it "
+     "online or download it for Excel and Google Sheets.", "Interactive and .xlsx"),
     (CALC_PATH, "ADHD Tax Calculator",
      "Add up what late fees, forgotten subscriptions, impulse buys and lost things cost you, by category, "
      "and see it over a year and over ten.", "Interactive"),
@@ -3801,6 +3933,9 @@ def render_llms_full(llms, posts, books, terms, topics, resources):
     parts += ["## Tool: ADHD Budget Template", "", "URL: %s%s" % (SITE, BUDGET_PATH),
               "Spreadsheet: %s%s" % (SITE, BUDGET_XLSX), "",
               absolute_links(BUDGET_EXPLAINER).replace("\n## ", "\n### "), ""]
+    parts += ["## Tool: ADHD Debt Payoff Spreadsheet", "", "URL: %s%s" % (SITE, DEBT_PATH),
+              "Spreadsheet: %s%s" % (SITE, DEBT_XLSX), "",
+              absolute_links(DEBT_EXPLAINER).replace("\n## ", "\n### "), ""]
     parts += ["## Tool: Impulse Spending Checklist", "", "URL: %s%s" % (SITE, IMPULSE_PATH), "",
               absolute_links(IMPULSE_EXPLAINER).replace("\n## ", "\n### "), ""]
     parts += ["## Tool: ADHD Cleaning Checklist", "", "URL: %s%s" % (SITE, CLEAN_PATH), "",
@@ -4074,6 +4209,8 @@ def render_og_images(posts, books, topics, force):
     jobs.append(("tool", "adhd-tax-calculator", "The ADHD Tax Calculator", "Free tool", "adhd-tax"))
     jobs.append(("tool", "subscription-audit", "The Subscription Audit", "Free tool", "adhd-tax"))
     jobs.append(("tool", "adhd-budget-template", "The ADHD Budget Template", "Free tool", "adhd-budget-planner"))
+    jobs.append(("tool", "adhd-debt-payoff-spreadsheet", "ADHD Debt Payoff Spreadsheet", "Free tool",
+                 "adhd-debt-payoff-workbook"))
     jobs.append(("tool", "impulse-spending-checklist", "The Impulse Spending Checklist", "Free tool", "adhd-tax"))
     jobs.append(("tool", "adhd-cleaning-checklist", "The ADHD Cleaning Checklist", "Free tool", "adhd-decision-reset"))
     jobs.append(("tool", "adhd-meal-planner", "The ADHD Meal Planner", "Free tool", "adhd-eating-reset"))
@@ -4197,7 +4334,7 @@ def main():
                    "/glossary/": "Glossary", "/start/": "Start here", "/resources/": "Resources directory",
                    "/about/": "About J.M. Struijk", "/tools/": "Free tools",
                    CALC_PATH: "ADHD Tax Calculator", SUB_PATH: "Subscription Audit",
-                   BUDGET_PATH: "ADHD Budget Template", IMPULSE_PATH: "Impulse Spending Checklist",
+                   BUDGET_PATH: "ADHD Budget Template", DEBT_PATH: "ADHD Debt Payoff Spreadsheet", IMPULSE_PATH: "Impulse Spending Checklist",
                    CLEAN_PATH: "ADHD Cleaning Checklist", MEAL_PATH: "ADHD Meal Planner",
                    SENSORY_PATH: "Sensory Checklist for Adults", TIMER_PATH: "Visual Timer",
                    DOPAMINE_PATH: "Dopamine Menu Builder", BILLS_PATH: "Monthly Bill Tracker", SPOON_PATH: "Spoon Theory Planner",
@@ -4231,6 +4368,7 @@ def main():
     pages[CALC_PATH] = render_calculator(calculator, by_book)
     pages[SUB_PATH] = render_subscription_audit(by_book)
     pages[BUDGET_PATH] = render_budget_template(by_book)
+    pages[DEBT_PATH] = render_debt_payoff(by_book)
     pages[IMPULSE_PATH] = render_impulse_checklist(by_book)
     pages[CLEAN_PATH] = render_cleaning_checklist(cleaning, by_book)
     pages[MEAL_PATH] = render_meal_planner(by_book)
@@ -4265,6 +4403,7 @@ def main():
         (CALC_PATH, calculator_date, "monthly", "0.9"),
         (SUB_PATH, mtime_date(os.path.join(ROOT, "assets", "subscription-audit.js")), "monthly", "0.9"),
         (BUDGET_PATH, mtime_date(os.path.join(ROOT, "assets", "budget-template.js")), "monthly", "0.9"),
+        (DEBT_PATH, tool_date("debt-payoff.js"), "monthly", "0.9"),
         (IMPULSE_PATH, mtime_date(os.path.join(ROOT, "assets", "impulse-checklist.js")), "monthly", "0.9"),
         (CLEAN_PATH, tool_date("cleaning-checklist.js", "cleaning.yaml"), "monthly", "0.9"),
         (MEAL_PATH, tool_date("meal-planner.js"), "monthly", "0.9"),
