@@ -1086,7 +1086,8 @@ def free_pages(book):
     if not os.path.exists(ROOT + pdf):
         return ""
     return ('<div class="bud-download" id="free-worksheets"><div><strong>Free printable worksheets</strong> '
-            'The worksheets that go with this book, as a PDF. No sign-up. Already have the book? '
+            'The worksheets that go with this book, as a PDF. No sign-up. Therapists, coaches and groups may '
+            '<a href="/professionals/#worksheets-from-the-books">hand out copies</a>. Already have the book? '
             '<a href="#companion">Find your chapter and the free tools that go with it</a>.</div>'
             '<a class="bud-download-link" href="%s">Open the worksheets (PDF)</a></div>' % pdf)
 
@@ -2602,7 +2603,8 @@ def render_audhd_routine(by_book):
 
 
 # Who may use what, for clinics, coaches, schools and groups. It only states permissions that the
-# share panels and the PDFs already give; widening the book worksheets' "personal use" is J.M.'s call.
+# share panels and the PDFs give. J.M. widened the book worksheets from personal use to clients and groups on 2026-12-31;
+# the safety plan page is left out, because its authors ask for written permission.
 PRO_PATH = "/professionals/"
 
 
@@ -4069,8 +4071,9 @@ def render_toolkit(books):
                        % (cover_frame(b, SIZES_TINY), esc(b["title"]), href, round(size / 1024), b["slug"])
                        for b, href, size in sheets)
         sheet_section = ('<section class="section" id="worksheets" aria-labelledby="ws-h"><h2 id="ws-h">Printable worksheets from the books</h2>'
-                         '<p class="lede">The worksheets from %d books, free to print as often as you need for yourself. No sign-up, '
-                         'and you can use them without owning the book.</p><ul class="worksheet-list">%s</ul></section>'
+                         '<p class="lede">The worksheets from %d books, free to print as often as you need. No sign-up, '
+                         'and you can use them without owning the book. Therapists, coaches and groups may '
+                         '<a href="/professionals/#worksheets-from-the-books">hand out copies</a> too.</p><ul class="worksheet-list">%s</ul></section>'
                          % (len(sheets), rows))
     graph = [
         {"@type": "WebPage", "@id": SITE + TOOLKIT_PATH, "url": SITE + TOOLKIT_PATH, "name": "The free ADHD survival kit",

@@ -114,4 +114,6 @@ committed HTML at the repo root, and the repo root is what gets served.
   with which page of the book). The build checks every link. The books print the book-page address, so keep it there.
 - The money calculator (`content/calculator.yaml`) uses the same seven category names as Chapter 1 of The ADHD Tax. Keep them equal.
 - `HOME_TOOLS` in build.py picks the tools shown on the homepage. `/professionals/` (`content/professionals.md`) is for therapists,
-  coaches and groups. The book worksheets are still licensed for personal use only; the free tools may be printed and shared.
+  coaches and groups. Since 2026-12-31 (J.M.'s decision) professionals and groups may print and hand out the book
+  worksheets free of charge; not sell them or put them online. The safety plan page is excluded: the Stanley-Brown team asks for
+  written permission for adaptations. The notice is on each worksheet PDF's cover, in `build_worksheets.py` of the book repo, and here.

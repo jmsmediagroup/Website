@@ -24,7 +24,13 @@ Most of them can be printed blank, for use in a session or a group.
 
 ## Worksheets from the books
 
-Each [book page](/books/) has that book's worksheets as a free PDF. Those files are free for personal use, so send people to the page and let them print their own copy. If you would like to hand them out to a group, write to [hello@jmstruijk.com](mailto:hello@jmstruijk.com) first.
+Each [book page](/books/) has that book's worksheets as a free PDF. You may print them and hand out copies to your clients, your class or your group. The same goes for copies of those worksheets made from the printed book.
+
+- Give the copies away free of charge.
+- Leave the line at the bottom of each page on, so people can find the rest.
+- Don't sell them or put the files online. Link to the book page instead.
+
+One page is left out: the safety plan in the Late-Diagnosed workbooks and The Autism Masking Reset is for a reader's own use. It is based on the Safety Planning Intervention by Barbara Stanley and Gregory Brown, whose team asks for [written permission for adapted versions](https://suicidesafetyplan.com/forms/). With clients, use the official form on that page.
 
 ## What the tools are not
 
@@ -40,7 +46,7 @@ What people type stays in their own browser and is not sent to this site. On a s
 
 ### Do I need permission to use the tools with clients?
 
-No, as long as they stay free for the people you give them to and the credit line stays on. Please don't sell them or publish them as your own.
+No. That goes for the free tools and for the book worksheets, apart from the safety plan page. Keep them free for the people you give them to, leave the credit line on, and don't sell them or publish them as your own.
 
 ### Can I change a worksheet?
 
