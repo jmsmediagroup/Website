@@ -45,6 +45,8 @@ A special interest is a defined area of knowledge or activity that someone retur
 
 They can also be useful. The NAS notes that an interest can be a route into work in that area, and a [2018 study of autistic adults](https://doi.org/10.1002/aur.1931) linked special interests with higher wellbeing, though very high intensity went with lower wellbeing.
 
+There is more on this, with examples, in [autistic special interests in adults](/blog/autistic-special-interests/).
+
 The clinical phrasing, which appears in the diagnostic criteria as ["highly restricted, fixated interests that are abnormal in intensity or focus"](https://www.cdc.gov/autism/hcp/diagnosis/index.html), is a poor description of the experience. It captures the narrowness and misses entirely what the narrowness is for.
 
 > A special interest is not a subject someone cannot stop talking about. It is usually the one place where thinking feels like it is working properly.

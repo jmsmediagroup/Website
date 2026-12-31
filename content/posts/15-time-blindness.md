@@ -70,6 +70,8 @@ Pad every estimate by a fixed multiplier. Take your gut estimate and multiply it
 
 Calibrate with real measurement. For one week, time a handful of recurring tasks: getting ready, the commute, a load of washing, the weekly shop. Write the real numbers down. A measured number is a better guide than a feeling, and in my experience measuring is what improves estimates.
 
+Mornings are where this costs the most, and the [ADHD morning routine](/blog/adhd-morning-routine/) works backwards from the time you leave.
+
 Put everything in a calendar, including things that do not feel like appointments. Travel time. Getting-ready time. Lunch. If it is not in the calendar, it does not exist in your sense of time. The free [ADHD planner](/tools/adhd-planner/) on this site lays the day out hour by hour and keeps the time left on screen.
 
 Use timers inside tasks. A timer every twenty or thirty minutes during absorbed work gives you a regular check-in with reality, and it works against hyperfocus quietly eating an afternoon.

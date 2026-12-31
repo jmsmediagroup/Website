@@ -122,6 +122,8 @@ The same site lists things that make shutdowns less likely: reducing known trigg
 
 These overlap, and the research has not drawn clear lines between them.
 
+You may also see shutdowns called [dorsal vagal shutdown](/blog/dorsal-vagal-shutdown/), a term from a theory that scientists dispute.
+
 The NHS describes dissociation as a way the mind copes with too much stress. It can include feeling disconnected from yourself and the world, feeling outside yourself (depersonalisation), feeling the world is unreal (derealisation), and forgetting periods of time. Several adults in the 2026 study linked their shutdowns to trauma, panic, fear and dissociation, and one described having less sense of being in their body, so the two can feel alike from inside. If you often lose chunks of time, feel unreal for long stretches, or have a history of trauma, mention it to a doctor so they can check whether something else is going on.
 
 Depression is a longer state. The NHS describes it as feeling persistently sad for weeks or months, with hopelessness and losing interest in things you used to enjoy. A shutdown lasts hours and lifts with quiet. Low mood that stays after the shutdown has passed is worth taking to a GP.

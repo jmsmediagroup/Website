@@ -13,6 +13,9 @@
 - adhd-planner-printable.pdf: a blank daily page and a blank weekly page, the same boxes as
   /tools/adhd-planner/ (no facts, just forms).
 
+- adhd-morning-routine.pdf: one page. The steps and the night-before list come from
+  content/posts/64-adhd-morning-routine.md; keep the two in step.
+
 Reuses the fonts, colours and helpers of make_dopamine_pdf.py.
 """
 
@@ -299,7 +302,52 @@ def planner():
          "A blank daily planner page and a blank weekly planner page for adults with ADHD")
 
 
+# ------------------------------------------------------------------ morning routine
+
+def morning():
+    d = Doc()
+    p = d.page()
+    header(d, p, "FREE PRINTABLE  /  ADHD MORNINGS", "My Morning Routine",
+           "Same steps, same order. Fill it in on a calm evening and put it where you will see it.")
+    y = M + 110
+    d.text(p, M, y, "My five steps", "disp", 14, NAVY)
+    d.text(p, W - M - 58, y, "MINUTES", "cond", 9, MUTED)
+    hints = ["Feet on the floor: alarm across the room, light on", "Medication if you take it, and water",
+             "Something easy to eat", "Wash, then the clothes you chose last night", "Shoes, bag, door"]
+    for i, hint in enumerate(hints, 1):
+        y += 40
+        d.text(p, M, y, str(i), "disp", 18, GOLD)
+        p.draw_line((M + 26, y + 1), (W - M - 74, y + 1), color=LINE, width=0.8)
+        p.draw_line((W - M - 58, y + 1), (W - M, y + 1), color=LINE, width=0.8)
+        d.text(p, M + 26, y + 12, "For example: " + hint[0].lower() + hint[1:], "ital", 8.8, MUTED)
+    r = card(p, y + 30, 62)
+    d.text(p, r.x0 + 16, r.y0 + 24, "I have to be there at ________", "semi", 11, INK)
+    d.text(p, r.x0 + 200, r.y0 + 24, "Shoes on at ________", "semi", 11, INK)
+    d.text(p, r.x0 + 345, r.y0 + 24, "Out of the door at ________", "semi", 11, INK)
+    d.text(p, r.x0 + 16, r.y0 + 46, "Work backwards, and set one alarm for shoes and one for the door.", "reg", 9.5, MUTED)
+    y = r.y1 + 32
+    half = (W - 2 * M - 28) / 2
+    x2 = M + half + 28
+    d.text(p, M, y, "The night before", "disp", 13, NAVY)
+    d.text(p, x2, y, "Bad-day version", "disp", 13, NAVY)
+    d.text(p, x2, y + 15, "Two or three steps. It still counts.", "ital", 9, MUTED)
+    yy = y + 6
+    for s in ["Clothes in one pile, down to the socks", "Bag packed and by the door", "Keys and wallet with the bag",
+              "Breakfast decided", "Tomorrow's leaving time written down", "Phone charging away from the bed"]:
+        yy += 21
+        tick(d, p, M, yy, s, 10)
+    ly = y + 22
+    for i in range(1, 4):
+        ly += 32
+        d.text(p, x2, ly, str(i), "disp", 13, GOLD)
+        p.draw_line((x2 + 20, ly + 1), (W - M, ly + 1), color=LINE, width=0.8)
+    footer(d, p, "/blog/adhd-morning-routine/", "adhd-morning-routine")
+    save(d, "adhd-morning-routine.pdf", "ADHD Morning Routine (free printable)",
+         "A one-page morning routine for adults with ADHD, with a bad-day version")
+
+
 if __name__ == "__main__":
+    morning()
     planner()
     bill_tracker()
     after_work()

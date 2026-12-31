@@ -2,7 +2,7 @@
 
 > J.M. Struijk writes practical books for adults with ADHD, autism, or both. J.M. was diagnosed as an adult with Asperger's (now part of the autism spectrum) and ADHD, and has raised a son alone since the boy was about three. The books come from that experience and from published research. J.M. is not a clinician.
 
-The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 63 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
+The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 66 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
 
 ## Author
 
@@ -88,6 +88,9 @@ The burnout guide links the other groups, because burnout often grows out of mon
 
 Long-form writing on ADHD and autism, from lived experience. Not clinical guidance.
 
+- [ADHD morning routine for adults: a short version you can restart](https://jmstruijk.com/blog/adhd-morning-routine/): An ADHD morning routine for adults with five steps, a bad-day version and a leave-the-house time. Why mornings are hard with ADHD, plus a free printable page. Published 2026-12-31.
+- [Autistic special interests in adults: what they are, examples and why they help](https://jmstruijk.com/blog/autistic-special-interests/): What an autistic special interest is, how it differs from a hobby, examples in adults, what studies say about wellbeing, and what to do when one takes over. Published 2026-12-31.
+- [Dorsal vagal shutdown: what it means, the signs, and what the science says](https://jmstruijk.com/blog/dorsal-vagal-shutdown/): Dorsal vagal shutdown is a polyvagal theory term for going numb, heavy and still under stress. What it means, why scientists dispute it, and what helps. Published 2026-12-31.
 - [Autistic meltdown in adults: what it is, the signs, causes and what helps](https://jmstruijk.com/blog/autistic-meltdown/): An autistic meltdown is an involuntary loss of control under overload. The signs in adults, triggers, the warning stage, and what helps during and after. Published 2026-12-26.
 - [ADHD burnout: symptoms, exhaustion, how long it lasts and recovery](https://jmstruijk.com/blog/adhd-burnout/): ADHD burnout is long-lasting exhaustion after months of pushing to keep up with ADHD. The symptoms, why ADHD adults get so tired, how long it lasts and what helps recovery. Published 2026-12-21.
 - [ADHD emotional dysregulation in adults: big feelings, mood swings and what helps](https://jmstruijk.com/blog/adhd-emotional-dysregulation/): ADHD emotional dysregulation means feelings that arrive fast, hit hard and are slow to settle. What research says, how it shows up in adults, mood swings, and what helps. Published 2026-12-21.
@@ -1549,6 +1552,389 @@ No. Each daily entry is one row that takes about two minutes, and blank days are
 ### How long does the book last?
 
 It has a baseline section and four adjustment cycles of four to six weeks each, enough for several medication changes or reviews. Notes pages at the back give you extra space.
+
+## Article: ADHD morning routine for adults: a short version you can restart
+
+URL: https://jmstruijk.com/blog/adhd-morning-routine/
+Published: 2026-12-31
+Summary: An ADHD morning routine for adults with five steps, a bad-day version and a leave-the-house time. Why mornings are hard with ADHD, plus a free printable page.
+
+An ADHD morning routine works best when it is short, written down and set up the night before. Five steps are enough for most mornings: get up, take medication if you have it, eat or drink something, wash and dress, and leave at a fixed time. Do them in the same order every day, so there is nothing to decide. Then write a shorter version for bad mornings, because there will be some.
+
+There is a [free printable page](https://jmstruijk.com/assets/downloads/worksheets/adhd-morning-routine.pdf) with both versions to fill in.
+
+### Key takeaways
+
+- Keep it to about five steps, in the same order, on paper where you will see it.
+- Move every decision you can to the evening: clothes, bag, breakfast.
+- Work backwards from the time you leave, and add time for getting out of the door.
+- Write a bad-day version with two or three steps. Using it counts as doing the routine.
+- If you can't wake up most mornings, look at sleep first. A routine can't fix too little of it.
+
+### Why mornings are hard with ADHD
+
+A morning asks for the things ADHD makes difficult, one after another and against the clock. The NHS lists being easily distracted or forgetful, finding it hard to organise your time and finding it hard to finish tasks among the signs of ADHD in adults. Getting ready needs all of them before you have properly woken up.
+
+Sleep plays a part too. In a [2010 study of 40 adults with ADHD](https://doi.org/10.1016/j.biopsych.2009.12.032), 31 reported long-term trouble falling asleep, and that group had a later body clock than people without ADHD. If your body thinks it is still night, a seven o'clock alarm is asking for something harder than it looks. The article on [ADHD and sleep](https://jmstruijk.com/blog/adhd-and-sleep/) covers this.
+
+Then there is the grogginess straight after waking, which researchers call sleep inertia. It happens to people with and without ADHD. A [2019 review](https://doi.org/10.2147/NSS.S188911) describes it as a real dip in mental performance that wears off the longer you are awake, and it is worse after too little sleep. So the first part of the morning is a poor time to make decisions.
+
+And there is [time blindness](https://jmstruijk.com/blog/adhd-time-blindness/). Ten minutes on your phone and forty minutes on your phone can feel the same.
+
+I have not found a study that tested one particular morning routine in adults with ADHD. What follows is practical advice built around those problems.
+
+### The five-step routine
+
+Use these as they are, or swap in your own. Keep the number small.
+
+1. Feet on the floor. Put the alarm across the room so you have to stand up to stop it. Open the curtains or put the light on.
+2. Medication and water. If you take ADHD medication, keep it where you will see it, next to a glass, and out of reach of children and pets. Take it the way your prescriber told you to.
+3. Eat something easy. The same breakfast every weekday is fine. If food is impossible early, pack something to take with you.
+4. Wash and dress. The clothes were chosen last night, so you only have to put them on.
+5. Shoes, bag, door. Everything you need is already in one place by the door.
+
+Leave out anything that isn't needed to get you out of the house. Exercise, journaling and a tidy kitchen can be good things to do, but each one you add gives the routine another place to stall.
+
+### Set it up the night before
+
+The evening version of you can still make decisions. Take ten minutes to do this:
+
+- Put tomorrow's clothes in one pile, down to the socks.
+- Pack your bag and put it by the door with your keys and wallet.
+- Decide breakfast, and put out whatever doesn't need the fridge.
+- Check the first appointment and write down the time you have to leave.
+- Put your phone on charge away from the bed.
+
+If evenings are when you run out of energy, do it straight after dinner instead of at bedtime.
+
+### Work out your leaving time
+
+Start with the time you have to be there and work backwards. Say you start at 9:00 and the journey takes 30 minutes. The door has to close behind you at 8:30.
+
+Now add the part people forget: finding keys, going back for the charger, waiting for the lift. If that usually takes you ten minutes, shoes go on at 8:20. Set an alarm called "shoes on" for 8:20 and another for the moment you leave.
+
+Time yourself on two or three ordinary mornings. Real figures are often longer than you expect, and the plan only works with the real ones. A [visual timer](https://jmstruijk.com/tools/visual-timer/) on the counter lets you see how much is left without doing the sum.
+
+### The bad-day version
+
+Some mornings you will have slept badly, or feel ill, or be in a low patch. A routine with one setting breaks on those days, and after it breaks it is hard to pick up again.
+
+So write the smallest version now. It might be: take medication, get dressed, leave. Wash your face with a wipe, eat in the car or on the train, and leave the dishes.
+
+Doing the short version still counts. You kept the order and you got out of the door, and tomorrow you can go back to the longer one.
+
+### When you get stuck
+
+If you can't get out of bed, make the first step smaller. Sit up. Put one foot down. Turn on the lamp. The article on [task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/) has more ways across that gap.
+
+If your phone takes the morning, charge it in another room and use a cheap alarm clock.
+
+If you drift off halfway through, put the list on the bathroom mirror and tick it off. You can also play the same playlist every day, so that a certain song means you should be dressed.
+
+If you do better with someone there, arrange a morning call with a friend who is also getting ready. That is [body doubling](https://jmstruijk.com/blog/adhd-body-doubling/).
+
+If the routine worked for two weeks and then stopped, change one thing about it. Many people with ADHD find that a system fades once it stops being new. A different order of songs or a new place for the list can be enough.
+
+### Working from home, shifts and children
+
+At home there is no door to leave by, so pick a replacement. Sit down at the desk with a drink at a fixed time, dressed, and call that the end of the routine.
+
+On shifts, tie the steps to waking up instead of to the clock. The order stays the same whether you get up at five in the morning or two in the afternoon.
+
+With children, do as much as you can before they wake, or do their steps and yours together: everyone eats, everyone dresses, everyone puts shoes on. One list on the wall for the whole house is easier to follow than two in your head.
+
+### When to get help
+
+See a doctor if you regularly can't wake up, feel unrefreshed after a full night, or have been told you snore loudly or stop breathing in your sleep. Sleep disorders can be treated, and no routine will make up for one.
+
+Also speak to a doctor if mornings have become hard because you feel low, hopeless or unable to face the day, or if this is new. If you think you may have ADHD and it is affecting your work, studies or relationships, the NHS advises making an appointment with a GP.
+
+If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](https://jmstruijk.com/resources/#crisis).
+
+### Sources
+
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
+- [Van Veen MM, Kooij JJS, Boonstra AM, Gordijn MCM, Van Someren EJW. Delayed Circadian Rhythm in Adults with Attention-Deficit/Hyperactivity Disorder and Chronic Sleep-Onset Insomnia. Biological Psychiatry, 2010](https://doi.org/10.1016/j.biopsych.2009.12.032).
+- [Hilditch CJ, McHill AW. Sleep inertia: current insights. Nature and Science of Sleep, 2019](https://doi.org/10.2147/NSS.S188911), a review.
+- [Sleep apnoea](https://www.nhs.uk/conditions/sleep-apnoea/), NHS.
+
+### Common questions
+
+### What is a good morning routine for adults with ADHD?
+
+A short one in a fixed order: get up, take medication if you have it, eat something easy, wash and dress, then shoes, bag and door. Decide clothes, bag and breakfast the night before, and keep a shorter version for bad days.
+
+### Why can't I get out of bed with ADHD?
+
+There can be several reasons at once. Many adults with ADHD fall asleep late, grogginess after waking is worse when you are short of sleep, and starting any task is hard with ADHD. If it happens most days, or comes with low mood, talk to a doctor, because sleep problems and depression can cause it too.
+
+### How long should an ADHD morning routine take?
+
+As long as your five steps really take, so time them on a few ordinary mornings. Then work backwards from when you have to leave and add extra time for getting out of the door.
+
+### Is there a printable ADHD morning routine?
+
+Yes. The free [ADHD morning routine page](https://jmstruijk.com/assets/downloads/worksheets/adhd-morning-routine.pdf) has room for your five steps, the bad-day version, the night-before list and your leaving time. There is no sign-up.
+
+### How do I stick to a morning routine with ADHD?
+
+Expect to miss days, and make it easy to start again. Keep the list where you will see it, use the short version on bad mornings, and change one small thing when it stops working.
+
+## Article: Autistic special interests in adults: what they are, examples and why they help
+
+URL: https://jmstruijk.com/blog/autistic-special-interests/
+Published: 2026-12-31
+Summary: What an autistic special interest is, how it differs from a hobby, examples in adults, what studies say about wellbeing, and what to do when one takes over.
+
+An autistic special interest is a subject or activity that an autistic person engages with very deeply, for a short time, for years or for life. It can be anything from trains to a pop star to tax law. The difference from a hobby is the intensity: how much you know, how much time it takes and how much it matters to you. Studies of autistic adults link special interests with learning, coping with stress and wellbeing. They are part of how autism is described in the diagnostic criteria, but most of them are harmless and many are a real help.
+
+### Key takeaways
+
+- A special interest is defined by its depth, and the topic can be perfectly ordinary.
+- In a 2018 study of autistic adults, about two thirds reported having one, and most of them had more than one.
+- Autistic adults use their interests to calm down and recover, more than non-autistic adults do.
+- Very high intensity went with lower wellbeing in one study, so it is worth noticing when an interest starts crowding out food, sleep or people.
+- Losing interest in everything you used to love can be a sign of burnout or depression.
+
+### What counts as a special interest
+
+The National Autistic Society calls them focused and dedicated interests: subjects or activities a person engages with very deeply. They can be short term, long term or lifelong. Some autistic people like the phrase "special interest". Others find it patronising, as if the interest were not a serious one, and prefer "focused", "intense" or "deep" interest.
+
+A person with a special interest may spend far more time and effort on it than other people spend on hobbies. They may build a large collection or become an expert. Some describe it as essential to their wellbeing.
+
+The diagnostic criteria describe the same thing in colder words, as highly restricted, fixated interests that are abnormal in intensity or focus. The National Autistic Society points out that autistic people usually talk about their interests in positive terms while the criteria use negative ones.
+
+One idea about why interests run so deep is [monotropism](https://jmstruijk.com/blog/monotropism/), the theory that autistic attention tends to gather around a small number of things at a time.
+
+### Examples in adults
+
+The 2018 study asked autistic adults about their topics. Computers, autism, music, nature and gardening all came up. Other examples could be:
+
+- a period of history, one war or one royal family
+- a language, or how languages are related
+- trains, buses, planes or road networks
+- a band, an actor, a TV series or a game
+- birds, insects, one breed of dog
+- knitting, bread, watches, fountain pens
+- maps, spreadsheets, timetables, tax rules
+- psychology, or neurodivergence itself after a late diagnosis
+
+Topics like these are common among people who aren't autistic as well. That is why an interest in animals or a pop star can be missed in an assessment, especially in women and girls. The National Autistic Society says the thing to look at is how intense the interest is.
+
+If you are going for an assessment, describe the intensity. How many hours, how much you know, what happens when you are interrupted, and how long it has lasted will tell a clinician more than the topic will. The article on [autism in women](https://jmstruijk.com/blog/autism-in-women/) has more on what gets overlooked.
+
+### Special interest, hobby or hyperfixation
+
+| | Hobby | Special interest | Hyperfixation |
+| --- | --- | --- | --- |
+| Depth | Enough to enjoy it | Very deep, often expert | Very deep for a while |
+| How long | Varies | Weeks to a lifetime | Often fades |
+| If you can't do it | Mildly disappointing | Can be distressing | Hard until it fades |
+| Word used by | Everyone | Autistic community and clinicians | Everyday use, not a clinical term |
+
+These are tendencies, and real life is less tidy than a table. There is a fuller comparison in [hyperfocus, hyperfixation and special interests](https://jmstruijk.com/blog/hyperfocus-vs-hyperfixation-vs-special-interest/).
+
+### What the research says
+
+Three findings are worth knowing.
+
+The [2018 study](https://doi.org/10.1002/aur.1931) found no difference in overall wellbeing between autistic adults with and without a special interest. Among those who had one, being motivated by it went with higher wellbeing, and interests were linked with more satisfaction in areas such as social contact and leisure. Very high intensity was linked with lower wellbeing. A survey like this can't show which causes which. People who are struggling may lean on an interest harder.
+
+A [2026 study](https://doi.org/10.1177/13623613261471572) compared 60 autistic and 122 non-autistic adults. The autistic group said their interests played a bigger role in managing emotions and in learning, and they were more likely to turn to them when they felt bad or exhausted. They also reported more stigma and more negative consequences.
+
+And on work, [researchers have warned](https://doi.org/10.1007/s10803-019-04098-7) that matching a job to an interest can be more complicated than it sounds. The conditions of the job and its stress matter as well as the subject. An interest can be a route into work, and turning it into a job also puts deadlines on the thing that used to help you rest.
+
+### Using an interest well
+
+Put it in the week on purpose. If time with your interest is how you recover, plan it after the draining things, such as a social event or a long day of masking, and treat it as you would any other appointment.
+
+Use it to meet people. A club, a forum or a class gives you a topic and a reason to be there, which takes away much of the small talk.
+
+Tell people what it does for you. "This is how I calm down after work" is easier for a partner to respect than a closed door.
+
+Agree on a signal for talking about it. Many autistic people have been told they go on too much. You can ask "do you want the short version or the long one?" and let the other person choose.
+
+Give it a stopping point if you need one. Set an alarm for food and one for bed, and stop at the end of a section so it is easy to come back to. A [visual timer](https://jmstruijk.com/tools/visual-timer/) helps if alarms are a shock.
+
+### When it becomes a problem
+
+Most interests are harmless, and the National Autistic Society says there is no need to prevent those. It suggests setting boundaries when an interest stops someone from doing what they need or want to do.
+
+Ask yourself a few plain questions. Are you missing meals, sleep or medication? Are you spending money you need for bills? Are you using it to avoid something that is getting worse? Do you still enjoy it?
+
+If you use an interest to get through constant distress, the distress needs attention too.
+
+An interest is also different from OCD. OCD behaviours are usually unwanted and distressing. If you feel you can't stop, or that something bad will happen if you do, ask a doctor about it. The National Autistic Society notes that autistic people may be more likely to have OCD.
+
+### When an interest disappears
+
+Interests change, and the end of one can feel like a small loss. Often another arrives.
+
+If every interest goes flat at once, look at the rest of your life. Loss of interest in things you used to enjoy is a common symptom of depression, and exhaustion from [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/) can leave no energy for the things you love.
+
+### When to get help
+
+See a doctor if nothing interests you any more for two weeks or longer, if you feel low or hopeless, or if an interest is harming your health, money or safety and you can't change it. If you think you might be autistic, the [assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains how to ask for a referral.
+
+If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](https://jmstruijk.com/resources/#crisis).
+
+### Sources
+
+- [Focused and dedicated interests](https://www.autism.org.uk/advice-and-guidance/about-autism/focused-and-dedicated-interests), National Autistic Society.
+- [Grove R, Hoekstra RA, Wierda M, Begeer S. Special interests and subjective wellbeing in autistic adults. Autism Research, 2018](https://doi.org/10.1002/aur.1931).
+- [Bayer M, Dziobek I. Special Interests in Autism: Functions, Benefits, and Challenges. Autism, 2026](https://doi.org/10.1177/13623613261471572).
+- [Goldfarb Y, Gal E, Golan O. A Conflict of Interests: A Motivational Perspective on Special Interests and Employment Success of Adults with ASD. Journal of Autism and Developmental Disorders, 2019](https://doi.org/10.1007/s10803-019-04098-7).
+- [Clinical testing and diagnosis for autism](https://www.cdc.gov/autism/hcp/diagnosis/index.html), CDC, for the wording of the diagnostic criteria.
+
+### Common questions
+
+### What is an example of an autistic special interest?
+
+It can be any topic. In a 2018 study autistic adults named computers, music, autism, nature and gardening, among others. What makes it a special interest is how deep it goes and how much it matters to the person.
+
+### Do all autistic people have special interests?
+
+No. In the 2018 study about two thirds of the autistic adults reported having one. You can be autistic without one, and an assessment looks at much more than interests.
+
+### Can you have more than one special interest?
+
+Yes. Most of the autistic adults in the 2018 study who had a special interest had more than one. Some last for decades, while others come and go.
+
+### Can people with ADHD have special interests?
+
+The term comes from autism, and people with ADHD more often talk about hyperfixation or hyperfocus. Plenty of people are both autistic and ADHD, and they may recognise all three. A strong interest on its own doesn't show that you are autistic.
+
+### Is a special interest the same as an obsession?
+
+Not in the clinical sense. In OCD, obsessions are unwanted and distressing. A special interest is usually enjoyable and chosen. If an interest feels forced or frightening, talk to a doctor.
+
+### Should you limit an autistic person's special interest?
+
+Only if it is stopping them from doing things they need or want to do. The National Autistic Society suggests setting boundaries in that case, and advises against simply discouraging an interest, because that can backfire.
+
+## Article: Dorsal vagal shutdown: what it means, the signs, and what the science says
+
+URL: https://jmstruijk.com/blog/dorsal-vagal-shutdown/
+Published: 2026-12-31
+Summary: Dorsal vagal shutdown is a polyvagal theory term for going numb, heavy and still under stress. What it means, why scientists dispute it, and what helps.
+
+"Dorsal vagal shutdown" is a name for going numb, heavy, slow and disconnected when stress gets too much. It comes from polyvagal theory, which says an old branch of the vagus nerve switches the body into a kind of immobility when fighting or running isn't possible. The experience is real and many people recognise it. The explanation is disputed: other scientists say the theory's main claims don't fit the evidence. It is not a diagnosis, and you don't need to accept the theory to do something about the shutdown.
+
+### Key takeaways
+
+- The phrase comes from polyvagal theory, proposed by Stephen Porges.
+- People use it for feeling numb, frozen, foggy, exhausted and cut off from others.
+- A 2023 review argued that the theory's five basic premises are untenable or highly implausible.
+- Freezing and collapsing under threat are described in other research too, without relying on that theory.
+- Shutdowns in autistic and ADHD adults can look the same, and lowering demands and sensory input is the usual advice.
+- Fainting, seizures or sudden weakness need medical attention, whatever you call them.
+
+### What people mean by it
+
+The vagus nerve is the longest of the cranial nerves. It runs from the brain to the large intestine and carries signals between the brain, the heart and the digestive system. It is the main nerve of the parasympathetic nervous system, the "rest and digest" side.
+
+Polyvagal theory says the nerve has two pathways that do different jobs. In [Porges's account](https://doi.org/10.1016/j.cpnec.2023.100200), one starts at the back of the brainstem (dorsal) and the other nearer the front (ventral). The ventral one is tied to feeling safe and connecting with other people. The dorsal one is older, and the theory links it to going still when there is a threat you can't fight or escape.
+
+In therapy and on social media this has turned into a ladder with three rungs: safe and connected at the top, fight or flight in the middle, and dorsal vagal shutdown at the bottom.
+
+### Signs people describe
+
+The words that come up most are about slowing down and going away:
+
+- feeling numb, empty or far away
+- a heavy body, and moving or speaking feels like too much
+- a blank or foggy mind
+- not wanting to be looked at or talked to
+- feeling hopeless, or not caring
+- sleeping a lot, or lying still without resting
+
+None of these proves that anything happened in the vagus nerve. They are also signs of exhaustion, depression, dissociation, burnout and physical illness, so a list like this can't tell you the cause.
+
+### What the science says
+
+This is the part many articles leave out.
+
+Polyvagal theory is popular with therapists, but it is contested among scientists who study the nervous system. In 2023 the researcher Paul Grossman [went through its five basic premises](https://doi.org/10.1016/j.biopsycho.2023.108589) and argued that each is either untenable or highly implausible given the published evidence. One of them is the idea that the dorsal and ventral pathways each have their own separate control over heart rate and are tied to different kinds of behaviour. He also objected to the way the theory uses one measure, the change in heart rate as you breathe, as a stand-in for the vagus nerve as a whole.
+
+Porges defends the theory and published his own account of it the same year. The argument is not over.
+
+The freezing itself is on firmer ground. A [2015 review of the "defence cascade"](https://doi.org/10.1097/HRP.0000000000000065) describes a sequence of automatic responses to danger. Arousal comes first, then fight or flight, then freezing, and then forms of immobility when there is no way out. It involves several brain areas together, and the vagus is one part of that.
+
+So a fair summary would be: people do shut down under too much stress, and the exact role of the dorsal vagus is not settled. If the ladder helps you explain yourself to a partner or a therapist, you can use it as a picture.
+
+### Autistic and ADHD shutdowns
+
+Many people meet this phrase while looking for a reason why they go silent after a loud day. If you are autistic, the closest description is usually an [autistic shutdown](https://jmstruijk.com/blog/autistic-shutdown/): withdrawing and going quiet when sensory input, demands or emotions pass what you can handle. If you have ADHD, see [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/). If it comes on when you get home, it may be [restraint collapse](https://jmstruijk.com/blog/why-you-shut-down-after-work/).
+
+I have not found research showing that autistic or ADHD shutdowns are caused by the dorsal vagus. Those pages stay with what autistic people and studies describe, and they are more useful for working out your triggers.
+
+### What helps during a shutdown
+
+The aim is to ask less of yourself until it passes.
+
+1. Lower the input. Dim the light, cut the noise, and get away from people if you can.
+2. Stop the demands. No decisions, no explaining, no sorting it out tonight.
+3. Get warm and comfortable, if that feels good: a blanket, a hoodie, a familiar chair.
+4. Use as few words as possible. A prepared message or a [communication card](https://jmstruijk.com/tools/communication-cards/) can say "I can't talk right now, I'm safe".
+5. Come back in small steps when you are ready. Sip some water, move your hands and feet, look around the room, sit by a window.
+
+Give it time. Being pushed to talk or cheer up tends to add another demand.
+
+### About vagus nerve exercises
+
+You will see cold water, humming, gargling and slow breathing sold as ways to "reset" the vagus nerve. Some people find them calming. Feeling calmer afterwards doesn't show that a nerve was reset, so be wary of anyone charging a lot for it.
+
+Ask a doctor before trying ice baths or sudden cold water, especially if you have a heart condition, have high blood pressure or are pregnant.
+
+If an exercise makes you feel worse or more distant, stop. Lying quietly in a dark room is a perfectly good choice.
+
+### After it passes
+
+Look at the hours and days before it. Shutdowns often have more than one cause, such as poor sleep, a social event and a bright shop on the same day. Write down what you notice. After three or four you may see a pattern, and then you can move or drop something the next time those things line up.
+
+Plan recovery time after the heavy days you can't avoid. The [decompression planner](https://jmstruijk.com/tools/decompression-planner/) is made for that.
+
+### When to get help
+
+Get emergency help for fainting, a seizure, chest pain, trouble breathing, sudden weakness or numbness on one side, sudden confusion, or if someone can't be woken. Don't assume it is a stress response.
+
+See a doctor if shutdowns are new, are becoming more frequent, last for days, or if you lose time or feel unreal. The NHS describes dissociation as a way the mind copes with too much stress, and lists talking therapies among the treatments for dissociative disorders. Low mood or loss of interest that lasts two weeks or more also needs a doctor.
+
+If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](https://jmstruijk.com/resources/#crisis).
+
+### Sources
+
+- [Porges SW. The vagal paradox: A polyvagal solution. Comprehensive Psychoneuroendocrinology, 2023](https://doi.org/10.1016/j.cpnec.2023.100200).
+- [Grossman P. Fundamental challenges and likely refutations of the five basic premises of the polyvagal theory. Biological Psychology, 2023](https://doi.org/10.1016/j.biopsycho.2023.108589).
+- [Kozlowska K, Walker P, McLean L, Carrive P. Fear and the Defense Cascade: Clinical Implications and Management. Harvard Review of Psychiatry, 2015](https://doi.org/10.1097/HRP.0000000000000065).
+- [Vagus nerve](https://my.clevelandclinic.org/health/body/22279-vagus-nerve), Cleveland Clinic.
+- [Dissociative disorders](https://www.nhs.uk/mental-health/conditions/dissociative-disorders/), NHS.
+
+### Common questions
+
+### What does dorsal vagal shutdown feel like?
+
+People describe feeling numb, heavy, foggy and far away, with little energy to move or speak. Some feel hopeless or don't care about anything while it lasts. The same feelings can come from exhaustion, depression, dissociation or illness.
+
+### Is dorsal vagal shutdown real?
+
+The experience of shutting down under stress is real, and automatic freezing and immobility are described in research. The claim that the dorsal branch of the vagus nerve causes it comes from polyvagal theory, which is disputed. It is not a medical diagnosis.
+
+### How do you get out of dorsal vagal shutdown?
+
+Lower the noise, light and demands first, get comfortable, and give it time. Then come back in small steps, such as sipping water, moving your hands and feet and looking around the room. No exercise has been shown to switch it off on demand that I could find.
+
+### How long does it last?
+
+I have not found research that gives a typical length. If a shutdown lasts for days, keeps coming back or is getting worse, see a doctor.
+
+### Is it the same as an autistic shutdown?
+
+They can look alike from the outside. An autistic shutdown is described by autistic people as a response to overload, and that description doesn't depend on polyvagal theory. If you are autistic, the page on [autistic shutdown](https://jmstruijk.com/blog/autistic-shutdown/) will probably be more useful.
+
+### Is it the same as depression?
+
+No, but they overlap. A shutdown usually follows stress or overload and lifts. Depression lasts for weeks and affects most of the day. If you are not sure, a doctor can help you tell them apart.
 
 ## Article: Autistic meltdown in adults: what it is, the signs, causes and what helps
 
@@ -3756,6 +4142,8 @@ The same site lists things that make shutdowns less likely: reducing known trigg
 
 These overlap, and the research has not drawn clear lines between them.
 
+You may also see shutdowns called [dorsal vagal shutdown](https://jmstruijk.com/blog/dorsal-vagal-shutdown/), a term from a theory that scientists dispute.
+
 The NHS describes dissociation as a way the mind copes with too much stress. It can include feeling disconnected from yourself and the world, feeling outside yourself (depersonalisation), feeling the world is unreal (derealisation), and forgetting periods of time. Several adults in the 2026 study linked their shutdowns to trauma, panic, fear and dissociation, and one described having less sense of being in their body, so the two can feel alike from inside. If you often lose chunks of time, feel unreal for long stretches, or have a history of trauma, mention it to a doctor so they can check whether something else is going on.
 
 Depression is a longer state. The NHS describes it as feeling persistently sad for weeks or months, with hopelessness and losing interest in things you used to enjoy. A shutdown lasts hours and lifts with quiet. Low mood that stays after the shutdown has passed is worth taking to a GP.
@@ -5454,6 +5842,8 @@ The term comes from autism, and it means something different in kind rather than
 A special interest is a defined area of knowledge or activity that someone returns to deliberately, sometimes for decades. The National Autistic Society calls them [focused and dedicated interests](https://www.autism.org.uk/advice-and-guidance/about-autism/focused-and-dedicated-interests) and says they can be short term, long term or lifelong. It is not a mood. It is closer to a relationship. Autistic people tell the NAS that their interests help them relax and reduce anxiety, give them enjoyment and a sense of achievement, and help them manage their energy.
 
 They can also be useful. The NAS notes that an interest can be a route into work in that area, and a [2018 study of autistic adults](https://doi.org/10.1002/aur.1931) linked special interests with higher wellbeing, though very high intensity went with lower wellbeing.
+
+There is more on this, with examples, in [autistic special interests in adults](https://jmstruijk.com/blog/autistic-special-interests/).
 
 The clinical phrasing, which appears in the diagnostic criteria as ["highly restricted, fixated interests that are abnormal in intensity or focus"](https://www.cdc.gov/autism/hcp/diagnosis/index.html), is a poor description of the experience. It captures the narrowness and misses entirely what the narrowness is for.
 
@@ -8356,6 +8746,8 @@ Alarms for leaving, not for the event. An alarm at ten for a ten o'clock meeting
 Pad every estimate by a fixed multiplier. Take your gut estimate and multiply it. Many people use 1.5 or 2. It feels absurd and it will still occasionally be wrong in the other direction, but it is much closer than the raw guess.
 
 Calibrate with real measurement. For one week, time a handful of recurring tasks: getting ready, the commute, a load of washing, the weekly shop. Write the real numbers down. A measured number is a better guide than a feeling, and in my experience measuring is what improves estimates.
+
+Mornings are where this costs the most, and the [ADHD morning routine](https://jmstruijk.com/blog/adhd-morning-routine/) works backwards from the time you leave.
 
 Put everything in a calendar, including things that do not feel like appointments. Travel time. Getting-ready time. Lunch. If it is not in the calendar, it does not exist in your sense of time. The free [ADHD planner](https://jmstruijk.com/tools/adhd-planner/) on this site lays the day out hour by hour and keeps the time left on screen.
 
