@@ -4188,6 +4188,18 @@ SHARE_NETWORKS = [
     ("LinkedIn", "https://www.linkedin.com/sharing/share-offsite/?url={u}"),
     ("Email", "mailto:?subject={t}&body={t}%0A%0A{u}"),
 ]
+# Pages with their own tall Pinterest picture: assets/pins/<slug>.jpg (1000x1500) and <slug>-260.jpg.
+# The value is the pin's description. Pictures come from docs/pinterest/; the other pages share their og image.
+PIN_TEXT = {
+    "/tools/dopamine-menu/": 'Dopamine Menu Ideas for ADHD (Free Menu Builder)',
+    "/tools/adhd-cleaning-checklist/": 'ADHD Cleaning Checklist for a Bad Week',
+    "/tools/biweekly-budget-template/": 'Biweekly Budget Template: Which Paycheck Pays Which Bill',
+    "/blog/adhd-morning-routine/": 'ADHD Morning Routine for Adults: 5 Simple Steps',
+    "/tools/adhd-budget-template/": 'ADHD Budget Template (Free, Online or Spreadsheet)',
+    "/tools/adhd-meal-planner/": 'ADHD Meal Planner: Decide Dinner Once a Week',
+    "/tools/adhd-planner/": 'ADHD Daily Planner for Adults (Free)',
+    "/tools/adhd-debt-payoff-spreadsheet/": 'ADHD Debt Payoff Spreadsheet: Snowball or Avalanche?',
+}
 SHARE_NOUN = {"article": "article", "tool": "tool", "book": "book", "worksheets": "page", "page": "page"}
 EMBED_HEIGHT = 760
 
@@ -4211,6 +4223,20 @@ def copy_field(fid, label, value, rows=3):
             % (fid, label, fid, rows, esc(value), fid))
 
 
+def pin_card(path):
+    """The page's tall pin with a save button. A plain link: nothing loads from Pinterest here."""
+    base = "/assets/pins/" + path.strip("/").split("/")[-1]
+    for f in (base + ".jpg", base + "-260.jpg"):
+        if not os.path.exists(os.path.join(ROOT, f.lstrip("/"))):
+            fail("pin picture missing: %s" % f)
+    q = lambda v: quote(v, safe="")
+    href = dict(SHARE_NETWORKS)["Pinterest"].format(u=q(SITE + path), t=q(PIN_TEXT[path]), img=q(SITE + base + ".jpg"))
+    return ('<div class="share-pin"><img src="%s-260.jpg" alt="" width="260" height="390" loading="lazy" decoding="async">'
+            '<div><p>Want to find this again? Save the picture to a Pinterest board. It links back here.</p>'
+            '<a class="share-net share-pin-save" href="%s" target="_blank" rel="noopener" data-net="pinterest">Save to Pinterest</a>'
+            '</div></div>' % (base, esc(href)))
+
+
 def share_panel(path, title, image, kind, date=None, printable=False):
     url = SITE + path
     noun = SHARE_NOUN[kind]
@@ -4218,7 +4244,8 @@ def share_panel(path, title, image, kind, date=None, printable=False):
     links = "".join(
         '<a class="share-net" href="%s" target="_blank" rel="noopener" data-net="%s">%s</a>'
         % (esc(tpl.format(u=q(url), t=q(title), img=q(image))), name.lower(), name)
-        for name, tpl in SHARE_NETWORKS)
+        for name, tpl in SHARE_NETWORKS if not (name == "Pinterest" and path in PIN_TEXT))
+    pin = pin_card(path) if path in PIN_TEXT else ""
     when = "n.d."
     if date:
         d = datetime.strptime(str(date)[:10], "%Y-%m-%d")
@@ -4246,13 +4273,13 @@ def share_panel(path, title, image, kind, date=None, printable=False):
         note = ('<p class="share-note">Free to print, copy and hand out: to clients, students, a class or a support group. '
                 'Sharing it online? Please link to this page rather than to a file, so people always get the newest version.</p>')
     return ('<section class="share" aria-labelledby="share-h">'
-            '<h2 id="share-h">Share this %s</h2>%s'
+            '<h2 id="share-h">Share this %s</h2>%s%s'
             '<div class="share-row"><button type="button" class="share-native" hidden>Share</button>'
             '<button type="button" class="share-copy share-copy-link" data-copy-text="%s">Copy link</button>%s</div>'
             '<p class="share-status" role="status" aria-live="polite"></p>'
             '<details class="share-more"><summary>Link to this %s or cite it</summary>%s</details>%s'
             '</section>'
-            % (noun, note, esc(url), links, noun, fields, embed))
+            % (noun, note, pin, esc(url), links, noun, fields, embed))
 
 
 def add_share_panels(pages, by_post, printable_tools, lastmod):

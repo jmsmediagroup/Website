@@ -37,6 +37,8 @@ committed HTML at the repo root, and the repo root is what gets served.
 - `add_share_panels` in build.py puts a share panel above the `<p class="disclaimer">` of every page that has one: plain share
   links (no third-party scripts), copy link, the phone's share sheet, a ready-made HTML link and an APA citation. Tools also get
   an embed code, printable tools and worksheet pages a free-to-print-and-share note. The point is to earn links over time.
+- Eight pages have their own tall Pinterest picture (`PIN_TEXT` in build.py, files in `assets/pins/`): the panel shows it with a
+  "Save to Pinterest" link in place of the plain Pinterest button. Never load Pinterest's own button script; the privacy page says nothing loads from there.
 - `embed_page` writes `/embed/<tool>/` for every `/tools/<tool>/` page: same page minus site header, footer, GA, explainer and
   book ads, `noindex`. `worker.js` lets only `/embed/` be framed (`frame-ancestors *`); everything else stays SAMEORIGIN.
   The privacy page describes both; change it with them.

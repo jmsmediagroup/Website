@@ -1251,6 +1251,11 @@ body.cc-open { overflow: hidden; }
 .share-row a, .share-row button, .share-copy { font: 600 15px/1 var(--sans); padding: 10px 14px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--paper); color: var(--ink); text-decoration: none; cursor: pointer; }
 .share-row a:hover, .share-row button:hover, .share-copy:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
 .share-row .share-native, .share-row .share-copy-link { background: var(--navy); border-color: var(--navy); color: #fff; }
+.share-pin { display: flex; align-items: center; gap: 18px; margin-bottom: 16px; }
+.share-pin img { flex: none; width: 104px; height: auto; border-radius: 8px; border: 1px solid var(--line); }
+.share-pin p { font-size: 16px; line-height: 1.5; color: var(--ink-2); margin-bottom: 12px; }
+.share-pin-save { display: inline-block; font: 600 16px/1 var(--sans); padding: 12px 18px; border-radius: 999px; background: #c8001f; color: #fff; text-decoration: none; }
+.share-pin-save:hover { background: #9d0018; color: #fff; }
 .share-status { min-height: 1.3em; margin-top: 8px; font-size: 15px; color: var(--sage); }
 .share-note { font-size: 16px; line-height: 1.5; color: var(--ink-2); margin-bottom: 14px; }
 .share-more { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 10px; }
