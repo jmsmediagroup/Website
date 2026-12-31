@@ -25,6 +25,9 @@ committed HTML at the repo root, and the repo root is what gets served.
   endpoint is gone. Never let an email address end up in a URL: GA4 and the beacon would record it.
 - One address per page: `worker.js` sends www and plain http to `https://jmstruijk.com` in a single
   301, and the workers.dev subdomain is off so the site has no second indexable copy.
+- PDFs are extras, pages come first (owner's wish, 2026-12-31: visitors should land on the site, not on a file). `worker.js`
+  (`PDF_PAGE`, `pdfPage`) sends a `rel=canonical` header with every PDF naming its page; worksheets default to
+  `/books/<slug>/`, which shows them in a "Free printable worksheets" box. Add new non-book PDFs to `PDF_PAGE`.
 - Cache and security headers are set in `worker.js` (`cacheControl`), carried over from the old
   `netlify.toml`: HTML always revalidates, fingerprinted fonts are immutable for a year, pictures
   and downloads are cached hard.

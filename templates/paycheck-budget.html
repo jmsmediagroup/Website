@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>Biweekly Budget <em>Template</em></h1>
+      <p class="page-lede">
+        Budget by paycheck instead of by month. Enter your pay and your bills, and see which bills come out of which paycheck and what is safe to spend until the next one. Made for adults with ADHD, and it works for weekly and twice-a-month pay too.
+      </p>
+    </header>
+
+    <ol class="calc-steps">
+      <li><strong>Enter one paycheck</strong> after tax, and any payday. The tool works out the rest of the dates.</li>
+      <li><strong>List your bills</strong> with the day of the month each one is due.</li>
+      <li><strong>Check one number:</strong> what you can spend until the next payday.</li>
+    </ol>
+
+    <p class="calc-privacy">Your figures stay in this browser, so they are here when you come back on the next payday. Nothing you type is sent anywhere.</p>
+
+    <noscript><p class="calc-noscript">This tool needs JavaScript. The <a href="/assets/downloads/adhd-budget-planner/Biweekly-Budget-Template.xlsx">spreadsheet version</a> works without it.</p></noscript>
+
+    <div class="calc-layout">
+      <form class="calc-form" id="pay-form" novalidate>
+        <div class="calc-currency">
+          <label for="pay-currency">Currency</label>
+          <select id="pay-currency" name="currency">
+            <option value="USD">$ US dollar</option>
+            <option value="GBP">£ Pound sterling</option>
+            <option value="EUR">€ Euro</option>
+            <option value="CAD">$ Canadian dollar</option>
+            <option value="AUD">$ Australian dollar</option>
+          </select>
+        </div>
+
+        <fieldset class="calc-cat">
+          <legend>Your paycheck</legend>
+          <div class="calc-rows">
+            <label class="calc-row debt-method"><span>I get paid</span>
+              <select id="pay-how" class="imp-select">
+                <option value="biweekly">Every two weeks</option>
+                <option value="weekly">Every week</option>
+                <option value="first">On the 1st and 15th</option>
+                <option value="last">On the 15th and last day</option>
+              </select>
+            </label>
+            <label class="calc-row debt-method" id="pay-date-row"><span>A payday, last or next</span><input type="date" id="pay-date" class="imp-select"></label>
+            <label class="calc-row"><span>One paycheck, after tax</span><input type="text" inputmode="decimal" id="pay-amount" placeholder="0"></label>
+            <label class="calc-row"><span>Set aside from each one (savings, late fees)</span><input type="text" inputmode="decimal" id="pay-aside" placeholder="0"></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="calc-cat">
+          <legend>Bills</legend>
+          <p class="calc-blurb">Only the ones with a due date. Groceries, transport and everything else come out of what is left.</p>
+          <div class="bud-head pay-head">
+            <span>Bill</span><span>Per month</span><span>Due day</span><span class="sr-only">Remove</span>
+          </div>
+          <div id="pay-bills"></div>
+          <div class="sub-actions">
+            <button type="button" id="pay-add">+ Add a bill</button>
+          </div>
+        </fieldset>
+      </form>
+
+      <aside class="calc-results" aria-live="polite">
+        <div class="calc-results-inner">
+          <div class="calc-label">You can spend</div>
+          <div class="calc-total pay-total"><span id="pay-free">0</span><small id="pay-until"></small></div>
+          <dl class="calc-projection">
+            <div><dt>That is, a week</dt><dd id="pay-week">0</dd></div>
+            <div><dt>Bills, this paycheck</dt><dd id="pay-now">0</dd></div>
+          </dl>
+          <div class="calc-top" id="pay-summary">
+            <p class="calc-empty">Enter your pay and a payday to see what this paycheck has to cover.</p>
+          </div>
+          <div class="calc-actions">
+            <button type="button" id="pay-print">Print</button>
+            <button type="button" id="pay-reset">Clear</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <section class="pay-plan" id="pay-plan" hidden>
+      <h2>Your next six paychecks</h2>
+      <div class="pay-cards" id="pay-cards"></div>
+    </section>
+
+    {paper_line}
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+  </article>
+
+  <script src="/assets/paycheck-budget.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>

@@ -679,13 +679,27 @@ h3 { font-family: var(--sans); font-weight: 700; font-size: 20px; line-height: 1
 .debt-row .debt-balance, .debt-row .debt-rate, .debt-row .debt-min { text-align: right; }
 .debt-total { font-size: 32px; }
 .debt-method { grid-template-columns: 1fr minmax(0, 236px); }
+.pay-head, .bud-row.pay-row { grid-template-columns: 1fr 104px 74px 36px; }
+.pay-row .pay-cost, .pay-row .pay-day { text-align: right; }
+.pay-total small { display: block; margin-top: 4px; }
+[hidden].calc-row { display: none; }
+.pay-plan { margin: 36px 0 28px; }
+.pay-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin-top: 16px; }
+.pay-card { border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; background: #fff; break-inside: avoid; }
+.pay-card h3 { margin: 0 0 8px; font-size: 18px; }
+.pay-card ul { list-style: none; margin: 0; padding: 0; font-size: 15.5px; }
+.pay-card li { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; border-bottom: 1px solid var(--line); }
+.pay-card .pay-keep { font-weight: 600; }
+.pay-left { margin: 10px 0 0; font-weight: 700; }
 .debt-order-label { margin-top: 18px; }
 .debt-order { margin: 10px 0 0; padding-left: 22px; display: grid; gap: 8px; font-size: 16px; }
 .debt-order span { display: block; font-size: 15px; color: #dbe4ea; }
 @media (max-width: 620px) {
   .bud-row.debt-row { grid-template-columns: 1fr 1fr 1fr; grid-template-areas: "name name name" "balance rate min"; }
   .debt-row .debt-name { grid-area: name; } .debt-row .debt-balance { grid-area: balance; } .debt-row .debt-rate { grid-area: rate; } .debt-row .debt-min { grid-area: min; }
-  .debt-method { grid-template-columns: 1fr; }
+  .bud-row.pay-row { grid-template-columns: 1fr 92px 62px; grid-template-areas: "name cost day"; }
+  .pay-row .pay-name { grid-area: name; } .pay-row .pay-cost { grid-area: cost; } .pay-row .pay-day { grid-area: day; }
+  .calc-row.debt-method { grid-template-columns: 1fr; }
 }
 .imp-checks { display: grid; gap: 10px; }
 .imp-checks label { display: flex; gap: 12px; align-items: flex-start; font-size: 16.5px; line-height: 1.45; color: var(--ink-2); cursor: pointer; }

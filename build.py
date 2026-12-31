@@ -1077,6 +1077,17 @@ def related_books(book, by_book):
             '<div class="related-books">%s</div></section>' % "".join(cards))
 
 
+def free_pages(book):
+    """The free worksheets that go with a book. worker.js sends searches for the PDF to this page."""
+    pdf = "/assets/downloads/worksheets/%s.pdf" % book["slug"]
+    if not os.path.exists(ROOT + pdf):
+        return ""
+    newer = " Some of these pages are newer than the edition on sale." if book["slug"] in NEWER_THAN_BOOK else ""
+    return ('<div class="bud-download" id="free-worksheets"><div><strong>Free printable worksheets</strong> '
+            'The worksheets that go with this book, as a PDF. No sign-up.%s</div>'
+            '<a class="bud-download-link" href="%s">Open the worksheets (PDF)</a></div>' % (newer, pdf))
+
+
 def render_book(book, posts, books, by_book):
     path = "/books/%s/" % book["slug"]
     url = SITE + path
@@ -1122,6 +1133,7 @@ def render_book(book, posts, books, by_book):
         series_label=esc(series_label(book)),
         group=book["group"], group_title=esc(group_title(book["group"])),
         facts="".join(facts),
+        free_pages=free_pages(book),
         body=autolink_glossary(book["body"]),
         get_book=get_the_book(book),
         series_box=series_box(book, books),
@@ -1686,6 +1698,8 @@ Then move as many bills as you can onto autopay. Each one you move is a date you
 
 After that it is ten minutes a week. Look at the weekly number, compare it with what you spent, and if it is off, change one thing and leave the rest alone. Rebuilding the whole system is usually how a budget gets abandoned.
 
+If you are paid every two weeks, the [Biweekly Budget Template](/tools/biweekly-budget-template/) sorts your bills by paycheck.
+
 If there is money left over and you have debts, the free [ADHD Debt Payoff Spreadsheet](/tools/adhd-debt-payoff-spreadsheet/) shows which one to put it towards.
 
 ## Using it in Google Sheets or Excel
@@ -1752,6 +1766,111 @@ def render_budget_template(by_book):
                      "A free ADHD-friendly budget template: bills with due dates and autopay, three flexible "
                      "categories and one weekly number. Use it online or download the spreadsheet.",
                      BUDGET_PATH, og_image("tool", "adhd-budget-template")),
+        schema=schema(graph), explainer=autolink_glossary(body),
+        paper_line=paper_line(by_book["adhd-budget-planner"], "Would you rather write it down?"),
+        book_cta=book_cta(by_book["adhd-budget-planner"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
+
+
+# The spreadsheet is written by make_paycheck_xlsx.py; assets/paycheck-budget.js does the same sums.
+PAY_PATH = "/tools/biweekly-budget-template/"
+PAY_XLSX = "/assets/downloads/adhd-budget-planner/Biweekly-Budget-Template.xlsx"
+
+PAY_EXPLAINER = """## Why budget by paycheck
+
+Bills come by the month and your pay comes every two weeks, so the two never line up. One paycheck has the rent in it and the next one looks like free money. A monthly budget can balance perfectly and still leave you short in the first week.
+
+A paycheck budget asks a smaller question: what does this money have to cover before the next lot arrives? With ADHD that is easier to work with, because the deadline is close and there is only one number to remember.
+
+## How the template works
+
+Each bill goes to the paycheck that arrives on or before its due day. If rent is due on the 1st and you are paid on the 25th, rent comes out of the paycheck from the 25th.
+
+Then it looks ahead. If a later paycheck has more bills than it can pay, the tool tells you how much to keep back now. This is the step people tend to miss, and the reason a "good" paycheck can disappear just before a bad one.
+
+What is left is yours for groceries, transport and everything else until the next payday. The figure per week is there because two weeks is a long time to make money last.
+
+## An example
+
+Say you get 1,600 every two weeks. Rent is 1,700 and is due on the 1st. Energy is 150 on the 10th, your phone is 40 on the 20th and insurance is 110 on the 28th.
+
+The paycheck from 15 January pays the phone and insurance, 150 in total, so it looks as if 1,450 is yours to spend. The next one, from 29 January, has to pay rent and energy, 1,850 in total. That is 250 more than you get.
+
+So the tool tells you to keep 250 back from the first paycheck, and shows 1,200 as the amount you can spend.
+
+## Months with three paychecks
+
+Paid every two weeks, you get 26 paychecks a year. Twelve months of two makes 24, so two of them are extra, and most years that means two months with three paydays. The tool names the next one for you.
+
+It helps to decide beforehand where that money goes. It could be a month of rent put aside so you stop running behind, a debt, or an annual bill. The [ADHD Debt Payoff Spreadsheet](/tools/adhd-debt-payoff-spreadsheet/) shows what an extra payment does.
+
+## Making it stick with ADHD
+
+Look at it on payday and leave it alone in between. Set one repeating alarm for the morning you get paid.
+
+Move the bill money on that same day. If your bank lets you have a second account, send the bills and the amount to keep back there, so that the balance you see is the balance you can spend.
+
+Ask companies to move due dates. Some will, and having bills land a few days after payday saves a lot of remembering. The [bill tracker](/tools/bill-tracker/) and the article on [paying bills on time with ADHD](/blog/adhd-paying-bills-on-time/) help with the rest.
+
+If you stop using it for three months, nothing breaks. Open the page again and the dates have moved to your current paycheck by themselves.
+
+## Prefer Excel or Google Sheets?
+
+There is a [spreadsheet version (.xlsx)](/assets/downloads/adhd-budget-planner/Biweekly-Budget-Template.xlsx) with the same sums for 13 paychecks. In Google Sheets, choose File, then Import, then Upload. The page you are on is easier on a phone, because it moves the dates for you.
+
+If you are paid once a month, use the [ADHD Budget Template](/tools/adhd-budget-template/) instead.
+
+This is a calculator and does not give financial advice. If you can't cover rent, energy or food, start with [free money advice](/resources/#money).
+
+## Common questions
+
+### How do I make a biweekly budget?
+
+Write down your paydays, then put each bill with the last payday before it is due. Add up the bills for each paycheck and take that away from your pay. What is left has to last until the next payday. The tool above does this for you.
+
+### What if one paycheck can't cover all its bills?
+
+Keep some money back from the paycheck before it. The tool works out how much. If it says your bills come to more than your pay, moving money around won't fix it, and a due date, a bill or your income has to change.
+
+### Does it work if I am paid twice a month?
+
+Yes. Choose "On the 1st and 15th" or "On the 15th and last day". Twice a month is 24 paychecks a year, and every two weeks is 26.
+
+### Is there a biweekly budget template for Google Sheets?
+
+Yes. The free .xlsx file on this page opens in Excel, Numbers and Google Sheets, with its formulas intact. There is no sign-up.
+
+### What do I do with the third paycheck?
+
+Give it a job before it arrives, because unplanned money is easy to spend. Common choices are getting a month ahead on rent, paying off a debt or covering an annual bill.
+
+### Is my information stored or sent anywhere?
+
+No. The tool runs in your browser and keeps your figures only on this device, if your browser allows it. The Clear button removes them."""
+
+
+def render_paycheck_budget(by_book):
+    url = SITE + PAY_PATH
+    body, _, _, faq = render_markdown(PAY_EXPLAINER)
+    graph = [
+        dict(tool_app(url, "Biweekly Budget Template",
+                      "A paycheck budget for adults with ADHD: enter your pay and bills, and see which bills come out of "
+                      "which paycheck, what to keep back and what is safe to spend until the next payday.",
+                      ["adhd"]), applicationCategory="FinanceApplication"),
+        {"@type": "DigitalDocument", "@id": url + "#spreadsheet", "name": "Biweekly Budget Template (.xlsx)",
+         "url": SITE + PAY_XLSX, "isAccessibleForFree": True, "author": {"@id": PERSON_ID},
+         "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+         "description": "Spreadsheet version for Excel, Numbers and Google Sheets, covering 13 paychecks and 20 bills."},
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("Biweekly Budget Template", PAY_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "paycheck-budget.html",
+        nav="/tools/",
+        seo=seo_head("Free Biweekly Budget Template: Budget by Paycheck",
+                     "A free biweekly budget template that sorts your bills by paycheck and shows what is safe to spend "
+                     "until the next payday. Use it online, in Excel or Google Sheets.",
+                     PAY_PATH, og_image("tool", "biweekly-budget-template")),
         schema=schema(graph), explainer=autolink_glossary(body),
         paper_line=paper_line(by_book["adhd-budget-planner"], "Would you rather write it down?"),
         book_cta=book_cta(by_book["adhd-budget-planner"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
@@ -3576,6 +3695,9 @@ TOOLS = [
     (BUDGET_PATH, "ADHD Budget Template",
      "Bills with due days and autopay, three flexible categories and one weekly number. Use it online "
      "or download it for Excel and Google Sheets.", "Interactive and .xlsx"),
+    (PAY_PATH, "Biweekly Budget Template",
+     "Enter your pay and your bills, and see which paycheck covers which bill and what is safe to spend until "
+     "the next payday.", "Interactive and .xlsx"),
     (DEBT_PATH, "ADHD Debt Payoff Spreadsheet",
      "List what you owe and see which debt to pay extra on now, when each one clears and the interest. Use it "
      "online or download it for Excel and Google Sheets.", "Interactive and .xlsx"),
@@ -3933,6 +4055,9 @@ def render_llms_full(llms, posts, books, terms, topics, resources):
     parts += ["## Tool: ADHD Budget Template", "", "URL: %s%s" % (SITE, BUDGET_PATH),
               "Spreadsheet: %s%s" % (SITE, BUDGET_XLSX), "",
               absolute_links(BUDGET_EXPLAINER).replace("\n## ", "\n### "), ""]
+    parts += ["## Tool: Biweekly Budget Template", "", "URL: %s%s" % (SITE, PAY_PATH),
+              "Spreadsheet: %s%s" % (SITE, PAY_XLSX), "",
+              absolute_links(PAY_EXPLAINER).replace("\n## ", "\n### "), ""]
     parts += ["## Tool: ADHD Debt Payoff Spreadsheet", "", "URL: %s%s" % (SITE, DEBT_PATH),
               "Spreadsheet: %s%s" % (SITE, DEBT_XLSX), "",
               absolute_links(DEBT_EXPLAINER).replace("\n## ", "\n### "), ""]
@@ -4209,6 +4334,7 @@ def render_og_images(posts, books, topics, force):
     jobs.append(("tool", "adhd-tax-calculator", "The ADHD Tax Calculator", "Free tool", "adhd-tax"))
     jobs.append(("tool", "subscription-audit", "The Subscription Audit", "Free tool", "adhd-tax"))
     jobs.append(("tool", "adhd-budget-template", "The ADHD Budget Template", "Free tool", "adhd-budget-planner"))
+    jobs.append(("tool", "biweekly-budget-template", "Biweekly Budget Template", "Free tool", "adhd-budget-planner"))
     jobs.append(("tool", "adhd-debt-payoff-spreadsheet", "ADHD Debt Payoff Spreadsheet", "Free tool",
                  "adhd-debt-payoff-workbook"))
     jobs.append(("tool", "impulse-spending-checklist", "The Impulse Spending Checklist", "Free tool", "adhd-tax"))
@@ -4334,7 +4460,7 @@ def main():
                    "/glossary/": "Glossary", "/start/": "Start here", "/resources/": "Resources directory",
                    "/about/": "About J.M. Struijk", "/tools/": "Free tools",
                    CALC_PATH: "ADHD Tax Calculator", SUB_PATH: "Subscription Audit",
-                   BUDGET_PATH: "ADHD Budget Template", DEBT_PATH: "ADHD Debt Payoff Spreadsheet", IMPULSE_PATH: "Impulse Spending Checklist",
+                   BUDGET_PATH: "ADHD Budget Template", DEBT_PATH: "ADHD Debt Payoff Spreadsheet", PAY_PATH: "Biweekly Budget Template", IMPULSE_PATH: "Impulse Spending Checklist",
                    CLEAN_PATH: "ADHD Cleaning Checklist", MEAL_PATH: "ADHD Meal Planner",
                    SENSORY_PATH: "Sensory Checklist for Adults", TIMER_PATH: "Visual Timer",
                    DOPAMINE_PATH: "Dopamine Menu Builder", BILLS_PATH: "Monthly Bill Tracker", SPOON_PATH: "Spoon Theory Planner",
@@ -4369,6 +4495,7 @@ def main():
     pages[SUB_PATH] = render_subscription_audit(by_book)
     pages[BUDGET_PATH] = render_budget_template(by_book)
     pages[DEBT_PATH] = render_debt_payoff(by_book)
+    pages[PAY_PATH] = render_paycheck_budget(by_book)
     pages[IMPULSE_PATH] = render_impulse_checklist(by_book)
     pages[CLEAN_PATH] = render_cleaning_checklist(cleaning, by_book)
     pages[MEAL_PATH] = render_meal_planner(by_book)
@@ -4404,6 +4531,7 @@ def main():
         (SUB_PATH, mtime_date(os.path.join(ROOT, "assets", "subscription-audit.js")), "monthly", "0.9"),
         (BUDGET_PATH, mtime_date(os.path.join(ROOT, "assets", "budget-template.js")), "monthly", "0.9"),
         (DEBT_PATH, tool_date("debt-payoff.js"), "monthly", "0.9"),
+        (PAY_PATH, tool_date("paycheck-budget.js"), "monthly", "0.9"),
         (IMPULSE_PATH, mtime_date(os.path.join(ROOT, "assets", "impulse-checklist.js")), "monthly", "0.9"),
         (CLEAN_PATH, tool_date("cleaning-checklist.js", "cleaning.yaml"), "monthly", "0.9"),
         (MEAL_PATH, tool_date("meal-planner.js"), "monthly", "0.9"),

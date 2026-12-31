@@ -5,7 +5,7 @@ slug: autistic-anxiety
 description: "Autistic anxiety in adults: how common it is, why uncertainty, sensory load and masking feed it, how it differs from social anxiety, and adapted therapy."
 date: 2026-12-21
 updated: 2026-12-21
-keywords: autistic anxiety, autism and anxiety in adults, anxiety in autistic adults, autism vs social anxiety, autism and anxiety, anxiety autism adults, autism and social anxiety, autism anxiety symptoms, cbt for autistic adults
+keywords: autistic anxiety, autism and anxiety in adults, anxiety in autistic adults, autism and anxiety, anxiety autism adults, autism and social anxiety, autism anxiety symptoms, cbt for autistic adults
 book: late-diagnosed-autistic-workbook
 about: [autism, masking, sensory-overload, alexithymia]
 topics: [autism]
@@ -78,15 +78,9 @@ They are often confused, and they can occur together.
 
 The NHS describes [social anxiety](https://www.nhs.uk/mental-health/conditions/social-anxiety/) as a long-term, overwhelming fear of social situations that usually starts in the teenage years. People with it worry about doing something embarrassing, feel watched and judged, and fear criticism. The NHS describes the [signs of autism in adults](https://www.nhs.uk/conditions/autism/signs/adults/) differently: finding it hard to talk to people or read facial expressions and tone of voice, taking things literally, fixed routines, sensory differences and intense interests, with signs similar to those in autistic children.
 
-So the core of social anxiety is fear of being judged, while the core of autistic social difficulty is a different way of communicating, present since childhood. In practice they blur. Years of social situations going wrong, of being misunderstood or excluded, could reasonably make anyone afraid of the next one, and a 2018 systematic review by Spain and colleagues found social anxiety in autistic people was linked with poorer social functioning and lower social motivation. A 2014 study found autistic adults had more social anxiety than a comparison group but less than people diagnosed with social anxiety disorder.
+So the core of social anxiety is fear of being judged, while the core of autistic social difficulty is a different way of communicating, present since childhood. A 2018 systematic review by Spain and colleagues found social anxiety in autistic people was linked with poorer social functioning and lower social motivation, and a 2014 study found autistic adults had more social anxiety than a comparison group but less than people diagnosed with social anxiety disorder.
 
-NICE guidance on autism in adults (CG142) asks clinicians to assess for social anxiety disorder and OCD in particular as possible alternative or coexisting diagnoses. That is a job for an assessment, not a checklist. Questions worth thinking about before one:
-
-- Do I avoid social situations because I fear what people will think of me, or because they are tiring, loud or confusing?
-- Did the social difficulty start in my teens, or can I find it in my earliest school memories?
-- If I knew for certain nobody was judging me, would the situation still be hard?
-
-None of these gives an answer. They help you describe the difference to someone qualified. If you are wondering whether you are autistic at all, [ADHD vs autism in adults](/blog/adhd-vs-autism-adults/) and [how to get an adult autism assessment](/blog/adult-adhd-autism-assessment/) cover the next steps.
+NICE guidance on autism in adults (CG142) asks clinicians to assess for social anxiety disorder and OCD in particular as possible alternative or coexisting diagnoses. The full comparison, with questions to think about before an assessment, is in [social anxiety vs autism](/blog/social-anxiety-vs-autism/).
 
 ## What helps with autistic anxiety
 

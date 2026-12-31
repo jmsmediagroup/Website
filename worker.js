@@ -39,6 +39,26 @@ function contentType(p) {
   return null;
 }
 
+// People who land on a PDF from a search see none of the site, so each PDF names the page it belongs to
+// as its main version (rel=canonical). Worksheets not listed here belong to the book with the same name.
+const PDF_PAGE = {
+  '/assets/files/ADHD-Survival-Kit.pdf': '/toolkit/',
+  '/assets/downloads/dopamine-menu-template.pdf': '/tools/dopamine-menu/',
+  '/assets/downloads/adhd-tax/ADHD-Tax-Printable-Worksheets-A4.pdf': '/adhd-tax-worksheets/',
+  '/assets/downloads/adhd-tax/ADHD-Tax-Printable-Worksheets-Letter.pdf': '/adhd-tax-worksheets/',
+  '/assets/downloads/worksheets/adhd-planner-printable.pdf': '/tools/adhd-planner/',
+  '/assets/downloads/worksheets/bill-tracker-printable.pdf': '/tools/bill-tracker/',
+  '/assets/downloads/worksheets/adhd-morning-routine.pdf': '/blog/adhd-morning-routine/',
+  '/assets/downloads/worksheets/after-work-recovery-plan.pdf': '/blog/why-you-shut-down-after-work/',
+  '/assets/downloads/worksheets/shutdown-plan.pdf': '/blog/autistic-shutdown/',
+  '/assets/downloads/worksheets/adhd-paralysis-unstuck.pdf': '/blog/adhd-task-paralysis/',
+};
+function pdfPage(p) {
+  if (PDF_PAGE[p]) return PDF_PAGE[p];
+  const m = p.match(/^\/assets\/downloads\/worksheets\/([a-z0-9-]+)\.pdf$/);
+  return m ? `/books/${m[1]}/` : null;
+}
+
 const clip = (v, n = 300) => String(v ?? '').slice(0, n);
 
 /** A minimal visitor log, written to the Worker logs. No cookies and no third-party lookups. */
@@ -117,6 +137,8 @@ export default {
     out.headers.set('Cache-Control', res.status >= 400 ? 'no-cache' : cacheControl(path));
     const ct = contentType(path);
     if (ct) out.headers.set('Content-Type', ct);
+    const page = res.status < 400 && pdfPage(path);
+    if (page) out.headers.set('Link', `<https://jmstruijk.com${page}>; rel="canonical"`);
     if (path.startsWith('/assets/fonts/')) out.headers.set('Access-Control-Allow-Origin', '*');
     return out;
   },

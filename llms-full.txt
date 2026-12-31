@@ -2,7 +2,7 @@
 
 > J.M. Struijk writes practical books for adults with ADHD, autism, or both. J.M. was diagnosed as an adult with Asperger's (now part of the autism spectrum) and ADHD, and has raised a son alone since the boy was about three. The books come from that experience and from published research. J.M. is not a clinician.
 
-The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 66 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
+The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 68 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
 
 ## Author
 
@@ -37,6 +37,7 @@ All free, with no sign-up, and computed entirely in the reader's browser.
 - [ADHD Tax Calculator](https://jmstruijk.com/tools/adhd-tax-calculator/): Monthly, yearly and ten-year cost of ADHD-related late fees, forgotten subscriptions, impulse buys, lost items, convenience spending, avoidance and abandoned hyperfocus projects. Uses the seven categories from the Chapter 1 worksheet of The ADHD Tax.
 - [Subscription Audit](https://jmstruijk.com/tools/subscription-audit/): List recurring charges, mark each keep, cancel or unsure, and see what cancelling is worth over a year.
 - [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/): A free budget built for ADHD, with bills listed by due day and autopay, three flexible categories, an ADHD tax line and one weekly spending figure. Online, or as an .xlsx for Excel, Numbers and Google Sheets.
+- [Biweekly Budget Template](https://jmstruijk.com/tools/biweekly-budget-template/): A paycheck budget for people paid every two weeks, weekly or twice a month. Sorts bills by paycheck, shows how much to keep back for a heavier one and what is safe to spend until the next payday. Online, or as an .xlsx.
 - [ADHD Debt Payoff Spreadsheet](https://jmstruijk.com/tools/adhd-debt-payoff-spreadsheet/): A debt payoff planner that restarts from today's balances after a missed month, with smallest-balance-first or highest-interest-first order, a payoff date for each debt and the total interest. Online, or as an .xlsx for Excel, Numbers and Google Sheets.
 - [Impulse Spending Checklist](https://jmstruijk.com/tools/impulse-spending-checklist/): A quick check of the usual triggers before buying, and a dated waiting list for anything over a set limit, showing what waiting saved and which situations spending clusters in.
 - [ADHD Cleaning Checklist](https://jmstruijk.com/tools/adhd-cleaning-checklist/): Cleaning tasks for each room broken into small steps, a weekly cleaning schedule fitted to the days and minutes the reader has, and a minimum version for bad weeks. Prints as a schedule with tick boxes or as a room-by-room checklist.
@@ -91,6 +92,8 @@ Long-form writing on ADHD and autism, from lived experience. Not clinical guidan
 - [ADHD morning routine for adults: a short version you can restart](https://jmstruijk.com/blog/adhd-morning-routine/): An ADHD morning routine for adults with five steps, a bad-day version and a leave-the-house time. Why mornings are hard with ADHD, plus a free printable page. Published 2026-12-31.
 - [Autistic special interests in adults: what they are, examples and why they help](https://jmstruijk.com/blog/autistic-special-interests/): What an autistic special interest is, how it differs from a hobby, examples in adults, what studies say about wellbeing, and what to do when one takes over. Published 2026-12-31.
 - [Dorsal vagal shutdown: what it means, the signs, and what the science says](https://jmstruijk.com/blog/dorsal-vagal-shutdown/): Dorsal vagal shutdown is a polyvagal theory term for going numb, heavy and still under stress. What it means, why scientists dispute it, and what helps. Published 2026-12-31.
+- [Hypoarousal vs hyperarousal: signs of each, and what helps](https://jmstruijk.com/blog/hypoarousal-vs-hyperarousal/): Hypoarousal is feeling numb, flat and slow. Hyperarousal is feeling wired and on edge. Signs of each, the window of tolerance, ADHD and autism, and what helps. Published 2026-12-31.
+- [Social anxiety vs autism in adults: how to tell the difference](https://jmstruijk.com/blog/social-anxiety-vs-autism/): Social anxiety is a fear of being judged. Autism is a lifelong difference in how you communicate and sense the world. How they differ, overlap and co-occur. Published 2026-12-31.
 - [Autistic meltdown in adults: what it is, the signs, causes and what helps](https://jmstruijk.com/blog/autistic-meltdown/): An autistic meltdown is an involuntary loss of control under overload. The signs in adults, triggers, the warning stage, and what helps during and after. Published 2026-12-26.
 - [ADHD burnout: symptoms, exhaustion, how long it lasts and recovery](https://jmstruijk.com/blog/adhd-burnout/): ADHD burnout is long-lasting exhaustion after months of pushing to keep up with ADHD. The symptoms, why ADHD adults get so tired, how long it lasts and what helps recovery. Published 2026-12-21.
 - [ADHD emotional dysregulation in adults: big feelings, mood swings and what helps](https://jmstruijk.com/blog/adhd-emotional-dysregulation/): ADHD emotional dysregulation means feelings that arrive fast, hit hard and are slow to settle. What research says, how it shows up in adults, mood swings, and what helps. Published 2026-12-21.
@@ -348,6 +351,8 @@ Then move as many bills as you can onto autopay. Each one you move is a date you
 
 After that it is ten minutes a week. Look at the weekly number, compare it with what you spent, and if it is off, change one thing and leave the rest alone. Rebuilding the whole system is usually how a budget gets abandoned.
 
+If you are paid every two weeks, the [Biweekly Budget Template](https://jmstruijk.com/tools/biweekly-budget-template/) sorts your bills by paycheck.
+
 If there is money left over and you have debts, the free [ADHD Debt Payoff Spreadsheet](https://jmstruijk.com/tools/adhd-debt-payoff-spreadsheet/) shows which one to put it towards.
 
 ### Using it in Google Sheets or Excel
@@ -385,6 +390,83 @@ There is no standard figure, because it depends on your own pattern. The [ADHD T
 ### Is my information stored or sent anywhere?
 
 No. The online tool runs entirely in your browser and keeps your figures only on this device, if your browser allows it, so you can come back to them. The Clear button removes them. The spreadsheet lives wherever you save it.
+
+## Tool: Biweekly Budget Template
+
+URL: https://jmstruijk.com/tools/biweekly-budget-template/
+Spreadsheet: https://jmstruijk.com/assets/downloads/adhd-budget-planner/Biweekly-Budget-Template.xlsx
+
+## Why budget by paycheck
+
+Bills come by the month and your pay comes every two weeks, so the two never line up. One paycheck has the rent in it and the next one looks like free money. A monthly budget can balance perfectly and still leave you short in the first week.
+
+A paycheck budget asks a smaller question: what does this money have to cover before the next lot arrives? With ADHD that is easier to work with, because the deadline is close and there is only one number to remember.
+
+### How the template works
+
+Each bill goes to the paycheck that arrives on or before its due day. If rent is due on the 1st and you are paid on the 25th, rent comes out of the paycheck from the 25th.
+
+Then it looks ahead. If a later paycheck has more bills than it can pay, the tool tells you how much to keep back now. This is the step people tend to miss, and the reason a "good" paycheck can disappear just before a bad one.
+
+What is left is yours for groceries, transport and everything else until the next payday. The figure per week is there because two weeks is a long time to make money last.
+
+### An example
+
+Say you get 1,600 every two weeks. Rent is 1,700 and is due on the 1st. Energy is 150 on the 10th, your phone is 40 on the 20th and insurance is 110 on the 28th.
+
+The paycheck from 15 January pays the phone and insurance, 150 in total, so it looks as if 1,450 is yours to spend. The next one, from 29 January, has to pay rent and energy, 1,850 in total. That is 250 more than you get.
+
+So the tool tells you to keep 250 back from the first paycheck, and shows 1,200 as the amount you can spend.
+
+### Months with three paychecks
+
+Paid every two weeks, you get 26 paychecks a year. Twelve months of two makes 24, so two of them are extra, and most years that means two months with three paydays. The tool names the next one for you.
+
+It helps to decide beforehand where that money goes. It could be a month of rent put aside so you stop running behind, a debt, or an annual bill. The [ADHD Debt Payoff Spreadsheet](https://jmstruijk.com/tools/adhd-debt-payoff-spreadsheet/) shows what an extra payment does.
+
+### Making it stick with ADHD
+
+Look at it on payday and leave it alone in between. Set one repeating alarm for the morning you get paid.
+
+Move the bill money on that same day. If your bank lets you have a second account, send the bills and the amount to keep back there, so that the balance you see is the balance you can spend.
+
+Ask companies to move due dates. Some will, and having bills land a few days after payday saves a lot of remembering. The [bill tracker](https://jmstruijk.com/tools/bill-tracker/) and the article on [paying bills on time with ADHD](https://jmstruijk.com/blog/adhd-paying-bills-on-time/) help with the rest.
+
+If you stop using it for three months, nothing breaks. Open the page again and the dates have moved to your current paycheck by themselves.
+
+### Prefer Excel or Google Sheets?
+
+There is a [spreadsheet version (.xlsx)](https://jmstruijk.com/assets/downloads/adhd-budget-planner/Biweekly-Budget-Template.xlsx) with the same sums for 13 paychecks. In Google Sheets, choose File, then Import, then Upload. The page you are on is easier on a phone, because it moves the dates for you.
+
+If you are paid once a month, use the [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/) instead.
+
+This is a calculator and does not give financial advice. If you can't cover rent, energy or food, start with [free money advice](https://jmstruijk.com/resources/#money).
+
+### Common questions
+
+### How do I make a biweekly budget?
+
+Write down your paydays, then put each bill with the last payday before it is due. Add up the bills for each paycheck and take that away from your pay. What is left has to last until the next payday. The tool above does this for you.
+
+### What if one paycheck can't cover all its bills?
+
+Keep some money back from the paycheck before it. The tool works out how much. If it says your bills come to more than your pay, moving money around won't fix it, and a due date, a bill or your income has to change.
+
+### Does it work if I am paid twice a month?
+
+Yes. Choose "On the 1st and 15th" or "On the 15th and last day". Twice a month is 24 paychecks a year, and every two weeks is 26.
+
+### Is there a biweekly budget template for Google Sheets?
+
+Yes. The free .xlsx file on this page opens in Excel, Numbers and Google Sheets, with its formulas intact. There is no sign-up.
+
+### What do I do with the third paycheck?
+
+Give it a job before it arrives, because unplanned money is easy to spend. Common choices are getting a month ahead on rent, paying off a debt or covering an annual bill.
+
+### Is my information stored or sent anywhere?
+
+No. The tool runs in your browser and keeps your figures only on this device, if your browser allows it. The Clear button removes them.
 
 ## Tool: ADHD Debt Payoff Spreadsheet
 
@@ -1835,6 +1917,8 @@ The vagus nerve is the longest of the cranial nerves. It runs from the brain to 
 
 Polyvagal theory says the nerve has two pathways that do different jobs. In [Porges's account](https://doi.org/10.1016/j.cpnec.2023.100200), one starts at the back of the brainstem (dorsal) and the other nearer the front (ventral). The ventral one is tied to feeling safe and connecting with other people. The dorsal one is older, and the theory links it to going still when there is a threat you can't fight or escape.
 
+The flat, slowed-down state itself is also called [hypoarousal](https://jmstruijk.com/blog/hypoarousal-vs-hyperarousal/), a term that doesn't depend on this theory.
+
 In therapy and on social media this has turned into a ladder with three rungs: safe and connected at the top, fight or flight in the middle, and dorsal vagal shutdown at the bottom.
 
 ### Signs people describe
@@ -1935,6 +2019,279 @@ They can look alike from the outside. An autistic shutdown is described by autis
 ### Is it the same as depression?
 
 No, but they overlap. A shutdown usually follows stress or overload and lifts. Depression lasts for weeks and affects most of the day. If you are not sure, a doctor can help you tell them apart.
+
+## Article: Hypoarousal vs hyperarousal: signs of each, and what helps
+
+URL: https://jmstruijk.com/blog/hypoarousal-vs-hyperarousal/
+Published: 2026-12-31
+Summary: Hypoarousal is feeling numb, flat and slow. Hyperarousal is feeling wired and on edge. Signs of each, the window of tolerance, ADHD and autism, and what helps.
+
+Hypoarousal means your body and mind have slowed down too far: you feel numb, flat, foggy or cut off, and moving or talking takes effort. Hyperarousal is the opposite. You feel wired, tense, irritable or panicky, and you can't settle. "Hypo" means less than normal and "hyper" means more. Both can follow stress, and one can turn into the other. They need different things: when you are wired, take input away, and when you are flat, add a little back slowly.
+
+### Key takeaways
+
+- Hypoarousal is too little activation and hyperarousal is too much. Neither is a diagnosis.
+- The zone in between is often called the window of tolerance, an idea that comes from trauma therapy.
+- Reviews of body measurements lean towards low arousal in ADHD and high arousal in autism, with mixed results in both.
+- From the outside, hypoarousal can look like laziness, boredom or being fine.
+- Feeling numb or on edge for weeks is a reason to see a doctor.
+
+### The difference at a glance
+
+| | Hypoarousal | Hyperarousal |
+| --- | --- | --- |
+| In a word | Shut down | Wired |
+| Body | Heavy, low energy, slow | Tense, shaky, restless |
+| Mind | Blank, foggy, "I can't think" | Racing thoughts, hard to concentrate |
+| Feelings | Numb, empty, disconnected | Anxious, angry, overwhelmed |
+| With people | Can't or don't want to talk | Snappy, defensive, on guard |
+| First step | Add gentle input | Take input away |
+
+The signs in this table are based on the lists published by the charity PTSD UK. You may have only a few of them.
+
+### The window of tolerance
+
+The window of tolerance is the zone where you can feel something and still think clearly. Above it is hyperarousal, and below it is hypoarousal. PTSD UK describes the window as narrower in people with PTSD, so smaller things can push them out of it in either direction.
+
+The idea comes from work with trauma, and a [2011 review](https://doi.org/10.1177/0269881109354930) describes how it is used to explain the long-term effects of severe emotional trauma. Many people now use it for everyday stress as well. It is a useful picture. Nobody can measure your window with a test.
+
+### Signs of hypoarousal
+
+You might notice that:
+
+- you feel numb or empty, even about things you care about
+- your body feels heavy and you move slowly
+- you stare at nothing and lose track of time
+- you can't find words, or don't want to speak
+- you feel far away from the room or from yourself
+- simple tasks seem impossible
+
+It is easy to miss, because it is quiet. Other people may think you are bored, rude or lazy, or that you have calmed down.
+
+### Signs of hyperarousal
+
+You might notice that:
+
+- your heart races, or your muscles are tight
+- you jump at small noises
+- you snap at people
+- your thoughts race and you can't concentrate
+- you can't sit still or fall asleep
+- busy or crowded places feel unbearable
+
+### ADHD and arousal
+
+Researchers have looked at this by measuring heart rate, sweating of the skin and the size of the pupils. A [2020 review of 55 studies](https://doi.org/10.1016/j.neubiorev.2019.11.001) found that where people with ADHD differed, it was more often towards low arousal than high, mainly at rest and in tasks that need steady attention. Almost half of the findings showed no difference.
+
+That may be one reason a boring task can feel physically impossible, and why some people with ADHD think better with music on or while moving. There is more about that in [ADHD and boredom](https://jmstruijk.com/blog/adhd-boredom/). The other direction happens too, as described in [ADHD overstimulation](https://jmstruijk.com/blog/adhd-overstimulation/).
+
+### Autism and arousal
+
+A [2021 review](https://doi.org/10.1016/j.neubiorev.2021.02.041) looked at the same kinds of measurements in autistic people at rest. About 61% of the studies that compared groups found a difference. High arousal was the more common finding, but low arousal turned up regularly as well.
+
+So autistic people are not all "over-aroused", and the same person can be wired in a supermarket and shut down an hour later. When low arousal follows overload, it often gets called an [autistic shutdown](https://jmstruijk.com/blog/autistic-shutdown/).
+
+Hypoarousal is also a different thing from being under-sensitive to a sense, such as not noticing pain or cold. That is about one kind of input. Hypoarousal is about your whole state.
+
+### What helps with hypoarousal
+
+Go slowly and add one thing at a time.
+
+1. Start with your senses. Hold something cold or textured, smell coffee, or put on a song you know well.
+2. Move a small part of your body: fingers, feet, shoulders. Then stand up if you can.
+3. Get more light, or sit by a window.
+4. Eat or drink something with a strong taste.
+5. Be near someone who doesn't need you to talk.
+
+If this follows overload, rest first. Adding input to someone who has shut down from too much of it can make things worse.
+
+### What helps with hyperarousal
+
+1. Take something away: noise, light, people or the next task.
+2. Give the energy somewhere to go. Walk, push against a wall, shake out your hands.
+3. Breathe out for longer than you breathe in, if focusing on your breath feels all right.
+4. Use steady pressure, such as a heavy blanket. [Proprioceptive input](https://jmstruijk.com/blog/proprioceptive-input/) explains this.
+5. Put off decisions and difficult messages until later.
+
+These are everyday calming ideas that many people use. They don't treat PTSD or an anxiety disorder. Stop anything that makes you feel worse.
+
+### Finding your own pattern
+
+Twice a day, write one word: wired, okay or flat. Add what happened in the hours before. After two weeks you can often see what tips you over and which way you usually go.
+
+The [sensory checklist](https://jmstruijk.com/tools/sensory-checklist/) helps you find the inputs that wear you out, and the [dopamine menu](https://jmstruijk.com/tools/dopamine-menu/) is a place to keep a list of things that wake you up gently.
+
+### When to get help
+
+See a doctor if you feel numb, cut off or constantly on edge for more than two weeks, or if it is affecting your work, sleep or relationships. Depression, anxiety, thyroid problems, sleep disorders and the side effects of medication are among the things a doctor can check.
+
+If this started after something frightening or after years of it, ask about PTSD. The NHS lists being constantly on the lookout for danger among the signs of PTSD, and feeling no emotions or feeling disconnected among those of complex PTSD. Both can be treated.
+
+Get emergency help for fainting, chest pain, trouble breathing, sudden confusion or sudden weakness.
+
+If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](https://jmstruijk.com/resources/#crisis).
+
+### Sources
+
+- [The Window of Tolerance and PTSD](https://www.ptsduk.org/the-window-of-tolerance-and-ptsd/), PTSD UK.
+- [PTSD (post-traumatic stress disorder)](https://www.nhs.uk/mental-health/conditions/post-traumatic-stress-disorder-ptsd/symptoms/), NHS.
+- [Corrigan FM, Fisher JJ, Nutt DJ. Autonomic dysregulation and the Window of Tolerance model of the effects of complex emotional trauma. Journal of Psychopharmacology, 2011](https://doi.org/10.1177/0269881109354930).
+- [Bellato A, Arora I, Hollis C, Groom MJ. Is autonomic nervous system function atypical in attention deficit hyperactivity disorder (ADHD)? A systematic review of the evidence. Neuroscience and Biobehavioral Reviews, 2020](https://doi.org/10.1016/j.neubiorev.2019.11.001).
+- [Arora I, Bellato A, Ropar D, Hollis C, Groom MJ. Is autonomic function during resting-state atypical in Autism: A systematic review of evidence. Neuroscience and Biobehavioral Reviews, 2021](https://doi.org/10.1016/j.neubiorev.2021.02.041).
+
+### Common questions
+
+### What does hypoarousal feel like?
+
+People describe feeling numb, empty, heavy and far away. Thinking is slow, speaking takes effort, and things you normally enjoy leave you cold.
+
+### What is an example of hypoarousal?
+
+You come home after a loud, stressful day, sit down in your coat and stare at the wall for an hour. You aren't relaxing and you don't feel upset. You feel nothing much, and getting up seems impossible.
+
+### Can you be in hypoarousal and hyperarousal at the same time?
+
+People can swing from one to the other quickly, and some describe feeling frozen on the outside and frantic on the inside. If that happens a lot, tell a doctor or therapist about both halves of it.
+
+### Is hypoarousal the same as dissociation?
+
+They overlap. Dissociation means feeling disconnected from yourself or the world, and it can be part of hypoarousal. You can also be flat and slow without feeling disconnected.
+
+### Is hypoarousal the same as dorsal vagal shutdown?
+
+People often use the two terms for the same feeling. "Dorsal vagal" adds a claim about which nerve causes it, and that claim is disputed. The article on [dorsal vagal shutdown](https://jmstruijk.com/blog/dorsal-vagal-shutdown/) explains why.
+
+### Is ADHD hypoarousal or hyperarousal?
+
+It can be either. In studies of heart rate, skin and pupils, differences in ADHD lean towards low arousal, but almost half of the findings show no difference at all.
+
+## Article: Social anxiety vs autism in adults: how to tell the difference
+
+URL: https://jmstruijk.com/blog/social-anxiety-vs-autism/
+Published: 2026-12-31
+Summary: Social anxiety is a fear of being judged. Autism is a lifelong difference in how you communicate and sense the world. How they differ, overlap and co-occur.
+
+Social anxiety is a strong, lasting fear of being judged or embarrassed in front of other people. Autism is a lifelong difference in how you communicate, sense the world and deal with change, and it shows up when you are alone as well. A useful question is what would be left if nobody could judge you. With social anxiety, much of the difficulty would ease. With autism, conversation could still be confusing and the room could still be too loud. Many people have both.
+
+### Key takeaways
+
+- The core of social anxiety is fear of what people think. The core of autistic social difficulty is a different way of communicating.
+- Autism also involves things that aren't social: sensory differences, a need for routine, stimming and intense interests.
+- Social anxiety often starts in the teenage years. Signs of autism go back to childhood, though masking can hide them.
+- The two often occur together, and one can be missed because of the other.
+- An assessment can separate them. A checklist or online test can't.
+
+### The differences at a glance
+
+| | Social anxiety | Autism |
+| --- | --- | --- |
+| Main difficulty | Fear of being judged or embarrassed | Reading and being read by other people, plus sensory input and change |
+| When it began | Often in the teens | Early childhood, even if nobody noticed |
+| With people you trust | Usually much easier | Often easier, but still tiring or confusing |
+| Eye contact | Avoided because you feel watched | May be uncomfortable or distracting in itself |
+| After a conversation | Going over what you said wrong | May be working out what the other person meant |
+| When you are alone | Relief from the fear | Sensory differences, routines and interests are still there |
+| What helps | Treatment for the fear, such as CBT | Understanding, adjustments and less masking |
+
+These are tendencies. Real people don't sort neatly into two columns.
+
+### What social anxiety is
+
+The NHS describes [social anxiety](https://www.nhs.uk/mental-health/conditions/social-anxiety/), also called social phobia, as a long-term and overwhelming fear of social situations that usually starts during the teenage years. You may worry before, during and after them, feel watched all the time, and fear blushing or seeming incompetent.
+
+The US National Institute of Mental Health says a diagnosis needs strong fear of situations where you may be judged, lasting at least six months and getting in the way of daily life.
+
+### What autism is
+
+In adults, the NHS lists [signs of autism](https://www.nhs.uk/conditions/autism/signs/adults/) such as finding it hard to understand facial expressions or tone of voice, taking things literally, getting distressed when routines change, stimming, being very focused on particular interests, and being very sensitive, or not sensitive at all, to things like light and sound.
+
+Only some of that list is social. If the whole of your difficulty is about other people, and none of the rest sounds like you, that is worth telling whoever assesses you.
+
+### Why they get mixed up
+
+From the outside they can look the same. Both can mean avoiding parties, missing eye contact, rehearsing phone calls and going quiet in groups.
+
+Masking adds to it. Someone who has learned to copy how other people behave may look anxious instead of autistic, because the effort shows and the reason doesn't. The NHS notes that signs of autism can be harder to see in people who mask and in adults who also have anxiety.
+
+The research finds an overlap too. In a [2024 study](https://doi.org/10.3389/fpsyt.2023.1320558), 56 adults diagnosed with social anxiety disorder scored higher on a questionnaire about autistic traits than 56 people without it. That doesn't mean they were autistic. It does show why a questionnaire can't settle the question.
+
+### What studies say separates them
+
+The research here is small, so treat it as a clue.
+
+A [2008 study](https://doi.org/10.1159/000111555) compared people who had social anxiety or OCD with people who had one of those and autism as well. The groups scored about the same on social anxiety. Communication problems and lack of imagination, as measured by an autism questionnaire, told them apart best. Questions about social skill did not help much, because every patient group scored high on them.
+
+A [2025 study of university students](https://doi.org/10.1016/j.psychres.2024.116304) found something similar. Social anxiety affected everyday social skills whether or not a student was autistic. What set the autistic students apart was more trouble with communication and academic skills.
+
+So "I find socialising hard" says little by itself. The reason it is hard, and what else is going on, says more.
+
+### Having both
+
+It is common for autistic people to have social anxiety too, and it is easy to see how it could develop. If you have been misread, laughed at or left out for years, being afraid of the next conversation makes sense.
+
+A [2014 study](https://doi.org/10.1016/j.psychres.2014.08.030) found that autistic adults had more social anxiety than a comparison group, though less than people diagnosed with social anxiety disorder. The article on [autistic anxiety](https://jmstruijk.com/blog/autistic-anxiety/) covers anxiety in autistic adults more widely, including how therapy can be adapted.
+
+### Questions to think about
+
+None of these gives you an answer. They can help you describe your experience to a professional.
+
+- If I knew for certain that nobody was judging me, would this still be hard?
+- What was I like at six or seven, before I worried about what people thought?
+- With my closest friend, do I still miss hints, take things literally or need time alone afterwards?
+- Do lights, noise, clothes or food textures bother me more than they seem to bother others?
+- What happens when plans change at the last minute, with nobody else involved?
+- Do I understand the social rules and fear breaking them, or do I have to work out what they are?
+
+Write down examples from different ages. If you can, ask someone who knew you as a child.
+
+### Why it matters which one it is
+
+Social anxiety can be treated. The NHS says cognitive behavioural therapy (CBT) is generally considered the best treatment, and that medication is another option.
+
+Autism isn't an illness and doesn't need a cure. What tends to help is support that fits: clear communication, fewer sensory demands, time to recover, and room to stop [masking](https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/).
+
+If you are autistic and also anxious, therapy may need changes. In the UK, NICE says psychological treatment for autistic adults should be adapted, for example by being more structured, using plain English and written information, and offering regular breaks. Tell the therapist you are autistic, or that you wonder whether you are.
+
+### When to get help
+
+See a doctor if fear of social situations is limiting your life, or if you think you may be autistic. You don't have to know which it is first. Bring your written examples, and say if you have been treated for anxiety before and it only partly helped. The guide to [getting assessed as an adult](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the next steps.
+
+NICE advises clinicians who assess adults for autism to look for social anxiety disorder as well, so you can ask for both to be considered.
+
+If you are thinking about ending your life, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](https://jmstruijk.com/resources/#crisis).
+
+### Sources
+
+- [Social anxiety (social phobia)](https://www.nhs.uk/mental-health/conditions/social-anxiety/), NHS.
+- [Signs of autism in adults](https://www.nhs.uk/conditions/autism/signs/adults/), NHS.
+- [Social Anxiety Disorder: What You Need to Know](https://www.nimh.nih.gov/health/publications/social-anxiety-disorder-more-than-just-shyness), National Institute of Mental Health.
+- [Autism spectrum disorder in adults: diagnosis and management (CG142), recommendations](https://www.nice.org.uk/guidance/cg142/chapter/Recommendations), NICE.
+- [Carpita B, Nardi B, Bonelli C, et al. Presence and correlates of autistic traits among patients with social anxiety disorder. Frontiers in Psychiatry, 2024](https://doi.org/10.3389/fpsyt.2023.1320558).
+- [Cath DC, Ran N, Smit JH, van Balkom AJ, Comijs HC. Symptom overlap between autism spectrum disorder, generalized social anxiety disorder and obsessive-compulsive disorder in adults. Psychopathology, 2008](https://doi.org/10.1159/000111555).
+- [Zukerman G, Tikochinsky S, Yahav G, Ben-Itzchak E. Distinguishing autism spectrum disorder and social anxiety: Exploring adaptive skills among university students. Psychiatry Research, 2025](https://doi.org/10.1016/j.psychres.2024.116304).
+- [Bejerot S, Eriksson JM, Mörtberg E. Social anxiety in adult autism spectrum disorder. Psychiatry Research, 2014](https://doi.org/10.1016/j.psychres.2014.08.030).
+
+### Common questions
+
+### Can social anxiety be mistaken for autism?
+
+Yes, and the other way round. Both can involve avoiding people, little eye contact and going quiet. An assessment looks at your childhood, your senses, your routines and your interests as well as social situations.
+
+### Can you have autism and social anxiety together?
+
+Yes. In one 2014 study autistic adults had more social anxiety than a comparison group. NICE advises clinicians assessing adults for autism to check for social anxiety disorder.
+
+### Am I autistic or just socially awkward?
+
+Awkwardness on its own doesn't point to autism. Autism usually also involves sensory differences, a need for routine, or intense interests, and it goes back to childhood. If several of those fit you, it is worth asking about an assessment.
+
+### Does social anxiety go away if you are autistic?
+
+The anxiety can get better with treatment that is adapted to you. Autism stays, because it is part of how you are, so the aim is less fear and a better fit with your surroundings.
+
+### Is there a test for social anxiety vs autism?
+
+No single test separates them. Questionnaires can be a starting point for a conversation with a professional, but people with social anxiety also score higher on questions about autistic traits.
 
 ## Article: Autistic meltdown in adults: what it is, the signs, causes and what helps
 
@@ -2652,15 +3009,9 @@ They are often confused, and they can occur together.
 
 The NHS describes [social anxiety](https://www.nhs.uk/mental-health/conditions/social-anxiety/) as a long-term, overwhelming fear of social situations that usually starts in the teenage years. People with it worry about doing something embarrassing, feel watched and judged, and fear criticism. The NHS describes the [signs of autism in adults](https://www.nhs.uk/conditions/autism/signs/adults/) differently: finding it hard to talk to people or read facial expressions and tone of voice, taking things literally, fixed routines, sensory differences and intense interests, with signs similar to those in autistic children.
 
-So the core of social anxiety is fear of being judged, while the core of autistic social difficulty is a different way of communicating, present since childhood. In practice they blur. Years of social situations going wrong, of being misunderstood or excluded, could reasonably make anyone afraid of the next one, and a 2018 systematic review by Spain and colleagues found social anxiety in autistic people was linked with poorer social functioning and lower social motivation. A 2014 study found autistic adults had more social anxiety than a comparison group but less than people diagnosed with social anxiety disorder.
+So the core of social anxiety is fear of being judged, while the core of autistic social difficulty is a different way of communicating, present since childhood. A 2018 systematic review by Spain and colleagues found social anxiety in autistic people was linked with poorer social functioning and lower social motivation, and a 2014 study found autistic adults had more social anxiety than a comparison group but less than people diagnosed with social anxiety disorder.
 
-NICE guidance on autism in adults (CG142) asks clinicians to assess for social anxiety disorder and OCD in particular as possible alternative or coexisting diagnoses. That is a job for an assessment, not a checklist. Questions worth thinking about before one:
-
-- Do I avoid social situations because I fear what people will think of me, or because they are tiring, loud or confusing?
-- Did the social difficulty start in my teens, or can I find it in my earliest school memories?
-- If I knew for certain nobody was judging me, would the situation still be hard?
-
-None of these gives an answer. They help you describe the difference to someone qualified. If you are wondering whether you are autistic at all, [ADHD vs autism in adults](https://jmstruijk.com/blog/adhd-vs-autism-adults/) and [how to get an adult autism assessment](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) cover the next steps.
+NICE guidance on autism in adults (CG142) asks clinicians to assess for social anxiety disorder and OCD in particular as possible alternative or coexisting diagnoses. The full comparison, with questions to think about before an assessment, is in [social anxiety vs autism](https://jmstruijk.com/blog/social-anxiety-vs-autism/).
 
 ### What helps with autistic anxiety
 
@@ -6181,7 +6532,7 @@ Social awkwardness on its own does not point to autism. Autism is wider than soc
 
 ### Is it autism or social anxiety?
 
-They can look alike from outside and they can occur together. The NHS describes [social anxiety](https://www.nhs.uk/mental-health/conditions/social-anxiety/) as a long-term, overwhelming fear of social situations, often with a sense of being watched and judged. Autistic social difficulty is more about understanding people and being understood differently, and autistic people are also more likely to have anxiety, so it can be both. Telling them apart is a job for an assessment rather than a checklist. The section on [autism vs social anxiety](https://jmstruijk.com/blog/autistic-anxiety/#autism-vs-social-anxiety) in the autistic anxiety guide goes further.
+They can look alike from outside and they can occur together. The NHS describes [social anxiety](https://www.nhs.uk/mental-health/conditions/social-anxiety/) as a long-term, overwhelming fear of social situations, often with a sense of being watched and judged. Autistic social difficulty is more about understanding people and being understood differently, and autistic people are also more likely to have anxiety, so it can be both. Telling them apart is a job for an assessment rather than a checklist. The guide to [social anxiety vs autism](https://jmstruijk.com/blog/social-anxiety-vs-autism/) goes further.
 
 ### Which should I get assessed for first?
 

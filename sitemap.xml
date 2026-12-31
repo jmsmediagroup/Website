@@ -167,6 +167,20 @@
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-dorsal-vagal-shutdown.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://jmstruijk.com/blog/hypoarousal-vs-hyperarousal/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://jmstruijk.com/assets/og/post-hypoarousal-vs-hyperarousal.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://jmstruijk.com/blog/social-anxiety-vs-autism/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://jmstruijk.com/assets/og/post-social-anxiety-vs-autism.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://jmstruijk.com/blog/autistic-meltdown/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -699,6 +713,12 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/tools/adhd-debt-payoff-spreadsheet/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://jmstruijk.com/tools/biweekly-budget-template/</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>

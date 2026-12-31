@@ -31,6 +31,8 @@ The vagus nerve is the longest of the cranial nerves. It runs from the brain to 
 
 Polyvagal theory says the nerve has two pathways that do different jobs. In [Porges's account](https://doi.org/10.1016/j.cpnec.2023.100200), one starts at the back of the brainstem (dorsal) and the other nearer the front (ventral). The ventral one is tied to feeling safe and connecting with other people. The dorsal one is older, and the theory links it to going still when there is a threat you can't fight or escape.
 
+The flat, slowed-down state itself is also called [hypoarousal](/blog/hypoarousal-vs-hyperarousal/), a term that doesn't depend on this theory.
+
 In therapy and on social media this has turned into a ladder with three rungs: safe and connected at the top, fight or flight in the middle, and dorsal vagal shutdown at the bottom.
 
 ## Signs people describe
