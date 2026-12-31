@@ -632,6 +632,8 @@ def seo_head(title, description, path, image=None, og_type="website"):
         '<meta name="description" content="%s">' % d,
         '<link rel="canonical" href="%s">' % url,
         '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">',
+        # Claims jmstruijk.com for the Pinterest account @jmstruijkauthor; removing it unclaims the site.
+        '<meta name="p:domain_verify" content="bac3c579667ea74e4c24809bd6ac0c18">',
         '<meta property="og:type" content="%s">' % og_type,
         '<meta property="og:url" content="%s">' % url,
         '<meta property="og:title" content="%s">' % t,
