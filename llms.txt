@@ -2,7 +2,7 @@
 
 > J.M. Struijk writes practical books for adults with ADHD, autism, or both. J.M. was diagnosed as an adult with Asperger's (now part of the autism spectrum) and ADHD, and has raised a son mostly alone since the boy was about three. The books come from that experience and from published research. J.M. is not a clinician.
 
-The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 68 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
+The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 69 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
 
 ## Author
 
@@ -92,6 +92,7 @@ The burnout guide links the other groups, because burnout often grows out of mon
 
 Long-form writing on ADHD and autism, from lived experience. Not clinical guidance.
 
+- [ADHD and alone time: why you need it, and when it turns into isolation](https://jmstruijk.com/blog/adhd-alone-time/): Do people with ADHD like to be alone? Many need a lot of time alone to recover from noise, people and effort. Why that is, how to get it, and when it is a warning sign. Published 2027-01-02.
 - [ADHD morning routine for adults: a short version you can restart](https://jmstruijk.com/blog/adhd-morning-routine/): An ADHD morning routine for adults with five steps, a bad-day version and a leave-the-house time. Why mornings are hard with ADHD, plus a free printable page. Published 2026-12-31.
 - [Autistic special interests in adults: what they are, examples and why they help](https://jmstruijk.com/blog/autistic-special-interests/): What an autistic special interest is, how it differs from a hobby, examples in adults, what studies say about wellbeing, and what to do when one takes over. Published 2026-12-31.
 - [Dorsal vagal shutdown: what it means, the signs, and what the science says](https://jmstruijk.com/blog/dorsal-vagal-shutdown/): Dorsal vagal shutdown is a polyvagal theory term for going numb, heavy and still under stress. What it means, why scientists dispute it, and what helps. Published 2026-12-31.

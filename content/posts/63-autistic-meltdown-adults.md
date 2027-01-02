@@ -4,6 +4,7 @@ seo_title: "Autistic meltdown in adults: signs, causes and what helps"
 slug: autistic-meltdown
 description: "An autistic meltdown is an involuntary loss of control under overload. The signs in adults, triggers, the warning stage, and what helps during and after."
 date: 2026-12-26
+updated: 2027-01-02
 keywords: autistic meltdown, autistic meltdown adults, what is an autistic meltdown, autism meltdown in adults, signs of autistic meltdown, autistic meltdown symptoms, how long does an autistic meltdown last, internal meltdown autism, meltdown at work autism, how to help someone having an autistic meltdown
 book: late-diagnosed-autistic-workbook
 about: [autism, sensory-overload, masking]
@@ -143,7 +144,7 @@ Work can stack several of the triggers above: noise, bright lighting, meetings, 
 
 Adjustments that cut the load day to day help here. Adjustments the Job Accommodation Network lists for autistic employees include noise-cancelling headsets, white noise, changes to lighting, a modified break schedule, a flexible schedule, working from home, and a support person. In the UK, where Acas says employers must make reasonable adjustments by law, its examples include changing the lighting above a desk, spreading breaks more evenly across the day, and flexible or hybrid working.
 
-It also helps to agree an exit plan in advance with a manager or a trusted colleague: somewhere quiet you can go without explaining, and a word or message that means you need to step away now. The guide to [autism at work](/blog/autism-at-work/) covers your rights and how to ask for adjustments.
+It also helps to agree an exit plan in advance with a manager or a trusted colleague: somewhere quiet you can go without explaining, and a word or message that means you need to step away now. The guide to [autism at work](/blog/autism-at-work/) covers your rights and how to ask for adjustments. If you hold on all day and it comes out at home, read about [restraint collapse in adults](/blog/why-you-shut-down-after-work/).
 
 ## When to get help
 

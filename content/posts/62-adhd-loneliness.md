@@ -4,14 +4,14 @@ seo_title: "ADHD loneliness: why it happens and how to stay connected"
 slug: adhd-loneliness
 description: "Adults with more ADHD symptoms are more likely to feel lonely. What the research says, why friendships drift, needing time alone vs being lonely, and ways to keep in touch."
 date: 2026-12-21
-updated: 2026-12-21
-keywords: adhd loneliness, adhd lonely, adhd and isolation, adhd isolation, do people with adhd like to be alone, adhd friendships, adhd losing friends, adhd social isolation, adhd lonely adults, adhd keeping in touch
+updated: 2027-01-02
+keywords: adhd loneliness, adhd lonely, adhd and isolation, adhd isolation, adhd no friends, adhd friendships, adhd losing friends, adhd social isolation, adhd lonely adults, adhd keeping in touch
 book: late-diagnosed-adhd-workbook
 about: [adhd]
 topics: [everyday-adhd]
 related:
+  - adhd-alone-time
   - adhd-and-relationships
-  - social-battery
   - adhd-shame-spiral
 ---
 
@@ -40,7 +40,7 @@ Other studies point the same way:
 
 So the pattern holds across ages, but nearly all of it is correlation. It doesn't show exactly why ADHD and loneliness go together, and the studies can't separate ADHD itself from the depression, anxiety and life events that often come with it.
 
-## Why friendships drift with ADHD
+## ADHD and no friends: why friendships drift
 
 Friendships often end without an argument. They thin out.
 
@@ -76,7 +76,7 @@ If you have been through [ADHD burnout](/blog/adhd-burnout/), you may know a ver
 
 Some do, and wanting time alone is a different thing from being lonely. The Mental Health Foundation puts it simply: some people can be alone and not feel lonely, while others can be surrounded by people and still feel lonely.
 
-Time alone can be how you recover from noise, effort and conversation. The article on the [social battery](/blog/social-battery/) explains why ADHD and autistic adults often drain faster in company and need quiet afterwards to recharge. If you are both autistic and ADHD, the pull between wanting people and needing space can be sharper, and the [AuDHD](/blog/audhd-autistic-and-adhd/) article goes into that contradiction.
+Time alone can be how you recover from noise, effort and conversation. The article on [ADHD and alone time](/blog/adhd-alone-time/) looks at why many ADHD adults need so much of it and how to get it. The one on the [social battery](/blog/social-battery/) explains why ADHD and autistic adults often drain faster in company and need quiet afterwards to recharge. If you are both autistic and ADHD, the pull between wanting people and needing space can be sharper, and the [AuDHD](/blog/audhd-autistic-and-adhd/) article goes into that contradiction.
 
 The NHS describes three kinds of loneliness:
 
@@ -151,6 +151,10 @@ Many need time alone to recover after socialising, and some enjoy a lot of it. T
 ### Why do I lose friends with ADHD?
 
 Often through drift rather than conflict: forgotten replies, losing touch with people you don't see often, lateness or cancelled plans, and then avoiding people because the gap feels too awkward to close. Telling friends about your ADHD and setting up regular plans can help.
+
+### Are people with ADHD more likely to be single?
+
+Some research points that way, at least later in life. In a Dutch study of adults aged 60 to 94, an ADHD diagnosis went with being divorced or never married. That is a link in one older age group, and it doesn't say why. Plenty of people with ADHD are in long relationships, and being single is not the same as being lonely. The article on [ADHD and relationships](/blog/adhd-and-relationships/) covers what tends to strain a couple and what helps.
 
 ### Why do I isolate myself with ADHD?
 

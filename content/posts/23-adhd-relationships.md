@@ -4,7 +4,7 @@ seo_title: "ADHD in relationships: when forgetting looks like not caring"
 slug: adhd-and-relationships
 description: "How ADHD shows up in relationships: forgetting read as indifference, the parent-partner trap, rejection sensitivity, and what helps couples work with it."
 date: 2026-10-21
-updated: 2026-12-20
+updated: 2027-01-02
 keywords: adhd relationships, adhd and marriage, adhd partner, adhd forgetting partner, adhd relationship problems, adhd couples
 book: adhd-overthinking-reset
 about: [adhd, emotional-dysregulation]
@@ -70,6 +70,8 @@ Separating the person from the symptom. "The ADHD forgot the bins" is a differen
 Repair, quickly. Name what happened, acknowledge the effect, without long self-criticism. Over-apologising is its own burden on the partner.
 
 Gentle explicitness. Partners who know about rejection sensitivity can head off spirals with small clarifications: "I'm not annoyed with you, I'm just tired."
+
+Time apart that both of you have agreed on. If one of you needs a lot of quiet, saying when you will be back stops it being read as rejection. The article on [ADHD and alone time](/blog/adhd-alone-time/) has ways to put it.
 
 And a therapist who understands ADHD, if things are stuck. I think couples therapy that treats ADHD behaviour as a choice can make things worse.
 

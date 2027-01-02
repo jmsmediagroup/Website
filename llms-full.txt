@@ -2,7 +2,7 @@
 
 > J.M. Struijk writes practical books for adults with ADHD, autism, or both. J.M. was diagnosed as an adult with Asperger's (now part of the autism spectrum) and ADHD, and has raised a son mostly alone since the boy was about three. The books come from that experience and from published research. J.M. is not a clinician.
 
-The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 68 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
+The site has 14 books in four groups (money; mind and body; late-diagnosed; energy and treatment), sold on Amazon, plus 69 long-form articles, free browser tools, a free printable toolkit sent by email, and a glossary of 38 terms. Each book and article is about one specific way ADHD or autism shows up in adult life. Every book stands alone; each group has one book to start with.
 
 ## Author
 
@@ -92,6 +92,7 @@ The burnout guide links the other groups, because burnout often grows out of mon
 
 Long-form writing on ADHD and autism, from lived experience. Not clinical guidance.
 
+- [ADHD and alone time: why you need it, and when it turns into isolation](https://jmstruijk.com/blog/adhd-alone-time/): Do people with ADHD like to be alone? Many need a lot of time alone to recover from noise, people and effort. Why that is, how to get it, and when it is a warning sign. Published 2027-01-02.
 - [ADHD morning routine for adults: a short version you can restart](https://jmstruijk.com/blog/adhd-morning-routine/): An ADHD morning routine for adults with five steps, a bad-day version and a leave-the-house time. Why mornings are hard with ADHD, plus a free printable page. Published 2026-12-31.
 - [Autistic special interests in adults: what they are, examples and why they help](https://jmstruijk.com/blog/autistic-special-interests/): What an autistic special interest is, how it differs from a hobby, examples in adults, what studies say about wellbeing, and what to do when one takes over. Published 2026-12-31.
 - [Dorsal vagal shutdown: what it means, the signs, and what the science says](https://jmstruijk.com/blog/dorsal-vagal-shutdown/): Dorsal vagal shutdown is a polyvagal theory term for going numb, heavy and still under stress. What it means, why scientists dispute it, and what helps. Published 2026-12-31.
@@ -1723,6 +1724,151 @@ No. A daily entry is one row, and blank days are expected. The Restart Page brin
 
 The Out-of-Stock Plan goes through what to ask the pharmacy and your prescriber. The rules it describes are for the United States and differ by state.
 
+## Article: ADHD and alone time: why you need it, and when it turns into isolation
+
+URL: https://jmstruijk.com/blog/adhd-alone-time/
+Published: 2027-01-02
+Summary: Do people with ADHD like to be alone? Many need a lot of time alone to recover from noise, people and effort. Why that is, how to get it, and when it is a warning sign.
+
+Many adults with ADHD need a lot of time alone, and for most of them it is a way to recover. A day of noise, conversation, interruptions and watching what you say takes effort, and time alone is when that stops. It isn't true of everyone: plenty of people with ADHD find being alone boring or hard, and some want company and solitude on the same day. Needing time alone is not a symptom of ADHD, and it isn't a problem in itself. It is worth a closer look when it stops restoring you, or when you are hiding from people you would like to see.
+
+No study seems to have measured how much time alone adults with ADHD need. What follows puts together research on ADHD, research on solitude in the general population, and what people describe.
+
+### Key takeaways
+
+- Wanting time alone is common among ADHD adults, but it is not one of the symptoms used to diagnose ADHD.
+- Sensory sensitivity and hiding ADHD traits both turn up more often in adults with ADHD, and both can make company tiring.
+- In a study of adults in general, people felt less stressed on days with more time alone, and choosing it took away much of the downside.
+- There is no right number of hours. How you feel afterwards tells you more.
+- Pulling away because you expect rejection, or because your mood is low, is a different thing and deserves attention.
+
+### Do people with ADHD like to be alone?
+
+Some do, some don't, and many want both. It depends on the person, the day and the company. People describe three patterns:
+
+- You like people and run out quickly. A good evening with friends is followed by a day when you don't want to speak to anyone.
+- You like being alone because nobody interrupts. You can follow an interest for hours and nobody needs an answer.
+- You can't stand being alone for long. Without someone else there, the day has no shape and boredom sets in. The article on [ADHD and boredom](https://jmstruijk.com/blog/adhd-boredom/) covers that side.
+
+You can recognise yourself in all three. If you are [autistic as well as ADHD](https://jmstruijk.com/blog/audhd-autistic-and-adhd/), the pull in both directions can be stronger.
+
+### Why ADHD can make you need time alone
+
+### There is more to filter
+
+A [Dutch study of 116 adults with ADHD](https://doi.org/10.1016/j.eurpsy.2017.02.481) found they were more often over-sensitive or under-sensitive to sensory input than people in general, and sound was one of the areas where it showed most. Autistic traits didn't explain it. In a busy office or a loud restaurant, that is extra work on top of the conversation. Being alone in a quiet room takes it away. There is more about this in [ADHD overstimulation](https://jmstruijk.com/blog/adhd-overstimulation/).
+
+### You may be hiding more than people realise
+
+Waiting for your turn to speak, sitting still, pretending you caught the last sentence: it all takes attention. In a [2024 comparison of adults with autism, adults with ADHD and adults with neither](https://doi.org/10.1002/aur.3099), the ADHD group scored higher on camouflaging than the group with neither, though lower than the autistic group. Alone, you can drop it.
+
+### Conversation asks for the things ADHD makes hard
+
+The [NHS](https://www.nhs.uk/conditions/adhd-adults/) lists being easily distracted, talking a lot and interrupting among the signs of ADHD in adults. Following a group conversation means managing all of those at once. An evening of it can use up your [social battery](https://jmstruijk.com/blog/social-battery/) even when you enjoyed every minute.
+
+### Strong feelings need somewhere to settle
+
+In a [set of experiments on solitude](https://doi.org/10.1177/0146167217733073) with people in general, time alone turned down strong feelings, pleasant and unpleasant alike. When people chose to be alone, it could also bring relaxation and less stress. The experiments weren't about ADHD, but [difficulty regulating emotion](https://doi.org/10.1176/appi.ajp.2013.13070966) is common in ADHD, so a quiet half hour after an argument or an exciting day makes sense.
+
+### How much alone time is normal?
+
+Nobody can give you a number. In a [2023 study](https://doi.org/10.1038/s41598-023-44507-7), 178 adults aged 35 and over in the UK and US kept a diary of their time for three weeks. The researchers looked for the best balance between time alone and time with people and found no single one that suited everybody.
+
+They did find a trade-off. On days with more time alone, people felt less stressed and freer to be themselves, but also lonelier and less satisfied with the day. The drawbacks shrank or disappeared when being alone was their own choice. People who spent more time alone in general were not lonelier overall.
+
+These were adults in general, and ADHD wasn't examined. It does suggest a better question than how many hours: did you choose it?
+
+### Alone time or isolation?
+
+| | Time alone that helps | Isolation |
+| --- | --- | --- |
+| Why you are alone | You chose it | You are avoiding something, or it just happened |
+| How you feel afterwards | Calmer, more able to face people | The same or worse |
+| Messages from friends | You answer once you have recovered | They pile up and you dread them |
+| Plans | You say no to some and look forward to others | You cancel nearly all of them |
+| How long it lasts | Hours, or a day or two after something big | Weeks, and it keeps growing |
+
+### When you pull away to avoid rejection
+
+In a [small 2026 study](https://doi.org/10.1371/journal.pone.0314669), five students with ADHD talked about rejection sensitivity. Withdrawing from people was one of the main themes, and it often left them lonely. If you are turning down invitations because you expect to be unwanted, the article on [rejection sensitivity](https://jmstruijk.com/blog/rejection-sensitive-dysphoria/) will fit better than more time alone.
+
+### When you want people and have nobody to call
+
+That is loneliness, and solitude doesn't fix it. The article on [ADHD loneliness](https://jmstruijk.com/blog/adhd-loneliness/) covers why friendships drift and how to pick them up again.
+
+### When everything is too much
+
+If you can't talk or answer a simple question and need everyone to go away, you may be in a shutdown. See [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/), or [restraint collapse in adults](https://jmstruijk.com/blog/why-you-shut-down-after-work/) if it comes when you get home from work.
+
+### How to get the time alone you need
+
+Put it in the calendar. Time alone is easy to lose to whatever seems urgent, so give it a day and a time. After something big, such as a wedding or a conference, keep the next morning free before you say yes to the event.
+
+Say it before you need it. "I'm going to be quiet for an hour, and then I'd like to hear about your day" tells people two things: it isn't about them, and you are coming back.
+
+Agree on a signal at home. A closed door or headphones can mean "not now" without a discussion each time. If you live with a partner, ask what they need in return. [ADHD and relationships](https://jmstruijk.com/blog/adhd-and-relationships/) has more on how silence gets misread.
+
+Take it in small pieces when you can't have a whole evening. Ten minutes in the car before you go in, a walk at lunch, or a shower with the door locked all count. Parents of young children may have to swap shifts with someone to get even that.
+
+Choose what you do with it. Scrolling can eat the whole hour and leave you no better. If you tend to lose the time, decide beforehand on one thing you enjoy and set a [timer](https://jmstruijk.com/tools/visual-timer/).
+
+Keep one thread to other people. A weekly walk with a friend, or [body doubling](https://jmstruijk.com/blog/adhd-body-doubling/) where you each do your own work in the same room, gives you company without much conversation.
+
+The free [decompression planner](https://jmstruijk.com/tools/decompression-planner/) helps you plan a quiet gap after work, including what to say to the people at home.
+
+### If someone you love needs a lot of time alone
+
+It is easy to take personally. Ask when they will be back rather than why they are going, and then let them go. Some people don't notice they have run out until they snap, so a calm "do you need some quiet?" can help. If they have stopped seeing everyone, or seem flat or hopeless, say what you have noticed and suggest talking to a doctor.
+
+### When to get help
+
+Talk to a GP or doctor if:
+
+- you have felt low, hopeless or flat most days for weeks, or have lost interest in things you used to enjoy;
+- you have stopped seeing nearly everyone and it isn't what you want;
+- you avoid people because of fear or panic;
+- rest and time alone no longer make a difference, which can be a sign of [burnout](https://jmstruijk.com/blog/adhd-burnout/).
+
+If you think you may have ADHD and have never been assessed, the [adult assessment guide](https://jmstruijk.com/blog/adult-adhd-autism-assessment/) explains the routes.
+
+If you are thinking about ending your life or harming yourself, please tell someone now. Call or text 988 in the US, or call Samaritans free on 116 123 in the UK and Ireland, at any hour. For other countries, see the [crisis lines page](https://jmstruijk.com/resources/#crisis). If you are in immediate danger, call your local emergency number.
+
+### Sources
+
+- [Bijlenga D, Tjon-Ka-Jie JYM, Schuijers F, Kooij JJS. Atypical sensory profiles as core features of adult ADHD, irrespective of autistic symptoms. European Psychiatry, 2017](https://doi.org/10.1016/j.eurpsy.2017.02.481).
+- [van der Putten WJ, Mol AJJ, Groenman AP, et al. Is camouflaging unique for autism? A comparison of camouflaging between adults with autism and ADHD. Autism Research, 2024](https://doi.org/10.1002/aur.3099).
+- [Nguyen TT, Ryan RM, Deci EL. Solitude as an approach to affective self-regulation. Personality and Social Psychology Bulletin, 2018](https://doi.org/10.1177/0146167217733073).
+- [Weinstein N, Vuorre M, Adams M, Nguyen TV. Balance between solitude and socializing: everyday solitude time both benefits and harms well-being. Scientific Reports, 2023](https://doi.org/10.1038/s41598-023-44507-7).
+- [Rowney-Smith A, Sutton B, Quadt L, Eccles JA. The lived experience of rejection sensitivity in ADHD: a qualitative exploration. PLOS ONE, 2026](https://doi.org/10.1371/journal.pone.0314669).
+- [Shaw P, Stringaris A, Nigg J, Leibenluft E. Emotion dysregulation in attention deficit hyperactivity disorder. American Journal of Psychiatry, 2014](https://doi.org/10.1176/appi.ajp.2013.13070966).
+- [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
+
+### Common questions
+
+### Do people with ADHD like to be alone?
+
+Many do, at least some of the time, because being alone takes away noise, interruptions and the effort of keeping up. Others find it boring or hard. Liking your own company is not a symptom of ADHD and is not a problem if you feel better for it.
+
+### Is needing alone time a symptom of ADHD?
+
+No. It isn't part of the criteria used to diagnose ADHD. It may follow from things that are more common in adults with ADHD, such as sensory sensitivity and the effort of hiding ADHD traits.
+
+### Why do I want to be alone all the time with ADHD?
+
+You may be worn out from noise, people or masking, and need more recovery than you are getting. It can also come from expecting rejection, from burnout or from low mood. If time alone doesn't restore you, or you have lost interest in people you care about for weeks, talk to a doctor.
+
+### How much alone time does someone with ADHD need?
+
+There is no set amount, and there seems to be no study that measured it in ADHD. A three-week diary study of adults in general found no single best balance between time alone and time with people. Go by how you feel afterwards: if you are calmer and readier for company, it was about enough.
+
+### What is the difference between needing alone time and being lonely?
+
+Needing time alone is wanting less contact for a while. Loneliness is having less contact than you want. You can have both, for example when you are worn out by people at work and still miss having a close friend.
+
+### How do I tell my partner I need time alone?
+
+Say what you need, how long, and that it isn't about them: "I need an hour on my own, then let's have dinner together." Say it early, before you are running on empty, and come back when you said you would.
+
 ## Article: ADHD morning routine for adults: a short version you can restart
 
 URL: https://jmstruijk.com/blog/adhd-morning-routine/
@@ -2516,7 +2662,7 @@ Work can stack several of the triggers above: noise, bright lighting, meetings, 
 
 Adjustments that cut the load day to day help here. Adjustments the Job Accommodation Network lists for autistic employees include noise-cancelling headsets, white noise, changes to lighting, a modified break schedule, a flexible schedule, working from home, and a support person. In the UK, where Acas says employers must make reasonable adjustments by law, its examples include changing the lighting above a desk, spreading breaks more evenly across the day, and flexible or hybrid working.
 
-It also helps to agree an exit plan in advance with a manager or a trusted colleague: somewhere quiet you can go without explaining, and a word or message that means you need to step away now. The guide to [autism at work](https://jmstruijk.com/blog/autism-at-work/) covers your rights and how to ask for adjustments.
+It also helps to agree an exit plan in advance with a manager or a trusted colleague: somewhere quiet you can go without explaining, and a word or message that means you need to step away now. The guide to [autism at work](https://jmstruijk.com/blog/autism-at-work/) covers your rights and how to ask for adjustments. If you hold on all day and it comes out at home, read about [restraint collapse in adults](https://jmstruijk.com/blog/why-you-shut-down-after-work/).
 
 ### When to get help
 
@@ -2636,7 +2782,7 @@ Sleep problems are common in adults with ADHD. A small Dutch trial of 70 adults 
 
 Stress is a second cause. The studies above found more daily stress in ADHD adults, and the Swedish team suggested support with stress management and coping skills as part of ADHD care.
 
-Compensating is a third. Many ADHD adults keep up by working harder than the people around them: double-checking, rewriting lists, setting five alarms, staying late to make up for a lost morning. In a Dutch study, adults with ADHD scored higher on a questionnaire about camouflaging in social situations than adults without a diagnosis, though lower than autistic adults (van der Putten and colleagues, 2024). As with autistic [masking](https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/), it may not feel like work while you are doing it.
+Compensating is a third. Many ADHD adults keep up by working harder than the people around them: double-checking, rewriting lists, setting five alarms, staying late to make up for a lost morning. In a Dutch study, adults with ADHD scored higher on a questionnaire about camouflaging in social situations than adults without a diagnosis, though lower than autistic adults (van der Putten and colleagues, 2024). As with autistic [masking](https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/), it may not feel like work while you are doing it. Some people only notice when they get home and can't start anything, a pattern known as [after-work restraint collapse](https://jmstruijk.com/blog/why-you-shut-down-after-work/).
 
 Then there are causes that have nothing to do with ADHD. The NHS lists anaemia, an overactive thyroid, diabetes, sleep apnoea and depression among the conditions that cause tiredness, and advises seeing a GP if you have felt tired for a few weeks without knowing why. Being ADHD doesn't rule any of them out.
 
@@ -3450,7 +3596,7 @@ The rule is less: less input, fewer decisions, fewer people asking things of you
 
 Find out which inputs cost you most. The National Autistic Society suggests a sensory diary: triggers, what helps during overload and what helps you recover. The free [sensory checklist](https://jmstruijk.com/tools/sensory-checklist/) on this site goes through each sense in turn and prints what you find.
 
-Plan recovery before you need it. If the crash usually comes when you get home, decide in advance what the first half hour looks like. The [after-work decompression planner](https://jmstruijk.com/tools/decompression-planner/) is built for that.
+Plan recovery before you need it. If the crash usually comes when you get home ([restraint collapse](https://jmstruijk.com/blog/why-you-shut-down-after-work/)), decide in advance what the first half hour looks like. The [after-work decompression planner](https://jmstruijk.com/tools/decompression-planner/) is built for that.
 
 Change the environment where you spend the most hours. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) gives a personalised workspace in a quiet area as one example of a reasonable adjustment for ADHD at work.
 
@@ -4348,7 +4494,7 @@ Other studies point the same way:
 
 So the pattern holds across ages, but nearly all of it is correlation. It doesn't show exactly why ADHD and loneliness go together, and the studies can't separate ADHD itself from the depression, anxiety and life events that often come with it.
 
-### Why friendships drift with ADHD
+### ADHD and no friends: why friendships drift
 
 Friendships often end without an argument. They thin out.
 
@@ -4384,7 +4530,7 @@ If you have been through [ADHD burnout](https://jmstruijk.com/blog/adhd-burnout/
 
 Some do, and wanting time alone is a different thing from being lonely. The Mental Health Foundation puts it simply: some people can be alone and not feel lonely, while others can be surrounded by people and still feel lonely.
 
-Time alone can be how you recover from noise, effort and conversation. The article on the [social battery](https://jmstruijk.com/blog/social-battery/) explains why ADHD and autistic adults often drain faster in company and need quiet afterwards to recharge. If you are both autistic and ADHD, the pull between wanting people and needing space can be sharper, and the [AuDHD](https://jmstruijk.com/blog/audhd-autistic-and-adhd/) article goes into that contradiction.
+Time alone can be how you recover from noise, effort and conversation. The article on [ADHD and alone time](https://jmstruijk.com/blog/adhd-alone-time/) looks at why many ADHD adults need so much of it and how to get it. The one on the [social battery](https://jmstruijk.com/blog/social-battery/) explains why ADHD and autistic adults often drain faster in company and need quiet afterwards to recharge. If you are both autistic and ADHD, the pull between wanting people and needing space can be sharper, and the [AuDHD](https://jmstruijk.com/blog/audhd-autistic-and-adhd/) article goes into that contradiction.
 
 The NHS describes three kinds of loneliness:
 
@@ -4459,6 +4605,10 @@ Many need time alone to recover after socialising, and some enjoy a lot of it. T
 ### Why do I lose friends with ADHD?
 
 Often through drift rather than conflict: forgotten replies, losing touch with people you don't see often, lateness or cancelled plans, and then avoiding people because the gap feels too awkward to close. Telling friends about your ADHD and setting up regular plans can help.
+
+### Are people with ADHD more likely to be single?
+
+Some research points that way, at least later in life. In a Dutch study of adults aged 60 to 94, an ADHD diagnosis went with being divorced or never married. That is a link in one older age group, and it doesn't say why. Plenty of people with ADHD are in long relationships, and being single is not the same as being lonely. The article on [ADHD and relationships](https://jmstruijk.com/blog/adhd-and-relationships/) covers what tends to strain a couple and what helps.
 
 ### Why do I isolate myself with ADHD?
 
@@ -5497,7 +5647,7 @@ The battery often drains faster with people who don't know you well, because tha
 
 ADHD adults describe a different set of costs. Keeping up with a conversation while your attention keeps moving takes effort. So does holding back the interruptions, remembering names and what someone told you last time, and monitoring yourself for saying too much. [Rejection sensitivity](https://jmstruijk.com/blog/rejection-sensitive-dysphoria/) can add a replay afterwards, going back over every sentence.
 
-Plenty of ADHD adults are energised by people at the time and crash later. The battery can feel full right up until it is suddenly empty.
+Plenty of ADHD adults are energised by people at the time and crash later. The battery can feel full right up until it is suddenly empty. There is more on this in [ADHD and needing alone time](https://jmstruijk.com/blog/adhd-alone-time/).
 
 If you are [both autistic and ADHD](https://jmstruijk.com/blog/audhd-autistic-and-adhd/), you may want people and need to be alone in the same evening, which is a confusing combination until you know it is common.
 
@@ -5742,7 +5892,9 @@ Overwhelm doesn't always come out as a freeze. For some people the same pile-up 
 
 The two can look almost the same from outside: someone goes quiet, stops responding and withdraws. The differences are mostly in what drives them, what goes offline first and what brings you back.
 
-Neither has been studied much. ADHD shutdown is not a clinical term, and a [2026 study of how 86 autistic adults described their shutdowns](https://doi.org/10.1089/aut.2024.0193) opened by noting that few studies had explored first-hand accounts of autistic shutdown. The table below is the pattern people describe, with the research added where there is some.
+Neither has been studied much. ADHD shutdown is not a clinical term, and a [2026 study of how 86 autistic adults described their shutdowns](https://doi.org/10.1089/aut.2024.0193) opened by noting that few studies had explored first-hand accounts of autistic shutdown. On the ADHD side, shutting down comes up in a [2023 study based on nine focus groups with 43 young adults with ADHD](https://doi.org/10.1371/journal.pone.0292721), which was about ADHD symptoms in general. One participant described swinging between very intense emotions and nothing at all: "I just feel paralyzed like I shut down completely."
+
+No study seems to have compared the two directly. The table below is the pattern people describe, with the research added where there is some.
 
 | | ADHD shutdown | Autistic shutdown |
 | --- | --- | --- |
@@ -5766,7 +5918,7 @@ Some signs come up in autistic accounts and autism guidance and are not part of 
 - Going along with things on autopilot. One adult in the 2026 study described becoming "a yes man" during a shutdown and agreeing to any request.
 - Following a long stretch of masking. "Playing a role" was one of the six images autistic adults in the study used for shutdown.
 
-### The practical test
+### The practical test: how to tell which one you had
 
 What helps is the most useful guide. If quiet and being alone bring you back, treat it as sensory overload. If a clear, small next step and some company bring you back, treat it as demand overload.
 
@@ -5832,6 +5984,7 @@ If you are ever in danger or thinking about ending your life, call or text 988 i
 ### Sources
 
 - [Shaw P, Stringaris A, Nigg J, Leibenluft E. Emotion dysregulation in attention deficit hyperactivity disorder. American Journal of Psychiatry, 2014](https://doi.org/10.1176/appi.ajp.2013.13070966), a review of emotional regulation difficulties in ADHD.
+- [Ginapp CM, Greenberg NR, MacDonald-Gagnon G, Angarita GA, Bold KW, Potenza MN. "Dysregulated not deficit": a qualitative study on symptomatology of ADHD in young adults. PLOS ONE, 2023](https://doi.org/10.1371/journal.pone.0292721), for the ADHD side of the comparison.
 - [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
 - [Attention-Deficit/Hyperactivity Disorder (ADHD)](https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd), National Institute of Mental Health.
 - [Meltdowns and shutdowns](https://www.ambitiousaboutautism.org.uk/understanding-autism/behaviour/meltdowns-and-shutdowns), Ambitious about Autism, for the autistic side of the comparison.
@@ -5925,7 +6078,7 @@ Add friction where your spending is worst. Delete saved cards from the shops you
 
 Do one subscription sweep. Go through two or three months of statements once, list every recurring charge, and cancel the same day. The [Subscription Audit](https://jmstruijk.com/tools/subscription-audit/) walks you through it.
 
-Keep a budget simple enough to restart. A short weekly check-in, ten minutes at a fixed time, beats a detailed daily system that dies in week three. Include a line for the ADHD tax itself, so one late fee doesn't feel like failure. The free [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/) is built that way, and the [ADHD Budget Planner](https://jmstruijk.com/books/adhd-budget-planner/) is an undated paper version.
+Keep a budget simple enough to restart. A short weekly check-in, ten minutes at a fixed time, beats a detailed daily system that dies in week three. Include a line for the ADHD tax itself, so one late fee doesn't feel like failure. The free [ADHD Budget Template](https://jmstruijk.com/tools/adhd-budget-template/) is built that way, and the [ADHD Budget Planner](https://jmstruijk.com/books/adhd-budget-planner/) is an undated paper version. To see only what is due and what is paid, use the free [online bill tracker](https://jmstruijk.com/tools/bill-tracker/).
 
 Get company. Doing money admin on a call with a friend, or while someone sits in the same room, helps many ADHD adults start. That is [body doubling](https://jmstruijk.com/blog/adhd-body-doubling/), and it works for bills as well as housework.
 
@@ -6006,7 +6159,7 @@ It tends to show up within minutes of getting home, or of the last demand of the
 
 Many people also notice it is worse after days that involved more masking, more people or more noise, even when the work itself was easy. Being around people is the part a [drained social battery](https://jmstruijk.com/blog/social-battery/) describes.
 
-### The cost of the day arrives all at once
+### After-work restraint collapse: why it hits all at once
 
 A working day asks for a great deal that never appears on a job description.
 
@@ -6030,6 +6183,26 @@ These overlap and plenty of people get all three, but they are worth telling apa
 | Burnout | The flatness does not lift after a weekend or a holiday | Months of demand with too little recovery | Reducing the load itself, which rest alone does not do |
 
 [ADHD task paralysis](https://jmstruijk.com/blog/adhd-task-paralysis/), [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/) and [autistic shutdown](https://jmstruijk.com/blog/autistic-shutdown/) each have their own articles if one of these sounds most like you.
+
+### Restraint collapse in ADHD and autistic adults
+
+There is no research on restraint collapse in adults, so nobody can say how common it is in either group. There is research on two things that make a day expensive, and both turn up in ADHD as well as autism.
+
+### Restraint collapse in ADHD adults
+
+With ADHD the crash often looks like being stuck. You know what needs doing, you want to do it, and an hour later you are still on the sofa in your coat.
+
+Part of the cost is hiding how hard the day is. In a [2024 comparison](https://doi.org/10.1002/aur.3099), adults with ADHD scored higher on camouflaging than adults with neither ADHD nor autism, though lower than autistic adults. Part of it may be sensory. A [Dutch study of 116 adults with ADHD](https://doi.org/10.1016/j.eurpsy.2017.02.481) found they were more often over-sensitive or under-sensitive to sensory input than people in general, and sound was one of the areas where it showed most. Add a day of decisions and interruptions, and there may be little left for choosing dinner.
+
+What tends to help is having the evening decided already: one small task, a meal that needs no thought, and for some people someone else in the room. The article on [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/) covers what to do when everything freezes, and [ADHD and alone time](https://jmstruijk.com/blog/adhd-alone-time/) is about needing everyone to leave you be for a while.
+
+### Restraint collapse in autistic adults
+
+In autistic adults it more often looks like a shutdown: speech gets hard, lights and voices are too much, and any question is one too many. Some people have a [meltdown](https://jmstruijk.com/blog/autistic-meltdown/) instead. Masking and sensory load through the day are usually the larger part of the cost, so it can follow a day that looked easy to everyone else.
+
+What tends to help is less of everything: low light, quiet, no questions, and time before anyone needs an answer.
+
+If you are [both autistic and ADHD](https://jmstruijk.com/blog/audhd-autistic-and-adhd/), you may get either one, or both in the same evening.
 
 ### Why it happens at home and not at work
 
@@ -6082,6 +6255,8 @@ If you are thinking about ending your life, get help now: call or text 988 in th
 - [Autistic fatigue: a guide for autistic adults](https://www.autism.org.uk/advice-and-guidance/mental-health/autistic-fatigue/autistic-adults), National Autistic Society.
 - [Hull L, Petrides KV, Allison C, Smith P, Baron-Cohen S, Lai MC, Mandy W. "Putting on My Best Normal": Social Camouflaging in Adults with Autism Spectrum Conditions. Journal of Autism and Developmental Disorders, 2017;47(8):2519-2534](https://doi.org/10.1007/s10803-017-3166-5).
 - [Raymaker DM, Teo AR, Steckler NA, et al. "Having All of Your Internal Resources Exhausted Beyond Measure and Being Left with No Clean-Up Crew": Defining Autistic Burnout. Autism in Adulthood, 2020;2(2):132-143](https://doi.org/10.1089/aut.2019.0079).
+- [van der Putten WJ, Mol AJJ, Groenman AP, et al. Is camouflaging unique for autism? A comparison of camouflaging between adults with autism and ADHD. Autism Research, 2024](https://doi.org/10.1002/aur.3099).
+- [Bijlenga D, Tjon-Ka-Jie JYM, Schuijers F, Kooij JJS. Atypical sensory profiles as core features of adult ADHD, irrespective of autistic symptoms. European Psychiatry, 2017](https://doi.org/10.1016/j.eurpsy.2017.02.481).
 - [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
 - [Adjustments for neurodiversity](https://www.acas.org.uk/reasonable-adjustments/adjustments-for-neurodiversity), Acas.
 
@@ -7562,6 +7737,8 @@ Which is why "just set up a budget" lands the way it does. A budget is a documen
 
 A system that depends on you remembering, at the right moment, to do a boring thing, is not a system. It is a test you will eventually fail, administered weekly, forever.
 
+If you do want a budget, pick one you can drop for two weeks and pick up again. The free [ADHD budget template](https://jmstruijk.com/tools/adhd-budget-template/) has three flexible categories and one weekly number, and a line for the ADHD tax itself.
+
 ### The part nobody counts
 
 Here is what I think makes the ADHD tax unusually expensive: the number is almost always unknown.
@@ -7750,7 +7927,7 @@ The line is not always obvious from the inside, and an article can't draw it for
 
 ### What should I set up first?
 
-Separate your spending money from your committed money. Almost everything else works better once you can see, at a glance and without doing sums, how much is genuinely available to spend. If you want a structured version of that, it is the first thing my book [The ADHD Budget Workbook](https://www.amazon.com/dp/B0G1HH2M25) sets up, and my [ADHD Budget Planner](https://www.amazon.com/dp/B0HDK4TZGF) is the undated version for keeping it running month to month.
+Separate your spending money from your committed money. Almost everything else works better once you can see, at a glance and without doing sums, how much is genuinely available to spend. The free [ADHD budget template](https://jmstruijk.com/tools/adhd-budget-template/) works that number out for you, online or in a spreadsheet. If you want it on paper, my book [The ADHD Budget Workbook](https://www.amazon.com/dp/B0G1HH2M25) starts with the same split, and my [ADHD Budget Planner](https://www.amazon.com/dp/B0HDK4TZGF) is the undated version for keeping it running month to month.
 
 ## Article: ADHD and debt: why payoff plans keep failing, and what to do instead
 
@@ -8498,7 +8675,7 @@ On top of that, suppressing stimming removes your main regulation tool at exactl
 
 The bill arrives afterwards, which is why it is hard to connect to its cause. You were fine at the event. You were fine on the way home. Then, for me, there are a couple of flat days, and it looks like nothing happened, because from outside nothing did.
 
-Sustained over years, it can lead to [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/). Autistic adults in the [first study of burnout](https://doi.org/10.1089/aut.2019.0079) linked recovery to unmasking, and the authors warned of the potential dangers of teaching autistic people to mask. Day to day, it is a large part of why a [social battery](https://jmstruijk.com/blog/social-battery/) runs down so fast. A [2021 study of autistic adults](https://doi.org/10.1186/s13229-021-00421-1) found camouflaging was associated with more anxiety and depression, though only to a small extent once autistic traits and age were taken into account. The other drivers of [anxiety in autistic adults](https://jmstruijk.com/blog/autistic-anxiety/) include uncertainty and sensory load. The NAS also lists isolation and feeling disconnected from other people.
+Sustained over years, it can lead to [autistic burnout](https://jmstruijk.com/blog/autistic-burnout/). Autistic adults in the [first study of burnout](https://doi.org/10.1089/aut.2019.0079) linked recovery to unmasking, and the authors warned of the potential dangers of teaching autistic people to mask. Day to day, it is a large part of why a [social battery](https://jmstruijk.com/blog/social-battery/) runs down so fast, and of the crash after work known as [restraint collapse](https://jmstruijk.com/blog/why-you-shut-down-after-work/). A [2021 study of autistic adults](https://doi.org/10.1186/s13229-021-00421-1) found camouflaging was associated with more anxiety and depression, though only to a small extent once autistic traits and age were taken into account. The other drivers of [anxiety in autistic adults](https://jmstruijk.com/blog/autistic-anxiety/) include uncertainty and sensory load. The NAS also lists isolation and feeling disconnected from other people.
 
 > People liking the mask is not the same as being known, and the gap between those two is where the loneliness lives.
 
@@ -8962,6 +9139,8 @@ People-pleasing is a disguise many people describe. If disapproval hurts that mu
 Perfectionism is another. Work gets polished far past the point of usefulness because handing it in means exposing it to judgement. Or it never gets handed in at all.
 
 Avoidance is the quietest one. Not applying for the job. Not sending the message. Not starting the project, the relationship, the hobby, because trying means the possibility of failing, and failing means the burn. From outside this reads as a lack of ambition. From inside it is a reasonable calculation by someone who knows exactly how much it will hurt, and when the avoided task is your own slip, it can feed an [ADHD shame spiral](https://jmstruijk.com/blog/adhd-shame-spiral/).
+
+It can also look like wanting to be left alone. The article on [ADHD and alone time](https://jmstruijk.com/blog/adhd-alone-time/) has a table for telling rest from hiding.
 
 And sometimes it looks like anger. The pain turns outward, fast, at whoever triggered it. That tends to damage the relationships the sensitivity was trying to protect, which then feeds more fear of rejection. If anger is the main way it shows up for you, the article on [ADHD rage](https://jmstruijk.com/blog/adhd-rage/) goes into it.
 
@@ -9691,6 +9870,8 @@ And tools that move things out of your head: shared task lists, calendar reminde
 
 If you are not sure which of these to ask for first, the free [executive function checklist](https://jmstruijk.com/tools/executive-function-checklist/) maps where everyday tasks are hardest for you and prints as a page you can take into the conversation.
 
+If you hold it together at work and can't move once you are home, that has a name too: [restraint collapse in adults](https://jmstruijk.com/blog/why-you-shut-down-after-work/). The article covers the first hour after work and how to make the day cost less.
+
 > The most useful adjustment is usually the one that removes a reliance on remembering.
 
 ### Your rights, briefly
@@ -9783,6 +9964,8 @@ Uncertainty adds to all of it. Last-minute meeting changes, vague instructions, 
 And masking runs underneath everything. Monitoring your face, rehearsing what to say, suppressing movement you would normally use to regulate. It works, which is why people do it, and it is exhausting. Autistic adults in the [2020 study that defined autistic burnout](https://doi.org/10.1089/aut.2019.0079) described it building from this kind of cumulative load without enough support, and the authors warned about the dangers of teaching autistic people to mask.
 
 > The work might take six hours. Being seen to fit in while doing it takes the rest of the day.
+
+For many people the bill arrives at home, when speech and decisions stop working soon after they walk in. The article on [restraint collapse in autistic adults](https://jmstruijk.com/blog/why-you-shut-down-after-work/#restraint-collapse-in-adhd-and-autistic-adults) explains that crash and what helps.
 
 ### Adjustments that help
 
@@ -10077,6 +10260,8 @@ Separating the person from the symptom. "The ADHD forgot the bins" is a differen
 Repair, quickly. Name what happened, acknowledge the effect, without long self-criticism. Over-apologising is its own burden on the partner.
 
 Gentle explicitness. Partners who know about rejection sensitivity can head off spirals with small clarifications: "I'm not annoyed with you, I'm just tired."
+
+Time apart that both of you have agreed on. If one of you needs a lot of quiet, saying when you will be back stops it being read as rejection. The article on [ADHD and alone time](https://jmstruijk.com/blog/adhd-alone-time/) has ways to put it.
 
 And a therapist who understands ADHD, if things are stuck. I think couples therapy that treats ADHD behaviour as a choice can make things worse.
 

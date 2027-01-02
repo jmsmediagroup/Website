@@ -3,7 +3,7 @@ title: "Why ADHD brains overspend, and what actually helps"
 slug: why-adhd-brains-overspend
 description: "Impulsive spending with ADHD is rarely about wanting things. How reward, time and emotion drive it, and the fixes that actually work."
 date: 2026-10-21
-updated: 2026-12-20
+updated: 2027-01-02
 keywords: adhd impulsive spending, adhd overspending, why do i spend money when i'm bored, why do i spend money when i'm sad, adhd shopping, adhd and money
 book: adhd-budget-workbook
 about: [adhd]
@@ -123,4 +123,4 @@ The line is not always obvious from the inside, and an article can't draw it for
 
 ### What should I set up first?
 
-Separate your spending money from your committed money. Almost everything else works better once you can see, at a glance and without doing sums, how much is genuinely available to spend. If you want a structured version of that, it is the first thing my book [The ADHD Budget Workbook](https://www.amazon.com/dp/B0G1HH2M25) sets up, and my [ADHD Budget Planner](https://www.amazon.com/dp/B0HDK4TZGF) is the undated version for keeping it running month to month.
+Separate your spending money from your committed money. Almost everything else works better once you can see, at a glance and without doing sums, how much is genuinely available to spend. The free [ADHD budget template](/tools/adhd-budget-template/) works that number out for you, online or in a spreadsheet. If you want it on paper, my book [The ADHD Budget Workbook](https://www.amazon.com/dp/B0G1HH2M25) starts with the same split, and my [ADHD Budget Planner](https://www.amazon.com/dp/B0HDK4TZGF) is the undated version for keeping it running month to month.

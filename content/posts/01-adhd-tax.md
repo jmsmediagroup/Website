@@ -4,7 +4,7 @@ seo_title: "The ADHD tax: what it costs and why budgeting misses it"
 slug: adhd-tax-what-it-costs
 description: "The ADHD tax is money lost to late fees, forgotten subscriptions and replacing things you own. Where it goes, and why budgeting advice misses it."
 date: 2026-10-21
-updated: 2026-12-20
+updated: 2027-01-02
 featured: 1
 keywords: adhd tax, adhd and money, adhd late fees, adhd impulsive spending, adhd forgotten subscriptions, adhd finances
 book: adhd-tax
@@ -53,6 +53,8 @@ That advice works when the gap is between knowing and doing. The ADHD gap is som
 Which is why "just set up a budget" lands the way it does. A budget is a document that requires daily maintenance from exactly the system that is already struggling. For a lot of us the spreadsheet is the thing we abandon in week two, and the abandonment then becomes more evidence for the story that we are the problem.
 
 A system that depends on you remembering, at the right moment, to do a boring thing, is not a system. It is a test you will eventually fail, administered weekly, forever.
+
+If you do want a budget, pick one you can drop for two weeks and pick up again. The free [ADHD budget template](/tools/adhd-budget-template/) has three flexible categories and one weekly number, and a line for the ADHD tax itself.
 
 ## The part nobody counts
 

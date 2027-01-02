@@ -4,7 +4,7 @@ seo_title: "ADHD burnout: symptoms, recovery and how long it lasts"
 slug: adhd-burnout
 description: "ADHD burnout is long-lasting exhaustion after months of pushing to keep up with ADHD. The symptoms, why ADHD adults get so tired, how long it lasts and what helps recovery."
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2027-01-02
 keywords: adhd burnout, adhd burnout symptoms, adhd exhaustion, adhd burnout recovery, how long does adhd burnout last, adhd burnout cycle, adhd burnout treatment, adhd tired all the time, signs of adhd burnout, adhd mental exhaustion
 book: adhd-burnout-recovery
 about: [adhd, executive-dysfunction]
@@ -74,7 +74,7 @@ Sleep problems are common in adults with ADHD. A small Dutch trial of 70 adults 
 
 Stress is a second cause. The studies above found more daily stress in ADHD adults, and the Swedish team suggested support with stress management and coping skills as part of ADHD care.
 
-Compensating is a third. Many ADHD adults keep up by working harder than the people around them: double-checking, rewriting lists, setting five alarms, staying late to make up for a lost morning. In a Dutch study, adults with ADHD scored higher on a questionnaire about camouflaging in social situations than adults without a diagnosis, though lower than autistic adults (van der Putten and colleagues, 2024). As with autistic [masking](/blog/autistic-masking-and-what-it-costs/), it may not feel like work while you are doing it.
+Compensating is a third. Many ADHD adults keep up by working harder than the people around them: double-checking, rewriting lists, setting five alarms, staying late to make up for a lost morning. In a Dutch study, adults with ADHD scored higher on a questionnaire about camouflaging in social situations than adults without a diagnosis, though lower than autistic adults (van der Putten and colleagues, 2024). As with autistic [masking](/blog/autistic-masking-and-what-it-costs/), it may not feel like work while you are doing it. Some people only notice when they get home and can't start anything, a pattern known as [after-work restraint collapse](/blog/why-you-shut-down-after-work/).
 
 Then there are causes that have nothing to do with ADHD. The NHS lists anaemia, an overactive thyroid, diabetes, sleep apnoea and depression among the conditions that cause tiredness, and advises seeing a GP if you have felt tired for a few weeks without knowing why. Being ADHD doesn't rule any of them out.
 

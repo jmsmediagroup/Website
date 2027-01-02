@@ -4,8 +4,8 @@ seo_title: "Restraint collapse in adults: why you shut down after work"
 slug: why-you-shut-down-after-work
 description: "Restraint collapse in adults: home from work and unable to move, talk or start anything. The signs, why autistic and ADHD adults crash after work, and what helps."
 date: 2026-10-30
-updated: 2026-12-26
-keywords: restraint collapse in adults, restraint collapse in autistic adults, restraint collapse adhd adults, why do i shut down after work, adhd paralysis after work, autistic shutdown after work, unable to move after work, restraint collapse adults, too tired to do anything after work adhd
+updated: 2027-01-02
+keywords: restraint collapse in adults, restraint collapse in autistic adults, restraint collapse adhd adults, why do i shut down after work, adhd paralysis after work, autistic shutdown after work, unable to move after work, restraint collapse adults, too tired to do anything after work adhd, after work restraint collapse
 book: adhd-burnout-recovery
 about: [adhd, autism, masking, executive-dysfunction]
 topics: [burnout-and-energy, everyday-adhd]
@@ -45,7 +45,7 @@ It tends to show up within minutes of getting home, or of the last demand of the
 
 Many people also notice it is worse after days that involved more masking, more people or more noise, even when the work itself was easy. Being around people is the part a [drained social battery](/blog/social-battery/) describes.
 
-## The cost of the day arrives all at once
+## After-work restraint collapse: why it hits all at once
 
 A working day asks for a great deal that never appears on a job description.
 
@@ -69,6 +69,26 @@ These overlap and plenty of people get all three, but they are worth telling apa
 | Burnout | The flatness does not lift after a weekend or a holiday | Months of demand with too little recovery | Reducing the load itself, which rest alone does not do |
 
 [ADHD task paralysis](/blog/adhd-task-paralysis/), [ADHD shutdown](/blog/adhd-shutdown/) and [autistic shutdown](/blog/autistic-shutdown/) each have their own articles if one of these sounds most like you.
+
+## Restraint collapse in ADHD and autistic adults
+
+There is no research on restraint collapse in adults, so nobody can say how common it is in either group. There is research on two things that make a day expensive, and both turn up in ADHD as well as autism.
+
+### Restraint collapse in ADHD adults
+
+With ADHD the crash often looks like being stuck. You know what needs doing, you want to do it, and an hour later you are still on the sofa in your coat.
+
+Part of the cost is hiding how hard the day is. In a [2024 comparison](https://doi.org/10.1002/aur.3099), adults with ADHD scored higher on camouflaging than adults with neither ADHD nor autism, though lower than autistic adults. Part of it may be sensory. A [Dutch study of 116 adults with ADHD](https://doi.org/10.1016/j.eurpsy.2017.02.481) found they were more often over-sensitive or under-sensitive to sensory input than people in general, and sound was one of the areas where it showed most. Add a day of decisions and interruptions, and there may be little left for choosing dinner.
+
+What tends to help is having the evening decided already: one small task, a meal that needs no thought, and for some people someone else in the room. The article on [ADHD shutdown](/blog/adhd-shutdown/) covers what to do when everything freezes, and [ADHD and alone time](/blog/adhd-alone-time/) is about needing everyone to leave you be for a while.
+
+### Restraint collapse in autistic adults
+
+In autistic adults it more often looks like a shutdown: speech gets hard, lights and voices are too much, and any question is one too many. Some people have a [meltdown](/blog/autistic-meltdown/) instead. Masking and sensory load through the day are usually the larger part of the cost, so it can follow a day that looked easy to everyone else.
+
+What tends to help is less of everything: low light, quiet, no questions, and time before anyone needs an answer.
+
+If you are [both autistic and ADHD](/blog/audhd-autistic-and-adhd/), you may get either one, or both in the same evening.
 
 ## Why it happens at home and not at work
 
@@ -121,6 +141,8 @@ If you are thinking about ending your life, get help now: call or text 988 in th
 - [Autistic fatigue: a guide for autistic adults](https://www.autism.org.uk/advice-and-guidance/mental-health/autistic-fatigue/autistic-adults), National Autistic Society.
 - [Hull L, Petrides KV, Allison C, Smith P, Baron-Cohen S, Lai MC, Mandy W. "Putting on My Best Normal": Social Camouflaging in Adults with Autism Spectrum Conditions. Journal of Autism and Developmental Disorders, 2017;47(8):2519-2534](https://doi.org/10.1007/s10803-017-3166-5).
 - [Raymaker DM, Teo AR, Steckler NA, et al. "Having All of Your Internal Resources Exhausted Beyond Measure and Being Left with No Clean-Up Crew": Defining Autistic Burnout. Autism in Adulthood, 2020;2(2):132-143](https://doi.org/10.1089/aut.2019.0079).
+- [van der Putten WJ, Mol AJJ, Groenman AP, et al. Is camouflaging unique for autism? A comparison of camouflaging between adults with autism and ADHD. Autism Research, 2024](https://doi.org/10.1002/aur.3099).
+- [Bijlenga D, Tjon-Ka-Jie JYM, Schuijers F, Kooij JJS. Atypical sensory profiles as core features of adult ADHD, irrespective of autistic symptoms. European Psychiatry, 2017](https://doi.org/10.1016/j.eurpsy.2017.02.481).
 - [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
 - [Adjustments for neurodiversity](https://www.acas.org.uk/reasonable-adjustments/adjustments-for-neurodiversity), Acas.
 

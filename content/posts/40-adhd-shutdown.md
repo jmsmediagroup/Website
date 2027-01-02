@@ -4,7 +4,7 @@ seo_title: "ADHD shutdown in adults: signs, causes, and ADHD vs autistic shutdow
 slug: adhd-shutdown
 description: "An ADHD shutdown is when overwhelm makes you freeze: you stop responding, deciding or starting anything. What it looks like, how it differs from autistic shutdown, and what helps."
 date: 2026-12-10
-updated: 2026-12-20
+updated: 2027-01-02
 keywords: adhd shutdown, adhd shutdown in adults, adhd shutdown symptoms, adhd freeze, adhd overwhelmed shut down, adhd shutdown vs autistic shutdown, adhd emotional shutdown
 book: adhd-burnout-recovery
 about: [adhd, autism, executive-dysfunction]
@@ -67,7 +67,9 @@ Overwhelm doesn't always come out as a freeze. For some people the same pile-up 
 
 The two can look almost the same from outside: someone goes quiet, stops responding and withdraws. The differences are mostly in what drives them, what goes offline first and what brings you back.
 
-Neither has been studied much. ADHD shutdown is not a clinical term, and a [2026 study of how 86 autistic adults described their shutdowns](https://doi.org/10.1089/aut.2024.0193) opened by noting that few studies had explored first-hand accounts of autistic shutdown. The table below is the pattern people describe, with the research added where there is some.
+Neither has been studied much. ADHD shutdown is not a clinical term, and a [2026 study of how 86 autistic adults described their shutdowns](https://doi.org/10.1089/aut.2024.0193) opened by noting that few studies had explored first-hand accounts of autistic shutdown. On the ADHD side, shutting down comes up in a [2023 study based on nine focus groups with 43 young adults with ADHD](https://doi.org/10.1371/journal.pone.0292721), which was about ADHD symptoms in general. One participant described swinging between very intense emotions and nothing at all: "I just feel paralyzed like I shut down completely."
+
+No study seems to have compared the two directly. The table below is the pattern people describe, with the research added where there is some.
 
 | | ADHD shutdown | Autistic shutdown |
 | --- | --- | --- |
@@ -91,7 +93,7 @@ Some signs come up in autistic accounts and autism guidance and are not part of 
 - Going along with things on autopilot. One adult in the 2026 study described becoming "a yes man" during a shutdown and agreeing to any request.
 - Following a long stretch of masking. "Playing a role" was one of the six images autistic adults in the study used for shutdown.
 
-### The practical test
+### The practical test: how to tell which one you had
 
 What helps is the most useful guide. If quiet and being alone bring you back, treat it as sensory overload. If a clear, small next step and some company bring you back, treat it as demand overload.
 
@@ -157,6 +159,7 @@ If you are ever in danger or thinking about ending your life, call or text 988 i
 ## Sources
 
 - [Shaw P, Stringaris A, Nigg J, Leibenluft E. Emotion dysregulation in attention deficit hyperactivity disorder. American Journal of Psychiatry, 2014](https://doi.org/10.1176/appi.ajp.2013.13070966), a review of emotional regulation difficulties in ADHD.
+- [Ginapp CM, Greenberg NR, MacDonald-Gagnon G, Angarita GA, Bold KW, Potenza MN. "Dysregulated not deficit": a qualitative study on symptomatology of ADHD in young adults. PLOS ONE, 2023](https://doi.org/10.1371/journal.pone.0292721), for the ADHD side of the comparison.
 - [ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/), NHS.
 - [Attention-Deficit/Hyperactivity Disorder (ADHD)](https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd), National Institute of Mental Health.
 - [Meltdowns and shutdowns](https://www.ambitiousaboutautism.org.uk/understanding-autism/behaviour/meltdowns-and-shutdowns), Ambitious about Autism, for the autistic side of the comparison.

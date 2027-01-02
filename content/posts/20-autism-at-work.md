@@ -4,7 +4,7 @@ seo_title: "Autistic at work: hidden costs and adjustments that help"
 slug: autism-at-work
 description: "Why autistic adults often find work exhausting even when they are good at it, what the real costs are, and the adjustments and conversations that help."
 date: 2026-10-21
-updated: 2026-12-20
+updated: 2027-01-02
 keywords: autism at work, autistic employees, autism workplace adjustments, autism reasonable accommodations, autistic burnout work, autism interviews
 book: late-diagnosed-autistic-workbook
 about: [autism, sensory-overload, masking]
@@ -40,6 +40,8 @@ Uncertainty adds to all of it. Last-minute meeting changes, vague instructions, 
 And masking runs underneath everything. Monitoring your face, rehearsing what to say, suppressing movement you would normally use to regulate. It works, which is why people do it, and it is exhausting. Autistic adults in the [2020 study that defined autistic burnout](https://doi.org/10.1089/aut.2019.0079) described it building from this kind of cumulative load without enough support, and the authors warned about the dangers of teaching autistic people to mask.
 
 > The work might take six hours. Being seen to fit in while doing it takes the rest of the day.
+
+For many people the bill arrives at home, when speech and decisions stop working soon after they walk in. The article on [restraint collapse in autistic adults](/blog/why-you-shut-down-after-work/#restraint-collapse-in-adhd-and-autistic-adults) explains that crash and what helps.
 
 ## Adjustments that help
 

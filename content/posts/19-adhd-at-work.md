@@ -4,7 +4,7 @@ seo_title: "ADHD at work: what helps, and asking for adjustments"
 slug: adhd-at-work
 description: "Why work is where ADHD often costs the most, the adjustments that make a real difference, and how to decide whether to tell your employer."
 date: 2026-10-21
-updated: 2026-12-20
+updated: 2027-01-02
 keywords: adhd at work, adhd workplace accommodations, adhd reasonable adjustments, adhd and jobs, adhd disclosure at work, adult adhd employment
 book: late-diagnosed-adhd-workbook
 about: [adhd, executive-dysfunction]
@@ -56,6 +56,8 @@ Flexibility over when you work, where that is possible. Many people with ADHD ha
 And tools that move things out of your head: shared task lists, calendar reminders, templates for recurring work. The less the job depends on memory, the better ADHD tends to do in it.
 
 If you are not sure which of these to ask for first, the free [executive function checklist](/tools/executive-function-checklist/) maps where everyday tasks are hardest for you and prints as a page you can take into the conversation.
+
+If you hold it together at work and can't move once you are home, that has a name too: [restraint collapse in adults](/blog/why-you-shut-down-after-work/). The article covers the first hour after work and how to make the day cost less.
 
 > The most useful adjustment is usually the one that removes a reliance on remembering.
 

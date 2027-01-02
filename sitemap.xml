@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://jmstruijk.com/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/covers/adhd-tax.jpg</image:loc></image:image>
@@ -141,9 +141,16 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://jmstruijk.com/blog/adhd-alone-time/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://jmstruijk.com/assets/og/post-adhd-alone-time.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/adhd-morning-routine/</loc>
@@ -182,14 +189,14 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/autistic-meltdown/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-autistic-meltdown.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/adhd-burnout/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-adhd-burnout.jpg</image:loc></image:image>
@@ -224,7 +231,7 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/adhd-overstimulation/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-adhd-overstimulation.jpg</image:loc></image:image>
@@ -266,7 +273,7 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/adhd-loneliness/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-adhd-loneliness.jpg</image:loc></image:image>
@@ -322,7 +329,7 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/social-battery/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-social-battery.jpg</image:loc></image:image>
@@ -336,21 +343,21 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/adhd-shutdown/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-adhd-shutdown.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/adhd-and-money-problems/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-adhd-and-money-problems.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/why-you-shut-down-after-work/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-why-you-shut-down-after-work.jpg</image:loc></image:image>
@@ -441,14 +448,14 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/adhd-tax-what-it-costs/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-adhd-tax-what-it-costs.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/why-adhd-brains-overspend/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-why-adhd-brains-overspend.jpg</image:loc></image:image>
@@ -497,7 +504,7 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/autistic-masking-and-what-it-costs/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-autistic-masking-and-what-it-costs.jpg</image:loc></image:image>
@@ -525,7 +532,7 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/rejection-sensitive-dysphoria/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-rejection-sensitive-dysphoria.jpg</image:loc></image:image>
@@ -567,14 +574,14 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/adhd-at-work/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-adhd-at-work.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/autism-at-work/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-autism-at-work.jpg</image:loc></image:image>
@@ -595,7 +602,7 @@
   </url>
   <url>
     <loc>https://jmstruijk.com/blog/adhd-and-relationships/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://jmstruijk.com/assets/og/post-adhd-and-relationships.jpg</image:loc></image:image>

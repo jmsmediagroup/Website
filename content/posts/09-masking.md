@@ -4,7 +4,7 @@ seo_title: "Autism masking in adults: high masking and what it costs"
 slug: autistic-masking-and-what-it-costs
 description: "Autism masking means hiding autistic traits to fit in. What it involves, what high masking means, why it is so exhausting, and how unmasking tends to go."
 date: 2026-10-21
-updated: 2026-12-21
+updated: 2027-01-02
 featured: 5
 keywords: autism masking, autistic masking, masking autism, high masking autism, high masking autistic, unmasking autism, autism masking examples, autistic camouflaging, camouflaging autistic traits questionnaire, masking burnout, adhd masking
 book: late-diagnosed-autistic-workbook
@@ -53,7 +53,7 @@ On top of that, suppressing stimming removes your main regulation tool at exactl
 
 The bill arrives afterwards, which is why it is hard to connect to its cause. You were fine at the event. You were fine on the way home. Then, for me, there are a couple of flat days, and it looks like nothing happened, because from outside nothing did.
 
-Sustained over years, it can lead to [autistic burnout](/blog/autistic-burnout/). Autistic adults in the [first study of burnout](https://doi.org/10.1089/aut.2019.0079) linked recovery to unmasking, and the authors warned of the potential dangers of teaching autistic people to mask. Day to day, it is a large part of why a [social battery](/blog/social-battery/) runs down so fast. A [2021 study of autistic adults](https://doi.org/10.1186/s13229-021-00421-1) found camouflaging was associated with more anxiety and depression, though only to a small extent once autistic traits and age were taken into account. The other drivers of [anxiety in autistic adults](/blog/autistic-anxiety/) include uncertainty and sensory load. The NAS also lists isolation and feeling disconnected from other people.
+Sustained over years, it can lead to [autistic burnout](/blog/autistic-burnout/). Autistic adults in the [first study of burnout](https://doi.org/10.1089/aut.2019.0079) linked recovery to unmasking, and the authors warned of the potential dangers of teaching autistic people to mask. Day to day, it is a large part of why a [social battery](/blog/social-battery/) runs down so fast, and of the crash after work known as [restraint collapse](/blog/why-you-shut-down-after-work/). A [2021 study of autistic adults](https://doi.org/10.1186/s13229-021-00421-1) found camouflaging was associated with more anxiety and depression, though only to a small extent once autistic traits and age were taken into account. The other drivers of [anxiety in autistic adults](/blog/autistic-anxiety/) include uncertainty and sensory load. The NAS also lists isolation and feeling disconnected from other people.
 
 > People liking the mask is not the same as being known, and the gap between those two is where the loneliness lives.
 

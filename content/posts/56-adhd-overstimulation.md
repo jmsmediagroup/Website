@@ -4,7 +4,7 @@ seo_title: "ADHD overstimulation: signs, causes and what helps"
 slug: adhd-overstimulation
 description: "ADHD overstimulation is when noise, people, demands and your own thoughts arrive faster than you can filter them. What it feels like, what research says and what helps."
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2027-01-02
 keywords: adhd overstimulation, adhd and overstimulation, adhd sensory overload, adhd overstimulation symptoms, signs of overstimulation adhd, sensory overload adhd adults, adhd overstimulation meltdown, adhd overstimulation anger, overstimulated and understimulated adhd, what to do when overstimulated adhd
 book: adhd-overthinking-reset
 about: [adhd, sensory-overload, emotional-dysregulation]
@@ -90,7 +90,7 @@ The rule is less: less input, fewer decisions, fewer people asking things of you
 
 Find out which inputs cost you most. The National Autistic Society suggests a sensory diary: triggers, what helps during overload and what helps you recover. The free [sensory checklist](/tools/sensory-checklist/) on this site goes through each sense in turn and prints what you find.
 
-Plan recovery before you need it. If the crash usually comes when you get home, decide in advance what the first half hour looks like. The [after-work decompression planner](/tools/decompression-planner/) is built for that.
+Plan recovery before you need it. If the crash usually comes when you get home ([restraint collapse](/blog/why-you-shut-down-after-work/)), decide in advance what the first half hour looks like. The [after-work decompression planner](/tools/decompression-planner/) is built for that.
 
 Change the environment where you spend the most hours. The [NHS](https://www.nhs.uk/conditions/adhd-adults/) gives a personalised workspace in a quiet area as one example of a reasonable adjustment for ADHD at work.
 

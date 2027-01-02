@@ -4,6 +4,7 @@ seo_title: "Social battery: what it means when it's drained, and how to recharge
 slug: social-battery
 description: "Your social battery is how much contact you can manage before you need time alone. Signs it's low, why autistic and ADHD adults drain faster, and how to recharge."
 date: 2026-12-16
+updated: 2027-01-02
 keywords: social battery, low social battery, social battery drained, my social battery is drained, social hangover, social exhaustion, social fatigue, social battery autism, recharge social battery
 book: autism-masking-reset
 about: [autism, adhd, masking]
@@ -51,7 +52,7 @@ The battery often drains faster with people who don't know you well, because tha
 
 ADHD adults describe a different set of costs. Keeping up with a conversation while your attention keeps moving takes effort. So does holding back the interruptions, remembering names and what someone told you last time, and monitoring yourself for saying too much. [Rejection sensitivity](/blog/rejection-sensitive-dysphoria/) can add a replay afterwards, going back over every sentence.
 
-Plenty of ADHD adults are energised by people at the time and crash later. The battery can feel full right up until it is suddenly empty.
+Plenty of ADHD adults are energised by people at the time and crash later. The battery can feel full right up until it is suddenly empty. There is more on this in [ADHD and needing alone time](/blog/adhd-alone-time/).
 
 If you are [both autistic and ADHD](/blog/audhd-autistic-and-adhd/), you may want people and need to be alone in the same evening, which is a confusing combination until you know it is common.
 

@@ -4,7 +4,7 @@ seo_title: "ADHD and money problems: why they happen and what helps"
 slug: adhd-and-money-problems
 description: "Why ADHD and money problems so often go together: late bills, impulse spending, forgotten subscriptions and debt. Plus the money systems that keep working when you don't."
 date: 2026-12-10
-updated: 2026-12-20
+updated: 2027-01-02
 keywords: adhd and money problems, adhd and money, adhd money management, help managing money with adhd, adhd financial problems, adhd and finances, managing money with adhd, adhd spending
 book: adhd-tax
 about: [adhd, executive-dysfunction]
@@ -67,7 +67,7 @@ Add friction where your spending is worst. Delete saved cards from the shops you
 
 Do one subscription sweep. Go through two or three months of statements once, list every recurring charge, and cancel the same day. The [Subscription Audit](/tools/subscription-audit/) walks you through it.
 
-Keep a budget simple enough to restart. A short weekly check-in, ten minutes at a fixed time, beats a detailed daily system that dies in week three. Include a line for the ADHD tax itself, so one late fee doesn't feel like failure. The free [ADHD Budget Template](/tools/adhd-budget-template/) is built that way, and the [ADHD Budget Planner](/books/adhd-budget-planner/) is an undated paper version.
+Keep a budget simple enough to restart. A short weekly check-in, ten minutes at a fixed time, beats a detailed daily system that dies in week three. Include a line for the ADHD tax itself, so one late fee doesn't feel like failure. The free [ADHD Budget Template](/tools/adhd-budget-template/) is built that way, and the [ADHD Budget Planner](/books/adhd-budget-planner/) is an undated paper version. To see only what is due and what is paid, use the free [online bill tracker](/tools/bill-tracker/).
 
 Get company. Doing money admin on a call with a friend, or while someone sits in the same room, helps many ADHD adults start. That is [body doubling](/blog/adhd-body-doubling/), and it works for bills as well as housework.
 
