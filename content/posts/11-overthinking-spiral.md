@@ -3,7 +3,7 @@ title: "The 2 a.m. spiral: why ADHD overthinking happens at night"
 slug: adhd-overthinking-2am-spiral
 description: "Replaying a conversation from 2014 at two in the morning. Why the ADHD overthinking spiral strikes at night, and what actually interrupts it."
 date: 2026-10-21
-updated: 2026-12-20
+updated: 2027-01-02
 keywords: adhd overthinking, adhd racing thoughts at night, adhd rumination, adhd cant sleep thoughts, adhd intrusive thoughts, adhd revenge bedtime
 book: adhd-overthinking-reset
 about: [adhd, rumination]
@@ -66,7 +66,7 @@ What works for me is giving the loop something else to chew on, at the right dif
 
 It has to be demanding enough to occupy you. Relaxation in bed rarely works for me, because a calm, low-input activity leaves exactly the kind of spare capacity the spiral is using. What works better is something that requires mild, continuous cognitive effort: an audiobook or podcast you have to follow, counting backwards in sevens, naming things in a category, describing a familiar route in detail. Boring enough for sleep, occupying enough to displace the loop.
 
-Writing it down works better than it sounds. Not journaling, and not analysing. Three lines, on paper, by the bed. Something like: worried I was short with Dan, will check tomorrow. The effect is that the thought stops having to be held, because holding it is partly about not wanting to lose it.
+Writing it down works better than it sounds. Not journaling, and not analysing. Three lines, on paper, by the bed. Something like: worried I was short with Dan, will check tomorrow. The effect is that the thought stops having to be held, because holding it is partly about not wanting to lose it. If three lines aren't enough, the free [brain dump template](/tools/brain-dump-template/) prints as a blank sheet.
 
 Getting up helps me when a long stretch has passed with no progress. Sit somewhere else, do something dull and dimly lit, go back when you feel sleepy; the [NHS advice on insomnia](https://www.nhs.uk/conditions/insomnia/) is to go to bed only when you're sleepy. It was slow to pay off for me, and it did pay off.
 

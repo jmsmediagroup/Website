@@ -45,6 +45,14 @@ committed HTML at the repo root, and the repo root is what gets served.
 - `site.css` is inlined into every page. Check its braces balance after editing: an unclosed `@media print {` once hid the
   screen styles of every tool added after it.
 
+## Brain dump tool and Notion page (since 2027-01-02)
+
+- `/tools/brain-dump-template/` (`templates/brain-dump.html`, `assets/brain-dump.js`, `render_brain_dump`): list, sort, three for
+  today, blank or filled print sheet. Data stays in localStorage (`brain-dump`). The page says no study of brain dumps in people
+  with ADHD was found; keep that unless one turns up.
+- `/adhd-notion-templates/` (`NOTION_TEMPLATES` in build.py) shows the five free Notion templates. The matching tool pages link to
+  it by anchor from a "Is there a Notion version?" question. If a template's Notion address changes, change it there.
+
 ## Adding or changing content
 
 - Articles are `content/posts/NN-name.md`; the number prefix sets the running order, the `slug`

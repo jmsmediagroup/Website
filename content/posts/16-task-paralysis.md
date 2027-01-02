@@ -4,7 +4,7 @@ seo_title: "ADHD Paralysis: What It Is, Types of Task Paralysis, and What Helps"
 slug: adhd-task-paralysis
 description: "ADHD paralysis is being stuck, unable to start something you want to do. The types people describe (task, choice, overload), what helps right now, what helps long term, and when to get help."
 date: 2026-10-21
-updated: 2026-12-26
+updated: 2027-01-02
 featured: 4
 keywords: adhd paralysis, what is adhd paralysis, adhd task paralysis, task paralysis adhd, task paralysis, how to get out of adhd paralysis, adhd analysis paralysis, choice paralysis adhd, adhd freeze, adhd overwhelm, adhd paralysis treatment, task paralysis depression, executive dysfunction paralysis
 book: adhd-decision-reset
@@ -72,7 +72,7 @@ What helps most: cutting the options, setting a time limit on deciding, or makin
 
 Sometimes nothing is wrong with any single task. There are just too many of them, or too much input at once: a full inbox, a noisy room, three people asking things, a to-do list that has grown past what you can hold in your head. Everything stops at once. Some people call this mental paralysis or information overload. When it goes as far as not being able to reply, decide or talk, it is closer to an [ADHD shutdown](/blog/adhd-shutdown/).
 
-What helps most: cutting the input before you try to do anything, then picking one thing.
+What helps most: cutting the input before you try to do anything, then picking one thing. If the noise is in your own head, write all of it down first. The free [brain dump template](/tools/brain-dump-template/) helps you sort it afterwards and keep three things for today.
 
 ## How to get out of ADHD paralysis right now
 

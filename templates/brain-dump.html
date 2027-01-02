@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{seo}
+{head}
+<script type="application/ld+json">
+{schema}
+</script>
+</head>
+<body>
+{header}
+<main id="main">
+
+  <article class="calc-page has-sheet">
+
+    <header class="page-header">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/tools/">Tools</a>
+      </nav>
+      <span class="eyebrow">Free tool</span>
+      <h1>Brain dump <em>template</em></h1>
+      <p class="page-lede">
+        Write down everything that is in your head, then sort it into today, later, only a thought, or let it go. Made with ADHD in mind, so today has room for three things. Use it here, or print a blank sheet.
+      </p>
+    </header>
+
+    <ol class="calc-steps">
+      <li><strong>Empty your head.</strong> One thing per line. Spelling and order don't matter.</li>
+      <li><strong>Sort the list.</strong> Most things go to Later. Three at most go to Today.</li>
+      <li><strong>Give today's things a first step and a time.</strong> Then close the page or print it.</li>
+    </ol>
+
+    <p class="calc-privacy">Everything stays in your browser. Nothing you type is sent anywhere.</p>
+
+    <noscript><p class="calc-noscript">This tool needs JavaScript. Without it: take a sheet of paper, write for five minutes, one thing per line. Then circle three things for today and cross out what you can let go.</p></noscript>
+
+    <div class="calc-layout">
+      <form class="calc-form" id="bd-form" novalidate>
+        <fieldset class="calc-cat">
+          <legend>1. Empty your head</legend>
+          <p class="calc-blurb">Tasks, worries, ideas, things to buy, the message you still have to answer. One per line.</p>
+          <textarea class="pl-dump bd-text" id="bd-text" rows="10" aria-label="Everything in your head, one thing per line"></textarea>
+          <div class="sub-actions">
+            <button type="button" id="bd-add">Add to my list</button>
+            <button type="button" id="bd-nudge">Stuck? Ask me something</button>
+            <button type="button" id="bd-timer">Start 5 minutes</button>
+          </div>
+          <p class="bd-nudge" id="bd-nudge-out" role="status"></p>
+          <p class="calc-blurb" id="bd-timer-out"></p>
+        </fieldset>
+        <fieldset class="calc-cat" id="bd-sort">
+          <legend>2. Sort it</legend>
+          <p class="calc-blurb" id="bd-list-empty">Your list shows up here once you add it. You can stop after step 1 if that was enough.</p>
+          <p class="bd-say" id="bd-say" role="status"></p>
+          <ul class="bd-list" id="bd-list"></ul>
+        </fieldset>
+        <fieldset class="calc-cat">
+          <legend>3. Make today's three small</legend>
+          <p class="calc-blurb">For each one: the first small step, and when you will do it.</p>
+          <p class="calc-blurb" id="bd-today-empty">Nothing chosen for today yet.</p>
+          <div id="bd-today"></div>
+        </fieldset>
+        <div class="sub-actions">
+          <button type="button" id="bd-print-blank">Print a blank brain dump sheet</button>
+        </div>
+      </form>
+
+      <aside class="calc-results">
+        <div class="calc-results-inner">
+          <div class="calc-label">Today</div>
+          <p class="calc-empty" id="bd-three-empty">Up to three things. The rest can wait on the list.</p>
+          <ul class="bd-three" id="bd-three"></ul>
+          <p class="ti-meta" id="bd-count"></p>
+          <div class="calc-actions">
+            <button type="button" id="bd-print">Print</button>
+            <button type="button" id="bd-copy">Copy</button>
+            <button type="button" id="bd-reset">Clear</button>
+          </div>
+          <p class="ti-meta" id="bd-copied" role="status"></p>
+        </div>
+      </aside>
+    </div>
+
+    <div class="post-body calc-explainer">
+{explainer}
+    </div>
+
+    {book_cta}
+
+    {author_box}
+
+    <p class="disclaimer">{disclaimer}</p>
+
+    <section class="print-sheet" id="bd-sheet" aria-hidden="true"></section>
+
+  </article>
+
+  <script src="/assets/brain-dump.js" defer></script>
+
+</main>
+
+{footer}
+</body>
+</html>

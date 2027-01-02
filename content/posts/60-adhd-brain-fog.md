@@ -4,7 +4,7 @@ seo_title: "ADHD brain fog: causes, what it feels like and what helps"
 slug: adhd-brain-fog
 description: "ADHD brain fog is the slow, cloudy, can't-think-straight feeling many ADHD adults describe. What it feels like, what research links it to, the other causes a doctor should check, and what helps."
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2027-01-02
 keywords: adhd brain fog, adhd and brain fog, adhd mental fog, adhd brain fog treatment, adhd fog, brain fog adhd inattentive, adhd foggy mind, adhd brain fog symptoms, sluggish cognitive tempo, cognitive disengagement syndrome
 book: adhd-burnout-recovery
 about: [adhd, executive-dysfunction]
@@ -113,7 +113,7 @@ Look after sleep first. The NHS advice for ADHD includes a regular bedtime, a qu
 
 Eat regular meals and move. The NHS suggests regular mealtimes for ADHD, and says exercise helps reduce anxiety and depression. Fog and [forgetting to eat](/blog/adhd-meal-paralysis-forgetting-to-eat/) can arrive together.
 
-Get thoughts out of your head and onto paper. The brain dump in the [ADHD planner](/tools/adhd-planner/) is there for that.
+Get thoughts out of your head and onto paper. The free [brain dump template](/tools/brain-dump-template/) is made for that, on screen or as a printed sheet.
 
 Match the task to the fog. If your fog has a daily rhythm, put work that needs real thinking in your clearest hours and keep routine jobs for the foggy ones.
 

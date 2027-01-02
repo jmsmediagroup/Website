@@ -45,6 +45,8 @@ All free, with no sign-up, and computed entirely in the reader's browser.
 - [ADHD Meal Planner](https://jmstruijk.com/tools/adhd-meal-planner/): A short list of meals the reader already eats, a week that reuses them on a rotation with an optional backup meal and cook-once-eat-twice nights, and a grocery list made from the week. Printable.
 - [Sensory Checklist for Adults](https://jmstruijk.com/tools/sensory-checklist/): A self-reflection checklist across sound, light, touch, smell, taste, movement and balance, and body signals, each item marked bothers me, I seek it, hardly notice or fine, with a printable summary of over- and under-responsive patterns. Not a diagnostic test; sensory processing disorder is not a DSM-5 diagnosis.
 - [What Can I Eat Right Now?](https://jmstruijk.com/tools/what-can-i-eat/): For ADHD meal paralysis. One easy food at a time, by how much the reader can manage, starting with their own five foods. No nutrition claims.
+- [Brain Dump Template](https://jmstruijk.com/tools/brain-dump-template/): Empty your head one thing per line, sort into today, later, only a thought or let it go, and give up to three things a first step and a time. Prints filled in or as a blank sheet.
+- [ADHD Notion templates](https://jmstruijk.com/adhd-notion-templates/): Five free one-page Notion templates for adults with ADHD: planner, budget, cleaning checklist, meal planner and dopamine menu.
 - [AuDHD Routine Planner](https://jmstruijk.com/tools/audhd-routine-planner/): For adults who are autistic and ADHD. A fixed frame for each part of the day with up to three options inside it. Printable.
 - [All tools](https://jmstruijk.com/tools/)
 

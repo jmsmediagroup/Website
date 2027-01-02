@@ -45,6 +45,8 @@ All free, with no sign-up, and computed entirely in the reader's browser.
 - [ADHD Meal Planner](https://jmstruijk.com/tools/adhd-meal-planner/): A short list of meals the reader already eats, a week that reuses them on a rotation with an optional backup meal and cook-once-eat-twice nights, and a grocery list made from the week. Printable.
 - [Sensory Checklist for Adults](https://jmstruijk.com/tools/sensory-checklist/): A self-reflection checklist across sound, light, touch, smell, taste, movement and balance, and body signals, each item marked bothers me, I seek it, hardly notice or fine, with a printable summary of over- and under-responsive patterns. Not a diagnostic test; sensory processing disorder is not a DSM-5 diagnosis.
 - [What Can I Eat Right Now?](https://jmstruijk.com/tools/what-can-i-eat/): For ADHD meal paralysis. One easy food at a time, by how much the reader can manage, starting with their own five foods. No nutrition claims.
+- [Brain Dump Template](https://jmstruijk.com/tools/brain-dump-template/): Empty your head one thing per line, sort into today, later, only a thought or let it go, and give up to three things a first step and a time. Prints filled in or as a blank sheet.
+- [ADHD Notion templates](https://jmstruijk.com/adhd-notion-templates/): Five free one-page Notion templates for adults with ADHD: planner, budget, cleaning checklist, meal planner and dopamine menu.
 - [AuDHD Routine Planner](https://jmstruijk.com/tools/audhd-routine-planner/): For adults who are autistic and ADHD. A fixed frame for each part of the day with up to three options inside it. Printable.
 - [All tools](https://jmstruijk.com/tools/)
 
@@ -403,6 +405,10 @@ Once a week, for about ten minutes, is a rhythm a lot of people with ADHD can ac
 
 There is no standard figure, because it depends on your own pattern. The [ADHD Tax Calculator](https://jmstruijk.com/tools/adhd-tax-calculator/) adds up what late fees, forgotten subscriptions and replacements actually cost you, which gives a realistic starting number.
 
+### Is there a Notion version?
+
+Yes. There is a free [ADHD budget template for Notion](https://jmstruijk.com/adhd-notion-templates/#budget), a single page you can duplicate into your own workspace.
+
 ### Is my information stored or sent anywhere?
 
 No. The online tool runs entirely in your browser and keeps your figures only on this device, if your browser allows it, so you can come back to them. The Clear button removes them. The spreadsheet lives wherever you save it.
@@ -683,6 +689,10 @@ Yes. Pick your rooms, then press Print checklist for the full room-by-room list 
 
 Switch to the minimum version until the week gets easier, then go back to the full schedule. There is no backlog to work through, because each week starts fresh.
 
+### Is there a Notion version?
+
+Yes. There is a free [ADHD cleaning checklist for Notion](https://jmstruijk.com/adhd-notion-templates/#cleaning), a single page you can duplicate into your own workspace.
+
 ### Is anything I enter stored or sent anywhere?
 
 No. The page runs entirely in your browser. Your rooms, days and ticks are kept only on this device, if your browser allows it, and the Clear button removes them.
@@ -736,6 +746,10 @@ Plenty of households already do. If you want more variety, swap one meal at a ti
 ### What if I forget to eat altogether?
 
 A plan only helps if something tells you it is time to eat, so pair it with an alarm at a fixed meal time. The [meal paralysis article](https://jmstruijk.com/blog/adhd-meal-paralysis-forgetting-to-eat/) covers forgetting to eat and what makes it easier.
+
+### Is there a Notion version?
+
+Yes. There is a free [ADHD meal planner for Notion](https://jmstruijk.com/adhd-notion-templates/#meal), a single page you can duplicate into your own workspace.
 
 ### Is anything I enter stored or sent anywhere?
 
@@ -4233,7 +4247,7 @@ Look after sleep first. The NHS advice for ADHD includes a regular bedtime, a qu
 
 Eat regular meals and move. The NHS suggests regular mealtimes for ADHD, and says exercise helps reduce anxiety and depression. Fog and [forgetting to eat](https://jmstruijk.com/blog/adhd-meal-paralysis-forgetting-to-eat/) can arrive together.
 
-Get thoughts out of your head and onto paper. The brain dump in the [ADHD planner](https://jmstruijk.com/tools/adhd-planner/) is there for that.
+Get thoughts out of your head and onto paper. The free [brain dump template](https://jmstruijk.com/tools/brain-dump-template/) is made for that, on screen or as a printed sheet.
 
 Match the task to the fog. If your fog has a daily rhythm, put work that needs real thinking in your clearest hours and keep routine jobs for the foggy ones.
 
@@ -8944,7 +8958,7 @@ What works for me is giving the loop something else to chew on, at the right dif
 
 It has to be demanding enough to occupy you. Relaxation in bed rarely works for me, because a calm, low-input activity leaves exactly the kind of spare capacity the spiral is using. What works better is something that requires mild, continuous cognitive effort: an audiobook or podcast you have to follow, counting backwards in sevens, naming things in a category, describing a familiar route in detail. Boring enough for sleep, occupying enough to displace the loop.
 
-Writing it down works better than it sounds. Not journaling, and not analysing. Three lines, on paper, by the bed. Something like: worried I was short with Dan, will check tomorrow. The effect is that the thought stops having to be held, because holding it is partly about not wanting to lose it.
+Writing it down works better than it sounds. Not journaling, and not analysing. Three lines, on paper, by the bed. Something like: worried I was short with Dan, will check tomorrow. The effect is that the thought stops having to be held, because holding it is partly about not wanting to lose it. If three lines aren't enough, the free [brain dump template](https://jmstruijk.com/tools/brain-dump-template/) prints as a blank sheet.
 
 Getting up helps me when a long stretch has passed with no progress. Sit somewhere else, do something dull and dimly lit, go back when you feel sleepy; the [NHS advice on insomnia](https://www.nhs.uk/conditions/insomnia/) is to go to bed only when you're sleepy. It was slow to pay off for me, and it did pay off.
 
@@ -9470,7 +9484,7 @@ What helps most: cutting the options, setting a time limit on deciding, or makin
 
 Sometimes nothing is wrong with any single task. There are just too many of them, or too much input at once: a full inbox, a noisy room, three people asking things, a to-do list that has grown past what you can hold in your head. Everything stops at once. Some people call this mental paralysis or information overload. When it goes as far as not being able to reply, decide or talk, it is closer to an [ADHD shutdown](https://jmstruijk.com/blog/adhd-shutdown/).
 
-What helps most: cutting the input before you try to do anything, then picking one thing.
+What helps most: cutting the input before you try to do anything, then picking one thing. If the noise is in your own head, write all of it down first. The free [brain dump template](https://jmstruijk.com/tools/brain-dump-template/) helps you sort it afterwards and keep three things for today.
 
 ### How to get out of ADHD paralysis right now
 
@@ -10352,6 +10366,8 @@ Avoid starting absorbing tasks late. No new projects, no games with no natural s
 
 Give the racing mind something to hold. An audiobook or podcast on a sleep timer, or a mildly engaging mental task, occupies the loop without being stimulating enough to keep you awake.
 
+Write tomorrow down. In a small [sleep lab study](https://doi.org/10.1037/xge0000374) of healthy young adults, five minutes of writing a to-do list at bedtime went with falling asleep faster than writing about what was already done. It wasn't tested in ADHD, but it costs five minutes. The free [brain dump template](https://jmstruijk.com/tools/brain-dump-template/) prints as a blank sheet for the bedside.
+
 Keep the phone across the room. The NHS advises against using devices like smartphones right before bed, and the friction of getting up is often enough to break the automatic reach.
 
 And if you take stimulant medication, talk to your prescriber about timing and sleep rather than adjusting it yourself. The NHS lists not being able to sleep among the common side effects of [methylphenidate](https://www.nhs.uk/medicines/methylphenidate-adults/side-effects-of-methylphenidate-for-adults/).
@@ -10364,6 +10380,7 @@ If you snore heavily, make gasping or choking noises in your sleep, or are very 
 
 - [Van Veen MM, Kooij JJS, Boonstra AM, Gordijn MCM, Van Someren EJW. Delayed Circadian Rhythm in Adults with Attention-Deficit/Hyperactivity Disorder and Chronic Sleep-Onset Insomnia. Biological Psychiatry, 2010](https://doi.org/10.1016/j.biopsych.2009.12.032).
 - [Kroese FM, De Ridder DTD, Evers C, Adriaanse MA. Bedtime procrastination: introducing a new area of procrastination. Frontiers in Psychology, 2014](https://doi.org/10.3389/fpsyg.2014.00611).
+- [Scullin MK, Krueger ML, Ballard HK, Pruett N, Bliwise DL. The effects of bedtime writing on difficulty falling asleep: a polysomnographic study comparing to-do lists and completed activity lists. Journal of Experimental Psychology: General, 2018](https://doi.org/10.1037/xge0000374).
 - [Insomnia](https://www.nhs.uk/conditions/insomnia/), NHS.
 - [Sleep apnoea](https://www.nhs.uk/conditions/sleep-apnoea/), NHS.
 - [Side effects of methylphenidate for adults](https://www.nhs.uk/medicines/methylphenidate-adults/side-effects-of-methylphenidate-for-adults/), NHS.

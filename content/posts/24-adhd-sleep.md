@@ -3,7 +3,7 @@ title: "ADHD and sleep: why bedtime keeps sliding later"
 slug: adhd-and-sleep
 description: "Why so many ADHD adults feel most awake at night, how a racing mind and revenge bedtime procrastination keep sleep late, and what actually helps."
 date: 2026-10-21
-updated: 2026-12-20
+updated: 2027-01-02
 keywords: adhd sleep, adhd insomnia, adhd cant sleep, adhd night owl, adhd sleep problems adults, revenge bedtime procrastination adhd
 book: late-diagnosed-adhd-workbook
 about: [adhd]
@@ -62,6 +62,8 @@ Avoid starting absorbing tasks late. No new projects, no games with no natural s
 
 Give the racing mind something to hold. An audiobook or podcast on a sleep timer, or a mildly engaging mental task, occupies the loop without being stimulating enough to keep you awake.
 
+Write tomorrow down. In a small [sleep lab study](https://doi.org/10.1037/xge0000374) of healthy young adults, five minutes of writing a to-do list at bedtime went with falling asleep faster than writing about what was already done. It wasn't tested in ADHD, but it costs five minutes. The free [brain dump template](/tools/brain-dump-template/) prints as a blank sheet for the bedside.
+
 Keep the phone across the room. The NHS advises against using devices like smartphones right before bed, and the friction of getting up is often enough to break the automatic reach.
 
 And if you take stimulant medication, talk to your prescriber about timing and sleep rather than adjusting it yourself. The NHS lists not being able to sleep among the common side effects of [methylphenidate](https://www.nhs.uk/medicines/methylphenidate-adults/side-effects-of-methylphenidate-for-adults/).
@@ -74,6 +76,7 @@ If you snore heavily, make gasping or choking noises in your sleep, or are very 
 
 - [Van Veen MM, Kooij JJS, Boonstra AM, Gordijn MCM, Van Someren EJW. Delayed Circadian Rhythm in Adults with Attention-Deficit/Hyperactivity Disorder and Chronic Sleep-Onset Insomnia. Biological Psychiatry, 2010](https://doi.org/10.1016/j.biopsych.2009.12.032).
 - [Kroese FM, De Ridder DTD, Evers C, Adriaanse MA. Bedtime procrastination: introducing a new area of procrastination. Frontiers in Psychology, 2014](https://doi.org/10.3389/fpsyg.2014.00611).
+- [Scullin MK, Krueger ML, Ballard HK, Pruett N, Bliwise DL. The effects of bedtime writing on difficulty falling asleep: a polysomnographic study comparing to-do lists and completed activity lists. Journal of Experimental Psychology: General, 2018](https://doi.org/10.1037/xge0000374).
 - [Insomnia](https://www.nhs.uk/conditions/insomnia/), NHS.
 - [Sleep apnoea](https://www.nhs.uk/conditions/sleep-apnoea/), NHS.
 - [Side effects of methylphenidate for adults](https://www.nhs.uk/medicines/methylphenidate-adults/side-effects-of-methylphenidate-for-adults/), NHS.

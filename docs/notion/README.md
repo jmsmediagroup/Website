@@ -21,3 +21,7 @@ Five free templates in the J.M. Struijk Notion workspace, published to the web o
   Notion emails on approval; it publishes no review time. Texts are in `listings.py`, pictures in `images/`.
 - The workspace address changed from ossified-gong-078 to jmstruijk.notion.site on 2026-12-31.
 - Biweekly budget and debt payoff were left out: Notion handles the sums badly.
+
+## On the site (2027-01-02)
+
+All five templates are shown at https://jmstruijk.com/adhd-notion-templates/ (`NOTION_TEMPLATES` in `build.py`, pictures in `assets/images/notion/`). When a template is added, renamed or moved in Notion, update that list too.

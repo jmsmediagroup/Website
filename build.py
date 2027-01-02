@@ -1780,6 +1780,10 @@ Once a week, for about ten minutes, is a rhythm a lot of people with ADHD can ac
 
 There is no standard figure, because it depends on your own pattern. The [ADHD Tax Calculator](/tools/adhd-tax-calculator/) adds up what late fees, forgotten subscriptions and replacements actually cost you, which gives a realistic starting number.
 
+### Is there a Notion version?
+
+Yes. There is a free [ADHD budget template for Notion](/adhd-notion-templates/#budget), a single page you can duplicate into your own workspace.
+
 ### Is my information stored or sent anywhere?
 
 No. The online tool runs entirely in your browser and keeps your figures only on this device, if your browser allows it, so you can come back to them. The Clear button removes them. The spreadsheet lives wherever you save it."""
@@ -2194,6 +2198,10 @@ Yes. Pick your rooms, then press Print checklist for the full room-by-room list 
 
 Switch to the minimum version until the week gets easier, then go back to the full schedule. There is no backlog to work through, because each week starts fresh.
 
+### Is there a Notion version?
+
+Yes. There is a free [ADHD cleaning checklist for Notion](/adhd-notion-templates/#cleaning), a single page you can duplicate into your own workspace.
+
 ### Is anything I enter stored or sent anywhere?
 
 No. The page runs entirely in your browser. Your rooms, days and ticks are kept only on this device, if your browser allows it, and the Clear button removes them."""
@@ -2404,6 +2412,10 @@ Plenty of households already do. If you want more variety, swap one meal at a ti
 
 A plan only helps if something tells you it is time to eat, so pair it with an alarm at a fixed meal time. The [meal paralysis article](/blog/adhd-meal-paralysis-forgetting-to-eat/) covers forgetting to eat and what makes it easier.
 
+### Is there a Notion version?
+
+Yes. There is a free [ADHD meal planner for Notion](/adhd-notion-templates/#meal), a single page you can duplicate into your own workspace.
+
 ### Is anything I enter stored or sent anywhere?
 
 No. The planner runs entirely in your browser. Your meals and your week are kept only on this device, if your browser allows it, and the Clear button removes them."""
@@ -2509,6 +2521,225 @@ def render_what_can_i_eat(by_book):
                      EAT_PATH, og_image("tool", "what-can-i-eat")),
         schema=schema(graph), explainer=autolink_glossary(body),
         book_cta=book_cta(by_book["adhd-eating-reset"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
+
+
+DUMP_PATH = "/tools/brain-dump-template/"
+
+DUMP_EXPLAINER = """## What is a brain dump?
+
+A brain dump is writing down everything that is on your mind, in any order, without deciding anything about it yet. Tasks, worries, ideas and things to buy all go on the same list. Sorting comes afterwards, as a separate step.
+
+Keeping those two steps apart matters with ADHD. If you judge each thought as it comes up, you end up planning the first one and forgetting the other nine.
+
+## Does a brain dump help with ADHD?
+
+There seems to be no study of brain dumps in people with ADHD. Three findings from nearby research suggest why many people find them useful.
+
+Holding things in your head is harder with ADHD. A [2013 review of 38 studies](https://doi.org/10.1037/a0032371) found that adults with ADHD did worse on working memory tasks than adults without it, by a moderate amount on average. A list on paper doesn't rely on working memory.
+
+Unfinished things interrupt you. In a [series of experiments from 2011](https://doi.org/10.1037/a0024192), unfinished goals caused intrusive thoughts while people were trying to read. Making a specific plan for those goals took the effect away. That is why step 3 asks for a first step and a time.
+
+It may help at bedtime. In a [2018 sleep lab study](https://doi.org/10.1037/xge0000374) of 57 healthy young adults, people who spent five minutes writing down what they had to do in the next few days fell asleep faster than people who wrote about what they had already done. The more specific the list, the faster they fell asleep. They weren't people with ADHD or insomnia, so take it as a cheap thing to try.
+
+## How to do a brain dump
+
+1. Set five minutes. A short limit makes it easier to begin, and you can always go on.
+2. Write one thing per line, as it comes. "Mum's birthday" and "the noise the car makes" are both fine.
+3. When you run dry, use the button that asks you something. It goes through the usual hiding places: messages, dates, things by the door, things you are waiting for.
+4. Stop and sort. Ask of each line whether it has to happen today. If it doesn't, it goes to Later.
+5. Choose three things at most for today, and write down the first small step and when you will do it.
+
+Sorting too much effort right now? Stop after the writing. The list will still be here when you come back on this device.
+
+## Brain dump example
+
+| What came out | Where it goes | First step, and when |
+| --- | --- | --- |
+| Dentist, been putting it off | Today | Find the number, 10:00 |
+| Reply to Sam | Today | Two lines, on the bus |
+| Electricity bill | Today | Open the letter, after lunch |
+| New curtains for the bedroom | Later | |
+| Learn Italian | Later | |
+| Did I sound rude on Tuesday? | Only a thought | |
+| Sort ten years of photos | Let it go | |
+
+## When to do one
+
+- Before bed, when your head starts up as soon as the light goes off. The article on [overthinking at night](/blog/adhd-overthinking-2am-spiral/) has more for that hour.
+- When everything feels urgent and you can't start anything. [ADHD task paralysis](/blog/adhd-task-paralysis/) explains that stuck feeling.
+- At the end of the working day, so that work stays on the paper.
+- Once a week, together with a look at the week ahead. The [ADHD planner](/tools/adhd-planner/) has a page for that.
+
+## Printing a blank sheet
+
+Press Print a blank brain dump sheet for a one-page template with lines for everything in your head, three places for today, and room for later and for thoughts. It fits A4 and US Letter. To keep it as a PDF, choose Save as PDF in the print window.
+
+## When writing it down isn't enough
+
+A list helps with things you can act on or put away. If the same worry comes back every night however often you write it down, or your thoughts frighten you, talk to a doctor. If you are thinking about harming yourself, call or text 988 in the US, call Samaritans free on 116 123 in the UK and Ireland, or see the [crisis lines for other countries](/resources/#crisis).
+
+## Sources
+
+- [Alderson RM, Kasper LJ, Hudec KL, Patros CHG. Attention-deficit/hyperactivity disorder (ADHD) and working memory in adults: a meta-analytic review. Neuropsychology, 2013](https://doi.org/10.1037/a0032371).
+- [Masicampo EJ, Baumeister RF. Consider it done! Plan making can eliminate the cognitive effects of unfulfilled goals. Journal of Personality and Social Psychology, 2011](https://doi.org/10.1037/a0024192).
+- [Scullin MK, Krueger ML, Ballard HK, Pruett N, Bliwise DL. The effects of bedtime writing on difficulty falling asleep: a polysomnographic study comparing to-do lists and completed activity lists. Journal of Experimental Psychology: General, 2018](https://doi.org/10.1037/xge0000374).
+
+## Common questions
+
+### What should I write in a brain dump?
+
+Anything that is taking up room: tasks, appointments, messages to answer, worries, ideas, things to buy, things you are waiting for. If you catch yourself deciding whether something belongs on the list, write it down and carry on.
+
+### How long should a brain dump take?
+
+Five minutes is enough to begin with. Some people go on for fifteen. Stop when the same things start coming round again.
+
+### How often should I do a brain dump?
+
+Whenever your head is full. Some people do a short one every evening, others once a week. Missing one doesn't matter, because each one starts from an empty page.
+
+### What is the difference between a brain dump and a to-do list?
+
+A to-do list holds things you plan to do. A brain dump holds everything, including worries and ideas you will never act on. The to-do list comes out of it after sorting, and here it has three things on it.
+
+### What do I do with the list afterwards?
+
+Keep Today where you can see it, and look through Later once a week. Cross out whatever has sorted itself out. Thoughts can stay on the paper, since there is nothing to do about them.
+
+### Is this brain dump template free, and is anything sent anywhere?
+
+It is free, with no sign-up. What you write is kept in your own browser on this device and isn't sent anywhere. Clear removes it."""
+
+
+def render_brain_dump(by_book):
+    url = SITE + DUMP_PATH
+    body, _, _, faq = render_markdown(DUMP_EXPLAINER)
+    graph = [
+        tool_app(url, "Brain Dump Template",
+                 "A free brain dump template for ADHD: write down everything in your head, sort it into today, later, only "
+                 "a thought or let it go, and give up to three things a first step and a time. Prints filled in or blank.",
+                 ["adhd", "executive-dysfunction"]),
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("Brain Dump Template", DUMP_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "brain-dump.html",
+        nav="/tools/",
+        seo=seo_head("Free ADHD Brain Dump Template (Online and Printable)",
+                     "A free brain dump template that works with ADHD: empty your head, sort it into today, later or let it "
+                     "go, and keep three things for today. Online or as a blank printable sheet. No sign-up.",
+                     DUMP_PATH, og_image("tool", "brain-dump-template")),
+        schema=schema(graph), explainer=autolink_glossary(body),
+        book_cta=book_cta(by_book["adhd-overthinking-reset"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
+
+
+# Free Notion templates, published from the J.M. Struijk workspace (docs/notion/README.md).
+NOTION_PATH = "/adhd-notion-templates/"
+NOTION_TEMPLATES = [
+    ("planner", "ADHD planner for Notion", "ADHD-Planner-44799721246f800db37bd68a54087b0f",
+     "For days that disappear. Three things that matter today, one line for what you are doing right now, the day hour by "
+     "hour, and a brain dump for everything else.",
+     ["A daily page with hours from 7:00 to 22:00", "A weekly page with three things and your fixed appointments",
+      "A ten-minute weekly reset"], "/tools/adhd-planner/", "online ADHD planner"),
+    ("budget", "ADHD budget template for Notion", "ADHD-Budget-Template-44799721246f80b58086fe6e38de3fd9",
+     "For money that leaves without saying where it went. List your bills, give three flexible categories a figure, and "
+     "check one number a week.",
+     ["Bills with amount, due day and autopay", "A money map that works out your weekly money",
+      "Weekly check-ins, numbered so you can skip one", "A log for the ADHD tax"],
+     "/tools/adhd-budget-template/", "budget template for Excel and Google Sheets"),
+    ("cleaning", "ADHD cleaning checklist for Notion", "ADHD-Cleaning-Checklist-44799721246f80f7b628fdb7d6edf337",
+     "For rooms you can't start on. Every job has a room, a number of minutes and a first step small enough to begin "
+     "without thinking.",
+     ["A table of jobs by room and how often", "Each job split into small steps", "A short list for bad weeks"],
+     "/tools/adhd-cleaning-checklist/", "online cleaning checklist and schedule"),
+    ("meal", "ADHD meal planner for Notion", "ADHD-Meal-Planner-44799721246f80e8a911d894ca3f8285",
+     "For the same question every evening. Start from five or six meals you already eat and let them fill the week.",
+     ["Default meals with what to buy for each", "A week on a rotation, plus a backup meal", "One grocery list to tick off"],
+     "/tools/adhd-meal-planner/", "online meal planner"),
+    ("dopamine", "Dopamine menu for Notion", "Dopamine-Menu-Template-44799721246f80469540feacc9fd49c2",
+     "For when you are bored or stuck and about to scroll for an hour. Things you enjoy, set out like a restaurant menu, "
+     "ready to pick from.",
+     ["A board with five courses, from starters to specials", "Lists of ideas for each course"],
+     "/tools/dopamine-menu/", "dopamine menu builder"),
+]
+
+NOTION_EXPLAINER = """## Which one should I start with?
+
+Start with whatever went wrong this week. If it was a late bill, take the budget. If it was dinner, take the meal planner. If you can't tell, take the planner, because it has the brain dump in it.
+
+One is enough. Setting up five pages in one evening is fun, and then you have five pages to keep up.
+
+## Why these are single pages
+
+Many Notion templates for ADHD are complete systems: dashboards, linked databases, habit trackers, a page for every part of your life. They look good, and setting one up can take a whole weekend of [hyperfocus](/blog/hyperfocus-vs-hyperfixation-vs-special-interest/). Then a busy week comes and the system needs more looking after than you have to give.
+
+These do less. Each has one job, and nothing breaks if you don't open it for two weeks. The weeks are numbered or reusable, so there is no row of empty dates waiting for you.
+
+## When Notion isn't the right place
+
+Notion is good if you already have it open all day. If you don't, a template there is one more thing to remember. All five also exist as free tools on this site that work in your browser with no account, and most of them print. The links are under each template.
+
+Paper works too. The [brain dump template](/tools/brain-dump-template/) and the [ADHD planner](/tools/adhd-planner/) both print as blank sheets you can keep on your desk.
+
+## Common questions
+
+### Are these ADHD Notion templates free?
+
+Yes, all five, with no email address needed. You do need a Notion account to make your own copy.
+
+### How do I copy a template into my Notion?
+
+Open the template, choose Duplicate at the top of the page and pick the workspace it should go to. Your copy is separate from the original, so you can change or delete anything in it.
+
+### Can other people see what I write in my copy?
+
+Your copy lives in your own Notion workspace. People can see it only if you share it or your workspace with them. I can't see it.
+
+### Can I use them on my phone?
+
+They open in the Notion app once you have duplicated them. Wide tables, such as the cleaning jobs and the bills, are easier to set up on a computer first.
+
+### Is Notion good for ADHD?
+
+It depends on the person. Everything is in one place and you can search it, which helps if you lose paper. It is also easy to spend more time building than using it. Try one page for two weeks before you add a second.
+
+### Can I share these templates?
+
+Yes. Please share this page rather than your own copy, so people get the clean version."""
+
+
+def render_notion_templates(by_book):
+    url = SITE + NOTION_PATH
+    body, _, _, faq = render_markdown(NOTION_EXPLAINER)
+    cards = []
+    for i, (key, name, link, blurb, points, tool, tool_name) in enumerate(NOTION_TEMPLATES):
+        cards.append(
+            '<section class="nt-card" id="%s"><img src="/assets/images/notion/%s.webp" width="1100" height="687" alt="%s"%s>'
+            '<div class="nt-body"><h2>%s</h2><p>%s</p><ul>%s</ul><div class="nt-actions">'
+            '<a class="btn" href="https://jmstruijk.notion.site/%s" target="_blank" rel="noopener">Open the template in Notion</a>'
+            '<a class="textlink" href="%s">No Notion? Use the %s</a></div></div></section>'
+            % (key, key, esc("Screenshot of the " + name), "" if i == 0 else ' loading="lazy"', esc(name), esc(blurb),
+               "".join("<li>%s</li>" % esc(p) for p in points), link, tool, esc(tool_name)))
+    graph = [
+        {"@type": "CollectionPage", "@id": url, "url": url, "name": "Free ADHD Notion templates",
+         "isPartOf": {"@id": WEBSITE_ID}, "inLanguage": "en-US", "about": about_nodes(["adhd"]),
+         "mainEntity": {"@type": "ItemList", "numberOfItems": len(NOTION_TEMPLATES),
+                        "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": x[1],
+                                             "url": url + "#" + x[0]} for i, x in enumerate(NOTION_TEMPLATES)]}},
+        person_node(),
+        breadcrumbs((AUTHOR, "/"), ("Tools", "/tools/"), ("ADHD Notion templates", NOTION_PATH)),
+        faq_node(url, faq),
+    ]
+    return render(
+        "notion-templates.html",
+        nav="/tools/",
+        seo=seo_head("5 Free ADHD Notion Templates (No Sign-Up)",
+                     "Five free Notion templates for ADHD adults: planner, budget, cleaning checklist, meal planner and "
+                     "dopamine menu. One simple page each, nothing to set up first. Duplicate and use.",
+                     NOTION_PATH),
+        schema=schema(graph), cards="\n".join(cards), explainer=autolink_glossary(body),
+        book_cta=book_cta(by_book["late-diagnosed-adhd-workbook"]), author_box=AUTHOR_BOX, disclaimer=DISCLAIMER_HTML)
 
 
 AUDHD_PATH = "/tools/audhd-routine-planner/"
@@ -2870,6 +3101,10 @@ Because you will do them anyway, and listing them as desserts with a limit is mo
 
 The name is a figure of speech. There appears to be no test of whether the menu changes dopamine levels. What it does is remove a decision at a moment when decisions are hard.
 
+### Is there a Notion version?
+
+Yes. There is a free [dopamine menu for Notion](/adhd-notion-templates/#dopamine), a single page you can duplicate into your own workspace.
+
 ### Is anything I enter stored or sent anywhere?
 
 No. The builder runs entirely in your browser. Your menu is kept only on this device, if your browser allows it, and the Clear button removes it."""
@@ -3135,6 +3370,10 @@ Time blocking means giving a task a particular hour of the day instead of keepin
 
 No. It is a planning aid, not a test or a diagnosis. If you think you might have ADHD, [how to get an adult ADHD assessment](/blog/adult-adhd-autism-assessment/) explains the process.
 
+### Is there a Notion version?
+
+Yes. There is a free [ADHD planner for Notion](/adhd-notion-templates/#planner), a single page you can duplicate into your own workspace.
+
 ### Is anything I enter stored or sent anywhere?
 
 No. The planner runs entirely in your browser. Your plan is kept only on this device, if your browser allows it, and the Clear button removes it."""
@@ -3197,7 +3436,7 @@ Step 4 is what psychologists call an implementation intention, an if-then plan: 
 
 The after-note is easy to skip, but it is the part that adds up over time. After a few worksheets you can usually see a pattern: the tasks that stall are mostly the unclear ones, or the ones with a phone call in them, or the ones you try to start at four in the afternoon. That tells you which fix to reach for first next time. Print a few blank copies and keep them where the stuck tasks tend to live.
 
-For planning a whole day around the tasks you do start, the free [ADHD planner](/tools/adhd-planner/) has a top three, the day hour by hour, and a brain dump for everything else.
+If the trouble is too many tasks at once, empty your head into the [brain dump template](/tools/brain-dump-template/) first. For planning a whole day around the tasks you do start, the free [ADHD planner](/tools/adhd-planner/) has a top three, the day hour by hour, and a brain dump for everything else.
 
 ## When to get help
 
@@ -3974,6 +4213,9 @@ TOOLS = [
     (PLANNER_PATH, "ADHD Planner",
      "A daily and weekly planner with few boxes: a top three, a doing-now line, the day hour by hour with the "
      "time left on screen, and a brain dump. Prints as daily and weekly sheets.", "Interactive and printable"),
+    (DUMP_PATH, "Brain Dump Template",
+     "Write down everything in your head, then sort it into today, later, only a thought or let it go. Room for three "
+     "things today. Prints filled in or blank.", "Interactive and printable"),
     (AUDHD_PATH, "AuDHD Routine Planner",
      "A fixed frame for each part of the day, with up to three options inside it, for when routine calms you and "
      "bores you. Prints on one page.", "Interactive and printable"),
@@ -4001,6 +4243,9 @@ TOOLS = [
     (EF_PATH, "Executive Function Checklist for Adults",
      "Mark where everyday tasks are often hard, from starting and planning to time and switching, and note "
      "what helps. Prints as a map to take to a clinician. Not a test.", "Interactive and printable"),
+    (NOTION_PATH, "ADHD Notion templates",
+     "Five free one-page templates for Notion: a planner, a budget, a cleaning checklist, a meal planner and a dopamine "
+     "menu.", "For Notion"),
     ("/adhd-tax-worksheets/", "The ADHD Tax printable worksheets",
      "Six printable worksheets from the book: the ADHD Tax Calculator, a trigger map, a subscription sweep, bills "
      "and payment days, a 3-bucket calculator and a restart page.", "Printable PDF"),
@@ -4631,6 +4876,7 @@ def render_og_images(posts, books, topics, force):
                  "late-diagnosed-autistic-workbook"))
     jobs.append(("tool", "body-doubling", "The Body Doubling Timer", "Free tool", "late-diagnosed-adhd-workbook"))
     jobs.append(("tool", "what-can-i-eat", "What Can I Eat Right Now?", "Free tool", "adhd-eating-reset"))
+    jobs.append(("tool", "brain-dump-template", "The Brain Dump Template", "Free tool", "adhd-overthinking-reset"))
     jobs.append(("tool", "audhd-routine-planner", "The AuDHD Routine Planner", "Free tool", "late-diagnosed-audhd-workbook"))
     jobs.append(("page", "about", "J.M. Struijk", "About the author", "late-diagnosed-adhd-workbook"))
     jobs.append(("page", "toolkit", "The free toolkit", "Free printable tools", "adhd-burnout-recovery"))
@@ -4741,7 +4987,7 @@ def main():
                    ER_PATH: "Emotional Regulation Worksheet", EF_PATH: "Executive Function Checklist for Adults",
                    DECOMP_PATH: "After-Work Decompression Planner", BURNOUT_PATH: "Autistic Burnout Recovery Planner",
                    CARDS_PATH: "Nonverbal Communication Cards", DOUBLING_PATH: "Body Doubling Timer",
-                   EAT_PATH: "What Can I Eat Right Now?", AUDHD_PATH: "AuDHD Routine Planner", PRO_PATH: "For professionals and groups",
+                   EAT_PATH: "What Can I Eat Right Now?", DUMP_PATH: "Brain Dump Template", NOTION_PATH: "ADHD Notion templates", AUDHD_PATH: "AuDHD Routine Planner", PRO_PATH: "For professionals and groups",
                    "/adhd-tax-worksheets/": "ADHD Tax printable worksheets", TOOLKIT_PATH: "The free toolkit"})
     TITLES.update(("/blog/%s/" % p["slug"], p["title"]) for p in posts)
     TITLES.update(("/books/%s/" % b["slug"], b["title"]) for b in books)
@@ -4789,6 +5035,8 @@ def main():
     pages[CARDS_PATH] = render_communication_cards(by_book)
     pages[DOUBLING_PATH] = render_body_doubling(by_book)
     pages[EAT_PATH] = render_what_can_i_eat(by_book)
+    pages[DUMP_PATH] = render_brain_dump(by_book)
+    pages[NOTION_PATH] = render_notion_templates(by_book)
     pages[AUDHD_PATH] = render_audhd_routine(by_book)
     pages[PRO_PATH] = render_professionals()
     pages["/tools/"] = render_tools_index()
@@ -4828,6 +5076,8 @@ def main():
         (CARDS_PATH, tool_date("communication-cards.js"), "monthly", "0.9"),
         (DOUBLING_PATH, tool_date("body-doubling.js"), "monthly", "0.9"),
         (EAT_PATH, tool_date("what-can-i-eat.js"), "monthly", "0.9"),
+        (DUMP_PATH, tool_date("brain-dump.js"), "monthly", "0.9"),
+        (NOTION_PATH, mtime_date(os.path.join(TEMPLATES, "notion-templates.html")), "monthly", "0.8"),
         (AUDHD_PATH, tool_date("audhd-routine.js"), "monthly", "0.9"),
         (PRO_PATH, mtime_date(os.path.join(CONTENT, "professionals.md")), "monthly", "0.6"),
     ])
